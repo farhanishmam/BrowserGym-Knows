@@ -10,7 +10,7 @@ It pulls in two companion repos as submodules:
 
 | Repo | Path | Purpose |
 | --- | --- | --- |
-| [alexgill321/Agent-Benchmark](https://github.com/alexgill321/Agent-Benchmark) | `browsergym/knows` | The Knows benchmark — tasks, evaluators, gold data. |
+| [alexgill321/KNOWS-benchmark](https://github.com/alexgill321/KNOWS-benchmark) | `browsergym/knows` | The Knows benchmark — tasks, evaluators, gold data. |
 | [farhanishmam/AgentLab-Knows](https://github.com/farhanishmam/AgentLab-Knows) | `AgentLab-Knows` | The `GenericAgent` and `AGENT_*` model configs. |
 
 ## Prerequisites
@@ -34,6 +34,7 @@ conda create -n knows python=3.10 && conda activate knows
 
 # Install deps + in-repo browsergym packages (editable) + the agent runner
 pip install -r requirements.txt
+pip install -r browsergym/knows/requirements.txt   # benchmark/evaluator deps
 make install
 cd AgentLab-Knows && pip install -e . && cd ..
 
@@ -49,7 +50,7 @@ cp .env.example .env      # fill in Google login + model API keys
 
 > No submodule access? Clone the two repos manually:
 > ```bash
-> git clone git@github.com:alexgill321/Agent-Benchmark.git browsergym/knows
+> git clone https://github.com/alexgill321/KNOWS-benchmark.git browsergym/knows
 > git clone https://github.com/farhanishmam/AgentLab-Knows AgentLab-Knows
 > ```
 
@@ -103,7 +104,7 @@ in, reshare it as "Anyone with the link".
 ## Run
 
 ```bash
-./run_one.sh <script> <benchmark>       # e.g. ./run_one.sh opus47_axt.py knows_docs_1
+./scripts/run_one.sh <script> <benchmark>   # e.g. ./scripts/run_one.sh opus47_axt.py knows_docs_1
 ```
 
 - `<script>` — one of [benchmarks/](benchmarks/), named `<model>_<obs-mode>.py`
