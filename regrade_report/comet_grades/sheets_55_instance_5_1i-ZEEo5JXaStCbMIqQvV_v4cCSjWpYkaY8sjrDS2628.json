@@ -1,0 +1,395 @@
+{
+  "split": "sheets_55",
+  "instance": 5,
+  "doc_id": "1i-ZEEo5JXaStCbMIqQvV_v4cCSjWpYkaY8sjrDS2628",
+  "client_doc_id": null,
+  "task_family": "sheets_55_Movie_Recommendation",
+  "workspace_kind": "sheets",
+  "status": "ok",
+  "seconds": 26.4,
+  "reward": 0.07954545454545454,
+  "score_result": 7,
+  "score_total": 88,
+  "score_fraction": 0.07954545454545454,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Spreadsheet Structure",
+      "result": 5,
+      "total": 5,
+      "fraction": 1.0,
+      "execution_time": 1.4221796989440918,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Required Columns",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 7/7 columns",
+          "execution_time": 1.417680025100708,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Columns In Order",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Columns in expected order",
+          "execution_time": 5.0067901611328125e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "At Least 5 Movies",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 5 data rows",
+          "execution_time": 1.2159347534179688e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 4,
+          "name": "Unique Movies",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "No duplicate titles",
+          "execution_time": 0.0025589466094970703,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "No Blank Cells",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "No blank cells",
+          "execution_time": 0.0018150806427001953,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Data Accuracy",
+      "result": 0,
+      "total": 80,
+      "fraction": 0.0,
+      "execution_time": 23.5523738861084,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "IMDb Page Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/5 movies have their IMDb page in browsing history. Not visited: The Silence of the Lambs, The Godfather, Raging Bull, Road to Perdition, Black Swan",
+          "execution_time": 1.4066696166992188e-05,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 2,
+          "name": "Genre Verification",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/5 movies match preferred genres. Could not retrieve IMDb data: The Silence of the Lambs, The Godfather, Raging Bull, Road to Perdition, Black Swan",
+          "execution_time": 0.0006279945373535156,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "At Least 3 Distinct Genres",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "Found 0 distinct primary IMDb genre(s): [] (target: >= 3). Could not retrieve IMDb data: The Silence of the Lambs, The Godfather, Raging Bull, Road to Perdition, Black Swan",
+          "execution_time": 4.0531158447265625e-06,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "Release Year In Range",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/5 movies released in 1985-2005. Could not retrieve IMDb data: The Silence of the Lambs, The Godfather, Raging Bull, Road to Perdition, Black Swan",
+          "execution_time": 0.0001971721649169922,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 5,
+          "name": "Oscar Verification",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/5 movies have correct Oscar listings. Could not retrieve awards data: The Silence of the Lambs, The Godfather, Raging Bull, Road to Perdition, Black Swan",
+          "execution_time": 0.00010609626770019531,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 6,
+          "name": "IMDb Score Verification",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/5 IMDb scores verified. Could not retrieve IMDb data: The Silence of the Lambs, The Godfather, Raging Bull, Road to Perdition, Black Swan",
+          "execution_time": 0.00010585784912109375,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 7,
+          "name": "MPA Rating Verification",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/5 MPA ratings verified. Could not retrieve IMDb data: The Silence of the Lambs, The Godfather, Raging Bull, Road to Perdition, Black Swan",
+          "execution_time": 0.000102996826171875,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "Total Duration In Range",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "Could not retrieve IMDb duration for: The Silence of the Lambs, The Godfather, Raging Bull, Road to Perdition, Black Swan. Partial total (verified movies only) = 0 min",
+          "execution_time": 0.00012183189392089844,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Sorting and Conditional Formatting",
+      "result": 2,
+      "total": 3,
+      "fraction": 0.6666666666666666,
+      "execution_time": 0.003949880599975586,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Sorted by Duration",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Not sorted descending: [118.0, 175.0, 129.0, 117.0, 108.0]...",
+          "execution_time": 0.0004119873046875,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Highest Score Green + Bold",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Green fill + bold on highest score",
+          "execution_time": 9.775161743164062e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Lowest Score Red + Bold",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Red fill + bold on lowest score",
+          "execution_time": 4.0531158447265625e-06,
+          "category": "fuzzy_match"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 88,
+      "result": 7
+    },
+    "checkpoints": [
+      {
+        "name": "Spreadsheet Structure",
+        "score": "5/5",
+        "execution_time": 1.4221796989440918,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Required Columns",
+            "success": true,
+            "details": "Found 7/7 columns",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.417680025100708,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Columns In Order",
+            "success": true,
+            "details": "Columns in expected order",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.0067901611328125e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "At Least 5 Movies",
+            "success": true,
+            "details": "Found 5 data rows",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.2159347534179688e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 4,
+            "name": "Unique Movies",
+            "success": true,
+            "details": "No duplicate titles",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0025589466094970703,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "No Blank Cells",
+            "success": true,
+            "details": "No blank cells",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0018150806427001953,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Data Accuracy",
+        "score": "0/80",
+        "execution_time": 23.5523738861084,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "IMDb Page Visited",
+            "success": false,
+            "details": "0/5 movies have their IMDb page in browsing history. Not visited: The Silence of the Lambs, The Godfather, Raging Bull, Road to Perdition, Black Swan",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 1.4066696166992188e-05,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 2,
+            "name": "Genre Verification",
+            "success": false,
+            "details": "0/5 movies match preferred genres. Could not retrieve IMDb data: The Silence of the Lambs, The Godfather, Raging Bull, Road to Perdition, Black Swan",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.0006279945373535156,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "At Least 3 Distinct Genres",
+            "success": false,
+            "details": "Found 0 distinct primary IMDb genre(s): [] (target: >= 3). Could not retrieve IMDb data: The Silence of the Lambs, The Godfather, Raging Bull, Road to Perdition, Black Swan",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 4.0531158447265625e-06,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "Release Year In Range",
+            "success": false,
+            "details": "0/5 movies released in 1985-2005. Could not retrieve IMDb data: The Silence of the Lambs, The Godfather, Raging Bull, Road to Perdition, Black Swan",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.0001971721649169922,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 5,
+            "name": "Oscar Verification",
+            "success": false,
+            "details": "0/5 movies have correct Oscar listings. Could not retrieve awards data: The Silence of the Lambs, The Godfather, Raging Bull, Road to Perdition, Black Swan",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.00010609626770019531,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 6,
+            "name": "IMDb Score Verification",
+            "success": false,
+            "details": "0/5 IMDb scores verified. Could not retrieve IMDb data: The Silence of the Lambs, The Godfather, Raging Bull, Road to Perdition, Black Swan",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.00010585784912109375,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 7,
+            "name": "MPA Rating Verification",
+            "success": false,
+            "details": "0/5 MPA ratings verified. Could not retrieve IMDb data: The Silence of the Lambs, The Godfather, Raging Bull, Road to Perdition, Black Swan",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.000102996826171875,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "Total Duration In Range",
+            "success": false,
+            "details": "Could not retrieve IMDb duration for: The Silence of the Lambs, The Godfather, Raging Bull, Road to Perdition, Black Swan. Partial total (verified movies only) = 0 min",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.00012183189392089844,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Sorting and Conditional Formatting",
+        "score": "2/3",
+        "execution_time": 0.003949880599975586,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Sorted by Duration",
+            "success": false,
+            "details": "Not sorted descending: [118.0, 175.0, 129.0, 117.0, 108.0]...",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0004119873046875,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Highest Score Green + Bold",
+            "success": true,
+            "details": "Green fill + bold on highest score",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.775161743164062e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Lowest Score Red + Bold",
+            "success": true,
+            "details": "Red fill + bold on lowest score",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.0531158447265625e-06,
+            "category": "fuzzy_match"
+          }
+        ]
+      }
+    ]
+  }
+}

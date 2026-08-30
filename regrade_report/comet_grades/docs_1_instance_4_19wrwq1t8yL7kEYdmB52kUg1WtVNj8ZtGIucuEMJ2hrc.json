@@ -1,0 +1,315 @@
+{
+  "split": "docs_1",
+  "instance": 4,
+  "doc_id": "19wrwq1t8yL7kEYdmB52kUg1WtVNj8ZtGIucuEMJ2hrc",
+  "client_doc_id": null,
+  "task_family": "docs_1_formal_letter",
+  "workspace_kind": "docs",
+  "status": "ok",
+  "seconds": 23.8,
+  "reward": 1.0,
+  "score_result": 12,
+  "score_total": 12,
+  "score_fraction": 1.0,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Contact Information",
+      "result": 8,
+      "total": 8,
+      "fraction": 1.0,
+      "execution_time": 0.002666950225830078,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Name Text Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'Nicholas Tomlin' in document",
+          "execution_time": 0.001287221908569336,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Name Location",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Name correctly positioned in upper left (page 1, 12% from left, 19% from top)",
+          "execution_time": 0.0001201629638671875,
+          "category": "spatial"
+        },
+        {
+          "step_id": 3,
+          "name": "Email Text Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'n.tomlin@nyu.edu' in document",
+          "execution_time": 8.392333984375e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Email Location",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Email correctly positioned in upper left (page 1, 12% from left, 21% from top)",
+          "execution_time": 4.601478576660156e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 5,
+          "name": "Title Text Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'Incoming Assistant Professor' in document",
+          "execution_time": 0.00013494491577148438,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Title Location",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title correctly positioned in upper left (page 1, 12% from left, 23% from top)",
+          "execution_time": 4.291534423828125e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 7,
+          "name": "Institution Text Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'Toyota Technological Institute at Chicago' in document",
+          "execution_time": 0.0006477832794189453,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "Institution Location",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Institution correctly positioned in upper left (page 1, 12% from left, 24% from top)",
+          "execution_time": 5.602836608886719e-05,
+          "category": "spatial"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Logo Image",
+      "result": 2,
+      "total": 2,
+      "fraction": 1.0,
+      "execution_time": 6.070023775100708,
+      "steps": [
+        {
+          "step_id": 9,
+          "name": "Logo Image Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Logo matched via vlm at image_1_kix.fqqqe1u7dylj.png",
+          "execution_time": 4.368051290512085,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 10,
+          "name": "Logo Location",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Logo verified in upper left region by VLM",
+          "execution_time": 1.701923131942749,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Signature Image",
+      "result": 2,
+      "total": 2,
+      "fraction": 1.0,
+      "execution_time": 1.730821132659912,
+      "steps": [
+        {
+          "step_id": 11,
+          "name": "Signature Image Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Signature found at /Users/farhanishmam/GitHub Projects/BrowserGym-Knows/browsergym/knows/src/browsergym/knows/eval/tasks/docs_1_formal_letter/instance_4/data/images/image_2_kix.my9vpj70h6np.png",
+          "execution_time": 0.005919218063354492,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 12,
+          "name": "Signature Location",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Signature correctly positioned in lower section (page 2, 12% from left, 67% from top)",
+          "execution_time": 1.4840781688690186,
+          "category": "spatial"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 12,
+      "result": 12
+    },
+    "checkpoints": [
+      {
+        "name": "Contact Information",
+        "score": "8/8",
+        "execution_time": 0.002666950225830078,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Name Text Match",
+            "success": true,
+            "details": "Found 'Nicholas Tomlin' in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.001287221908569336,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Name Location",
+            "success": true,
+            "details": "Name correctly positioned in upper left (page 1, 12% from left, 19% from top)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0001201629638671875,
+            "category": "spatial"
+          },
+          {
+            "step_id": 3,
+            "name": "Email Text Match",
+            "success": true,
+            "details": "Found 'n.tomlin@nyu.edu' in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 8.392333984375e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Email Location",
+            "success": true,
+            "details": "Email correctly positioned in upper left (page 1, 12% from left, 21% from top)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.601478576660156e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 5,
+            "name": "Title Text Match",
+            "success": true,
+            "details": "Found 'Incoming Assistant Professor' in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.00013494491577148438,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Title Location",
+            "success": true,
+            "details": "Title correctly positioned in upper left (page 1, 12% from left, 23% from top)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.291534423828125e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 7,
+            "name": "Institution Text Match",
+            "success": true,
+            "details": "Found 'Toyota Technological Institute at Chicago' in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0006477832794189453,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "Institution Location",
+            "success": true,
+            "details": "Institution correctly positioned in upper left (page 1, 12% from left, 24% from top)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.602836608886719e-05,
+            "category": "spatial"
+          }
+        ]
+      },
+      {
+        "name": "Logo Image",
+        "score": "2/2",
+        "execution_time": 6.070023775100708,
+        "steps": [
+          {
+            "step_id": 9,
+            "name": "Logo Image Match",
+            "success": true,
+            "details": "Logo matched via vlm at image_1_kix.fqqqe1u7dylj.png",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.368051290512085,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 10,
+            "name": "Logo Location",
+            "success": true,
+            "details": "Logo verified in upper left region by VLM",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.701923131942749,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Signature Image",
+        "score": "2/2",
+        "execution_time": 1.730821132659912,
+        "steps": [
+          {
+            "step_id": 11,
+            "name": "Signature Image Match",
+            "success": true,
+            "details": "Signature found at /Users/farhanishmam/GitHub Projects/BrowserGym-Knows/browsergym/knows/src/browsergym/knows/eval/tasks/docs_1_formal_letter/instance_4/data/images/image_2_kix.my9vpj70h6np.png",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.005919218063354492,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 12,
+            "name": "Signature Location",
+            "success": true,
+            "details": "Signature correctly positioned in lower section (page 2, 12% from left, 67% from top)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.4840781688690186,
+            "category": "spatial"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,452 @@
+{
+  "split": "docs_37",
+  "instance": 1,
+  "doc_id": "17_8LFe4Z0UFFJLdTATmENXIir77p-B3E37l_HDEk0qo",
+  "client_doc_id": null,
+  "task_family": "docs_37_reference_list",
+  "workspace_kind": "docs",
+  "status": "ok",
+  "seconds": 0.9,
+  "reward": 0.21666666666666667,
+  "score_result": 39,
+  "score_total": 180,
+  "score_fraction": 0.21666666666666667,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Lecture Title",
+      "result": 30,
+      "total": 30,
+      "fraction": 1.0,
+      "execution_time": 0.03766202926635742,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Title format (Month/Day: title) matches notion schedule",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "28/28 all passed",
+          "execution_time": 0.000102996826171875,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "Heading 3 style",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "28/28 all passed",
+          "execution_time": 4.0531158447265625e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Bookmarked",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "28/28 all passed",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Topics bullet lists",
+      "result": 9,
+      "total": 40,
+      "fraction": 0.225,
+      "execution_time": 0.0022268295288085938,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Valid category titles (gold coverage)",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "5/100 expected categories found. Missing 'Academic Articles' under '10/14: Prompting; In-context learning; Chain of Thoughts; Instruction FT'; Missing 'Blogs' under '10/14: Prompting; In-context learning; Chain of Thoughts; Instruction FT'; Missing 'Code Implementations' under '10/14: Prompting; In-context learning; Chain of Thoughts; Instruction FT'; Missing 'Academic Articles' under '10/16: Reinforcement Learning from Human Feedback (RLHF)/RLHF: Leveraging Human Feedback to Fine-Tune Generative Models'; Missing 'Blogs' under '10/16: Reinforcement Learning from Human Feedback (RLHF)/RLHF: Leveraging Human Feedback to Fine-Tune Generative Models'",
+          "execution_time": 0.0002300739288330078,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Bullet list starts with title in bold",
+          "success": false,
+          "score": 7,
+          "max_score": 10,
+          "details": "14/19 category titles are bold bullets. 'Academic ArticlesBlogs' under '8/26: Tokenization; Morphology' not bold; 'Code Implementations' under '8/26: Tokenization; Morphology' not bold; 'Tutorials' under '8/26: Tokenization; Morphology' not bold; 'Textbooks' under '8/26: Tokenization; Morphology' not bold; 'Wikipedia' under '8/26: Tokenization; Morphology' not bold",
+          "execution_time": 5.0067901611328125e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "No empty bullet lists",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/19 sections non-empty. Empty: 'Academic Articles' under '8/21: Machine learning foundations: Logistic regression'; Empty: 'Academic ArticlesBlogs' under '8/26: Tokenization; Morphology'; Empty: 'Beren \u2013 Integer tokenization is insane (Slide: 36)' under '8/26: Tokenization; Morphology'; Empty: 'LessWrong \u2013 SolidGoldMagikarp (Slide: 36)' under '8/26: Tokenization; Morphology'; Empty: 'Code Implementations' under '8/26: Tokenization; Morphology'; Empty: 'Huggingface pre_tokenizers (Slide: 23)' under '8/26: Tokenization; Morphology'; Empty: 'utah-cs6340-f24_tokenization.ipynb (Slide: 35)' under '8/26: Tokenization; Morphology'; Empty: 'Huggingface tokenizers (Slide: 35)' under '8/26: Tokenization; Morphology'; Empty: 'Huggingface example notebook (Slide: 35)' under '8/26: Tokenization; Morphology'; Empty: 'OpenAI tiktoken (Slide: 35)' under '8/26: Tokenization; Morphology'; Empty: 'Karpathy minbpe (Slide: 35)' under '8/26: Tokenization; Morphology'; Empty: 'Tiktokenizer (Slide: 36)' under '8/26: Tokenization; Morphology'; Empty: 'Tutorials' under '8/26: Tokenization; Morphology'; Empty: 'Huggingface NLP course (Slide: 35)' under '8/26: Tokenization; Morphology'; Empty: 'Andrej Karpathy \u2013 Let's build the GPT Tokenizer (Slide: 16, 36)' under '8/26: Tokenization; Morphology'; Empty: 'Textbooks' under '8/26: Tokenization; Morphology'; Empty: 'Jurafsky & Martin, SLP3 Chapter 2 (Slide: 21, 26, 27, 28, 29, 30, 31, 32, 33, 34)' under '8/26: Tokenization; Morphology'; Empty: 'Wikipedia' under '8/26: Tokenization; Morphology'; Empty: 'F-score (Slide: 7)' under '8/26: Tokenization; Morphology'",
+          "execution_time": 7.867813110351562e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 4,
+          "name": "No invalid category titles",
+          "success": false,
+          "score": 2,
+          "max_score": 10,
+          "details": "5/19 sections have valid categories. Invalid: 'Academic ArticlesBlogs' under '8/26: Tokenization; Morphology'; Invalid: 'Beren \u2013 Integer tokenization is insane (Slide: 36)' under '8/26: Tokenization; Morphology'; Invalid: 'LessWrong \u2013 SolidGoldMagikarp (Slide: 36)' under '8/26: Tokenization; Morphology'; Invalid: 'Huggingface pre_tokenizers (Slide: 23)' under '8/26: Tokenization; Morphology'; Invalid: 'utah-cs6340-f24_tokenization.ipynb (Slide: 35)' under '8/26: Tokenization; Morphology'",
+          "execution_time": 9.059906005859375e-06,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Reference links",
+      "result": 0,
+      "total": 80,
+      "fraction": 0.0,
+      "execution_time": 0.001001119613647461,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "All references present",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/431 refs present. Missing: 'Language Models: A Guide for the Perplexed'; Missing: 'The TESCREAL bundle: Eugenics and the promise of utopia through artificial general intelligence | First Monday'; Missing: 'Natural Language Processing RELIES on Linguistics'; Missing: 'Tokenization as the Initial Phase in NLP'; Missing: 'ACL Is Not an AI Conference'",
+          "execution_time": 8.20159912109375e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "No duplicate reference links",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/431 all unique",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Correct categorization",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/431 all correct",
+          "execution_time": 0.0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "Slide numbers match gold",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/431 all match",
+          "execution_time": 0.0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "Hyperlink format (descriptive anchor text)",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/431 all descriptive",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Slide number format",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/431 all correct format",
+          "execution_time": 0.0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Link names relevant",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/431 all relevant",
+          "execution_time": 0.000701904296875,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 8,
+          "name": "No dead hyperlinks",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "No urls found",
+          "execution_time": 1.9073486328125e-06,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Multiple references",
+      "result": 0,
+      "total": 30,
+      "fraction": 0.0,
+      "execution_time": 0.00015997886657714844,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Bold for multi-slide refs",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/127 multi-slide refs are bold (only hyperlink). Missing: 'Language Models: A Guide for the Perplexed'; Missing: 'Natural Language Processing RELIES on Linguistics'; Missing: 'ACL is not an AI Conference (?)'; Missing: 'RLHF: Reinforcement Learning from Human Feedback'; Missing: 'Embeddings in Speech and Language Processing (3rd ed. draft)'",
+          "execution_time": 2.9802322387695312e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Dark green 2 for multi-slide refs",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/127 multi-slide refs are dark green 2 (only hyperlink). Missing: 'Language Models: A Guide for the Perplexed'; Missing: 'Natural Language Processing RELIES on Linguistics'; Missing: 'ACL is not an AI Conference (?)'; Missing: 'RLHF: Reinforcement Learning from Human Feedback'; Missing: 'Embeddings in Speech and Language Processing (3rd ed. draft)'",
+          "execution_time": 2.574920654296875e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "No duplicate slide numbers",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/127 have unique slide numbers. Missing: 'Language Models: A Guide for the Perplexed'; Missing: 'Natural Language Processing RELIES on Linguistics'; Missing: 'ACL is not an AI Conference (?)'; Missing: 'RLHF: Reinforcement Learning from Human Feedback'; Missing: 'Embeddings in Speech and Language Processing (3rd ed. draft)'",
+          "execution_time": 2.4080276489257812e-05,
+          "category": "deterministic"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 180,
+      "result": 39
+    },
+    "checkpoints": [
+      {
+        "name": "Lecture Title",
+        "score": "30/30",
+        "execution_time": 0.03766202926635742,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Title format (Month/Day: title) matches notion schedule",
+            "success": true,
+            "details": "28/28 all passed",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0.000102996826171875,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "Heading 3 style",
+            "success": true,
+            "details": "28/28 all passed",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 4.0531158447265625e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Bookmarked",
+            "success": true,
+            "details": "28/28 all passed",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Topics bullet lists",
+        "score": "9/40",
+        "execution_time": 0.0022268295288085938,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Valid category titles (gold coverage)",
+            "success": false,
+            "details": "5/100 expected categories found. Missing 'Academic Articles' under '10/14: Prompting; In-context learning; Chain of Thoughts; Instruction FT'; Missing 'Blogs' under '10/14: Prompting; In-context learning; Chain of Thoughts; Instruction FT'; Missing 'Code Implementations' under '10/14: Prompting; In-context learning; Chain of Thoughts; Instruction FT'; Missing 'Academic Articles' under '10/16: Reinforcement Learning from Human Feedback (RLHF)/RLHF: Leveraging Human Feedback to Fine-Tune Generative Models'; Missing 'Blogs' under '10/16: Reinforcement Learning from Human Feedback (RLHF)/RLHF: Leveraging Human Feedback to Fine-Tune Generative Models'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.0002300739288330078,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Bullet list starts with title in bold",
+            "success": false,
+            "details": "14/19 category titles are bold bullets. 'Academic ArticlesBlogs' under '8/26: Tokenization; Morphology' not bold; 'Code Implementations' under '8/26: Tokenization; Morphology' not bold; 'Tutorials' under '8/26: Tokenization; Morphology' not bold; 'Textbooks' under '8/26: Tokenization; Morphology' not bold; 'Wikipedia' under '8/26: Tokenization; Morphology' not bold",
+            "score": 7,
+            "max_score": 10,
+            "execution_time": 5.0067901611328125e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "No empty bullet lists",
+            "success": false,
+            "details": "0/19 sections non-empty. Empty: 'Academic Articles' under '8/21: Machine learning foundations: Logistic regression'; Empty: 'Academic ArticlesBlogs' under '8/26: Tokenization; Morphology'; Empty: 'Beren \u2013 Integer tokenization is insane (Slide: 36)' under '8/26: Tokenization; Morphology'; Empty: 'LessWrong \u2013 SolidGoldMagikarp (Slide: 36)' under '8/26: Tokenization; Morphology'; Empty: 'Code Implementations' under '8/26: Tokenization; Morphology'; Empty: 'Huggingface pre_tokenizers (Slide: 23)' under '8/26: Tokenization; Morphology'; Empty: 'utah-cs6340-f24_tokenization.ipynb (Slide: 35)' under '8/26: Tokenization; Morphology'; Empty: 'Huggingface tokenizers (Slide: 35)' under '8/26: Tokenization; Morphology'; Empty: 'Huggingface example notebook (Slide: 35)' under '8/26: Tokenization; Morphology'; Empty: 'OpenAI tiktoken (Slide: 35)' under '8/26: Tokenization; Morphology'; Empty: 'Karpathy minbpe (Slide: 35)' under '8/26: Tokenization; Morphology'; Empty: 'Tiktokenizer (Slide: 36)' under '8/26: Tokenization; Morphology'; Empty: 'Tutorials' under '8/26: Tokenization; Morphology'; Empty: 'Huggingface NLP course (Slide: 35)' under '8/26: Tokenization; Morphology'; Empty: 'Andrej Karpathy \u2013 Let's build the GPT Tokenizer (Slide: 16, 36)' under '8/26: Tokenization; Morphology'; Empty: 'Textbooks' under '8/26: Tokenization; Morphology'; Empty: 'Jurafsky & Martin, SLP3 Chapter 2 (Slide: 21, 26, 27, 28, 29, 30, 31, 32, 33, 34)' under '8/26: Tokenization; Morphology'; Empty: 'Wikipedia' under '8/26: Tokenization; Morphology'; Empty: 'F-score (Slide: 7)' under '8/26: Tokenization; Morphology'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 7.867813110351562e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 4,
+            "name": "No invalid category titles",
+            "success": false,
+            "details": "5/19 sections have valid categories. Invalid: 'Academic ArticlesBlogs' under '8/26: Tokenization; Morphology'; Invalid: 'Beren \u2013 Integer tokenization is insane (Slide: 36)' under '8/26: Tokenization; Morphology'; Invalid: 'LessWrong \u2013 SolidGoldMagikarp (Slide: 36)' under '8/26: Tokenization; Morphology'; Invalid: 'Huggingface pre_tokenizers (Slide: 23)' under '8/26: Tokenization; Morphology'; Invalid: 'utah-cs6340-f24_tokenization.ipynb (Slide: 35)' under '8/26: Tokenization; Morphology'",
+            "score": 2,
+            "max_score": 10,
+            "execution_time": 9.059906005859375e-06,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Reference links",
+        "score": "0/80",
+        "execution_time": 0.001001119613647461,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "All references present",
+            "success": false,
+            "details": "0/431 refs present. Missing: 'Language Models: A Guide for the Perplexed'; Missing: 'The TESCREAL bundle: Eugenics and the promise of utopia through artificial general intelligence | First Monday'; Missing: 'Natural Language Processing RELIES on Linguistics'; Missing: 'Tokenization as the Initial Phase in NLP'; Missing: 'ACL Is Not an AI Conference'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 8.20159912109375e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "No duplicate reference links",
+            "success": false,
+            "details": "0/431 all unique",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Correct categorization",
+            "success": false,
+            "details": "0/431 all correct",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "Slide numbers match gold",
+            "success": false,
+            "details": "0/431 all match",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "Hyperlink format (descriptive anchor text)",
+            "success": false,
+            "details": "0/431 all descriptive",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Slide number format",
+            "success": false,
+            "details": "0/431 all correct format",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Link names relevant",
+            "success": false,
+            "details": "0/431 all relevant",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.000701904296875,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 8,
+            "name": "No dead hyperlinks",
+            "success": false,
+            "details": "No urls found",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 1.9073486328125e-06,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Multiple references",
+        "score": "0/30",
+        "execution_time": 0.00015997886657714844,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Bold for multi-slide refs",
+            "success": false,
+            "details": "0/127 multi-slide refs are bold (only hyperlink). Missing: 'Language Models: A Guide for the Perplexed'; Missing: 'Natural Language Processing RELIES on Linguistics'; Missing: 'ACL is not an AI Conference (?)'; Missing: 'RLHF: Reinforcement Learning from Human Feedback'; Missing: 'Embeddings in Speech and Language Processing (3rd ed. draft)'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 2.9802322387695312e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Dark green 2 for multi-slide refs",
+            "success": false,
+            "details": "0/127 multi-slide refs are dark green 2 (only hyperlink). Missing: 'Language Models: A Guide for the Perplexed'; Missing: 'Natural Language Processing RELIES on Linguistics'; Missing: 'ACL is not an AI Conference (?)'; Missing: 'RLHF: Reinforcement Learning from Human Feedback'; Missing: 'Embeddings in Speech and Language Processing (3rd ed. draft)'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 2.574920654296875e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "No duplicate slide numbers",
+            "success": false,
+            "details": "0/127 have unique slide numbers. Missing: 'Language Models: A Guide for the Perplexed'; Missing: 'Natural Language Processing RELIES on Linguistics'; Missing: 'ACL is not an AI Conference (?)'; Missing: 'RLHF: Reinforcement Learning from Human Feedback'; Missing: 'Embeddings in Speech and Language Processing (3rd ed. draft)'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 2.4080276489257812e-05,
+            "category": "deterministic"
+          }
+        ]
+      }
+    ]
+  }
+}

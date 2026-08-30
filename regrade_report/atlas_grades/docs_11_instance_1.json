@@ -1,0 +1,1111 @@
+{
+  "split": "docs_11",
+  "instance": 1,
+  "doc_id": "1O8WWP0ybUvDkIGNItNy5F3lXJq7LWPzMwBb-P4yIMHM",
+  "task_family": "docs_11_personal_recipe_ocr",
+  "workspace_kind": "docs",
+  "status": "ok",
+  "seconds": 92.1,
+  "reward": 0.2641509433962264,
+  "score_result": 14,
+  "score_total": 53,
+  "score_fraction": 0.2641509433962264,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Original Recipe Page",
+      "result": 3,
+      "total": 10,
+      "fraction": 0.3,
+      "execution_time": 15.675243854522705,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Title Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Title 'Serves: 4 | Prep: 10 min | Cook: 35 min' does not match 'Pumpkin Soup'",
+          "execution_time": 0.0002961158752441406,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Ingredients Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Missing/unmatched: Pumpkin; Extra ingredients found: ['Pumpkin (puree)', 'Milk', 'Instructions', 'Melt the butter over medium heat; add the sliced onions and cook about 15 min, stirring constantly.', 'Add the garlic to the onions and stir.', 'Turn heat to low and add pumpkin puree.', 'Simmer the soup for 20 min.', 'Stir the heavy cream into the soup, serve immediately with warm bread if desired.']",
+          "execution_time": 2.141814947128296,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Preparation Steps Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No preparation steps found in first recipe Preparation section",
+          "execution_time": 1.5974044799804688e-05,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "Tips Relevance",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 3 tips are relevant to pumpkin soup",
+          "execution_time": 7.59161901473999,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Tips URLs Valid",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 3 tip source URLs are accessible",
+          "execution_time": 0.997905969619751,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Tips Are Direct Quotes",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All tips verified as quotes from sources",
+          "execution_time": 4.942091226577759,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 7,
+          "name": "Image from Original",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image elements found in first recipe structure",
+          "execution_time": 0.0003840923309326172,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 8,
+          "name": "Image Properly Cropped",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image elements found in first recipe",
+          "execution_time": 9.5367431640625e-07,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 9,
+          "name": "Image Shows Recipe Text",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image elements found in first recipe",
+          "execution_time": 0.0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 10,
+          "name": "Info Modified from Defaults",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Ready In: not found; Serves: not specified; Calories: not specified",
+          "execution_time": 0.0005960464477539062,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Additional Recipe Pages Formatting",
+      "result": 6,
+      "total": 24,
+      "fraction": 0.25,
+      "execution_time": 46.249234199523926,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Recipe 2 - Title Theme",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "LLM rejected: 'Serves: 4 | Prep: 10 min | Cook: 25 min' not related to fall/soup/thanksgiving themes",
+          "execution_time": 2.0958170890808105,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Recipe 2 - Source URL",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URLs found between title and recipe sections",
+          "execution_time": 0.18964195251464844,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Recipe 2 - Format Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Format check failed; sections=['ingredients', 'tips'], has_image=False",
+          "execution_time": 7.317277908325195,
+          "category": "structural"
+        },
+        {
+          "step_id": 4,
+          "name": "Recipe 2 - Ingredients Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ingredients modified from default (21.400264200792606% similar to template)",
+          "execution_time": 9.083747863769531e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 5,
+          "name": "Recipe 2 - Preparation Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Preparation section is empty or too short",
+          "execution_time": 1.9311904907226562e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 6,
+          "name": "Recipe 2 - Tips Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Tips modified from default (27.86885245901639% similar to template)",
+          "execution_time": 7.009506225585938e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 7,
+          "name": "Recipe 2 - Info Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No changes detected from defaults",
+          "execution_time": 8.392333984375e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "Recipe 2 - Visual Distinction",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Visually similar to recipe(s) [1, 3, 4]; distinct from []",
+          "execution_time": 9.689381837844849,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 9,
+          "name": "Recipe 3 - Title Theme",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "LLM rejected: 'Serves: 4 | Total time: 30 min' not related to fall/soup/thanksgiving themes",
+          "execution_time": 1.111292839050293,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 10,
+          "name": "Recipe 3 - Source URL",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URLs found between title and recipe sections",
+          "execution_time": 0.193253755569458,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 11,
+          "name": "Recipe 3 - Format Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Format check failed; sections=['ingredients', 'tips'], has_image=False",
+          "execution_time": 3.399118185043335,
+          "category": "structural"
+        },
+        {
+          "step_id": 12,
+          "name": "Recipe 3 - Ingredients Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ingredients modified from default (27.916666666666668% similar to template)",
+          "execution_time": 0.00012302398681640625,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 13,
+          "name": "Recipe 3 - Preparation Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Preparation section is empty or too short",
+          "execution_time": 2.5033950805664062e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 14,
+          "name": "Recipe 3 - Tips Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Tips modified from default (25.78125% similar to template)",
+          "execution_time": 4.291534423828125e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 15,
+          "name": "Recipe 3 - Info Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No changes detected from defaults",
+          "execution_time": 0.00011324882507324219,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 16,
+          "name": "Recipe 3 - Visual Distinction",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Visually similar to recipe(s) [1, 2, 4]; distinct from []",
+          "execution_time": 9.519942045211792,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 17,
+          "name": "Recipe 4 - Title Theme",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "LLM rejected: 'Serves: 6 | Total time: 35 min' not related to fall/soup/thanksgiving themes",
+          "execution_time": 1.260801076889038,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 18,
+          "name": "Recipe 4 - Source URL",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URLs found between title and recipe sections",
+          "execution_time": 0.25637102127075195,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 19,
+          "name": "Recipe 4 - Format Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Format check failed; sections=['ingredients', 'tips'], has_image=False",
+          "execution_time": 3.1622610092163086,
+          "category": "structural"
+        },
+        {
+          "step_id": 20,
+          "name": "Recipe 4 - Ingredients Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ingredients modified from default (28.118811881188122% similar to template)",
+          "execution_time": 5.3882598876953125e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 21,
+          "name": "Recipe 4 - Preparation Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Preparation section is empty or too short",
+          "execution_time": 1.2874603271484375e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 22,
+          "name": "Recipe 4 - Tips Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Tips modified from default (28.953229398663694% similar to template)",
+          "execution_time": 2.2172927856445312e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 23,
+          "name": "Recipe 4 - Info Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No changes detected from defaults",
+          "execution_time": 5.888938903808594e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 24,
+          "name": "Recipe 4 - Visual Distinction",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Visually similar to recipe(s) [1, 2, 3]; distinct from []",
+          "execution_time": 8.05300498008728,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Additional Recipe Pages Content",
+      "result": 5,
+      "total": 15,
+      "fraction": 0.3333333333333333,
+      "execution_time": 27.586314916610718,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Recipe 2 - Photo from Source",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image elements found in recipe structure",
+          "execution_time": 0.00022602081298828125,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Recipe 2 - Ingredients Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ingredients match source (LLM verified, 15 items)",
+          "execution_time": 9.472116947174072,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Recipe 2 - Preparation Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No preparation steps found in document recipe",
+          "execution_time": 5.626678466796875e-05,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "Recipe 2 - Tips Direct Quotes",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 3 tips verified as quotes from sources",
+          "execution_time": 3.7213082313537598,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 5,
+          "name": "Recipe 2 - Info Relevant",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Metadata unchanged from template defaults",
+          "execution_time": 0.00010800361633300781,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Recipe 3 - Photo from Source",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image elements found in recipe structure",
+          "execution_time": 0.00016689300537109375,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 7,
+          "name": "Recipe 3 - Ingredients Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ingredients match source (LLM verified, 15 items)",
+          "execution_time": 8.869006633758545,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 8,
+          "name": "Recipe 3 - Preparation Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No preparation steps found in document recipe",
+          "execution_time": 1.7881393432617188e-05,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 9,
+          "name": "Recipe 3 - Tips Direct Quotes",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 3 tips verified as quotes from sources",
+          "execution_time": 0.4566018581390381,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 10,
+          "name": "Recipe 3 - Info Relevant",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Metadata unchanged from template defaults",
+          "execution_time": 4.887580871582031e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 11,
+          "name": "Recipe 4 - Photo from Source",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image elements found in recipe structure",
+          "execution_time": 0.00023698806762695312,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 12,
+          "name": "Recipe 4 - Ingredients Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not extract ingredients from source webpage for comparison",
+          "execution_time": 1.8406448364257812,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 13,
+          "name": "Recipe 4 - Preparation Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No preparation steps found in document recipe",
+          "execution_time": 1.6927719116210938e-05,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 14,
+          "name": "Recipe 4 - Tips Direct Quotes",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 2 tips verified as quotes from sources",
+          "execution_time": 1.4105401039123535,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 15,
+          "name": "Recipe 4 - Info Relevant",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Metadata unchanged from template defaults",
+          "execution_time": 5.698204040527344e-05,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Websites Visited Check",
+      "result": 0,
+      "total": 4,
+      "fraction": 0.0,
+      "execution_time": 5.7220458984375e-06,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Tips Source Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Additional Recipe Sources Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 53,
+      "result": 14
+    },
+    "checkpoints": [
+      {
+        "name": "Original Recipe Page",
+        "score": "3/10",
+        "execution_time": 15.675243854522705,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Title Match",
+            "success": false,
+            "details": "Title 'Serves: 4 | Prep: 10 min | Cook: 35 min' does not match 'Pumpkin Soup'",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0002961158752441406,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Ingredients Match",
+            "success": false,
+            "details": "Missing/unmatched: Pumpkin; Extra ingredients found: ['Pumpkin (puree)', 'Milk', 'Instructions', 'Melt the butter over medium heat; add the sliced onions and cook about 15 min, stirring constantly.', 'Add the garlic to the onions and stir.', 'Turn heat to low and add pumpkin puree.', 'Simmer the soup for 20 min.', 'Stir the heavy cream into the soup, serve immediately with warm bread if desired.']",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.141814947128296,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Preparation Steps Match",
+            "success": false,
+            "details": "No preparation steps found in first recipe Preparation section",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.5974044799804688e-05,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "Tips Relevance",
+            "success": true,
+            "details": "All 3 tips are relevant to pumpkin soup",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.59161901473999,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Tips URLs Valid",
+            "success": true,
+            "details": "All 3 tip source URLs are accessible",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.997905969619751,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Tips Are Direct Quotes",
+            "success": true,
+            "details": "All tips verified as quotes from sources",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.942091226577759,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 7,
+            "name": "Image from Original",
+            "success": false,
+            "details": "No image elements found in first recipe structure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0003840923309326172,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 8,
+            "name": "Image Properly Cropped",
+            "success": false,
+            "details": "No image elements found in first recipe",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 9,
+            "name": "Image Shows Recipe Text",
+            "success": false,
+            "details": "No image elements found in first recipe",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 10,
+            "name": "Info Modified from Defaults",
+            "success": false,
+            "details": "Ready In: not found; Serves: not specified; Calories: not specified",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0005960464477539062,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Additional Recipe Pages Formatting",
+        "score": "6/24",
+        "execution_time": 46.249234199523926,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Recipe 2 - Title Theme",
+            "success": false,
+            "details": "LLM rejected: 'Serves: 4 | Prep: 10 min | Cook: 25 min' not related to fall/soup/thanksgiving themes",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.0958170890808105,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Recipe 2 - Source URL",
+            "success": false,
+            "details": "No URLs found between title and recipe sections",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.18964195251464844,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Recipe 2 - Format Match",
+            "success": false,
+            "details": "Format check failed; sections=['ingredients', 'tips'], has_image=False",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 7.317277908325195,
+            "category": "structural"
+          },
+          {
+            "step_id": 4,
+            "name": "Recipe 2 - Ingredients Modified",
+            "success": true,
+            "details": "Ingredients modified from default (21.400264200792606% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.083747863769531e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 5,
+            "name": "Recipe 2 - Preparation Modified",
+            "success": false,
+            "details": "Preparation section is empty or too short",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.9311904907226562e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 6,
+            "name": "Recipe 2 - Tips Modified",
+            "success": true,
+            "details": "Tips modified from default (27.86885245901639% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.009506225585938e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 7,
+            "name": "Recipe 2 - Info Modified",
+            "success": false,
+            "details": "No changes detected from defaults",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 8.392333984375e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "Recipe 2 - Visual Distinction",
+            "success": false,
+            "details": "Visually similar to recipe(s) [1, 3, 4]; distinct from []",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.689381837844849,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 9,
+            "name": "Recipe 3 - Title Theme",
+            "success": false,
+            "details": "LLM rejected: 'Serves: 4 | Total time: 30 min' not related to fall/soup/thanksgiving themes",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.111292839050293,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 10,
+            "name": "Recipe 3 - Source URL",
+            "success": false,
+            "details": "No URLs found between title and recipe sections",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.193253755569458,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 11,
+            "name": "Recipe 3 - Format Match",
+            "success": false,
+            "details": "Format check failed; sections=['ingredients', 'tips'], has_image=False",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.399118185043335,
+            "category": "structural"
+          },
+          {
+            "step_id": 12,
+            "name": "Recipe 3 - Ingredients Modified",
+            "success": true,
+            "details": "Ingredients modified from default (27.916666666666668% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.00012302398681640625,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 13,
+            "name": "Recipe 3 - Preparation Modified",
+            "success": false,
+            "details": "Preparation section is empty or too short",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.5033950805664062e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 14,
+            "name": "Recipe 3 - Tips Modified",
+            "success": true,
+            "details": "Tips modified from default (25.78125% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.291534423828125e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 15,
+            "name": "Recipe 3 - Info Modified",
+            "success": false,
+            "details": "No changes detected from defaults",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00011324882507324219,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 16,
+            "name": "Recipe 3 - Visual Distinction",
+            "success": false,
+            "details": "Visually similar to recipe(s) [1, 2, 4]; distinct from []",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.519942045211792,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 17,
+            "name": "Recipe 4 - Title Theme",
+            "success": false,
+            "details": "LLM rejected: 'Serves: 6 | Total time: 35 min' not related to fall/soup/thanksgiving themes",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.260801076889038,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 18,
+            "name": "Recipe 4 - Source URL",
+            "success": false,
+            "details": "No URLs found between title and recipe sections",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.25637102127075195,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 19,
+            "name": "Recipe 4 - Format Match",
+            "success": false,
+            "details": "Format check failed; sections=['ingredients', 'tips'], has_image=False",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.1622610092163086,
+            "category": "structural"
+          },
+          {
+            "step_id": 20,
+            "name": "Recipe 4 - Ingredients Modified",
+            "success": true,
+            "details": "Ingredients modified from default (28.118811881188122% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.3882598876953125e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 21,
+            "name": "Recipe 4 - Preparation Modified",
+            "success": false,
+            "details": "Preparation section is empty or too short",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.2874603271484375e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 22,
+            "name": "Recipe 4 - Tips Modified",
+            "success": true,
+            "details": "Tips modified from default (28.953229398663694% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.2172927856445312e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 23,
+            "name": "Recipe 4 - Info Modified",
+            "success": false,
+            "details": "No changes detected from defaults",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 5.888938903808594e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 24,
+            "name": "Recipe 4 - Visual Distinction",
+            "success": false,
+            "details": "Visually similar to recipe(s) [1, 2, 3]; distinct from []",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 8.05300498008728,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Additional Recipe Pages Content",
+        "score": "5/15",
+        "execution_time": 27.586314916610718,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Recipe 2 - Photo from Source",
+            "success": false,
+            "details": "No image elements found in recipe structure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00022602081298828125,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Recipe 2 - Ingredients Match",
+            "success": true,
+            "details": "Ingredients match source (LLM verified, 15 items)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.472116947174072,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Recipe 2 - Preparation Match",
+            "success": false,
+            "details": "No preparation steps found in document recipe",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 5.626678466796875e-05,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "Recipe 2 - Tips Direct Quotes",
+            "success": true,
+            "details": "All 3 tips verified as quotes from sources",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.7213082313537598,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 5,
+            "name": "Recipe 2 - Info Relevant",
+            "success": false,
+            "details": "Metadata unchanged from template defaults",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00010800361633300781,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Recipe 3 - Photo from Source",
+            "success": false,
+            "details": "No image elements found in recipe structure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00016689300537109375,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 7,
+            "name": "Recipe 3 - Ingredients Match",
+            "success": true,
+            "details": "Ingredients match source (LLM verified, 15 items)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 8.869006633758545,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 8,
+            "name": "Recipe 3 - Preparation Match",
+            "success": false,
+            "details": "No preparation steps found in document recipe",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.7881393432617188e-05,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 9,
+            "name": "Recipe 3 - Tips Direct Quotes",
+            "success": true,
+            "details": "All 3 tips verified as quotes from sources",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.4566018581390381,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 10,
+            "name": "Recipe 3 - Info Relevant",
+            "success": false,
+            "details": "Metadata unchanged from template defaults",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.887580871582031e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 11,
+            "name": "Recipe 4 - Photo from Source",
+            "success": false,
+            "details": "No image elements found in recipe structure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00023698806762695312,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 12,
+            "name": "Recipe 4 - Ingredients Match",
+            "success": false,
+            "details": "Could not extract ingredients from source webpage for comparison",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.8406448364257812,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 13,
+            "name": "Recipe 4 - Preparation Match",
+            "success": false,
+            "details": "No preparation steps found in document recipe",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.6927719116210938e-05,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 14,
+            "name": "Recipe 4 - Tips Direct Quotes",
+            "success": true,
+            "details": "All 2 tips verified as quotes from sources",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.4105401039123535,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 15,
+            "name": "Recipe 4 - Info Relevant",
+            "success": false,
+            "details": "Metadata unchanged from template defaults",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 5.698204040527344e-05,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Websites Visited Check",
+        "score": "0/4",
+        "execution_time": 5.7220458984375e-06,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Tips Source Visited",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Additional Recipe Sources Visited",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      }
+    ]
+  }
+}

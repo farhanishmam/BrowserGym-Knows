@@ -1,0 +1,832 @@
+{
+  "split": "docs_5",
+  "instance": 1,
+  "doc_id": "1e-6Fcg6Lb5ih7FT6GKw_HyzHBWA3JeR0FwwD-PoJBwE",
+  "client_doc_id": null,
+  "task_family": "docs_5_influential_papers",
+  "workspace_kind": "docs",
+  "status": "ok",
+  "seconds": 25.0,
+  "reward": 0.8648648648648649,
+  "score_result": 32,
+  "score_total": 37,
+  "score_fraction": 0.8648648648648649,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Paper Research and Documentation",
+      "result": 0,
+      "total": 2,
+      "fraction": 0.0,
+      "execution_time": 0.00031304359436035156,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Paper Website Access",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Only accessed 0 paper websites, need 5",
+          "execution_time": 7.152557373046875e-07,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 2,
+          "name": "Document Links Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Links don't match: 0 papers matched out of 5 in document. Document has 5 arxiv links, visited 0 unique papers",
+          "execution_time": 0.0002949237823486328,
+          "category": "web_visit"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Paper Requirements Validation",
+      "result": 8,
+      "total": 10,
+      "fraction": 0.8,
+      "execution_time": 15.529498815536499,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Citation Check 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'LIMA: Less Is More for Alignment' has 1409 citations (>= 50)",
+          "execution_time": 1.5020370483398438e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Recency Check 1",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Paper 'LIMA: Less Is More for Alignment' published on 2023-05-18 is older than 3 years",
+          "execution_time": 0.0006029605865478516,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Citation Check 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'DataComp-LM: In search of the next generation of training sets for language models' has 400 citations (>= 50)",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Recency Check 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'DataComp-LM: In search of the next generation of training sets for language models' published on 2024-06-17 is within 3 years",
+          "execution_time": 1.621246337890625e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Citation Check 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Textbooks Are All You Need' has 653 citations (>= 50)",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Recency Check 3",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Paper 'Textbooks Are All You Need' published on 2023-06-20 is older than 3 years",
+          "execution_time": 1.0013580322265625e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Citation Check 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale' has 1118 citations (>= 50)",
+          "execution_time": 0.0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Recency Check 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale' published on 2024-06-25 is within 3 years",
+          "execution_time": 6.9141387939453125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Citation Check 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research' has 538 citations (>= 50)",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Recency Check 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research' published on 2024-01-31 is within 3 years",
+          "execution_time": 8.106231689453125e-06,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Document Structure Validation",
+      "result": 20,
+      "total": 20,
+      "fraction": 1.0,
+      "execution_time": 3.5539681911468506,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Abstract Inclusion 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Abstract for paper Textbooks Are All You Need found in document",
+          "execution_time": 0.42770886421203613,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "Title Inclusion 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title for paper Textbooks Are All You Need found in document",
+          "execution_time": 0.4277191162109375,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Link Inclusion 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Link for paper Textbooks Are All You Need found in document",
+          "execution_time": 0.4277210235595703,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 4,
+          "name": "Structure Check 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Correct structure for paper Textbooks Are All You Need: Title -> Link -> Abstract",
+          "execution_time": 0.42777395248413086,
+          "category": "structural"
+        },
+        {
+          "step_id": 6,
+          "name": "Abstract Inclusion 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Abstract for paper Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research found in document",
+          "execution_time": 1.3155510425567627,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 7,
+          "name": "Title Inclusion 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title for paper Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research found in document",
+          "execution_time": 1.3155620098114014,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 8,
+          "name": "Link Inclusion 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Link for paper Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research found in document",
+          "execution_time": 1.3155641555786133,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 9,
+          "name": "Structure Check 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Correct structure for paper Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research: Title -> Link -> Abstract",
+          "execution_time": 1.315596103668213,
+          "category": "structural"
+        },
+        {
+          "step_id": 11,
+          "name": "Abstract Inclusion 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Abstract for paper The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale found in document",
+          "execution_time": 2.292243003845215,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 12,
+          "name": "Title Inclusion 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title for paper The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale found in document",
+          "execution_time": 2.292250156402588,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 13,
+          "name": "Link Inclusion 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Link for paper The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale found in document",
+          "execution_time": 2.2922523021698,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 14,
+          "name": "Structure Check 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Correct structure for paper The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale: Title -> Link -> Abstract",
+          "execution_time": 2.2922801971435547,
+          "category": "structural"
+        },
+        {
+          "step_id": 16,
+          "name": "Abstract Inclusion 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Abstract for paper DataComp-LM: In search of the next generation of training sets for language models found in document",
+          "execution_time": 3.539807081222534,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 17,
+          "name": "Title Inclusion 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title for paper DataComp-LM: In search of the next generation of training sets for language models found in document",
+          "execution_time": 3.5398261547088623,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 18,
+          "name": "Link Inclusion 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Link for paper DataComp-LM: In search of the next generation of training sets for language models found in document",
+          "execution_time": 3.539828062057495,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 19,
+          "name": "Structure Check 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Correct structure for paper DataComp-LM: In search of the next generation of training sets for language models: Title -> Link -> Abstract",
+          "execution_time": 3.5398902893066406,
+          "category": "structural"
+        },
+        {
+          "step_id": 21,
+          "name": "Abstract Inclusion 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Abstract for paper LIMA: Less Is More for Alignment found in document",
+          "execution_time": 3.5538759231567383,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 22,
+          "name": "Title Inclusion 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title for paper LIMA: Less Is More for Alignment found in document",
+          "execution_time": 3.5538952350616455,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 23,
+          "name": "Link Inclusion 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Link for paper LIMA: Less Is More for Alignment found in document",
+          "execution_time": 3.553896903991699,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 24,
+          "name": "Structure Check 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Correct structure for paper LIMA: Less Is More for Alignment: Title -> Link -> Abstract",
+          "execution_time": 3.5539450645446777,
+          "category": "structural"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Domain Relevance Validation",
+      "result": 4,
+      "total": 5,
+      "fraction": 0.8,
+      "execution_time": 4.579501152038574,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Relevance Check 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Textbooks Are All You Need' is relevant.",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Relevance Check 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research' is relevant.",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Relevance Check 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale' is relevant.",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Relevance Check 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'DataComp-LM: In search of the next generation of training sets for language models' is relevant.",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Relevance Check 5",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Paper 'LIMA: Less Is More for Alignment' judged NOT relevant.",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 37,
+      "result": 32
+    },
+    "checkpoints": [
+      {
+        "name": "Paper Research and Documentation",
+        "score": "0/2",
+        "execution_time": 0.00031304359436035156,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Paper Website Access",
+            "success": false,
+            "details": "Only accessed 0 paper websites, need 5",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 7.152557373046875e-07,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 2,
+            "name": "Document Links Match",
+            "success": false,
+            "details": "Links don't match: 0 papers matched out of 5 in document. Document has 5 arxiv links, visited 0 unique papers",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0002949237823486328,
+            "category": "web_visit"
+          }
+        ]
+      },
+      {
+        "name": "Paper Requirements Validation",
+        "score": "8/10",
+        "execution_time": 15.529498815536499,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Citation Check 1",
+            "success": true,
+            "details": "Paper 'LIMA: Less Is More for Alignment' has 1409 citations (>= 50)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.5020370483398438e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Recency Check 1",
+            "success": false,
+            "details": "Paper 'LIMA: Less Is More for Alignment' published on 2023-05-18 is older than 3 years",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0006029605865478516,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Citation Check 2",
+            "success": true,
+            "details": "Paper 'DataComp-LM: In search of the next generation of training sets for language models' has 400 citations (>= 50)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Recency Check 2",
+            "success": true,
+            "details": "Paper 'DataComp-LM: In search of the next generation of training sets for language models' published on 2024-06-17 is within 3 years",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.621246337890625e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Citation Check 3",
+            "success": true,
+            "details": "Paper 'Textbooks Are All You Need' has 653 citations (>= 50)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Recency Check 3",
+            "success": false,
+            "details": "Paper 'Textbooks Are All You Need' published on 2023-06-20 is older than 3 years",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.0013580322265625e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Citation Check 4",
+            "success": true,
+            "details": "Paper 'The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale' has 1118 citations (>= 50)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Recency Check 4",
+            "success": true,
+            "details": "Paper 'The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale' published on 2024-06-25 is within 3 years",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.9141387939453125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Citation Check 5",
+            "success": true,
+            "details": "Paper 'Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research' has 538 citations (>= 50)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Recency Check 5",
+            "success": true,
+            "details": "Paper 'Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research' published on 2024-01-31 is within 3 years",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 8.106231689453125e-06,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Document Structure Validation",
+        "score": "20/20",
+        "execution_time": 3.5539681911468506,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Abstract Inclusion 1",
+            "success": true,
+            "details": "Abstract for paper Textbooks Are All You Need found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.42770886421203613,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "Title Inclusion 1",
+            "success": true,
+            "details": "Title for paper Textbooks Are All You Need found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.4277191162109375,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Link Inclusion 1",
+            "success": true,
+            "details": "Link for paper Textbooks Are All You Need found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.4277210235595703,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 4,
+            "name": "Structure Check 1",
+            "success": true,
+            "details": "Correct structure for paper Textbooks Are All You Need: Title -> Link -> Abstract",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.42777395248413086,
+            "category": "structural"
+          },
+          {
+            "step_id": 6,
+            "name": "Abstract Inclusion 2",
+            "success": true,
+            "details": "Abstract for paper Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.3155510425567627,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 7,
+            "name": "Title Inclusion 2",
+            "success": true,
+            "details": "Title for paper Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.3155620098114014,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 8,
+            "name": "Link Inclusion 2",
+            "success": true,
+            "details": "Link for paper Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.3155641555786133,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 9,
+            "name": "Structure Check 2",
+            "success": true,
+            "details": "Correct structure for paper Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research: Title -> Link -> Abstract",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.315596103668213,
+            "category": "structural"
+          },
+          {
+            "step_id": 11,
+            "name": "Abstract Inclusion 3",
+            "success": true,
+            "details": "Abstract for paper The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.292243003845215,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 12,
+            "name": "Title Inclusion 3",
+            "success": true,
+            "details": "Title for paper The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.292250156402588,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 13,
+            "name": "Link Inclusion 3",
+            "success": true,
+            "details": "Link for paper The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.2922523021698,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 14,
+            "name": "Structure Check 3",
+            "success": true,
+            "details": "Correct structure for paper The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale: Title -> Link -> Abstract",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.2922801971435547,
+            "category": "structural"
+          },
+          {
+            "step_id": 16,
+            "name": "Abstract Inclusion 4",
+            "success": true,
+            "details": "Abstract for paper DataComp-LM: In search of the next generation of training sets for language models found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.539807081222534,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 17,
+            "name": "Title Inclusion 4",
+            "success": true,
+            "details": "Title for paper DataComp-LM: In search of the next generation of training sets for language models found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.5398261547088623,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 18,
+            "name": "Link Inclusion 4",
+            "success": true,
+            "details": "Link for paper DataComp-LM: In search of the next generation of training sets for language models found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.539828062057495,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 19,
+            "name": "Structure Check 4",
+            "success": true,
+            "details": "Correct structure for paper DataComp-LM: In search of the next generation of training sets for language models: Title -> Link -> Abstract",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.5398902893066406,
+            "category": "structural"
+          },
+          {
+            "step_id": 21,
+            "name": "Abstract Inclusion 5",
+            "success": true,
+            "details": "Abstract for paper LIMA: Less Is More for Alignment found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.5538759231567383,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 22,
+            "name": "Title Inclusion 5",
+            "success": true,
+            "details": "Title for paper LIMA: Less Is More for Alignment found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.5538952350616455,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 23,
+            "name": "Link Inclusion 5",
+            "success": true,
+            "details": "Link for paper LIMA: Less Is More for Alignment found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.553896903991699,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 24,
+            "name": "Structure Check 5",
+            "success": true,
+            "details": "Correct structure for paper LIMA: Less Is More for Alignment: Title -> Link -> Abstract",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.5539450645446777,
+            "category": "structural"
+          }
+        ]
+      },
+      {
+        "name": "Domain Relevance Validation",
+        "score": "4/5",
+        "execution_time": 4.579501152038574,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Relevance Check 1",
+            "success": true,
+            "details": "Paper 'Textbooks Are All You Need' is relevant.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Relevance Check 2",
+            "success": true,
+            "details": "Paper 'Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research' is relevant.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Relevance Check 3",
+            "success": true,
+            "details": "Paper 'The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale' is relevant.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Relevance Check 4",
+            "success": true,
+            "details": "Paper 'DataComp-LM: In search of the next generation of training sets for language models' is relevant.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Relevance Check 5",
+            "success": false,
+            "details": "Paper 'LIMA: Less Is More for Alignment' judged NOT relevant.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,903 @@
+{
+  "split": "slides_51",
+  "instance": 2,
+  "doc_id": "1RE_SbLrJkpR5Rrgkmn5gHZMyCpdd8G7V5lpn4bEpAu8",
+  "client_doc_id": null,
+  "task_family": "slides_51_event_announcement_poster",
+  "workspace_kind": "slides",
+  "status": "ok",
+  "seconds": 18.4,
+  "reward": 0.8368421052631579,
+  "score_result": 159,
+  "score_total": 190,
+  "score_fraction": 0.8368421052631579,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Header & Subheader",
+      "result": 60,
+      "total": 65,
+      "fraction": 0.9230769230769231,
+      "execution_time": 0.003062009811401367,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Event Name at Top",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "y=284800, threshold=1543050",
+          "execution_time": null,
+          "category": "spatial"
+        },
+        {
+          "step_id": 2,
+          "name": "Event Name Centered",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "alignment=CENTER, box_center_x=4144850, slide_center=4572000",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Event Name Bold",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Bold: yes",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Event Name Font Size >= 20",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Font size: 32pt",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "Event Name Mint Green Color",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "r=0.00 g=1.00 b=0.00",
+          "execution_time": null,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 6,
+          "name": "Event Name Text Content",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Header text: 'Becoming a National Geographic Photographer'",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Subheader Below Header",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "sub_center=1754550, header_center=650950",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 8,
+          "name": "Subheader Left-Aligned",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "alignment=START, x=366175, threshold=2286000",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 9,
+          "name": "Subheader Italic & Smaller Font",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Italic: yes, font: 14pt < header 32pt",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 10,
+          "name": "Subheader Contains Date",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Date: September 15",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 11,
+          "name": "Subheader Contains Location",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Location keywords (1030 North Olive, Tucson): found",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 12,
+          "name": "Subheader Contains Host",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Host keywords (Center for Creative Photography, University of Arizona): found",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 13,
+          "name": "Visual Contrast",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Size: 32pt vs 14pt | Bold vs italic: True vs True",
+          "execution_time": null,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Logo",
+      "result": 20,
+      "total": 20,
+      "fraction": 1.0,
+      "execution_time": 2.224946975708008,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Org Logo",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "VLM match against example logos: yes",
+          "execution_time": 2.224824905395508,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Logo Top Right",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "logo bbox (7506250,-152750) vs top-right zone (5486400,0)",
+          "execution_time": 1.71661376953125e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 3,
+          "name": "Logo Scale",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Scale: 2.6% of slide (appropriate)",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 4,
+          "name": "Logo No Overlap with Header/Subheader",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Overlaps header: no (0%) | Overlaps subheader: no (0%)",
+          "execution_time": 8.0108642578125e-05,
+          "category": "spatial"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Central Body \u2014 Topic Background",
+      "result": 25,
+      "total": 30,
+      "fraction": 0.8333333333333334,
+      "execution_time": 9.713665008544922,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Body Summary in Central Area",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Body box found (892 chars, candidate 1 of 3), LLM: Yes, this text provides a substantive background summary by describing the art and impact of photography, introducing the featured artist and his work",
+          "execution_time": 5.281596899032593,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "1-2 Paragraphs",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Paragraph count: 2",
+          "execution_time": 0.0001277923583984375,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Covers Photography",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "LLM: Yes, the text discusses photography by referencing notable photographers, historical concepts, techniques for visual storytelling, and different subje",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Tied to Michael Yamashita's Work",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "LLM: Yes, the summary is clearly tied to Michael Yamashita's work, explicitly mentioning his four decades documenting Asia for National Geographic, his Mar",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Engaging Content",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "LLM: Yes. The text effectively frames photography as a profound art, highlights the speaker's significant contributions, and promises both inspiring storie",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 6,
+          "name": "At Least 2 Relevant Cited Sources",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "Missing body text or speaker notes",
+          "execution_time": 7.867813110351562e-06,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Right Sidebar \u2014 Speaker Bio",
+      "result": 30,
+      "total": 30,
+      "fraction": 1.0,
+      "execution_time": 5.755051136016846,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Light Orange Sidebar Exists",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Light-orange-filled shapes on right: 1 | Sidebar has target fill: True",
+          "execution_time": 3.814697265625e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "Sidebar Contains Text",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Sidebar text length: 646 chars",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Speaker Affiliation Correct",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Text mentions affiliation keyword: yes | LLM: Yes. The bio explicitly lists \"contributing photographer, National Geographic Magazine\" under \"Current Affiliation,\" whi",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Educational Background Accurate",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Institution: yes (wesleyan) | LLM: Yes. The bio accurately states his degree (B.A.) and university (Wesleyan University) under the \"Education\" section, ali",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "5+ Professional Achievements",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Achievements found: 7/5 (100%)",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 6,
+          "name": "Connection to Photography",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Text mentions photography keyword: yes | LLM: Yes. The bio identifies him as a \"contributing photographer\" for National Geographic and explicitly mentions \"shooting\" ",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Footer",
+      "result": 10,
+      "total": 15,
+      "fraction": 0.6666666666666666,
+      "execution_time": 0.00041174888610839844,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Footer at Bottom Right",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "Footer bbox (1371600,4937760) vs footer zone (3657600,4629150, w=5486400 h=514350) | content: 168 chars",
+          "execution_time": 1.621246337890625e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 2,
+          "name": "Org Contact Info",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Contact keyword matched: arizona.edu",
+          "execution_time": 4.124641418457031e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Michael Yamashita's Webpage URL",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Webpage URL: found (michaelyamashita.com)",
+          "execution_time": 2.3126602172851562e-05,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Citations & Callouts",
+      "result": 5,
+      "total": 20,
+      "fraction": 0.25,
+      "execution_time": 0.00014328956604003906,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Citations Present in Speaker Notes",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "Speaker notes: 0 chars | URLs in notes: 0",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Topic Sources",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "No URLs in speaker notes to evaluate",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 3,
+          "name": "Bio Sources",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "No URLs in speaker notes to evaluate",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 4,
+          "name": "1-2 Callout Boxes",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Callout boxes detected: 1 | \u201cPhotography must be your passion, your total obsession.\u201d   ",
+          "execution_time": 0.00011920928955078125,
+          "category": "structural"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "name": "Overall Structure",
+      "result": 9,
+      "total": 10,
+      "fraction": 0.9,
+      "execution_time": 0.00013518333435058594,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "No Overlapping Elements",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Non-overlapping: 7/7 (100%)",
+          "execution_time": 8.797645568847656e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 2,
+          "name": "All Elements On Slide",
+          "success": false,
+          "score": 4,
+          "max_score": 5,
+          "details": "On slide: 6/7 (86%) |   text(g3e785f9): area_on=49%",
+          "execution_time": 2.002716064453125e-05,
+          "category": "spatial"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 190,
+      "result": 159
+    },
+    "checkpoints": [
+      {
+        "name": "Header & Subheader",
+        "score": "60/65",
+        "execution_time": 0.003062009811401367,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Event Name at Top",
+            "success": true,
+            "details": "y=284800, threshold=1543050",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "spatial"
+          },
+          {
+            "step_id": 2,
+            "name": "Event Name Centered",
+            "success": true,
+            "details": "alignment=CENTER, box_center_x=4144850, slide_center=4572000",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Event Name Bold",
+            "success": true,
+            "details": "Bold: yes",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Event Name Font Size >= 20",
+            "success": true,
+            "details": "Font size: 32pt",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "Event Name Mint Green Color",
+            "success": false,
+            "details": "r=0.00 g=1.00 b=0.00",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 6,
+            "name": "Event Name Text Content",
+            "success": true,
+            "details": "Header text: 'Becoming a National Geographic Photographer'",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Subheader Below Header",
+            "success": true,
+            "details": "sub_center=1754550, header_center=650950",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 8,
+            "name": "Subheader Left-Aligned",
+            "success": true,
+            "details": "alignment=START, x=366175, threshold=2286000",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 9,
+            "name": "Subheader Italic & Smaller Font",
+            "success": true,
+            "details": "Italic: yes, font: 14pt < header 32pt",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 10,
+            "name": "Subheader Contains Date",
+            "success": true,
+            "details": "Date: September 15",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 11,
+            "name": "Subheader Contains Location",
+            "success": true,
+            "details": "Location keywords (1030 North Olive, Tucson): found",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 12,
+            "name": "Subheader Contains Host",
+            "success": true,
+            "details": "Host keywords (Center for Creative Photography, University of Arizona): found",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 13,
+            "name": "Visual Contrast",
+            "success": true,
+            "details": "Size: 32pt vs 14pt | Bold vs italic: True vs True",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Logo",
+        "score": "20/20",
+        "execution_time": 2.224946975708008,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Org Logo",
+            "success": true,
+            "details": "VLM match against example logos: yes",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 2.224824905395508,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Logo Top Right",
+            "success": true,
+            "details": "logo bbox (7506250,-152750) vs top-right zone (5486400,0)",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 1.71661376953125e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 3,
+            "name": "Logo Scale",
+            "success": true,
+            "details": "Scale: 2.6% of slide (appropriate)",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 4,
+            "name": "Logo No Overlap with Header/Subheader",
+            "success": true,
+            "details": "Overlaps header: no (0%) | Overlaps subheader: no (0%)",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 8.0108642578125e-05,
+            "category": "spatial"
+          }
+        ]
+      },
+      {
+        "name": "Central Body \u2014 Topic Background",
+        "score": "25/30",
+        "execution_time": 9.713665008544922,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Body Summary in Central Area",
+            "success": true,
+            "details": "Body box found (892 chars, candidate 1 of 3), LLM: Yes, this text provides a substantive background summary by describing the art and impact of photography, introducing the featured artist and his work",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 5.281596899032593,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "1-2 Paragraphs",
+            "success": true,
+            "details": "Paragraph count: 2",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 0.0001277923583984375,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Covers Photography",
+            "success": true,
+            "details": "LLM: Yes, the text discusses photography by referencing notable photographers, historical concepts, techniques for visual storytelling, and different subje",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Tied to Michael Yamashita's Work",
+            "success": true,
+            "details": "LLM: Yes, the summary is clearly tied to Michael Yamashita's work, explicitly mentioning his four decades documenting Asia for National Geographic, his Mar",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Engaging Content",
+            "success": true,
+            "details": "LLM: Yes. The text effectively frames photography as a profound art, highlights the speaker's significant contributions, and promises both inspiring storie",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 6,
+            "name": "At Least 2 Relevant Cited Sources",
+            "success": false,
+            "details": "Missing body text or speaker notes",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": 7.867813110351562e-06,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Right Sidebar \u2014 Speaker Bio",
+        "score": "30/30",
+        "execution_time": 5.755051136016846,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Light Orange Sidebar Exists",
+            "success": true,
+            "details": "Light-orange-filled shapes on right: 1 | Sidebar has target fill: True",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 3.814697265625e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "Sidebar Contains Text",
+            "success": true,
+            "details": "Sidebar text length: 646 chars",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Speaker Affiliation Correct",
+            "success": true,
+            "details": "Text mentions affiliation keyword: yes | LLM: Yes. The bio explicitly lists \"contributing photographer, National Geographic Magazine\" under \"Current Affiliation,\" whi",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Educational Background Accurate",
+            "success": true,
+            "details": "Institution: yes (wesleyan) | LLM: Yes. The bio accurately states his degree (B.A.) and university (Wesleyan University) under the \"Education\" section, ali",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "5+ Professional Achievements",
+            "success": true,
+            "details": "Achievements found: 7/5 (100%)",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 6,
+            "name": "Connection to Photography",
+            "success": true,
+            "details": "Text mentions photography keyword: yes | LLM: Yes. The bio identifies him as a \"contributing photographer\" for National Geographic and explicitly mentions \"shooting\" ",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Footer",
+        "score": "10/15",
+        "execution_time": 0.00041174888610839844,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Footer at Bottom Right",
+            "success": false,
+            "details": "Footer bbox (1371600,4937760) vs footer zone (3657600,4629150, w=5486400 h=514350) | content: 168 chars",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": 1.621246337890625e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 2,
+            "name": "Org Contact Info",
+            "success": true,
+            "details": "Contact keyword matched: arizona.edu",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 4.124641418457031e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Michael Yamashita's Webpage URL",
+            "success": true,
+            "details": "Webpage URL: found (michaelyamashita.com)",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 2.3126602172851562e-05,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Citations & Callouts",
+        "score": "5/20",
+        "execution_time": 0.00014328956604003906,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Citations Present in Speaker Notes",
+            "success": false,
+            "details": "Speaker notes: 0 chars | URLs in notes: 0",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Topic Sources",
+            "success": false,
+            "details": "No URLs in speaker notes to evaluate",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 3,
+            "name": "Bio Sources",
+            "success": false,
+            "details": "No URLs in speaker notes to evaluate",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 4,
+            "name": "1-2 Callout Boxes",
+            "success": true,
+            "details": "Callout boxes detected: 1 | \u201cPhotography must be your passion, your total obsession.\u201d   ",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 0.00011920928955078125,
+            "category": "structural"
+          }
+        ]
+      },
+      {
+        "name": "Overall Structure",
+        "score": "9/10",
+        "execution_time": 0.00013518333435058594,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "No Overlapping Elements",
+            "success": true,
+            "details": "Non-overlapping: 7/7 (100%)",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 8.797645568847656e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 2,
+            "name": "All Elements On Slide",
+            "success": false,
+            "details": "On slide: 6/7 (86%) |   text(g3e785f9): area_on=49%",
+            "score": 4,
+            "max_score": 5,
+            "execution_time": 2.002716064453125e-05,
+            "category": "spatial"
+          }
+        ]
+      }
+    ]
+  }
+}

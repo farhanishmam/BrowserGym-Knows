@@ -1,0 +1,1260 @@
+{
+  "split": "sheets_2",
+  "instance": 2,
+  "doc_id": "1qkRHqv0FjQVlthZupMzRMTVJ0fyiPt0G4HgMgnzIDco",
+  "client_doc_id": null,
+  "task_family": "sheets_2_personal_recipe_foodcomposition",
+  "workspace_kind": "sheets",
+  "status": "ok",
+  "seconds": 10.0,
+  "reward": 0.9191919191919192,
+  "score_result": 91,
+  "score_total": 99,
+  "score_fraction": 0.9191919191919192,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Spreadsheet Structure & Column Layout",
+      "result": 16,
+      "total": 16,
+      "fraction": 1.0,
+      "execution_time": 2.1016600131988525,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Ingredients Column First",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'Ingredients' as first column",
+          "execution_time": 3.814697265625e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Link Column Second",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'Link' as second column",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Carbohydrates Column Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column 'Carbohydrates'",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Fat Column Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column 'Fat'",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "Fiber Column Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column 'Fiber'",
+          "execution_time": 7.152557373046875e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Protein Column Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column 'Protein'",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Sugar Column Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column 'Sugar'",
+          "execution_time": 0.0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "Calcium Column Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column 'Calcium'",
+          "execution_time": 0.0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 9,
+          "name": "Iron Column Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column 'Iron'",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 10,
+          "name": "Potassium Column Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column 'Potassium'",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 11,
+          "name": "Sodium Column Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column 'Sodium'",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 12,
+          "name": "Vitamin A Column Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column 'Vitamin A'",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 13,
+          "name": "Vitamin C Column Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column 'Vitamin C'",
+          "execution_time": 0.0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 14,
+          "name": "Macros Alphabetical Order",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Macro nutrient columns are in alphabetical order",
+          "execution_time": 5.9604644775390625e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 15,
+          "name": "Minerals Alphabetical Order",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Mineral nutrient columns are in alphabetical order",
+          "execution_time": 4.0531158447265625e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 16,
+          "name": "Vitamins Alphabetical Order",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Vitamin nutrient columns are in alphabetical order",
+          "execution_time": 2.86102294921875e-06,
+          "category": "structural"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Group Headers & Formatting",
+      "result": 5,
+      "total": 6,
+      "fraction": 0.8333333333333334,
+      "execution_time": 7.605552673339844e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Macros Merged Header",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'Macros' header spanning 5 columns",
+          "execution_time": 1.1920928955078125e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Minerals Merged Header",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'Minerals' header spanning 4 columns",
+          "execution_time": 2.86102294921875e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Vitamins Merged Header",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'Vitamins' header spanning 2 columns",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Headers Centered and Italicized",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All group headers are centered and italicized",
+          "execution_time": 5.9604644775390625e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "Column Titles Bolded",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 13 column titles are bolded",
+          "execution_time": 1.2159347534179688e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Horizontal Line Under Titles",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No horizontal line found under column titles",
+          "execution_time": 2.09808349609375e-05,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Color Formatting",
+      "result": 4,
+      "total": 4,
+      "fraction": 1.0,
+      "execution_time": 8.511543273925781e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Macros Same Color",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 5 macro columns share the same background color",
+          "execution_time": 1.5974044799804688e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "Minerals Same Color",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 4 mineral columns share the same background color",
+          "execution_time": 7.867813110351562e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Vitamins Same Color",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 2 vitamin columns share the same background color",
+          "execution_time": 3.814697265625e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 4,
+          "name": "Distinct Group Colors",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All three nutrient groups have distinct background colors",
+          "execution_time": 6.198883056640625e-06,
+          "category": "fuzzy_match"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Ingredients Present",
+      "result": 6,
+      "total": 6,
+      "fraction": 1.0,
+      "execution_time": 0.6513900756835938,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "granulated sugar Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'granulated sugar' in spreadsheet",
+          "execution_time": 1.9073486328125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "unsweetened cocoa powder Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'unsweetened cocoa powder' in spreadsheet (LLM match)",
+          "execution_time": 9.5367431640625e-07,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "hot coffee Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'hot coffee' in spreadsheet",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "milk Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'milk' in spreadsheet",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "Water Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'Water' in spreadsheet",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "whipped cream Not Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "'whipped cream' correctly excluded (no specified amount)",
+          "execution_time": 0.00040221214294433594,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "USDA Links Validation",
+      "result": 5,
+      "total": 5,
+      "fraction": 1.0,
+      "execution_time": 3.58828067779541,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "granulated sugar Link Valid",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Valid USDA URL format (could not verify page content)",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "vacuous_pass"
+        },
+        {
+          "step_id": 2,
+          "name": "unsweetened cocoa powder Link Valid",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "USDA link verified for 'unsweetened cocoa powder'",
+          "execution_time": 9.5367431640625e-07,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "hot coffee Link Valid",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "USDA link verified for 'hot coffee'",
+          "execution_time": 9.5367431640625e-07,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "milk Link Valid",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "USDA link verified for 'milk'",
+          "execution_time": 0.0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Water Link Valid",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "USDA link verified for 'Water'",
+          "execution_time": 9.5367431640625e-07,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Nutrient Values Accuracy",
+      "result": 55,
+      "total": 55,
+      "fraction": 1.0,
+      "execution_time": 2.600935220718384,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Carbohydrates Values",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "All 5/5 values match within 20.0% tolerance",
+          "execution_time": 0.00038909912109375,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "Fat Values",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "All 5/5 values match within 20.0% tolerance",
+          "execution_time": 9.775161743164062e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Fiber Values",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "All 5/5 values match within 20.0% tolerance",
+          "execution_time": 8.916854858398438e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 4,
+          "name": "Protein Values",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "All 5/5 values match within 20.0% tolerance",
+          "execution_time": 9.298324584960938e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 5,
+          "name": "Sugar Values",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "All 5/5 values match within 20.0% tolerance",
+          "execution_time": 9.012222290039062e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 6,
+          "name": "Calcium Values",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "All 5/5 values match within 20.0% tolerance",
+          "execution_time": 9.298324584960938e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 7,
+          "name": "Iron Values",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "All 5/5 values match within 20.0% tolerance",
+          "execution_time": 2.599597692489624,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 8,
+          "name": "Potassium Values",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "All 5/5 values match within 20.0% tolerance",
+          "execution_time": 0.0001227855682373047,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 9,
+          "name": "Sodium Values",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "All 5/5 values match within 20.0% tolerance",
+          "execution_time": 0.00012183189392089844,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 10,
+          "name": "Vitamin A Values",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "All 5/5 values match within 20.0% tolerance",
+          "execution_time": 9.703636169433594e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 11,
+          "name": "Vitamin C Values",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "All 5/5 values match within 20.0% tolerance",
+          "execution_time": 8.893013000488281e-05,
+          "category": "fuzzy_match"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "name": "Bold Formatting for >10% DV",
+      "result": 0,
+      "total": 1,
+      "fraction": 0.0,
+      "execution_time": 0.0001342296600341797,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Bold Formatting",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Only 54/55 cells correctly formatted",
+          "execution_time": 0.00013113021850585938,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "name": "Website Visit Validation",
+      "result": 0,
+      "total": 6,
+      "fraction": 0.0,
+      "execution_time": 8.821487426757812e-06,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Recipe URL Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": null,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "USDA URL for granulated sugar",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": null,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "USDA URL for unsweetened cocoa powder",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": null,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "USDA URL for hot coffee",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": null,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 5,
+          "name": "USDA URL for milk",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": null,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 6,
+          "name": "USDA URL for Water",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": null,
+          "category": "execution_error"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 99,
+      "result": 91
+    },
+    "checkpoints": [
+      {
+        "name": "Spreadsheet Structure & Column Layout",
+        "score": "16/16",
+        "execution_time": 2.1016600131988525,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Ingredients Column First",
+            "success": true,
+            "details": "Found 'Ingredients' as first column",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.814697265625e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Link Column Second",
+            "success": true,
+            "details": "Found 'Link' as second column",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Carbohydrates Column Present",
+            "success": true,
+            "details": "Found column 'Carbohydrates'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Fat Column Present",
+            "success": true,
+            "details": "Found column 'Fat'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "Fiber Column Present",
+            "success": true,
+            "details": "Found column 'Fiber'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.152557373046875e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Protein Column Present",
+            "success": true,
+            "details": "Found column 'Protein'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Sugar Column Present",
+            "success": true,
+            "details": "Found column 'Sugar'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "Calcium Column Present",
+            "success": true,
+            "details": "Found column 'Calcium'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 9,
+            "name": "Iron Column Present",
+            "success": true,
+            "details": "Found column 'Iron'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 10,
+            "name": "Potassium Column Present",
+            "success": true,
+            "details": "Found column 'Potassium'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 11,
+            "name": "Sodium Column Present",
+            "success": true,
+            "details": "Found column 'Sodium'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 12,
+            "name": "Vitamin A Column Present",
+            "success": true,
+            "details": "Found column 'Vitamin A'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 13,
+            "name": "Vitamin C Column Present",
+            "success": true,
+            "details": "Found column 'Vitamin C'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 14,
+            "name": "Macros Alphabetical Order",
+            "success": true,
+            "details": "Macro nutrient columns are in alphabetical order",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.9604644775390625e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 15,
+            "name": "Minerals Alphabetical Order",
+            "success": true,
+            "details": "Mineral nutrient columns are in alphabetical order",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.0531158447265625e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 16,
+            "name": "Vitamins Alphabetical Order",
+            "success": true,
+            "details": "Vitamin nutrient columns are in alphabetical order",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.86102294921875e-06,
+            "category": "structural"
+          }
+        ]
+      },
+      {
+        "name": "Group Headers & Formatting",
+        "score": "5/6",
+        "execution_time": 7.605552673339844e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Macros Merged Header",
+            "success": true,
+            "details": "Found 'Macros' header spanning 5 columns",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Minerals Merged Header",
+            "success": true,
+            "details": "Found 'Minerals' header spanning 4 columns",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.86102294921875e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Vitamins Merged Header",
+            "success": true,
+            "details": "Found 'Vitamins' header spanning 2 columns",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Headers Centered and Italicized",
+            "success": true,
+            "details": "All group headers are centered and italicized",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.9604644775390625e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "Column Titles Bolded",
+            "success": true,
+            "details": "All 13 column titles are bolded",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.2159347534179688e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Horizontal Line Under Titles",
+            "success": false,
+            "details": "No horizontal line found under column titles",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.09808349609375e-05,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Color Formatting",
+        "score": "4/4",
+        "execution_time": 8.511543273925781e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Macros Same Color",
+            "success": true,
+            "details": "All 5 macro columns share the same background color",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.5974044799804688e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "Minerals Same Color",
+            "success": true,
+            "details": "All 4 mineral columns share the same background color",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.867813110351562e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Vitamins Same Color",
+            "success": true,
+            "details": "All 2 vitamin columns share the same background color",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.814697265625e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 4,
+            "name": "Distinct Group Colors",
+            "success": true,
+            "details": "All three nutrient groups have distinct background colors",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.198883056640625e-06,
+            "category": "fuzzy_match"
+          }
+        ]
+      },
+      {
+        "name": "Ingredients Present",
+        "score": "6/6",
+        "execution_time": 0.6513900756835938,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "granulated sugar Present",
+            "success": true,
+            "details": "Found 'granulated sugar' in spreadsheet",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "unsweetened cocoa powder Present",
+            "success": true,
+            "details": "Found 'unsweetened cocoa powder' in spreadsheet (LLM match)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "hot coffee Present",
+            "success": true,
+            "details": "Found 'hot coffee' in spreadsheet",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "milk Present",
+            "success": true,
+            "details": "Found 'milk' in spreadsheet",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "Water Present",
+            "success": true,
+            "details": "Found 'Water' in spreadsheet",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "whipped cream Not Present",
+            "success": true,
+            "details": "'whipped cream' correctly excluded (no specified amount)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.00040221214294433594,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "USDA Links Validation",
+        "score": "5/5",
+        "execution_time": 3.58828067779541,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "granulated sugar Link Valid",
+            "success": true,
+            "details": "Valid USDA URL format (could not verify page content)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "vacuous_pass"
+          },
+          {
+            "step_id": 2,
+            "name": "unsweetened cocoa powder Link Valid",
+            "success": true,
+            "details": "USDA link verified for 'unsweetened cocoa powder'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "hot coffee Link Valid",
+            "success": true,
+            "details": "USDA link verified for 'hot coffee'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "milk Link Valid",
+            "success": true,
+            "details": "USDA link verified for 'milk'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Water Link Valid",
+            "success": true,
+            "details": "USDA link verified for 'Water'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Nutrient Values Accuracy",
+        "score": "55/55",
+        "execution_time": 2.600935220718384,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Carbohydrates Values",
+            "success": true,
+            "details": "All 5/5 values match within 20.0% tolerance",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 0.00038909912109375,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "Fat Values",
+            "success": true,
+            "details": "All 5/5 values match within 20.0% tolerance",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 9.775161743164062e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Fiber Values",
+            "success": true,
+            "details": "All 5/5 values match within 20.0% tolerance",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 8.916854858398438e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 4,
+            "name": "Protein Values",
+            "success": true,
+            "details": "All 5/5 values match within 20.0% tolerance",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 9.298324584960938e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 5,
+            "name": "Sugar Values",
+            "success": true,
+            "details": "All 5/5 values match within 20.0% tolerance",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 9.012222290039062e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 6,
+            "name": "Calcium Values",
+            "success": true,
+            "details": "All 5/5 values match within 20.0% tolerance",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 9.298324584960938e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 7,
+            "name": "Iron Values",
+            "success": true,
+            "details": "All 5/5 values match within 20.0% tolerance",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 2.599597692489624,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 8,
+            "name": "Potassium Values",
+            "success": true,
+            "details": "All 5/5 values match within 20.0% tolerance",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 0.0001227855682373047,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 9,
+            "name": "Sodium Values",
+            "success": true,
+            "details": "All 5/5 values match within 20.0% tolerance",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 0.00012183189392089844,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 10,
+            "name": "Vitamin A Values",
+            "success": true,
+            "details": "All 5/5 values match within 20.0% tolerance",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 9.703636169433594e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 11,
+            "name": "Vitamin C Values",
+            "success": true,
+            "details": "All 5/5 values match within 20.0% tolerance",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 8.893013000488281e-05,
+            "category": "fuzzy_match"
+          }
+        ]
+      },
+      {
+        "name": "Bold Formatting for >10% DV",
+        "score": "0/1",
+        "execution_time": 0.0001342296600341797,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Bold Formatting",
+            "success": false,
+            "details": "Only 54/55 cells correctly formatted",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00013113021850585938,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Website Visit Validation",
+        "score": "0/6",
+        "execution_time": 8.821487426757812e-06,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Recipe URL Visited",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "USDA URL for granulated sugar",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "USDA URL for unsweetened cocoa powder",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "USDA URL for hot coffee",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 5,
+            "name": "USDA URL for milk",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 6,
+            "name": "USDA URL for Water",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "execution_error"
+          }
+        ]
+      }
+    ]
+  }
+}

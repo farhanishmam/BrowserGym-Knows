@@ -1,0 +1,471 @@
+{
+  "split": "docs_37",
+  "instance": 5,
+  "doc_id": "1ecIjknxIAVMwzsEaAGDpr8RQj3MmzjN2ZD9GNUReb3c",
+  "task_family": "docs_37_reference_list",
+  "workspace_kind": "docs",
+  "status": "ok",
+  "seconds": 0.7,
+  "reward": 0.21052631578947367,
+  "score_result": 40,
+  "score_total": 190,
+  "score_fraction": 0.21052631578947367,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Lecture Title",
+      "result": 20,
+      "total": 20,
+      "fraction": 1.0,
+      "execution_time": 0.03301286697387695,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Title format (Session #: title) matches schedule",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "22/22 all passed",
+          "execution_time": 0.00011920928955078125,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "Heading 3 style",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "22/22 all passed",
+          "execution_time": 3.814697265625e-06,
+          "category": "structural"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Topics bullet lists",
+      "result": 0,
+      "total": 40,
+      "fraction": 0.0,
+      "execution_time": 0.0001659393310546875,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Valid category titles (gold coverage)",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "No bullet sections found in the document.",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Bullet list starts with title in bold",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "No bullet sections found in the document.",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "No empty bullet lists",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "No bullet sections found in the document.",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "No invalid category titles",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "No bullet sections found in the document.",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Reference links",
+      "result": 20,
+      "total": 90,
+      "fraction": 0.2222222222222222,
+      "execution_time": 0.0008249282836914062,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "All references present",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/89 refs present. Missing: 'File:Caesar.jpg - Wikimedia Commons'; Missing: 'File:Marius Glyptothek Munich 319.jpg - Wikimedia Commons'; Missing: 'File:Shepherd-c-029.jpg - Wikimedia Commons'; Missing: 'File:Sulla Glyptothek Munich 309.jpg - Wikimedia Commons'; Missing: 'File:Battle Trebia-numbers.svg - Wikimedia Commons'",
+          "execution_time": 2.193450927734375e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "No duplicate reference links",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/89 all unique",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Correct categorization",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/89 all correct",
+          "execution_time": 9.5367431640625e-07,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "Slide numbers match gold",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/89 all match",
+          "execution_time": 0.0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "Hyperlink format (descriptive anchor text)",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/89 all descriptive",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Slide number format",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/89 all correct format",
+          "execution_time": 0.0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Link names relevant",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/89 have relevant names. Missing: 'File:Caesar.jpg - Wikimedia Commons'; Missing: 'File:Marius Glyptothek Munich 319.jpg - Wikimedia Commons'; Missing: 'File:Shepherd-c-029.jpg - Wikimedia Commons'; Missing: 'File:Sulla Glyptothek Munich 309.jpg - Wikimedia Commons'; Missing: 'File:Battle Trebia-numbers.svg - Wikimedia Commons'",
+          "execution_time": 0.0006132125854492188,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 8,
+          "name": "Inactive Links section with verified dead links",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "'Inactive Links' section exists and is empty",
+          "execution_time": 9.179115295410156e-05,
+          "category": "vacuous_pass"
+        },
+        {
+          "step_id": 9,
+          "name": "Bullets sorted by slide-reference count then anchor text",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "No category bullet lists found \u2014 step passes vacuously",
+          "execution_time": 1.3113021850585938e-05,
+          "category": "vacuous_pass"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Multiple references",
+      "result": 0,
+      "total": 40,
+      "fraction": 0.0,
+      "execution_time": 4.982948303222656e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Bold for multi-slide refs",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/15 multi-slide refs are bold (only hyperlink). Missing: 'File:Marius Glyptothek Munich 319.jpg - Wikimedia Commons'; Missing: 'File:Sulla Glyptothek Munich 309.jpg - Wikimedia Commons'; Missing: 'File:Septimius Severus Glyptothek Munich 357.jpg - Wikimedia Commons'; Missing: 'File:Tetrarchia.jpg - Wikimedia Commons'; Missing: 'File:Colosseum-Rom.jpg - Wikimedia Commons'",
+          "execution_time": 5.9604644775390625e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Italic for multi-slide refs",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/15 multi-slide refs are italic (only hyperlink). Missing: 'File:Marius Glyptothek Munich 319.jpg - Wikimedia Commons'; Missing: 'File:Sulla Glyptothek Munich 309.jpg - Wikimedia Commons'; Missing: 'File:Septimius Severus Glyptothek Munich 357.jpg - Wikimedia Commons'; Missing: 'File:Tetrarchia.jpg - Wikimedia Commons'; Missing: 'File:Colosseum-Rom.jpg - Wikimedia Commons'",
+          "execution_time": 4.291534423828125e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Dark purple 1 for multi-slide refs",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/15 multi-slide refs are dark purple 1 (only hyperlink). Missing: 'File:Marius Glyptothek Munich 319.jpg - Wikimedia Commons'; Missing: 'File:Sulla Glyptothek Munich 309.jpg - Wikimedia Commons'; Missing: 'File:Septimius Severus Glyptothek Munich 357.jpg - Wikimedia Commons'; Missing: 'File:Tetrarchia.jpg - Wikimedia Commons'; Missing: 'File:Colosseum-Rom.jpg - Wikimedia Commons'",
+          "execution_time": 2.86102294921875e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "No duplicate slide numbers",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/15 have unique slide numbers. Missing: 'File:Marius Glyptothek Munich 319.jpg - Wikimedia Commons'; Missing: 'File:Sulla Glyptothek Munich 309.jpg - Wikimedia Commons'; Missing: 'File:Septimius Severus Glyptothek Munich 357.jpg - Wikimedia Commons'; Missing: 'File:Tetrarchia.jpg - Wikimedia Commons'; Missing: 'File:Colosseum-Rom.jpg - Wikimedia Commons'",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "deterministic"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 190,
+      "result": 40
+    },
+    "checkpoints": [
+      {
+        "name": "Lecture Title",
+        "score": "20/20",
+        "execution_time": 0.03301286697387695,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Title format (Session #: title) matches schedule",
+            "success": true,
+            "details": "22/22 all passed",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0.00011920928955078125,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "Heading 3 style",
+            "success": true,
+            "details": "22/22 all passed",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 3.814697265625e-06,
+            "category": "structural"
+          }
+        ]
+      },
+      {
+        "name": "Topics bullet lists",
+        "score": "0/40",
+        "execution_time": 0.0001659393310546875,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Valid category titles (gold coverage)",
+            "success": false,
+            "details": "No bullet sections found in the document.",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Bullet list starts with title in bold",
+            "success": false,
+            "details": "No bullet sections found in the document.",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "No empty bullet lists",
+            "success": false,
+            "details": "No bullet sections found in the document.",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "No invalid category titles",
+            "success": false,
+            "details": "No bullet sections found in the document.",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Reference links",
+        "score": "20/90",
+        "execution_time": 0.0008249282836914062,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "All references present",
+            "success": false,
+            "details": "0/89 refs present. Missing: 'File:Caesar.jpg - Wikimedia Commons'; Missing: 'File:Marius Glyptothek Munich 319.jpg - Wikimedia Commons'; Missing: 'File:Shepherd-c-029.jpg - Wikimedia Commons'; Missing: 'File:Sulla Glyptothek Munich 309.jpg - Wikimedia Commons'; Missing: 'File:Battle Trebia-numbers.svg - Wikimedia Commons'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 2.193450927734375e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "No duplicate reference links",
+            "success": false,
+            "details": "0/89 all unique",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Correct categorization",
+            "success": false,
+            "details": "0/89 all correct",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 9.5367431640625e-07,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "Slide numbers match gold",
+            "success": false,
+            "details": "0/89 all match",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "Hyperlink format (descriptive anchor text)",
+            "success": false,
+            "details": "0/89 all descriptive",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Slide number format",
+            "success": false,
+            "details": "0/89 all correct format",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Link names relevant",
+            "success": false,
+            "details": "0/89 have relevant names. Missing: 'File:Caesar.jpg - Wikimedia Commons'; Missing: 'File:Marius Glyptothek Munich 319.jpg - Wikimedia Commons'; Missing: 'File:Shepherd-c-029.jpg - Wikimedia Commons'; Missing: 'File:Sulla Glyptothek Munich 309.jpg - Wikimedia Commons'; Missing: 'File:Battle Trebia-numbers.svg - Wikimedia Commons'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.0006132125854492188,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 8,
+            "name": "Inactive Links section with verified dead links",
+            "success": true,
+            "details": "'Inactive Links' section exists and is empty",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 9.179115295410156e-05,
+            "category": "vacuous_pass"
+          },
+          {
+            "step_id": 9,
+            "name": "Bullets sorted by slide-reference count then anchor text",
+            "success": true,
+            "details": "No category bullet lists found \u2014 step passes vacuously",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 1.3113021850585938e-05,
+            "category": "vacuous_pass"
+          }
+        ]
+      },
+      {
+        "name": "Multiple references",
+        "score": "0/40",
+        "execution_time": 4.982948303222656e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Bold for multi-slide refs",
+            "success": false,
+            "details": "0/15 multi-slide refs are bold (only hyperlink). Missing: 'File:Marius Glyptothek Munich 319.jpg - Wikimedia Commons'; Missing: 'File:Sulla Glyptothek Munich 309.jpg - Wikimedia Commons'; Missing: 'File:Septimius Severus Glyptothek Munich 357.jpg - Wikimedia Commons'; Missing: 'File:Tetrarchia.jpg - Wikimedia Commons'; Missing: 'File:Colosseum-Rom.jpg - Wikimedia Commons'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 5.9604644775390625e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Italic for multi-slide refs",
+            "success": false,
+            "details": "0/15 multi-slide refs are italic (only hyperlink). Missing: 'File:Marius Glyptothek Munich 319.jpg - Wikimedia Commons'; Missing: 'File:Sulla Glyptothek Munich 309.jpg - Wikimedia Commons'; Missing: 'File:Septimius Severus Glyptothek Munich 357.jpg - Wikimedia Commons'; Missing: 'File:Tetrarchia.jpg - Wikimedia Commons'; Missing: 'File:Colosseum-Rom.jpg - Wikimedia Commons'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 4.291534423828125e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Dark purple 1 for multi-slide refs",
+            "success": false,
+            "details": "0/15 multi-slide refs are dark purple 1 (only hyperlink). Missing: 'File:Marius Glyptothek Munich 319.jpg - Wikimedia Commons'; Missing: 'File:Sulla Glyptothek Munich 309.jpg - Wikimedia Commons'; Missing: 'File:Septimius Severus Glyptothek Munich 357.jpg - Wikimedia Commons'; Missing: 'File:Tetrarchia.jpg - Wikimedia Commons'; Missing: 'File:Colosseum-Rom.jpg - Wikimedia Commons'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 2.86102294921875e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "No duplicate slide numbers",
+            "success": false,
+            "details": "0/15 have unique slide numbers. Missing: 'File:Marius Glyptothek Munich 319.jpg - Wikimedia Commons'; Missing: 'File:Sulla Glyptothek Munich 309.jpg - Wikimedia Commons'; Missing: 'File:Septimius Severus Glyptothek Munich 357.jpg - Wikimedia Commons'; Missing: 'File:Tetrarchia.jpg - Wikimedia Commons'; Missing: 'File:Colosseum-Rom.jpg - Wikimedia Commons'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "deterministic"
+          }
+        ]
+      }
+    ]
+  }
+}

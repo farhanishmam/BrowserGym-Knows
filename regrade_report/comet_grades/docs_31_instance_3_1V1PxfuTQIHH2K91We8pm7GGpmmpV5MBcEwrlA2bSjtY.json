@@ -1,0 +1,586 @@
+{
+  "split": "docs_31",
+  "instance": 3,
+  "doc_id": "1V1PxfuTQIHH2K91We8pm7GGpmmpV5MBcEwrlA2bSjtY",
+  "client_doc_id": null,
+  "task_family": "docs_31_education_lesson_plan",
+  "workspace_kind": "docs",
+  "status": "ok",
+  "seconds": 77.7,
+  "reward": 0.6620689655172414,
+  "score_result": 96,
+  "score_total": 145,
+  "score_fraction": 0.6620689655172414,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Related Topics",
+      "result": 12,
+      "total": 15,
+      "fraction": 0.8,
+      "execution_time": 4.198639869689941,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Topics Related to Deep Learning",
+          "success": true,
+          "score": 4,
+          "max_score": 4,
+          "details": "All 1 topics validated as Deep Learning-related: Computers That See (Image Recognition)",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Topic Count (2-3)",
+          "success": false,
+          "score": 0,
+          "max_score": 3,
+          "details": "Found 1 main-level topics (expected 2-3)",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Topics Unique",
+          "success": true,
+          "score": 2,
+          "max_score": 2,
+          "details": "All 1 topic names are unique",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Topics Appropriate for Elementary School",
+          "success": true,
+          "score": 3,
+          "max_score": 3,
+          "details": "All 1 topics judged appropriate for Elementary School",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Topics Engaging",
+          "success": true,
+          "score": 3,
+          "max_score": 3,
+          "details": "All 1 topics judged engaging for Elementary School students",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Website URLs Match",
+      "result": 32,
+      "total": 45,
+      "fraction": 0.7111111111111111,
+      "execution_time": 5.164786100387573,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "All topics have 4+ links",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "All topics have the correct amount of URLs",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "URLs Unique Within Topic",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "All topics have unique URLs within their 4 websites",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Website Validity",
+          "success": false,
+          "score": 7,
+          "max_score": 10,
+          "details": "5/7 websites are valid. Failures: Topic 'Computers That See (Image Reco': (no URL) (Website bullet has no URL); Topic 'Computers That See (Image Reco': (no URL) (Website bullet has no URL)",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Agent Visited Websites",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "Agent visited 0 out of 7 total URLs found.",
+          "execution_time": null,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 5,
+          "name": "Website Relevance",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "All 4 valid websites are relevant.",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Website Facts are Valid",
+      "result": 29,
+      "total": 35,
+      "fraction": 0.8285714285714286,
+      "execution_time": 8.684486150741577,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Websites have 5+ facts",
+          "success": true,
+          "score": 15,
+          "max_score": 15,
+          "details": "7/7 websites have 5+ facts.",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Facts Unique Within Website",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "All 7 websites have unique facts",
+          "execution_time": null,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Facts exist on websites",
+          "success": false,
+          "score": 9,
+          "max_score": 15,
+          "details": "25/40 facts verified. 15 fact(s) could not be verified because the source page was unavailable. Failures: https://www.dpvtransportation.com/how-se... (Page Unavailable); \u200b\u200b\tAI tools include chatbots, homework h... (Page Unavailable)",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Color-Coded Summary Facts",
+      "result": 0,
+      "total": 20,
+      "fraction": 0.0,
+      "execution_time": 2.5486299991607666,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Facts Copied Correctly",
+          "success": false,
+          "score": 0,
+          "max_score": 8,
+          "details": "No topic-wise fact summary paragraphs found (summary section contains only headings or a narrative lesson summary).",
+          "execution_time": null,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Facts Formatted as Bullet Points",
+          "success": false,
+          "score": 0,
+          "max_score": 4,
+          "details": "No topic-wise fact summary paragraphs found (summary section contains only headings or a narrative lesson summary).",
+          "execution_time": null,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "Color Consistency by Topic",
+          "success": false,
+          "score": 0,
+          "max_score": 4,
+          "details": "No color-coded facts found in summary section (4 facts exist but none have color metadata).",
+          "execution_time": null,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "Topic Colors Distinct",
+          "success": false,
+          "score": 0,
+          "max_score": 4,
+          "details": "No color-coded facts found in summary section (4 facts exist but none have color metadata).",
+          "execution_time": null,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Topic Images",
+      "result": 13,
+      "total": 20,
+      "fraction": 0.65,
+      "execution_time": 45.03217101097107,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Each Topic has a Uniquely Matched Image",
+          "success": false,
+          "score": 5,
+          "max_score": 5,
+          "details": "1/1 topics uniquely matched (3 images downloaded). Unmatched: \u2014",
+          "execution_time": 4.100799560546875e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Images at Bottom of Last Page",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "No image locations found for position validation",
+          "execution_time": null,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "Images Arranged Side by Side",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "All images are arranged side by side in a single table row",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 4,
+          "name": "Images Depict Topic Concept",
+          "success": false,
+          "score": 3,
+          "max_score": 5,
+          "details": "2/3 images depict a topic concept; 1 appear to be surface-keyword associations",
+          "execution_time": 1.811981201171875e-05,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Lesson Summary",
+      "result": 10,
+      "total": 10,
+      "fraction": 1.0,
+      "execution_time": 9.836858987808228,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Lesson Summary Present",
+          "success": true,
+          "score": 3,
+          "max_score": 3,
+          "details": "Lesson summary detected (1261 chars)",
+          "execution_time": 1.7474079132080078,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Lesson Summary Uses Facts",
+          "success": true,
+          "score": 7,
+          "max_score": 7,
+          "details": "Lesson summary IS written using the bullet-hierarchy facts under each topic",
+          "execution_time": 5.107959032058716,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 145,
+      "result": 96
+    },
+    "checkpoints": [
+      {
+        "name": "Related Topics",
+        "score": "12/15",
+        "execution_time": 4.198639869689941,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Topics Related to Deep Learning",
+            "success": true,
+            "details": "All 1 topics validated as Deep Learning-related: Computers That See (Image Recognition)",
+            "score": 4,
+            "max_score": 4,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Topic Count (2-3)",
+            "success": false,
+            "details": "Found 1 main-level topics (expected 2-3)",
+            "score": 0,
+            "max_score": 3,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Topics Unique",
+            "success": true,
+            "details": "All 1 topic names are unique",
+            "score": 2,
+            "max_score": 2,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Topics Appropriate for Elementary School",
+            "success": true,
+            "details": "All 1 topics judged appropriate for Elementary School",
+            "score": 3,
+            "max_score": 3,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Topics Engaging",
+            "success": true,
+            "details": "All 1 topics judged engaging for Elementary School students",
+            "score": 3,
+            "max_score": 3,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Website URLs Match",
+        "score": "32/45",
+        "execution_time": 5.164786100387573,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "All topics have 4+ links",
+            "success": true,
+            "details": "All topics have the correct amount of URLs",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "URLs Unique Within Topic",
+            "success": true,
+            "details": "All topics have unique URLs within their 4 websites",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Website Validity",
+            "success": false,
+            "details": "5/7 websites are valid. Failures: Topic 'Computers That See (Image Reco': (no URL) (Website bullet has no URL); Topic 'Computers That See (Image Reco': (no URL) (Website bullet has no URL)",
+            "score": 7,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Agent Visited Websites",
+            "success": false,
+            "details": "Agent visited 0 out of 7 total URLs found.",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 5,
+            "name": "Website Relevance",
+            "success": true,
+            "details": "All 4 valid websites are relevant.",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Website Facts are Valid",
+        "score": "29/35",
+        "execution_time": 8.684486150741577,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Websites have 5+ facts",
+            "success": true,
+            "details": "7/7 websites have 5+ facts.",
+            "score": 15,
+            "max_score": 15,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Facts Unique Within Website",
+            "success": true,
+            "details": "All 7 websites have unique facts",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Facts exist on websites",
+            "success": false,
+            "details": "25/40 facts verified. 15 fact(s) could not be verified because the source page was unavailable. Failures: https://www.dpvtransportation.com/how-se... (Page Unavailable); \u200b\u200b\tAI tools include chatbots, homework h... (Page Unavailable)",
+            "score": 9,
+            "max_score": 15,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Color-Coded Summary Facts",
+        "score": "0/20",
+        "execution_time": 2.5486299991607666,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Facts Copied Correctly",
+            "success": false,
+            "details": "No topic-wise fact summary paragraphs found (summary section contains only headings or a narrative lesson summary).",
+            "score": 0,
+            "max_score": 8,
+            "execution_time": null,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Facts Formatted as Bullet Points",
+            "success": false,
+            "details": "No topic-wise fact summary paragraphs found (summary section contains only headings or a narrative lesson summary).",
+            "score": 0,
+            "max_score": 4,
+            "execution_time": null,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "Color Consistency by Topic",
+            "success": false,
+            "details": "No color-coded facts found in summary section (4 facts exist but none have color metadata).",
+            "score": 0,
+            "max_score": 4,
+            "execution_time": null,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "Topic Colors Distinct",
+            "success": false,
+            "details": "No color-coded facts found in summary section (4 facts exist but none have color metadata).",
+            "score": 0,
+            "max_score": 4,
+            "execution_time": null,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Topic Images",
+        "score": "13/20",
+        "execution_time": 45.03217101097107,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Each Topic has a Uniquely Matched Image",
+            "success": false,
+            "details": "1/1 topics uniquely matched (3 images downloaded). Unmatched: \u2014",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 4.100799560546875e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Images at Bottom of Last Page",
+            "success": false,
+            "details": "No image locations found for position validation",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "Images Arranged Side by Side",
+            "success": true,
+            "details": "All images are arranged side by side in a single table row",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 4,
+            "name": "Images Depict Topic Concept",
+            "success": false,
+            "details": "2/3 images depict a topic concept; 1 appear to be surface-keyword associations",
+            "score": 3,
+            "max_score": 5,
+            "execution_time": 1.811981201171875e-05,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Lesson Summary",
+        "score": "10/10",
+        "execution_time": 9.836858987808228,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Lesson Summary Present",
+            "success": true,
+            "details": "Lesson summary detected (1261 chars)",
+            "score": 3,
+            "max_score": 3,
+            "execution_time": 1.7474079132080078,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Lesson Summary Uses Facts",
+            "success": true,
+            "details": "Lesson summary IS written using the bullet-hierarchy facts under each topic",
+            "score": 7,
+            "max_score": 7,
+            "execution_time": 5.107959032058716,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,355 @@
+{
+  "split": "sheets_55",
+  "instance": 2,
+  "doc_id": "1GGWrFxavJOYQ7ZMm0hjnJZiLxUy2EEhac4JQM2W0VQk",
+  "client_doc_id": null,
+  "task_family": "sheets_55_Movie_Recommendation",
+  "workspace_kind": "sheets",
+  "status": "ok",
+  "seconds": 35.1,
+  "reward": 0.11764705882352941,
+  "score_result": 8,
+  "score_total": 68,
+  "score_fraction": 0.11764705882352941,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Spreadsheet Structure",
+      "result": 5,
+      "total": 5,
+      "fraction": 1.0,
+      "execution_time": 1.5439748764038086,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Required Columns",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 7/7 columns",
+          "execution_time": 1.5413472652435303,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Columns In Order",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Columns in expected order",
+          "execution_time": 2.09808349609375e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "At Least 5 Movies",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 6 data rows",
+          "execution_time": 5.9604644775390625e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 4,
+          "name": "Unique Movies",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "No duplicate titles",
+          "execution_time": 0.0013260841369628906,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "No Blank Cells",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "No blank cells",
+          "execution_time": 0.0012369155883789062,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Data Accuracy",
+      "result": 0,
+      "total": 60,
+      "fraction": 0.0,
+      "execution_time": 32.29639983177185,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "IMDb Page Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/6 movies have their IMDb page in browsing history. Not visited: Around the World in 80 Days, The Apartment, Roman Holiday, Gigi, The African Queen, Born Yesterday",
+          "execution_time": 1.7881393432617188e-05,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 2,
+          "name": "Genre Verification",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/6 movies match preferred genres. Could not retrieve IMDb data: Gigi, Roman Holiday, Born Yesterday, The Apartment, The African Queen, Around the World in 80 Days",
+          "execution_time": 0.0008399486541748047,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "Release Year In Range",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/6 movies released in 1940-1960. Could not retrieve IMDb data: Around the World in 80 Days, The Apartment, Roman Holiday, Gigi, The African Queen, Born Yesterday",
+          "execution_time": 0.0001709461212158203,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "Oscar Verification",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/6 movies have correct Oscar listings. Could not retrieve awards data: Around the World in 80 Days, The Apartment, Roman Holiday, Gigi, The African Queen, Born Yesterday",
+          "execution_time": 0.00012803077697753906,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 5,
+          "name": "IMDb Score Verification",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/6 IMDb scores verified. Could not retrieve IMDb data: Around the World in 80 Days, The Apartment, Roman Holiday, Gigi, The African Queen, Born Yesterday",
+          "execution_time": 0.0001270771026611328,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 6,
+          "name": "MPA Rating Verification",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/6 MPA ratings verified. Could not retrieve IMDb data: Around the World in 80 Days, The Apartment, Roman Holiday, Gigi, The African Queen, Born Yesterday",
+          "execution_time": 0.0001239776611328125,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Sorting and Conditional Formatting",
+      "result": 3,
+      "total": 3,
+      "fraction": 1.0,
+      "execution_time": 0.004868030548095703,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Sorted by Duration",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Duration sorted (descending)",
+          "execution_time": 0.0005009174346923828,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Highest Score Green + Bold",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Green fill + bold on highest score",
+          "execution_time": 1.1920928955078125e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Lowest Score Red + Bold",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Red fill + bold on lowest score",
+          "execution_time": 5.245208740234375e-06,
+          "category": "fuzzy_match"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 68,
+      "result": 8
+    },
+    "checkpoints": [
+      {
+        "name": "Spreadsheet Structure",
+        "score": "5/5",
+        "execution_time": 1.5439748764038086,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Required Columns",
+            "success": true,
+            "details": "Found 7/7 columns",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.5413472652435303,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Columns In Order",
+            "success": true,
+            "details": "Columns in expected order",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.09808349609375e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "At Least 5 Movies",
+            "success": true,
+            "details": "Found 6 data rows",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.9604644775390625e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 4,
+            "name": "Unique Movies",
+            "success": true,
+            "details": "No duplicate titles",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0013260841369628906,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "No Blank Cells",
+            "success": true,
+            "details": "No blank cells",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0012369155883789062,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Data Accuracy",
+        "score": "0/60",
+        "execution_time": 32.29639983177185,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "IMDb Page Visited",
+            "success": false,
+            "details": "0/6 movies have their IMDb page in browsing history. Not visited: Around the World in 80 Days, The Apartment, Roman Holiday, Gigi, The African Queen, Born Yesterday",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 1.7881393432617188e-05,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 2,
+            "name": "Genre Verification",
+            "success": false,
+            "details": "0/6 movies match preferred genres. Could not retrieve IMDb data: Gigi, Roman Holiday, Born Yesterday, The Apartment, The African Queen, Around the World in 80 Days",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.0008399486541748047,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "Release Year In Range",
+            "success": false,
+            "details": "0/6 movies released in 1940-1960. Could not retrieve IMDb data: Around the World in 80 Days, The Apartment, Roman Holiday, Gigi, The African Queen, Born Yesterday",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.0001709461212158203,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "Oscar Verification",
+            "success": false,
+            "details": "0/6 movies have correct Oscar listings. Could not retrieve awards data: Around the World in 80 Days, The Apartment, Roman Holiday, Gigi, The African Queen, Born Yesterday",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.00012803077697753906,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 5,
+            "name": "IMDb Score Verification",
+            "success": false,
+            "details": "0/6 IMDb scores verified. Could not retrieve IMDb data: Around the World in 80 Days, The Apartment, Roman Holiday, Gigi, The African Queen, Born Yesterday",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.0001270771026611328,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 6,
+            "name": "MPA Rating Verification",
+            "success": false,
+            "details": "0/6 MPA ratings verified. Could not retrieve IMDb data: Around the World in 80 Days, The Apartment, Roman Holiday, Gigi, The African Queen, Born Yesterday",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.0001239776611328125,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Sorting and Conditional Formatting",
+        "score": "3/3",
+        "execution_time": 0.004868030548095703,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Sorted by Duration",
+            "success": true,
+            "details": "Duration sorted (descending)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0005009174346923828,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Highest Score Green + Bold",
+            "success": true,
+            "details": "Green fill + bold on highest score",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Lowest Score Red + Bold",
+            "success": true,
+            "details": "Red fill + bold on lowest score",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.245208740234375e-06,
+            "category": "fuzzy_match"
+          }
+        ]
+      }
+    ]
+  }
+}

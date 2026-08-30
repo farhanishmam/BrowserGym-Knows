@@ -1,0 +1,689 @@
+{
+  "split": "sheets_7",
+  "instance": 5,
+  "doc_id": "17hYCwuI85wu94j858JpgFKeKgYtHZBhBLvr5gAIf-8M",
+  "client_doc_id": null,
+  "task_family": "sheets_7_running_analysis",
+  "workspace_kind": "sheets",
+  "status": "ok",
+  "seconds": 12.0,
+  "reward": 0.21428571428571427,
+  "score_result": 12,
+  "score_total": 56,
+  "score_fraction": 0.21428571428571427,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Data Table Structure",
+      "result": 1,
+      "total": 4,
+      "fraction": 0.25,
+      "execution_time": 1.7955458164215088,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Activity Date Column",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No activity date column found",
+          "execution_time": 0.5980656941731771,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Total Sets Column",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No total sets column found",
+          "execution_time": 0.5980656941731771,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Total Reps Column",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No total reps column found",
+          "execution_time": 0.5980656941731771,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Content Visibility",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All content fully visible",
+          "execution_time": 0.0013000965118408203,
+          "category": "spatial"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Data Table Content Accuracy",
+      "result": 0,
+      "total": 30,
+      "fraction": 0.0,
+      "execution_time": 0.019163846969604492,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Date Match",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "Date column not found",
+          "execution_time": 0.0011089642842610676,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 2,
+          "name": "Total Sets Match",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "Total Sets column not found",
+          "execution_time": 0.0011089642842610676,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 3,
+          "name": "Total Reps Match",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "Total Reps column not found",
+          "execution_time": 0.0011089642842610676,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Sets Over Time Plot",
+      "result": 8,
+      "total": 12,
+      "fraction": 0.6666666666666666,
+      "execution_time": 5.171889066696167,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "X-Axis Date Label",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "X-axis label 'None' does not match date keywords",
+          "execution_time": 1.5622830390930176,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Y-Axis Sets Label",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Y-axis label 'None' does not match sets keywords",
+          "execution_time": 1.5622830390930176,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Chart Title",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Chart title: 'Individual Workout Sets Over Time'",
+          "execution_time": 1.5622830390930176,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "No Chart Overlap",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Chart does not overlap with table or other charts",
+          "execution_time": 2.9802322387695312e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 5,
+          "name": "Sets Data Series",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Main series at index 0 header 'unknown' does not match sets keywords; CP1 sets column unavailable",
+          "execution_time": 2.384185791015625e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Circular Points",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Scatter chart with circle points",
+          "execution_time": 5.0067901611328125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Avg Adult Display",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Label: 'Avg Adult (20)' OK, but line style is SOLID (series index 1)",
+          "execution_time": 3.6716461181640625e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "Avg Adult Data",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Constant baseline at 20.00 (within range [15, 22])",
+          "execution_time": 0.0005021095275878906,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 9,
+          "name": "Cutler Display",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Label: 'Jay Cutler (48)', Style: SOLID (series index 2)",
+          "execution_time": 1.6927719116210938e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 10,
+          "name": "Cutler Data",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Constant baseline at 48.00 (within range [40, 80])",
+          "execution_time": 0.0003018379211425781,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 11,
+          "name": "Baselines Distinguishable",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Adult: SOLID, Cutler: SOLID, Main: SOLID",
+          "execution_time": 9.059906005859375e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 12,
+          "name": "Source URLs Valid",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 2 accessible source URL(s)",
+          "execution_time": 1.0192923545837402,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Cumulative Reps Plot",
+      "result": 3,
+      "total": 6,
+      "fraction": 0.5,
+      "execution_time": 2.8988940715789795,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "X-Axis Date Label",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "X-axis label 'None' does not match date keywords",
+          "execution_time": 0.9837199449539185,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Y-Axis Reps Label",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Y-axis label 'None' does not match reps keywords",
+          "execution_time": 0.9837199449539185,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Chart Title",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Chart title: 'Cumulative Reps Over Time'",
+          "execution_time": 0.9837199449539185,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "No Chart Overlap",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Chart does not overlap with table or other charts",
+          "execution_time": 3.075599670410156e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 5,
+          "name": "Cumulative Data",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Only 0/0 values match (0%) against sheet cumulative column",
+          "execution_time": 0.0012297630310058594,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 6,
+          "name": "Line Plot",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Chart is a LINE chart (line plot)",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Website Visit Validation",
+      "result": 0,
+      "total": 4,
+      "fraction": 0.0,
+      "execution_time": 1.2874603271484375e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Adult Sets URL Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Cutler URL Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "Adult Sets Content Valid",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "Cutler Content Valid",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 56,
+      "result": 12
+    },
+    "checkpoints": [
+      {
+        "name": "Data Table Structure",
+        "score": "1/4",
+        "execution_time": 1.7955458164215088,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Activity Date Column",
+            "success": false,
+            "details": "No activity date column found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.5980656941731771,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Total Sets Column",
+            "success": false,
+            "details": "No total sets column found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.5980656941731771,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Total Reps Column",
+            "success": false,
+            "details": "No total reps column found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.5980656941731771,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Content Visibility",
+            "success": true,
+            "details": "All content fully visible",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0013000965118408203,
+            "category": "spatial"
+          }
+        ]
+      },
+      {
+        "name": "Data Table Content Accuracy",
+        "score": "0/30",
+        "execution_time": 0.019163846969604492,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Date Match",
+            "success": false,
+            "details": "Date column not found",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.0011089642842610676,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 2,
+            "name": "Total Sets Match",
+            "success": false,
+            "details": "Total Sets column not found",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.0011089642842610676,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 3,
+            "name": "Total Reps Match",
+            "success": false,
+            "details": "Total Reps column not found",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.0011089642842610676,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Sets Over Time Plot",
+        "score": "8/12",
+        "execution_time": 5.171889066696167,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "X-Axis Date Label",
+            "success": false,
+            "details": "X-axis label 'None' does not match date keywords",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.5622830390930176,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Y-Axis Sets Label",
+            "success": false,
+            "details": "Y-axis label 'None' does not match sets keywords",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.5622830390930176,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Chart Title",
+            "success": true,
+            "details": "Chart title: 'Individual Workout Sets Over Time'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.5622830390930176,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "No Chart Overlap",
+            "success": true,
+            "details": "Chart does not overlap with table or other charts",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.9802322387695312e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 5,
+            "name": "Sets Data Series",
+            "success": false,
+            "details": "Main series at index 0 header 'unknown' does not match sets keywords; CP1 sets column unavailable",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.384185791015625e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Circular Points",
+            "success": true,
+            "details": "Scatter chart with circle points",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.0067901611328125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Avg Adult Display",
+            "success": false,
+            "details": "Label: 'Avg Adult (20)' OK, but line style is SOLID (series index 1)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.6716461181640625e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "Avg Adult Data",
+            "success": true,
+            "details": "Constant baseline at 20.00 (within range [15, 22])",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0005021095275878906,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 9,
+            "name": "Cutler Display",
+            "success": true,
+            "details": "Label: 'Jay Cutler (48)', Style: SOLID (series index 2)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.6927719116210938e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 10,
+            "name": "Cutler Data",
+            "success": true,
+            "details": "Constant baseline at 48.00 (within range [40, 80])",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0003018379211425781,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 11,
+            "name": "Baselines Distinguishable",
+            "success": true,
+            "details": "Adult: SOLID, Cutler: SOLID, Main: SOLID",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.059906005859375e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 12,
+            "name": "Source URLs Valid",
+            "success": true,
+            "details": "Found 2 accessible source URL(s)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.0192923545837402,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Cumulative Reps Plot",
+        "score": "3/6",
+        "execution_time": 2.8988940715789795,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "X-Axis Date Label",
+            "success": false,
+            "details": "X-axis label 'None' does not match date keywords",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.9837199449539185,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Y-Axis Reps Label",
+            "success": false,
+            "details": "Y-axis label 'None' does not match reps keywords",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.9837199449539185,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Chart Title",
+            "success": true,
+            "details": "Chart title: 'Cumulative Reps Over Time'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.9837199449539185,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "No Chart Overlap",
+            "success": true,
+            "details": "Chart does not overlap with table or other charts",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.075599670410156e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 5,
+            "name": "Cumulative Data",
+            "success": false,
+            "details": "Only 0/0 values match (0%) against sheet cumulative column",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0012297630310058594,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 6,
+            "name": "Line Plot",
+            "success": true,
+            "details": "Chart is a LINE chart (line plot)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Website Visit Validation",
+        "score": "0/4",
+        "execution_time": 1.2874603271484375e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Adult Sets URL Visited",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Cutler URL Visited",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "Adult Sets Content Valid",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "Cutler Content Valid",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      }
+    ]
+  }
+}

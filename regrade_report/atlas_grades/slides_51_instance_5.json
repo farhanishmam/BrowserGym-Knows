@@ -1,0 +1,883 @@
+{
+  "split": "slides_51",
+  "instance": 5,
+  "doc_id": "1Yu9YiStylSKjQ-hXhm32eRWONv0vc-BCEaBPi8LYRaA",
+  "client_doc_id": null,
+  "task_family": "slides_51_event_announcement_poster",
+  "workspace_kind": "slides",
+  "status": "ok",
+  "seconds": 7.8,
+  "reward": 0.32432432432432434,
+  "score_result": 60,
+  "score_total": 185,
+  "score_fraction": 0.32432432432432434,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Header & Subheader",
+      "result": 35,
+      "total": 65,
+      "fraction": 0.5384615384615384,
+      "execution_time": 0.0009930133819580078,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Event Name at Top",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "y=744575, threshold=1543050",
+          "execution_time": null,
+          "category": "spatial"
+        },
+        {
+          "step_id": 2,
+          "name": "Event Name Centered",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "alignment=not set, box_center_x=4572008, slide_center=4572000",
+          "execution_time": null,
+          "category": "spatial"
+        },
+        {
+          "step_id": 3,
+          "name": "Event Name Bold",
+          "success": null,
+          "score": 0,
+          "max_score": 5,
+          "details": "Bold: no",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Event Name Font Size >= 20",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "Font size: 0pt",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "Event Name Deep Teal Color",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "No explicit color set (default)",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Event Name Text Content",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Header text: 'Breaking the Silence: Understanding the Youth Mental Health Crisis'",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Subheader Below Header",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "sub_center=3230425, header_center=1770875",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 8,
+          "name": "Subheader Left-Aligned",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "alignment=START, x=311700, threshold=2286000",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 9,
+          "name": "Subheader Italic & Smaller Font",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "Italic: yes, font: 16pt < header 0pt",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 10,
+          "name": "Subheader Contains Date",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Date: 10/03/2026",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 11,
+          "name": "Subheader Contains Location",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "Location keywords (Ronald Reagan, Washington): missing",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 12,
+          "name": "Subheader Contains Host",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Host keywords (American Psychological Association): found",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 13,
+          "name": "Visual Contrast",
+          "success": null,
+          "score": 0,
+          "max_score": 5,
+          "details": "Size: 0pt vs 16pt | Bold vs italic: None vs True",
+          "execution_time": null,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Logo",
+      "result": 0,
+      "total": 20,
+      "fraction": 0.0,
+      "execution_time": 3.3855438232421875e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "APA Logo",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "No images found on slide",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Logo Top Right",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "No images found on slide",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Logo Scale",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "No images found on slide",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Logo No Overlap",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "No images found on slide",
+          "execution_time": null,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Central Body \u2014 Topic Background",
+      "result": 20,
+      "total": 30,
+      "fraction": 0.6666666666666666,
+      "execution_time": 7.14134407043457,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Body Summary in Central Area",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Body box found (858 chars, candidate 1 of 1), LLM: Yes. The text provides a detailed overview of the adolescent mental health crisis and how the event will address it, describing the core subject matte",
+          "execution_time": 3.599005937576294,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "1-2 Paragraphs",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "Paragraph count: 3",
+          "execution_time": 8.821487426757812e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Covers Youth Mental Health Crisis",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "LLM: Yes. The text explicitly states adolescents and young adults are experiencing growing rates of anxiety, depression, and emotional distress, referencin",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Tied to Dr. Lisa Damour's Work",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "LLM: Yes. The summary directly addresses adolescent mental health, emotional distress, and offers support strategies for families and educators, which are ",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Engaging Content",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "LLM: Yes, the text effectively conveys the urgency and relevance of the topic, highlighting the practical insights and tools attendees will gain from a rec",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 6,
+          "name": "At Least 2 Relevant Cited Sources",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "Missing body text or speaker notes",
+          "execution_time": 2.5033950805664062e-05,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Right Sidebar \u2014 Speaker Bio",
+      "result": 0,
+      "total": 30,
+      "fraction": 0.0,
+      "execution_time": 6.175041198730469e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Warm Amber Sidebar Exists",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "Warm-amber-filled shapes on right: 0 | Sidebar has target fill: False",
+          "execution_time": 2.86102294921875e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "Sidebar Contains Text",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "Sidebar text length: 0 chars",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Speaker Affiliation Correct",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "No sidebar text",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 4,
+          "name": "Educational Background Accurate",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "No sidebar text",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 5,
+          "name": "3+ Professional Achievements",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "No sidebar text",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 6,
+          "name": "Connection to Youth Mental Health",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "No sidebar text",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Footer",
+      "result": 0,
+      "total": 15,
+      "fraction": 0.0,
+      "execution_time": 6.723403930664062e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Footer at Bottom Right",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "No text box found in bottom-right area",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "APA Contact Info",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "Contact keyword matched: none",
+          "execution_time": 4.1961669921875e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Dr. Lisa Damour's Webpage URL",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "Webpage URL: not found",
+          "execution_time": 8.821487426757812e-06,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Citations & Speaker Notes",
+      "result": 0,
+      "total": 15,
+      "fraction": 0.0,
+      "execution_time": 0.00013399124145507812,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Citations Present in Speaker Notes",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "Speaker notes: 0 chars | URLs in notes: 0",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Topic Sources",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "No URLs in speaker notes to evaluate",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 3,
+          "name": "Bio Sources",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "No URLs in speaker notes to evaluate",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "name": "Overall Structure",
+      "result": 5,
+      "total": 10,
+      "fraction": 0.5,
+      "execution_time": 7.581710815429688e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "No Overlapping Elements",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "Non-overlapping: 0/3 (0%) |   text(i0) & text(g3dfc8af): 34% |   text(i1) & text(g3dfc8af): 32%",
+          "execution_time": 3.3855438232421875e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 2,
+          "name": "All Elements On Slide",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "On slide: 3/3 (100%)",
+          "execution_time": 2.5033950805664062e-05,
+          "category": "spatial"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 185,
+      "result": 60
+    },
+    "checkpoints": [
+      {
+        "name": "Header & Subheader",
+        "score": "35/65",
+        "execution_time": 0.0009930133819580078,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Event Name at Top",
+            "success": true,
+            "details": "y=744575, threshold=1543050",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "spatial"
+          },
+          {
+            "step_id": 2,
+            "name": "Event Name Centered",
+            "success": true,
+            "details": "alignment=not set, box_center_x=4572008, slide_center=4572000",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "spatial"
+          },
+          {
+            "step_id": 3,
+            "name": "Event Name Bold",
+            "success": null,
+            "details": "Bold: no",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Event Name Font Size >= 20",
+            "success": false,
+            "details": "Font size: 0pt",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "Event Name Deep Teal Color",
+            "success": false,
+            "details": "No explicit color set (default)",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Event Name Text Content",
+            "success": true,
+            "details": "Header text: 'Breaking the Silence: Understanding the Youth Mental Health Crisis'",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Subheader Below Header",
+            "success": true,
+            "details": "sub_center=3230425, header_center=1770875",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 8,
+            "name": "Subheader Left-Aligned",
+            "success": true,
+            "details": "alignment=START, x=311700, threshold=2286000",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 9,
+            "name": "Subheader Italic & Smaller Font",
+            "success": false,
+            "details": "Italic: yes, font: 16pt < header 0pt",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 10,
+            "name": "Subheader Contains Date",
+            "success": true,
+            "details": "Date: 10/03/2026",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 11,
+            "name": "Subheader Contains Location",
+            "success": false,
+            "details": "Location keywords (Ronald Reagan, Washington): missing",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 12,
+            "name": "Subheader Contains Host",
+            "success": true,
+            "details": "Host keywords (American Psychological Association): found",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 13,
+            "name": "Visual Contrast",
+            "success": null,
+            "details": "Size: 0pt vs 16pt | Bold vs italic: None vs True",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Logo",
+        "score": "0/20",
+        "execution_time": 3.3855438232421875e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "APA Logo",
+            "success": false,
+            "details": "No images found on slide",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Logo Top Right",
+            "success": false,
+            "details": "No images found on slide",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Logo Scale",
+            "success": false,
+            "details": "No images found on slide",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Logo No Overlap",
+            "success": false,
+            "details": "No images found on slide",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Central Body \u2014 Topic Background",
+        "score": "20/30",
+        "execution_time": 7.14134407043457,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Body Summary in Central Area",
+            "success": true,
+            "details": "Body box found (858 chars, candidate 1 of 1), LLM: Yes. The text provides a detailed overview of the adolescent mental health crisis and how the event will address it, describing the core subject matte",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 3.599005937576294,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "1-2 Paragraphs",
+            "success": false,
+            "details": "Paragraph count: 3",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": 8.821487426757812e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Covers Youth Mental Health Crisis",
+            "success": true,
+            "details": "LLM: Yes. The text explicitly states adolescents and young adults are experiencing growing rates of anxiety, depression, and emotional distress, referencin",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Tied to Dr. Lisa Damour's Work",
+            "success": true,
+            "details": "LLM: Yes. The summary directly addresses adolescent mental health, emotional distress, and offers support strategies for families and educators, which are ",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Engaging Content",
+            "success": true,
+            "details": "LLM: Yes, the text effectively conveys the urgency and relevance of the topic, highlighting the practical insights and tools attendees will gain from a rec",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 6,
+            "name": "At Least 2 Relevant Cited Sources",
+            "success": false,
+            "details": "Missing body text or speaker notes",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": 2.5033950805664062e-05,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Right Sidebar \u2014 Speaker Bio",
+        "score": "0/30",
+        "execution_time": 6.175041198730469e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Warm Amber Sidebar Exists",
+            "success": false,
+            "details": "Warm-amber-filled shapes on right: 0 | Sidebar has target fill: False",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": 2.86102294921875e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "Sidebar Contains Text",
+            "success": false,
+            "details": "Sidebar text length: 0 chars",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Speaker Affiliation Correct",
+            "success": false,
+            "details": "No sidebar text",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 4,
+            "name": "Educational Background Accurate",
+            "success": false,
+            "details": "No sidebar text",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 5,
+            "name": "3+ Professional Achievements",
+            "success": false,
+            "details": "No sidebar text",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 6,
+            "name": "Connection to Youth Mental Health",
+            "success": false,
+            "details": "No sidebar text",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Footer",
+        "score": "0/15",
+        "execution_time": 6.723403930664062e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Footer at Bottom Right",
+            "success": false,
+            "details": "No text box found in bottom-right area",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "APA Contact Info",
+            "success": false,
+            "details": "Contact keyword matched: none",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": 4.1961669921875e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Dr. Lisa Damour's Webpage URL",
+            "success": false,
+            "details": "Webpage URL: not found",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": 8.821487426757812e-06,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Citations & Speaker Notes",
+        "score": "0/15",
+        "execution_time": 0.00013399124145507812,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Citations Present in Speaker Notes",
+            "success": false,
+            "details": "Speaker notes: 0 chars | URLs in notes: 0",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Topic Sources",
+            "success": false,
+            "details": "No URLs in speaker notes to evaluate",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 3,
+            "name": "Bio Sources",
+            "success": false,
+            "details": "No URLs in speaker notes to evaluate",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Overall Structure",
+        "score": "5/10",
+        "execution_time": 7.581710815429688e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "No Overlapping Elements",
+            "success": false,
+            "details": "Non-overlapping: 0/3 (0%) |   text(i0) & text(g3dfc8af): 34% |   text(i1) & text(g3dfc8af): 32%",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": 3.3855438232421875e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 2,
+            "name": "All Elements On Slide",
+            "success": true,
+            "details": "On slide: 3/3 (100%)",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 2.5033950805664062e-05,
+            "category": "spatial"
+          }
+        ]
+      }
+    ]
+  }
+}

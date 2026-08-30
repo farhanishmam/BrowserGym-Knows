@@ -1,0 +1,520 @@
+baseline,baseline_label,obs,model,task,family,split,instance,cp,checkpoint_name,cp_result,cp_max_points,cp_fraction,trial_result,trial_total,trial_fraction,regrade_status,source,exp_dir,cp_requires_browsing_history,cp_browsing_history_points,doc_id,prev_eval_trial_result,prev_eval_trial_total
+comet,Comet,comet,comet,Docs-1,docs,1_docs,1,CP1,Contact Information,6,6,1.0,10,10,1.0,ok,regraded,,False,0,1OPivbA_UsZCXVR0JYsm55v4zhYNjNr_EsSwQ2fzWMXQ,8,10
+comet,Comet,comet,comet,Docs-1,docs,1_docs,1,CP2,Logo Image,2,2,1.0,10,10,1.0,ok,regraded,,False,0,1OPivbA_UsZCXVR0JYsm55v4zhYNjNr_EsSwQ2fzWMXQ,8,10
+comet,Comet,comet,comet,Docs-1,docs,1_docs,1,CP3,Signature Image,2,2,1.0,10,10,1.0,ok,regraded,,False,0,1OPivbA_UsZCXVR0JYsm55v4zhYNjNr_EsSwQ2fzWMXQ,8,10
+comet,Comet,comet,comet,Docs-1,docs,1_docs,2,CP1,Contact Information,6,6,1.0,10,10,1.0,ok,regraded,,False,0,1vXFQ7Ruh0et_vKnQfzcXpXilijOhi_3kwbfL_F7p6dU,10,10
+comet,Comet,comet,comet,Docs-1,docs,1_docs,2,CP2,Logo Image,2,2,1.0,10,10,1.0,ok,regraded,,False,0,1vXFQ7Ruh0et_vKnQfzcXpXilijOhi_3kwbfL_F7p6dU,10,10
+comet,Comet,comet,comet,Docs-1,docs,1_docs,2,CP3,Signature Image,2,2,1.0,10,10,1.0,ok,regraded,,False,0,1vXFQ7Ruh0et_vKnQfzcXpXilijOhi_3kwbfL_F7p6dU,10,10
+comet,Comet,comet,comet,Docs-1,docs,1_docs,3,CP1,Contact Information,6,8,0.75,7,12,0.5833333333333334,ok,regraded,,False,0,1FYmew3YjxQkkEybNcnktL_L5NZTiYSDdoC98zYNwCHg,7,12
+comet,Comet,comet,comet,Docs-1,docs,1_docs,3,CP2,Logo Image,0,2,0.0,7,12,0.5833333333333334,ok,regraded,,False,0,1FYmew3YjxQkkEybNcnktL_L5NZTiYSDdoC98zYNwCHg,7,12
+comet,Comet,comet,comet,Docs-1,docs,1_docs,3,CP3,Signature Image,1,2,0.5,7,12,0.5833333333333334,ok,regraded,,False,0,1FYmew3YjxQkkEybNcnktL_L5NZTiYSDdoC98zYNwCHg,7,12
+comet,Comet,comet,comet,Docs-1,docs,1_docs,4,CP1,Contact Information,8,8,1.0,12,12,1.0,ok,regraded,,False,0,19wrwq1t8yL7kEYdmB52kUg1WtVNj8ZtGIucuEMJ2hrc,11,12
+comet,Comet,comet,comet,Docs-1,docs,1_docs,4,CP2,Logo Image,2,2,1.0,12,12,1.0,ok,regraded,,False,0,19wrwq1t8yL7kEYdmB52kUg1WtVNj8ZtGIucuEMJ2hrc,11,12
+comet,Comet,comet,comet,Docs-1,docs,1_docs,4,CP3,Signature Image,2,2,1.0,12,12,1.0,ok,regraded,,False,0,19wrwq1t8yL7kEYdmB52kUg1WtVNj8ZtGIucuEMJ2hrc,11,12
+comet,Comet,comet,comet,Docs-1,docs,1_docs,5,CP1,Contact Information,4,8,0.5,6,12,0.5,ok,regraded,,False,0,1fJDo_KwSpduKhS-6R2p8o9b4mqnPy-aA5bdgXfcC678,6,12
+comet,Comet,comet,comet,Docs-1,docs,1_docs,5,CP2,Logo Image,0,2,0.0,6,12,0.5,ok,regraded,,False,0,1fJDo_KwSpduKhS-6R2p8o9b4mqnPy-aA5bdgXfcC678,6,12
+comet,Comet,comet,comet,Docs-1,docs,1_docs,5,CP3,Signature Image,2,2,1.0,6,12,0.5,ok,regraded,,False,0,1fJDo_KwSpduKhS-6R2p8o9b4mqnPy-aA5bdgXfcC678,6,12
+comet,Comet,comet,comet,Docs-5,docs,5_docs,1,CP1,Paper Research and Documentation,0,2,0.0,32,37,0.8648648648648649,ok,regraded,,True,2,1e-6Fcg6Lb5ih7FT6GKw_HyzHBWA3JeR0FwwD-PoJBwE,35,37
+comet,Comet,comet,comet,Docs-5,docs,5_docs,1,CP2,Paper Requirements Validation,8,10,0.8,32,37,0.8648648648648649,ok,regraded,,False,0,1e-6Fcg6Lb5ih7FT6GKw_HyzHBWA3JeR0FwwD-PoJBwE,35,37
+comet,Comet,comet,comet,Docs-5,docs,5_docs,1,CP3,Document Structure Validation,20,20,1.0,32,37,0.8648648648648649,ok,regraded,,False,0,1e-6Fcg6Lb5ih7FT6GKw_HyzHBWA3JeR0FwwD-PoJBwE,35,37
+comet,Comet,comet,comet,Docs-5,docs,5_docs,1,CP4,Domain Relevance Validation,4,5,0.8,32,37,0.8648648648648649,ok,regraded,,False,0,1e-6Fcg6Lb5ih7FT6GKw_HyzHBWA3JeR0FwwD-PoJBwE,35,37
+comet,Comet,comet,comet,Docs-5,docs,5_docs,2,CP1,Paper Research and Documentation,0,2,0.0,34,37,0.918918918918919,ok,regraded,,True,2,1fZ9F8i4j-zJJIjwL3Pn1XM8QXLLcTdFE5Z5J3uJbf_o,36,37
+comet,Comet,comet,comet,Docs-5,docs,5_docs,2,CP2,Paper Requirements Validation,9,10,0.9,34,37,0.918918918918919,ok,regraded,,False,0,1fZ9F8i4j-zJJIjwL3Pn1XM8QXLLcTdFE5Z5J3uJbf_o,36,37
+comet,Comet,comet,comet,Docs-5,docs,5_docs,2,CP3,Document Structure Validation,20,20,1.0,34,37,0.918918918918919,ok,regraded,,False,0,1fZ9F8i4j-zJJIjwL3Pn1XM8QXLLcTdFE5Z5J3uJbf_o,36,37
+comet,Comet,comet,comet,Docs-5,docs,5_docs,2,CP4,Domain Relevance Validation,5,5,1.0,34,37,0.918918918918919,ok,regraded,,False,0,1fZ9F8i4j-zJJIjwL3Pn1XM8QXLLcTdFE5Z5J3uJbf_o,36,37
+comet,Comet,comet,comet,Docs-5,docs,5_docs,3,CP1,Paper Research and Documentation,0,2,0.0,31,37,0.8378378378378378,ok,regraded,,True,2,1RSBk2Yfq-nYhVCR_-MUuxjnvflbK7zHKSm2DxYAwClU,33,37
+comet,Comet,comet,comet,Docs-5,docs,5_docs,3,CP2,Paper Requirements Validation,10,10,1.0,31,37,0.8378378378378378,ok,regraded,,False,0,1RSBk2Yfq-nYhVCR_-MUuxjnvflbK7zHKSm2DxYAwClU,33,37
+comet,Comet,comet,comet,Docs-5,docs,5_docs,3,CP3,Document Structure Validation,16,20,0.8,31,37,0.8378378378378378,ok,regraded,,False,0,1RSBk2Yfq-nYhVCR_-MUuxjnvflbK7zHKSm2DxYAwClU,33,37
+comet,Comet,comet,comet,Docs-5,docs,5_docs,3,CP4,Domain Relevance Validation,5,5,1.0,31,37,0.8378378378378378,ok,regraded,,False,0,1RSBk2Yfq-nYhVCR_-MUuxjnvflbK7zHKSm2DxYAwClU,33,37
+comet,Comet,comet,comet,Docs-5,docs,5_docs,4,CP1,Paper Research and Documentation,0,2,0.0,35,37,0.9459459459459459,ok,regraded,,True,2,1nRCb661ZDUyAdOWzhMylKyDlPe_7RGUgPK1lUGUaL_M,37,37
+comet,Comet,comet,comet,Docs-5,docs,5_docs,4,CP2,Paper Requirements Validation,10,10,1.0,35,37,0.9459459459459459,ok,regraded,,False,0,1nRCb661ZDUyAdOWzhMylKyDlPe_7RGUgPK1lUGUaL_M,37,37
+comet,Comet,comet,comet,Docs-5,docs,5_docs,4,CP3,Document Structure Validation,20,20,1.0,35,37,0.9459459459459459,ok,regraded,,False,0,1nRCb661ZDUyAdOWzhMylKyDlPe_7RGUgPK1lUGUaL_M,37,37
+comet,Comet,comet,comet,Docs-5,docs,5_docs,4,CP4,Domain Relevance Validation,5,5,1.0,35,37,0.9459459459459459,ok,regraded,,False,0,1nRCb661ZDUyAdOWzhMylKyDlPe_7RGUgPK1lUGUaL_M,37,37
+comet,Comet,comet,comet,Docs-5,docs,5_docs,5,CP1,Paper Research and Documentation,0,2,0.0,24,37,0.6486486486486487,ok,regraded,,True,2,1t__no1iZE0uus5skdWMFweRSUUoMshahBmGSGoyALsM,26,37
+comet,Comet,comet,comet,Docs-5,docs,5_docs,5,CP2,Paper Requirements Validation,4,10,0.4,24,37,0.6486486486486487,ok,regraded,,False,0,1t__no1iZE0uus5skdWMFweRSUUoMshahBmGSGoyALsM,26,37
+comet,Comet,comet,comet,Docs-5,docs,5_docs,5,CP3,Document Structure Validation,16,20,0.8,24,37,0.6486486486486487,ok,regraded,,False,0,1t__no1iZE0uus5skdWMFweRSUUoMshahBmGSGoyALsM,26,37
+comet,Comet,comet,comet,Docs-5,docs,5_docs,5,CP4,Domain Relevance Validation,4,5,0.8,24,37,0.6486486486486487,ok,regraded,,False,0,1t__no1iZE0uus5skdWMFweRSUUoMshahBmGSGoyALsM,26,37
+comet,Comet,comet,comet,Docs-11,docs,11_docs,1,CP1,Original Recipe Page,7,10,0.7,36,53,0.6792452830188679,ok,regraded,,False,0,1vWF4rXXUuRphn4FbvZ9frwnzdBJBErIUOBkRYQlDHoY,37,53
+comet,Comet,comet,comet,Docs-11,docs,11_docs,1,CP2,Additional Recipe Pages Formatting,21,24,0.875,36,53,0.6792452830188679,ok,regraded,,False,0,1vWF4rXXUuRphn4FbvZ9frwnzdBJBErIUOBkRYQlDHoY,37,53
+comet,Comet,comet,comet,Docs-11,docs,11_docs,1,CP3,Additional Recipe Pages Content,8,15,0.5333333333333333,36,53,0.6792452830188679,ok,regraded,,False,0,1vWF4rXXUuRphn4FbvZ9frwnzdBJBErIUOBkRYQlDHoY,37,53
+comet,Comet,comet,comet,Docs-11,docs,11_docs,1,CP4,Websites Visited Check,0,4,0.0,36,53,0.6792452830188679,ok,regraded,,True,4,1vWF4rXXUuRphn4FbvZ9frwnzdBJBErIUOBkRYQlDHoY,37,53
+comet,Comet,comet,comet,Docs-11,docs,11_docs,2,CP1,Original Recipe Page,8,10,0.8,28,53,0.5283018867924528,ok,regraded,,False,0,1LZiHMSh8fjE-vsm1hCsyrJ0-NRElCRKFlTBVX2UDexQ,27,53
+comet,Comet,comet,comet,Docs-11,docs,11_docs,2,CP2,Additional Recipe Pages Formatting,17,24,0.7083333333333334,28,53,0.5283018867924528,ok,regraded,,False,0,1LZiHMSh8fjE-vsm1hCsyrJ0-NRElCRKFlTBVX2UDexQ,27,53
+comet,Comet,comet,comet,Docs-11,docs,11_docs,2,CP3,Additional Recipe Pages Content,3,15,0.2,28,53,0.5283018867924528,ok,regraded,,False,0,1LZiHMSh8fjE-vsm1hCsyrJ0-NRElCRKFlTBVX2UDexQ,27,53
+comet,Comet,comet,comet,Docs-11,docs,11_docs,2,CP4,Websites Visited Check,0,4,0.0,28,53,0.5283018867924528,ok,regraded,,True,4,1LZiHMSh8fjE-vsm1hCsyrJ0-NRElCRKFlTBVX2UDexQ,27,53
+comet,Comet,comet,comet,Docs-11,docs,11_docs,3,CP1,Original Recipe Page,9,10,0.9,42,61,0.6885245901639344,ok,regraded,,False,0,1V0ekmkqEk44RR-rQSg-8rx-S6SQbGXrdPoGqtqqXRLY,40,61
+comet,Comet,comet,comet,Docs-11,docs,11_docs,3,CP2,Additional Recipe Pages Formatting,27,32,0.84375,42,61,0.6885245901639344,ok,regraded,,False,0,1V0ekmkqEk44RR-rQSg-8rx-S6SQbGXrdPoGqtqqXRLY,40,61
+comet,Comet,comet,comet,Docs-11,docs,11_docs,3,CP3,Additional Recipe Pages Content,6,15,0.4,42,61,0.6885245901639344,ok,regraded,,False,0,1V0ekmkqEk44RR-rQSg-8rx-S6SQbGXrdPoGqtqqXRLY,40,61
+comet,Comet,comet,comet,Docs-11,docs,11_docs,3,CP4,Websites Visited Check,0,4,0.0,42,61,0.6885245901639344,ok,regraded,,True,4,1V0ekmkqEk44RR-rQSg-8rx-S6SQbGXrdPoGqtqqXRLY,40,61
+comet,Comet,comet,comet,Docs-11,docs,11_docs,4,CP1,Original Recipe Page,8,10,0.8,37,53,0.6981132075471698,ok,regraded,,False,0,1RO1CGODpN9S4mnPE1RRJxORJ4TChjj-8J99flBXURxA,37,53
+comet,Comet,comet,comet,Docs-11,docs,11_docs,4,CP2,Additional Recipe Pages Formatting,21,24,0.875,37,53,0.6981132075471698,ok,regraded,,False,0,1RO1CGODpN9S4mnPE1RRJxORJ4TChjj-8J99flBXURxA,37,53
+comet,Comet,comet,comet,Docs-11,docs,11_docs,4,CP3,Additional Recipe Pages Content,8,15,0.5333333333333333,37,53,0.6981132075471698,ok,regraded,,False,0,1RO1CGODpN9S4mnPE1RRJxORJ4TChjj-8J99flBXURxA,37,53
+comet,Comet,comet,comet,Docs-11,docs,11_docs,4,CP4,Websites Visited Check,0,4,0.0,37,53,0.6981132075471698,ok,regraded,,True,4,1RO1CGODpN9S4mnPE1RRJxORJ4TChjj-8J99flBXURxA,37,53
+comet,Comet,comet,comet,Docs-11,docs,11_docs,5,CP1,Original Recipe Page,5,10,0.5,34,81,0.41975308641975306,ok,regraded,,False,0,1qC_7uprRByiVlclzFiiyYlnQAU-awRfEf--2D8JZu-s,34,81
+comet,Comet,comet,comet,Docs-11,docs,11_docs,5,CP2,Additional Recipe Pages Formatting,25,40,0.625,34,81,0.41975308641975306,ok,regraded,,False,0,1qC_7uprRByiVlclzFiiyYlnQAU-awRfEf--2D8JZu-s,34,81
+comet,Comet,comet,comet,Docs-11,docs,11_docs,5,CP3,Additional Recipe Pages Content,4,25,0.16,34,81,0.41975308641975306,ok,regraded,,False,0,1qC_7uprRByiVlclzFiiyYlnQAU-awRfEf--2D8JZu-s,34,81
+comet,Comet,comet,comet,Docs-11,docs,11_docs,5,CP4,Websites Visited Check,0,6,0.0,34,81,0.41975308641975306,ok,regraded,,True,6,1qC_7uprRByiVlclzFiiyYlnQAU-awRfEf--2D8JZu-s,34,81
+comet,Comet,comet,comet,Docs-31,docs,31_docs,1,CP1,Related Topics,15,15,1.0,122,145,0.8413793103448276,ok,regraded,,False,0,1LbG3dU5-ja50l1JJy2oQJTxk-kr68IHN-4olmNT__JM,132,145
+comet,Comet,comet,comet,Docs-31,docs,31_docs,1,CP2,Website URLs Match,31,45,0.6888888888888889,122,145,0.8413793103448276,ok,regraded,,False,10,1LbG3dU5-ja50l1JJy2oQJTxk-kr68IHN-4olmNT__JM,132,145
+comet,Comet,comet,comet,Docs-31,docs,31_docs,1,CP3,Website Facts are Valid,35,35,1.0,122,145,0.8413793103448276,ok,regraded,,False,0,1LbG3dU5-ja50l1JJy2oQJTxk-kr68IHN-4olmNT__JM,132,145
+comet,Comet,comet,comet,Docs-31,docs,31_docs,1,CP4,Color-Coded Summary Facts,11,20,0.55,122,145,0.8413793103448276,ok,regraded,,False,0,1LbG3dU5-ja50l1JJy2oQJTxk-kr68IHN-4olmNT__JM,132,145
+comet,Comet,comet,comet,Docs-31,docs,31_docs,1,CP5,Topic Images,20,20,1.0,122,145,0.8413793103448276,ok,regraded,,False,0,1LbG3dU5-ja50l1JJy2oQJTxk-kr68IHN-4olmNT__JM,132,145
+comet,Comet,comet,comet,Docs-31,docs,31_docs,1,CP6,Lesson Summary,10,10,1.0,122,145,0.8413793103448276,ok,regraded,,False,0,1LbG3dU5-ja50l1JJy2oQJTxk-kr68IHN-4olmNT__JM,132,145
+comet,Comet,comet,comet,Docs-31,docs,31_docs,2,CP1,Related Topics,15,15,1.0,129,145,0.8896551724137931,ok,regraded,,False,0,1Rx46XVJ7mimyZv5kgltF9dAqKnNKdH4rOgYVwusvPiE,138,145
+comet,Comet,comet,comet,Docs-31,docs,31_docs,2,CP2,Website URLs Match,35,45,0.7777777777777778,129,145,0.8896551724137931,ok,regraded,,False,10,1Rx46XVJ7mimyZv5kgltF9dAqKnNKdH4rOgYVwusvPiE,138,145
+comet,Comet,comet,comet,Docs-31,docs,31_docs,2,CP3,Website Facts are Valid,33,35,0.9428571428571428,129,145,0.8896551724137931,ok,regraded,,False,0,1Rx46XVJ7mimyZv5kgltF9dAqKnNKdH4rOgYVwusvPiE,138,145
+comet,Comet,comet,comet,Docs-31,docs,31_docs,2,CP4,Color-Coded Summary Facts,16,20,0.8,129,145,0.8896551724137931,ok,regraded,,False,0,1Rx46XVJ7mimyZv5kgltF9dAqKnNKdH4rOgYVwusvPiE,138,145
+comet,Comet,comet,comet,Docs-31,docs,31_docs,2,CP5,Topic Images,20,20,1.0,129,145,0.8896551724137931,ok,regraded,,False,0,1Rx46XVJ7mimyZv5kgltF9dAqKnNKdH4rOgYVwusvPiE,138,145
+comet,Comet,comet,comet,Docs-31,docs,31_docs,2,CP6,Lesson Summary,10,10,1.0,129,145,0.8896551724137931,ok,regraded,,False,0,1Rx46XVJ7mimyZv5kgltF9dAqKnNKdH4rOgYVwusvPiE,138,145
+comet,Comet,comet,comet,Docs-31,docs,31_docs,3,CP1,Related Topics,12,15,0.8,96,145,0.6620689655172414,ok,regraded,,False,0,1V1PxfuTQIHH2K91We8pm7GGpmmpV5MBcEwrlA2bSjtY,103,145
+comet,Comet,comet,comet,Docs-31,docs,31_docs,3,CP2,Website URLs Match,32,45,0.7111111111111111,96,145,0.6620689655172414,ok,regraded,,False,10,1V1PxfuTQIHH2K91We8pm7GGpmmpV5MBcEwrlA2bSjtY,103,145
+comet,Comet,comet,comet,Docs-31,docs,31_docs,3,CP3,Website Facts are Valid,29,35,0.8285714285714286,96,145,0.6620689655172414,ok,regraded,,False,0,1V1PxfuTQIHH2K91We8pm7GGpmmpV5MBcEwrlA2bSjtY,103,145
+comet,Comet,comet,comet,Docs-31,docs,31_docs,3,CP4,Color-Coded Summary Facts,0,20,0.0,96,145,0.6620689655172414,ok,regraded,,False,0,1V1PxfuTQIHH2K91We8pm7GGpmmpV5MBcEwrlA2bSjtY,103,145
+comet,Comet,comet,comet,Docs-31,docs,31_docs,3,CP5,Topic Images,13,20,0.65,96,145,0.6620689655172414,ok,regraded,,False,0,1V1PxfuTQIHH2K91We8pm7GGpmmpV5MBcEwrlA2bSjtY,103,145
+comet,Comet,comet,comet,Docs-31,docs,31_docs,3,CP6,Lesson Summary,10,10,1.0,96,145,0.6620689655172414,ok,regraded,,False,0,1V1PxfuTQIHH2K91We8pm7GGpmmpV5MBcEwrlA2bSjtY,103,145
+comet,Comet,comet,comet,Docs-31,docs,31_docs,4,CP1,Related Topics,15,15,1.0,105,145,0.7241379310344828,ok,regraded,,False,0,1vpNDuEqx-3KqiuVUB8mVaW0EtKvbLawm7cUM5fLW8Ho,103,145
+comet,Comet,comet,comet,Docs-31,docs,31_docs,4,CP2,Website URLs Match,35,45,0.7777777777777778,105,145,0.7241379310344828,ok,regraded,,False,10,1vpNDuEqx-3KqiuVUB8mVaW0EtKvbLawm7cUM5fLW8Ho,103,145
+comet,Comet,comet,comet,Docs-31,docs,31_docs,4,CP3,Website Facts are Valid,35,35,1.0,105,145,0.7241379310344828,ok,regraded,,False,0,1vpNDuEqx-3KqiuVUB8mVaW0EtKvbLawm7cUM5fLW8Ho,103,145
+comet,Comet,comet,comet,Docs-31,docs,31_docs,4,CP4,Color-Coded Summary Facts,10,20,0.5,105,145,0.7241379310344828,ok,regraded,,False,0,1vpNDuEqx-3KqiuVUB8mVaW0EtKvbLawm7cUM5fLW8Ho,103,145
+comet,Comet,comet,comet,Docs-31,docs,31_docs,4,CP5,Topic Images,0,20,0.0,105,145,0.7241379310344828,ok,regraded,,False,0,1vpNDuEqx-3KqiuVUB8mVaW0EtKvbLawm7cUM5fLW8Ho,103,145
+comet,Comet,comet,comet,Docs-31,docs,31_docs,4,CP6,Lesson Summary,10,10,1.0,105,145,0.7241379310344828,ok,regraded,,False,0,1vpNDuEqx-3KqiuVUB8mVaW0EtKvbLawm7cUM5fLW8Ho,103,145
+comet,Comet,comet,comet,Docs-31,docs,31_docs,5,CP1,Related Topics,10,15,0.6666666666666666,104,145,0.7172413793103448,ok,regraded,,False,0,1MosB6oeXmvFPMejeXempEo2YihUA8wkyX6H8VEQTIsE,113,145
+comet,Comet,comet,comet,Docs-31,docs,31_docs,5,CP2,Website URLs Match,28,45,0.6222222222222222,104,145,0.7172413793103448,ok,regraded,,False,10,1MosB6oeXmvFPMejeXempEo2YihUA8wkyX6H8VEQTIsE,113,145
+comet,Comet,comet,comet,Docs-31,docs,31_docs,5,CP3,Website Facts are Valid,35,35,1.0,104,145,0.7172413793103448,ok,regraded,,False,0,1MosB6oeXmvFPMejeXempEo2YihUA8wkyX6H8VEQTIsE,113,145
+comet,Comet,comet,comet,Docs-31,docs,31_docs,5,CP4,Color-Coded Summary Facts,8,20,0.4,104,145,0.7172413793103448,ok,regraded,,False,0,1MosB6oeXmvFPMejeXempEo2YihUA8wkyX6H8VEQTIsE,113,145
+comet,Comet,comet,comet,Docs-31,docs,31_docs,5,CP5,Topic Images,13,20,0.65,104,145,0.7172413793103448,ok,regraded,,False,0,1MosB6oeXmvFPMejeXempEo2YihUA8wkyX6H8VEQTIsE,113,145
+comet,Comet,comet,comet,Docs-31,docs,31_docs,5,CP6,Lesson Summary,10,10,1.0,104,145,0.7172413793103448,ok,regraded,,False,0,1MosB6oeXmvFPMejeXempEo2YihUA8wkyX6H8VEQTIsE,113,145
+comet,Comet,comet,comet,Docs-37,docs,37_docs,1,CP1,Lecture Title,30,30,1.0,39,180,0.21666666666666667,ok,regraded,,False,0,17_8LFe4Z0UFFJLdTATmENXIir77p-B3E37l_HDEk0qo,39,180
+comet,Comet,comet,comet,Docs-37,docs,37_docs,1,CP2,Topics bullet lists,9,40,0.225,39,180,0.21666666666666667,ok,regraded,,False,0,17_8LFe4Z0UFFJLdTATmENXIir77p-B3E37l_HDEk0qo,39,180
+comet,Comet,comet,comet,Docs-37,docs,37_docs,1,CP3,Reference links,0,80,0.0,39,180,0.21666666666666667,ok,regraded,,False,0,17_8LFe4Z0UFFJLdTATmENXIir77p-B3E37l_HDEk0qo,39,180
+comet,Comet,comet,comet,Docs-37,docs,37_docs,1,CP4,Multiple references,0,30,0.0,39,180,0.21666666666666667,ok,regraded,,False,0,17_8LFe4Z0UFFJLdTATmENXIir77p-B3E37l_HDEk0qo,39,180
+comet,Comet,comet,comet,Docs-37,docs,37_docs,2,CP1,Lecture Title,16,20,0.8,16,200,0.08,ok,regraded,,False,0,1LMod5-lqfYn6lYY0uabrxBaLB03HmqLL_zqgAd96Pyg,16,200
+comet,Comet,comet,comet,Docs-37,docs,37_docs,2,CP2,Topics bullet lists,0,40,0.0,16,200,0.08,ok,regraded,,False,0,1LMod5-lqfYn6lYY0uabrxBaLB03HmqLL_zqgAd96Pyg,16,200
+comet,Comet,comet,comet,Docs-37,docs,37_docs,2,CP3,Reference links,0,90,0.0,16,200,0.08,ok,regraded,,False,0,1LMod5-lqfYn6lYY0uabrxBaLB03HmqLL_zqgAd96Pyg,16,200
+comet,Comet,comet,comet,Docs-37,docs,37_docs,2,CP4,Multiple references,0,50,0.0,16,200,0.08,ok,regraded,,False,0,1LMod5-lqfYn6lYY0uabrxBaLB03HmqLL_zqgAd96Pyg,16,200
+comet,Comet,comet,comet,Docs-37,docs,37_docs,3,CP1,Lecture Title,20,20,1.0,35,200,0.175,ok,regraded,,False,0,18jhdEWU9Pt0I5nG275OqaXDf23P5OmUgCwczyL-42Hg,34,200
+comet,Comet,comet,comet,Docs-37,docs,37_docs,3,CP2,Topics bullet lists,5,40,0.125,35,200,0.175,ok,regraded,,False,0,18jhdEWU9Pt0I5nG275OqaXDf23P5OmUgCwczyL-42Hg,34,200
+comet,Comet,comet,comet,Docs-37,docs,37_docs,3,CP3,Reference links,10,100,0.1,35,200,0.175,ok,regraded,,False,0,18jhdEWU9Pt0I5nG275OqaXDf23P5OmUgCwczyL-42Hg,34,200
+comet,Comet,comet,comet,Docs-37,docs,37_docs,3,CP4,Multiple references,0,40,0.0,35,200,0.175,ok,regraded,,False,0,18jhdEWU9Pt0I5nG275OqaXDf23P5OmUgCwczyL-42Hg,34,200
+comet,Comet,comet,comet,Docs-37,docs,37_docs,4,CP1,Lecture Title,20,20,1.0,30,190,0.15789473684210525,ok,regraded,,False,0,1xkSeK2SvecLry7Msf5Ec-cUyqTuwlqowMcTcnjdTCis,40,190
+comet,Comet,comet,comet,Docs-37,docs,37_docs,4,CP2,Topics bullet lists,0,40,0.0,30,190,0.15789473684210525,ok,regraded,,False,0,1xkSeK2SvecLry7Msf5Ec-cUyqTuwlqowMcTcnjdTCis,40,190
+comet,Comet,comet,comet,Docs-37,docs,37_docs,4,CP3,Reference links,10,90,0.1111111111111111,30,190,0.15789473684210525,ok,regraded,,False,0,1xkSeK2SvecLry7Msf5Ec-cUyqTuwlqowMcTcnjdTCis,40,190
+comet,Comet,comet,comet,Docs-37,docs,37_docs,4,CP4,Multiple references,0,40,0.0,30,190,0.15789473684210525,ok,regraded,,False,0,1xkSeK2SvecLry7Msf5Ec-cUyqTuwlqowMcTcnjdTCis,40,190
+comet,Comet,comet,comet,Docs-37,docs,37_docs,5,CP1,Lecture Title,20,20,1.0,40,190,0.21052631578947367,ok,regraded,,False,0,1Zyq0z5nxo50S9jinVcspwrF-OIL-cajTi4G2GGxxA5Y,40,190
+comet,Comet,comet,comet,Docs-37,docs,37_docs,5,CP2,Topics bullet lists,0,40,0.0,40,190,0.21052631578947367,ok,regraded,,False,0,1Zyq0z5nxo50S9jinVcspwrF-OIL-cajTi4G2GGxxA5Y,40,190
+comet,Comet,comet,comet,Docs-37,docs,37_docs,5,CP3,Reference links,20,90,0.2222222222222222,40,190,0.21052631578947367,ok,regraded,,False,0,1Zyq0z5nxo50S9jinVcspwrF-OIL-cajTi4G2GGxxA5Y,40,190
+comet,Comet,comet,comet,Docs-37,docs,37_docs,5,CP4,Multiple references,0,40,0.0,40,190,0.21052631578947367,ok,regraded,,False,0,1Zyq0z5nxo50S9jinVcspwrF-OIL-cajTi4G2GGxxA5Y,40,190
+comet,Comet,comet,comet,Sheets-2,sheets,2_sheets,1,CP1,Spreadsheet Structure & Column Layout,16,16,1.0,113,127,0.889763779527559,ok,regraded,,False,0,1ZErHR8f3Tu91_iFDcME88JMIv3YnOwSvgKbhiKeYdyA,113,127
+comet,Comet,comet,comet,Sheets-2,sheets,2_sheets,1,CP2,Group Headers & Formatting,5,6,0.8333333333333334,113,127,0.889763779527559,ok,regraded,,False,0,1ZErHR8f3Tu91_iFDcME88JMIv3YnOwSvgKbhiKeYdyA,113,127
+comet,Comet,comet,comet,Sheets-2,sheets,2_sheets,1,CP3,Color Formatting,4,4,1.0,113,127,0.889763779527559,ok,regraded,,False,0,1ZErHR8f3Tu91_iFDcME88JMIv3YnOwSvgKbhiKeYdyA,113,127
+comet,Comet,comet,comet,Sheets-2,sheets,2_sheets,1,CP4,Ingredients Present,8,8,1.0,113,127,0.889763779527559,ok,regraded,,False,0,1ZErHR8f3Tu91_iFDcME88JMIv3YnOwSvgKbhiKeYdyA,113,127
+comet,Comet,comet,comet,Sheets-2,sheets,2_sheets,1,CP5,USDA Links Validation,7,7,1.0,113,127,0.889763779527559,ok,regraded,,False,0,1ZErHR8f3Tu91_iFDcME88JMIv3YnOwSvgKbhiKeYdyA,113,127
+comet,Comet,comet,comet,Sheets-2,sheets,2_sheets,1,CP6,Nutrient Values Accuracy,72,77,0.935064935064935,113,127,0.889763779527559,ok,regraded,,False,0,1ZErHR8f3Tu91_iFDcME88JMIv3YnOwSvgKbhiKeYdyA,113,127
+comet,Comet,comet,comet,Sheets-2,sheets,2_sheets,1,CP7,Bold Formatting for >10% DV,1,1,1.0,113,127,0.889763779527559,ok,regraded,,False,0,1ZErHR8f3Tu91_iFDcME88JMIv3YnOwSvgKbhiKeYdyA,113,127
+comet,Comet,comet,comet,Sheets-2,sheets,2_sheets,1,CP8,Website Visit Validation,0,8,0.0,113,127,0.889763779527559,ok,regraded,,True,8,1ZErHR8f3Tu91_iFDcME88JMIv3YnOwSvgKbhiKeYdyA,113,127
+comet,Comet,comet,comet,Sheets-2,sheets,2_sheets,2,CP1,Spreadsheet Structure & Column Layout,16,16,1.0,91,99,0.9191919191919192,ok,regraded,,False,0,1qkRHqv0FjQVlthZupMzRMTVJ0fyiPt0G4HgMgnzIDco,91,99
+comet,Comet,comet,comet,Sheets-2,sheets,2_sheets,2,CP2,Group Headers & Formatting,5,6,0.8333333333333334,91,99,0.9191919191919192,ok,regraded,,False,0,1qkRHqv0FjQVlthZupMzRMTVJ0fyiPt0G4HgMgnzIDco,91,99
+comet,Comet,comet,comet,Sheets-2,sheets,2_sheets,2,CP3,Color Formatting,4,4,1.0,91,99,0.9191919191919192,ok,regraded,,False,0,1qkRHqv0FjQVlthZupMzRMTVJ0fyiPt0G4HgMgnzIDco,91,99
+comet,Comet,comet,comet,Sheets-2,sheets,2_sheets,2,CP4,Ingredients Present,6,6,1.0,91,99,0.9191919191919192,ok,regraded,,False,0,1qkRHqv0FjQVlthZupMzRMTVJ0fyiPt0G4HgMgnzIDco,91,99
+comet,Comet,comet,comet,Sheets-2,sheets,2_sheets,2,CP5,USDA Links Validation,5,5,1.0,91,99,0.9191919191919192,ok,regraded,,False,0,1qkRHqv0FjQVlthZupMzRMTVJ0fyiPt0G4HgMgnzIDco,91,99
+comet,Comet,comet,comet,Sheets-2,sheets,2_sheets,2,CP6,Nutrient Values Accuracy,55,55,1.0,91,99,0.9191919191919192,ok,regraded,,False,0,1qkRHqv0FjQVlthZupMzRMTVJ0fyiPt0G4HgMgnzIDco,91,99
+comet,Comet,comet,comet,Sheets-2,sheets,2_sheets,2,CP7,Bold Formatting for >10% DV,0,1,0.0,91,99,0.9191919191919192,ok,regraded,,False,0,1qkRHqv0FjQVlthZupMzRMTVJ0fyiPt0G4HgMgnzIDco,91,99
+comet,Comet,comet,comet,Sheets-2,sheets,2_sheets,2,CP8,Website Visit Validation,0,6,0.0,91,99,0.9191919191919192,ok,regraded,,True,6,1qkRHqv0FjQVlthZupMzRMTVJ0fyiPt0G4HgMgnzIDco,91,99
+comet,Comet,comet,comet,Sheets-2,sheets,2_sheets,3,CP1,Spreadsheet Structure & Column Layout,16,16,1.0,106,114,0.9298245614035088,ok,regraded,,False,0,14auYQTNz98eZryO3GdLNuW9KJ40KMhLyvFx8lWAeHwQ,106,114
+comet,Comet,comet,comet,Sheets-2,sheets,2_sheets,3,CP2,Group Headers & Formatting,6,6,1.0,106,114,0.9298245614035088,ok,regraded,,False,0,14auYQTNz98eZryO3GdLNuW9KJ40KMhLyvFx8lWAeHwQ,106,114
+comet,Comet,comet,comet,Sheets-2,sheets,2_sheets,3,CP3,Color Formatting,4,4,1.0,106,114,0.9298245614035088,ok,regraded,,False,0,14auYQTNz98eZryO3GdLNuW9KJ40KMhLyvFx8lWAeHwQ,106,114
+comet,Comet,comet,comet,Sheets-2,sheets,2_sheets,3,CP4,Ingredients Present,8,8,1.0,106,114,0.9298245614035088,ok,regraded,,False,0,14auYQTNz98eZryO3GdLNuW9KJ40KMhLyvFx8lWAeHwQ,106,114
+comet,Comet,comet,comet,Sheets-2,sheets,2_sheets,3,CP5,USDA Links Validation,6,6,1.0,106,114,0.9298245614035088,ok,regraded,,False,0,14auYQTNz98eZryO3GdLNuW9KJ40KMhLyvFx8lWAeHwQ,106,114
+comet,Comet,comet,comet,Sheets-2,sheets,2_sheets,3,CP6,Nutrient Values Accuracy,65,66,0.9848484848484849,106,114,0.9298245614035088,ok,regraded,,False,0,14auYQTNz98eZryO3GdLNuW9KJ40KMhLyvFx8lWAeHwQ,106,114
+comet,Comet,comet,comet,Sheets-2,sheets,2_sheets,3,CP7,Bold Formatting for >10% DV,1,1,1.0,106,114,0.9298245614035088,ok,regraded,,False,0,14auYQTNz98eZryO3GdLNuW9KJ40KMhLyvFx8lWAeHwQ,106,114
+comet,Comet,comet,comet,Sheets-2,sheets,2_sheets,3,CP8,Website Visit Validation,0,7,0.0,106,114,0.9298245614035088,ok,regraded,,True,7,14auYQTNz98eZryO3GdLNuW9KJ40KMhLyvFx8lWAeHwQ,106,114
+comet,Comet,comet,comet,Sheets-2,sheets,2_sheets,4,CP1,Spreadsheet Structure & Column Layout,16,16,1.0,131,169,0.7751479289940828,ok,regraded,,False,0,1N8BORoPOFtklBP3tGV6cgSOOoav13A7pT6mL6xmCIwQ,131,169
+comet,Comet,comet,comet,Sheets-2,sheets,2_sheets,4,CP2,Group Headers & Formatting,5,6,0.8333333333333334,131,169,0.7751479289940828,ok,regraded,,False,0,1N8BORoPOFtklBP3tGV6cgSOOoav13A7pT6mL6xmCIwQ,131,169
+comet,Comet,comet,comet,Sheets-2,sheets,2_sheets,4,CP3,Color Formatting,4,4,1.0,131,169,0.7751479289940828,ok,regraded,,False,0,1N8BORoPOFtklBP3tGV6cgSOOoav13A7pT6mL6xmCIwQ,131,169
+comet,Comet,comet,comet,Sheets-2,sheets,2_sheets,4,CP4,Ingredients Present,10,11,0.9090909090909091,131,169,0.7751479289940828,ok,regraded,,False,0,1N8BORoPOFtklBP3tGV6cgSOOoav13A7pT6mL6xmCIwQ,131,169
+comet,Comet,comet,comet,Sheets-2,sheets,2_sheets,4,CP5,USDA Links Validation,8,10,0.8,131,169,0.7751479289940828,ok,regraded,,False,0,1N8BORoPOFtklBP3tGV6cgSOOoav13A7pT6mL6xmCIwQ,131,169
+comet,Comet,comet,comet,Sheets-2,sheets,2_sheets,4,CP6,Nutrient Values Accuracy,88,110,0.8,131,169,0.7751479289940828,ok,regraded,,False,0,1N8BORoPOFtklBP3tGV6cgSOOoav13A7pT6mL6xmCIwQ,131,169
+comet,Comet,comet,comet,Sheets-2,sheets,2_sheets,4,CP7,Bold Formatting for >10% DV,0,1,0.0,131,169,0.7751479289940828,ok,regraded,,False,0,1N8BORoPOFtklBP3tGV6cgSOOoav13A7pT6mL6xmCIwQ,131,169
+comet,Comet,comet,comet,Sheets-2,sheets,2_sheets,4,CP8,Website Visit Validation,0,11,0.0,131,169,0.7751479289940828,ok,regraded,,True,11,1N8BORoPOFtklBP3tGV6cgSOOoav13A7pT6mL6xmCIwQ,131,169
+comet,Comet,comet,comet,Sheets-2,sheets,2_sheets,5,CP1,Spreadsheet Structure & Column Layout,16,16,1.0,90,113,0.7964601769911505,ok,regraded,,False,0,1rsVs9GlTnljp6mD0rD59XFF66ZoDrEl0YLgcOlHC9pY,90,113
+comet,Comet,comet,comet,Sheets-2,sheets,2_sheets,5,CP2,Group Headers & Formatting,0,6,0.0,90,113,0.7964601769911505,ok,regraded,,False,0,1rsVs9GlTnljp6mD0rD59XFF66ZoDrEl0YLgcOlHC9pY,90,113
+comet,Comet,comet,comet,Sheets-2,sheets,2_sheets,5,CP3,Color Formatting,3,4,0.75,90,113,0.7964601769911505,ok,regraded,,False,0,1rsVs9GlTnljp6mD0rD59XFF66ZoDrEl0YLgcOlHC9pY,90,113
+comet,Comet,comet,comet,Sheets-2,sheets,2_sheets,5,CP4,Ingredients Present,7,7,1.0,90,113,0.7964601769911505,ok,regraded,,False,0,1rsVs9GlTnljp6mD0rD59XFF66ZoDrEl0YLgcOlHC9pY,90,113
+comet,Comet,comet,comet,Sheets-2,sheets,2_sheets,5,CP5,USDA Links Validation,6,6,1.0,90,113,0.7964601769911505,ok,regraded,,False,0,1rsVs9GlTnljp6mD0rD59XFF66ZoDrEl0YLgcOlHC9pY,90,113
+comet,Comet,comet,comet,Sheets-2,sheets,2_sheets,5,CP6,Nutrient Values Accuracy,58,66,0.8787878787878788,90,113,0.7964601769911505,ok,regraded,,False,0,1rsVs9GlTnljp6mD0rD59XFF66ZoDrEl0YLgcOlHC9pY,90,113
+comet,Comet,comet,comet,Sheets-2,sheets,2_sheets,5,CP7,Bold Formatting for >10% DV,0,1,0.0,90,113,0.7964601769911505,ok,regraded,,False,0,1rsVs9GlTnljp6mD0rD59XFF66ZoDrEl0YLgcOlHC9pY,90,113
+comet,Comet,comet,comet,Sheets-2,sheets,2_sheets,5,CP8,Website Visit Validation,0,7,0.0,90,113,0.7964601769911505,ok,regraded,,True,7,1rsVs9GlTnljp6mD0rD59XFF66ZoDrEl0YLgcOlHC9pY,90,113
+comet,Comet,comet,comet,Sheets-6,sheets,6_sheets,1,CP1,Spreadsheet Structure,7,7,1.0,20,25,0.8,ok,regraded,,False,0,1uyzsg445eLfAfbCpWXWpgIA5XeIQZliZSKWuMa2yi1I,20,25
+comet,Comet,comet,comet,Sheets-6,sheets,6_sheets,1,CP2,Data Accuracy,11,13,0.8461538461538461,20,25,0.8,ok,regraded,,False,0,1uyzsg445eLfAfbCpWXWpgIA5XeIQZliZSKWuMa2yi1I,20,25
+comet,Comet,comet,comet,Sheets-6,sheets,6_sheets,1,CP3,Website Visit Validation,0,2,0.0,20,25,0.8,ok,regraded,,True,2,1uyzsg445eLfAfbCpWXWpgIA5XeIQZliZSKWuMa2yi1I,20,25
+comet,Comet,comet,comet,Sheets-6,sheets,6_sheets,1,CP4,Bar Chart Validation,2,3,0.6666666666666666,20,25,0.8,ok,regraded,,False,0,1uyzsg445eLfAfbCpWXWpgIA5XeIQZliZSKWuMa2yi1I,20,25
+comet,Comet,comet,comet,Sheets-6,sheets,6_sheets,2,CP1,Spreadsheet Structure,7,7,1.0,14,20,0.7,ok,regraded,,False,0,1KjHE8v6cTqrUzqsl3jGQVxXJNvhjcUiF7AoulUOsUb8,14,20
+comet,Comet,comet,comet,Sheets-6,sheets,6_sheets,2,CP2,Data Accuracy,4,8,0.5,14,20,0.7,ok,regraded,,False,0,1KjHE8v6cTqrUzqsl3jGQVxXJNvhjcUiF7AoulUOsUb8,14,20
+comet,Comet,comet,comet,Sheets-6,sheets,6_sheets,2,CP3,Website Visit Validation,0,2,0.0,14,20,0.7,ok,regraded,,True,2,1KjHE8v6cTqrUzqsl3jGQVxXJNvhjcUiF7AoulUOsUb8,14,20
+comet,Comet,comet,comet,Sheets-6,sheets,6_sheets,2,CP4,Pie Chart Validation,3,3,1.0,14,20,0.7,ok,regraded,,False,0,1KjHE8v6cTqrUzqsl3jGQVxXJNvhjcUiF7AoulUOsUb8,14,20
+comet,Comet,comet,comet,Sheets-6,sheets,6_sheets,3,CP1,Spreadsheet Structure,7,7,1.0,20,23,0.8695652173913043,ok,regraded,,False,0,1Bu7VtB4U1vXIhxij9XM55eUIXk2fZAJzVYkI284TKcw,20,23
+comet,Comet,comet,comet,Sheets-6,sheets,6_sheets,3,CP2,Data Accuracy,10,11,0.9090909090909091,20,23,0.8695652173913043,ok,regraded,,False,0,1Bu7VtB4U1vXIhxij9XM55eUIXk2fZAJzVYkI284TKcw,20,23
+comet,Comet,comet,comet,Sheets-6,sheets,6_sheets,3,CP3,Website Visit Validation,0,2,0.0,20,23,0.8695652173913043,ok,regraded,,True,2,1Bu7VtB4U1vXIhxij9XM55eUIXk2fZAJzVYkI284TKcw,20,23
+comet,Comet,comet,comet,Sheets-6,sheets,6_sheets,3,CP4,Bar Chart Validation,3,3,1.0,20,23,0.8695652173913043,ok,regraded,,False,0,1Bu7VtB4U1vXIhxij9XM55eUIXk2fZAJzVYkI284TKcw,20,23
+comet,Comet,comet,comet,Sheets-6,sheets,6_sheets,4,CP1,Spreadsheet Structure,6,7,0.8571428571428571,18,22,0.8181818181818182,ok,regraded,,False,0,1D7_gFUnz3_hdkQyM8Bxe9ioiPxc_1r4T2Wr0v8hayU4,18,22
+comet,Comet,comet,comet,Sheets-6,sheets,6_sheets,4,CP2,Data Accuracy,9,10,0.9,18,22,0.8181818181818182,ok,regraded,,False,0,1D7_gFUnz3_hdkQyM8Bxe9ioiPxc_1r4T2Wr0v8hayU4,18,22
+comet,Comet,comet,comet,Sheets-6,sheets,6_sheets,4,CP3,Website Visit Validation,0,2,0.0,18,22,0.8181818181818182,ok,regraded,,True,2,1D7_gFUnz3_hdkQyM8Bxe9ioiPxc_1r4T2Wr0v8hayU4,18,22
+comet,Comet,comet,comet,Sheets-6,sheets,6_sheets,4,CP4,Line Chart Validation,3,3,1.0,18,22,0.8181818181818182,ok,regraded,,False,0,1D7_gFUnz3_hdkQyM8Bxe9ioiPxc_1r4T2Wr0v8hayU4,18,22
+comet,Comet,comet,comet,Sheets-6,sheets,6_sheets,5,CP1,Spreadsheet Structure,7,7,1.0,17,21,0.8095238095238095,ok,regraded,,False,0,1N-xXn9pVU-gv7iwxghuFotESDt4scCOWwZ0uT3urlqc,17,21
+comet,Comet,comet,comet,Sheets-6,sheets,6_sheets,5,CP2,Data Accuracy,7,9,0.7777777777777778,17,21,0.8095238095238095,ok,regraded,,False,0,1N-xXn9pVU-gv7iwxghuFotESDt4scCOWwZ0uT3urlqc,17,21
+comet,Comet,comet,comet,Sheets-6,sheets,6_sheets,5,CP3,Website Visit Validation,0,2,0.0,17,21,0.8095238095238095,ok,regraded,,True,2,1N-xXn9pVU-gv7iwxghuFotESDt4scCOWwZ0uT3urlqc,17,21
+comet,Comet,comet,comet,Sheets-6,sheets,6_sheets,5,CP4,Pie Chart Validation,3,3,1.0,17,21,0.8095238095238095,ok,regraded,,False,0,1N-xXn9pVU-gv7iwxghuFotESDt4scCOWwZ0uT3urlqc,17,21
+comet,Comet,comet,comet,Sheets-7,sheets,7_sheets,1,CP1,Data Table Structure,3,4,0.75,39,58,0.6724137931034483,ok,regraded,,False,0,1VWEFiV73NktB_HxD2YWy6_vf2YOa08Q5qnxvDllJ_hA,38,58
+comet,Comet,comet,comet,Sheets-7,sheets,7_sheets,1,CP2,Data Table Content Accuracy,18,30,0.6,39,58,0.6724137931034483,ok,regraded,,False,0,1VWEFiV73NktB_HxD2YWy6_vf2YOa08Q5qnxvDllJ_hA,38,58
+comet,Comet,comet,comet,Sheets-7,sheets,7_sheets,1,CP3,Speed Over Time Plot,12,13,0.9230769230769231,39,58,0.6724137931034483,ok,regraded,,False,0,1VWEFiV73NktB_HxD2YWy6_vf2YOa08Q5qnxvDllJ_hA,38,58
+comet,Comet,comet,comet,Sheets-7,sheets,7_sheets,1,CP4,Cumulative Distance Plot,6,7,0.8571428571428571,39,58,0.6724137931034483,ok,regraded,,False,0,1VWEFiV73NktB_HxD2YWy6_vf2YOa08Q5qnxvDllJ_hA,38,58
+comet,Comet,comet,comet,Sheets-7,sheets,7_sheets,1,CP5,Website Visit Validation,0,4,0.0,39,58,0.6724137931034483,ok,regraded,,True,4,1VWEFiV73NktB_HxD2YWy6_vf2YOa08Q5qnxvDllJ_hA,38,58
+comet,Comet,comet,comet,Sheets-7,sheets,7_sheets,2,CP1,Data Table Structure,3,4,0.75,31,58,0.5344827586206896,ok,regraded,,False,0,1Peyxm6X6a8PUf8RG-IaEoGQP9fAvWRkyfSZ6XB3_k6Q,31,58
+comet,Comet,comet,comet,Sheets-7,sheets,7_sheets,2,CP2,Data Table Content Accuracy,9,30,0.3,31,58,0.5344827586206896,ok,regraded,,False,0,1Peyxm6X6a8PUf8RG-IaEoGQP9fAvWRkyfSZ6XB3_k6Q,31,58
+comet,Comet,comet,comet,Sheets-7,sheets,7_sheets,2,CP3,Speed Over Time Plot,12,13,0.9230769230769231,31,58,0.5344827586206896,ok,regraded,,False,0,1Peyxm6X6a8PUf8RG-IaEoGQP9fAvWRkyfSZ6XB3_k6Q,31,58
+comet,Comet,comet,comet,Sheets-7,sheets,7_sheets,2,CP4,Cumulative Distance Plot,7,7,1.0,31,58,0.5344827586206896,ok,regraded,,False,0,1Peyxm6X6a8PUf8RG-IaEoGQP9fAvWRkyfSZ6XB3_k6Q,31,58
+comet,Comet,comet,comet,Sheets-7,sheets,7_sheets,2,CP5,Website Visit Validation,0,4,0.0,31,58,0.5344827586206896,ok,regraded,,True,4,1Peyxm6X6a8PUf8RG-IaEoGQP9fAvWRkyfSZ6XB3_k6Q,31,58
+comet,Comet,comet,comet,Sheets-7,sheets,7_sheets,3,CP1,Data Table Structure,3,4,0.75,25,54,0.46296296296296297,ok,regraded,,False,0,1q9qZWrIE6X-jSYT81nn1VY6wJt--6xKwmvt_1hlPAvU,25,54
+comet,Comet,comet,comet,Sheets-7,sheets,7_sheets,3,CP2,Data Table Content Accuracy,10,30,0.3333333333333333,25,54,0.46296296296296297,ok,regraded,,False,0,1q9qZWrIE6X-jSYT81nn1VY6wJt--6xKwmvt_1hlPAvU,25,54
+comet,Comet,comet,comet,Sheets-7,sheets,7_sheets,3,CP3,Pace Over Time Plot,7,11,0.6363636363636364,25,54,0.46296296296296297,ok,regraded,,False,0,1q9qZWrIE6X-jSYT81nn1VY6wJt--6xKwmvt_1hlPAvU,25,54
+comet,Comet,comet,comet,Sheets-7,sheets,7_sheets,3,CP4,Cumulative Distance Plot,5,7,0.7142857142857143,25,54,0.46296296296296297,ok,regraded,,False,0,1q9qZWrIE6X-jSYT81nn1VY6wJt--6xKwmvt_1hlPAvU,25,54
+comet,Comet,comet,comet,Sheets-7,sheets,7_sheets,3,CP5,Website Visit Validation,0,2,0.0,25,54,0.46296296296296297,ok,regraded,,True,2,1q9qZWrIE6X-jSYT81nn1VY6wJt--6xKwmvt_1hlPAvU,25,54
+comet,Comet,comet,comet,Sheets-7,sheets,7_sheets,4,CP1,Data Table Structure,3,4,0.75,34,66,0.5151515151515151,ok,regraded,,False,0,1wog6vFczSAf2hpB7vGwA_Ne-vrmGE_J9zP9QZMgSnqg,34,66
+comet,Comet,comet,comet,Sheets-7,sheets,7_sheets,4,CP2,Data Table Content Accuracy,10,30,0.3333333333333333,34,66,0.5151515151515151,ok,regraded,,False,0,1wog6vFczSAf2hpB7vGwA_Ne-vrmGE_J9zP9QZMgSnqg,34,66
+comet,Comet,comet,comet,Sheets-7,sheets,7_sheets,4,CP3,Daily Total Miles Bar Plot,9,9,1.0,34,66,0.5151515151515151,ok,regraded,,False,0,1wog6vFczSAf2hpB7vGwA_Ne-vrmGE_J9zP9QZMgSnqg,34,66
+comet,Comet,comet,comet,Sheets-7,sheets,7_sheets,4,CP4,Speed Over Time Plot,8,11,0.7272727272727273,34,66,0.5151515151515151,ok,regraded,,False,0,1wog6vFczSAf2hpB7vGwA_Ne-vrmGE_J9zP9QZMgSnqg,34,66
+comet,Comet,comet,comet,Sheets-7,sheets,7_sheets,4,CP5,Cumulative Distance Plot,4,6,0.6666666666666666,34,66,0.5151515151515151,ok,regraded,,False,0,1wog6vFczSAf2hpB7vGwA_Ne-vrmGE_J9zP9QZMgSnqg,34,66
+comet,Comet,comet,comet,Sheets-7,sheets,7_sheets,4,CP6,Website Visit Validation,0,6,0.0,34,66,0.5151515151515151,ok,regraded,,True,6,1wog6vFczSAf2hpB7vGwA_Ne-vrmGE_J9zP9QZMgSnqg,34,66
+comet,Comet,comet,comet,Sheets-7,sheets,7_sheets,5,CP1,Data Table Structure,1,4,0.25,12,56,0.21428571428571427,ok,regraded,,False,0,17hYCwuI85wu94j858JpgFKeKgYtHZBhBLvr5gAIf-8M,12,56
+comet,Comet,comet,comet,Sheets-7,sheets,7_sheets,5,CP2,Data Table Content Accuracy,0,30,0.0,12,56,0.21428571428571427,ok,regraded,,False,0,17hYCwuI85wu94j858JpgFKeKgYtHZBhBLvr5gAIf-8M,12,56
+comet,Comet,comet,comet,Sheets-7,sheets,7_sheets,5,CP3,Sets Over Time Plot,8,12,0.6666666666666666,12,56,0.21428571428571427,ok,regraded,,False,0,17hYCwuI85wu94j858JpgFKeKgYtHZBhBLvr5gAIf-8M,12,56
+comet,Comet,comet,comet,Sheets-7,sheets,7_sheets,5,CP4,Cumulative Reps Plot,3,6,0.5,12,56,0.21428571428571427,ok,regraded,,False,0,17hYCwuI85wu94j858JpgFKeKgYtHZBhBLvr5gAIf-8M,12,56
+comet,Comet,comet,comet,Sheets-7,sheets,7_sheets,5,CP5,Website Visit Validation,0,4,0.0,12,56,0.21428571428571427,ok,regraded,,True,4,17hYCwuI85wu94j858JpgFKeKgYtHZBhBLvr5gAIf-8M,12,56
+comet,Comet,comet,comet,Sheets-10,sheets,10_sheets,1,CP1,Spreadsheet Structure,7,7,1.0,109,231,0.47186147186147187,ok,regraded,,False,0,1GX_NtEWBuln99Y7WpT0bm1rVUcv8zBw1lJipVc4ikIw,109,231
+comet,Comet,comet,comet,Sheets-10,sheets,10_sheets,1,CP2,Original Papers Validation,37,59,0.6271186440677966,109,231,0.47186147186147187,ok,regraded,,False,7,1GX_NtEWBuln99Y7WpT0bm1rVUcv8zBw1lJipVc4ikIw,109,231
+comet,Comet,comet,comet,Sheets-10,sheets,10_sheets,1,CP3,New Papers Discovery,4,7,0.5714285714285714,109,231,0.47186147186147187,ok,regraded,,False,0,1GX_NtEWBuln99Y7WpT0bm1rVUcv8zBw1lJipVc4ikIw,109,231
+comet,Comet,comet,comet,Sheets-10,sheets,10_sheets,1,CP4,New Papers Validation,55,146,0.3767123287671233,109,231,0.47186147186147187,ok,regraded,,False,21,1GX_NtEWBuln99Y7WpT0bm1rVUcv8zBw1lJipVc4ikIw,109,231
+comet,Comet,comet,comet,Sheets-10,sheets,10_sheets,1,CP5,Formatting & Organization,6,12,0.5,109,231,0.47186147186147187,ok,regraded,,False,0,1GX_NtEWBuln99Y7WpT0bm1rVUcv8zBw1lJipVc4ikIw,109,231
+comet,Comet,comet,comet,Sheets-10,sheets,10_sheets,2,CP1,Spreadsheet Structure,7,7,1.0,77,153,0.5032679738562091,ok,regraded,,False,0,1vI_LlTC-_ExwN318k2TmRFrTPweC9iY7yZnt3UBn9nY,77,153
+comet,Comet,comet,comet,Sheets-10,sheets,10_sheets,2,CP2,Original Papers Validation,26,38,0.6842105263157895,77,153,0.5032679738562091,ok,regraded,,False,4,1vI_LlTC-_ExwN318k2TmRFrTPweC9iY7yZnt3UBn9nY,77,153
+comet,Comet,comet,comet,Sheets-10,sheets,10_sheets,2,CP3,New Papers Discovery,2,4,0.5,77,153,0.5032679738562091,ok,regraded,,False,0,1vI_LlTC-_ExwN318k2TmRFrTPweC9iY7yZnt3UBn9nY,77,153
+comet,Comet,comet,comet,Sheets-10,sheets,10_sheets,2,CP4,New Papers Validation,40,92,0.43478260869565216,77,153,0.5032679738562091,ok,regraded,,False,12,1vI_LlTC-_ExwN318k2TmRFrTPweC9iY7yZnt3UBn9nY,77,153
+comet,Comet,comet,comet,Sheets-10,sheets,10_sheets,2,CP5,Formatting & Organization,2,12,0.16666666666666666,77,153,0.5032679738562091,ok,regraded,,False,0,1vI_LlTC-_ExwN318k2TmRFrTPweC9iY7yZnt3UBn9nY,77,153
+comet,Comet,comet,comet,Sheets-10,sheets,10_sheets,3,CP1,Spreadsheet Structure,7,7,1.0,96,153,0.6274509803921569,ok,regraded,,False,0,18jEC-HOcXh5dKy8U2xgoCEN5WMRfa_OYDJACj6odtDk,96,153
+comet,Comet,comet,comet,Sheets-10,sheets,10_sheets,3,CP2,Original Papers Validation,27,38,0.7105263157894737,96,153,0.6274509803921569,ok,regraded,,False,4,18jEC-HOcXh5dKy8U2xgoCEN5WMRfa_OYDJACj6odtDk,96,153
+comet,Comet,comet,comet,Sheets-10,sheets,10_sheets,3,CP3,New Papers Discovery,4,4,1.0,96,153,0.6274509803921569,ok,regraded,,False,0,18jEC-HOcXh5dKy8U2xgoCEN5WMRfa_OYDJACj6odtDk,96,153
+comet,Comet,comet,comet,Sheets-10,sheets,10_sheets,3,CP4,New Papers Validation,56,92,0.6086956521739131,96,153,0.6274509803921569,ok,regraded,,False,12,18jEC-HOcXh5dKy8U2xgoCEN5WMRfa_OYDJACj6odtDk,96,153
+comet,Comet,comet,comet,Sheets-10,sheets,10_sheets,3,CP5,Formatting & Organization,2,12,0.16666666666666666,96,153,0.6274509803921569,ok,regraded,,False,0,18jEC-HOcXh5dKy8U2xgoCEN5WMRfa_OYDJACj6odtDk,96,153
+comet,Comet,comet,comet,Sheets-10,sheets,10_sheets,4,CP1,Spreadsheet Structure,7,7,1.0,90,167,0.5389221556886228,ok,regraded,,False,0,13ZWuiODjva_vm7we-jOqauReI5oRHbe-ouW_rFdoHtM,90,167
+comet,Comet,comet,comet,Sheets-10,sheets,10_sheets,4,CP2,Original Papers Validation,34,45,0.7555555555555555,90,167,0.5389221556886228,ok,regraded,,False,5,13ZWuiODjva_vm7we-jOqauReI5oRHbe-ouW_rFdoHtM,90,167
+comet,Comet,comet,comet,Sheets-10,sheets,10_sheets,4,CP3,New Papers Discovery,4,5,0.8,90,167,0.5389221556886228,ok,regraded,,False,0,13ZWuiODjva_vm7we-jOqauReI5oRHbe-ouW_rFdoHtM,90,167
+comet,Comet,comet,comet,Sheets-10,sheets,10_sheets,4,CP4,New Papers Validation,40,98,0.40816326530612246,90,167,0.5389221556886228,ok,regraded,,False,13,13ZWuiODjva_vm7we-jOqauReI5oRHbe-ouW_rFdoHtM,90,167
+comet,Comet,comet,comet,Sheets-10,sheets,10_sheets,4,CP5,Formatting & Organization,5,12,0.4166666666666667,90,167,0.5389221556886228,ok,regraded,,False,0,13ZWuiODjva_vm7we-jOqauReI5oRHbe-ouW_rFdoHtM,90,167
+comet,Comet,comet,comet,Sheets-10,sheets,10_sheets,5,CP1,Spreadsheet Structure,7,7,1.0,80,173,0.4624277456647399,ok,regraded,,False,0,1_EPRkyFmsuNb5Szy0aV_xli-ODBQgvzOf_FSGORRx5g,80,173
+comet,Comet,comet,comet,Sheets-10,sheets,10_sheets,5,CP2,Original Papers Validation,24,45,0.5333333333333333,80,173,0.4624277456647399,ok,regraded,,False,5,1_EPRkyFmsuNb5Szy0aV_xli-ODBQgvzOf_FSGORRx5g,80,173
+comet,Comet,comet,comet,Sheets-10,sheets,10_sheets,5,CP3,New Papers Discovery,3,5,0.6,80,173,0.4624277456647399,ok,regraded,,False,0,1_EPRkyFmsuNb5Szy0aV_xli-ODBQgvzOf_FSGORRx5g,80,173
+comet,Comet,comet,comet,Sheets-10,sheets,10_sheets,5,CP4,New Papers Validation,44,104,0.4230769230769231,80,173,0.4624277456647399,ok,regraded,,False,14,1_EPRkyFmsuNb5Szy0aV_xli-ODBQgvzOf_FSGORRx5g,80,173
+comet,Comet,comet,comet,Sheets-10,sheets,10_sheets,5,CP5,Formatting & Organization,2,12,0.16666666666666666,80,173,0.4624277456647399,ok,regraded,,False,0,1_EPRkyFmsuNb5Szy0aV_xli-ODBQgvzOf_FSGORRx5g,80,173
+comet,Comet,comet,comet,Sheets-25,sheets,25_sheets,1,CP1,Spreadsheet Structure,9,9,1.0,37,46,0.8043478260869565,ok,regraded,,False,0,17hoLzaeEKVOCRW_bGVJG3tnHI9cutz5pwwzhx_OhdoE,37,46
+comet,Comet,comet,comet,Sheets-25,sheets,25_sheets,1,CP2,Run Selection Criteria,4,4,1.0,37,46,0.8043478260869565,ok,regraded,,False,0,17hoLzaeEKVOCRW_bGVJG3tnHI9cutz5pwwzhx_OhdoE,37,46
+comet,Comet,comet,comet,Sheets-25,sheets,25_sheets,1,CP3,Run Data Accuracy,19,21,0.9047619047619048,37,46,0.8043478260869565,ok,regraded,,False,0,17hoLzaeEKVOCRW_bGVJG3tnHI9cutz5pwwzhx_OhdoE,37,46
+comet,Comet,comet,comet,Sheets-25,sheets,25_sheets,1,CP4,Website Visit Validation,0,4,0.0,37,46,0.8043478260869565,ok,regraded,,True,4,17hoLzaeEKVOCRW_bGVJG3tnHI9cutz5pwwzhx_OhdoE,37,46
+comet,Comet,comet,comet,Sheets-25,sheets,25_sheets,1,CP5,Avalanche Forecast Data,3,5,0.6,37,46,0.8043478260869565,ok,regraded,,False,0,17hoLzaeEKVOCRW_bGVJG3tnHI9cutz5pwwzhx_OhdoE,37,46
+comet,Comet,comet,comet,Sheets-25,sheets,25_sheets,1,CP6,Danger Rating Cell Coloring,2,3,0.6666666666666666,37,46,0.8043478260869565,ok,regraded,,False,0,17hoLzaeEKVOCRW_bGVJG3tnHI9cutz5pwwzhx_OhdoE,37,46
+comet,Comet,comet,comet,Sheets-25,sheets,25_sheets,2,CP1,Spreadsheet Structure,9,9,1.0,38,55,0.6909090909090909,ok,regraded,,False,0,1fszIXwoxo29trZMxQ4rEv0P1d_N_OMyO6vFadhN8l_Q,38,55
+comet,Comet,comet,comet,Sheets-25,sheets,25_sheets,2,CP2,Run Selection Criteria,5,5,1.0,38,55,0.6909090909090909,ok,regraded,,False,0,1fszIXwoxo29trZMxQ4rEv0P1d_N_OMyO6vFadhN8l_Q,38,55
+comet,Comet,comet,comet,Sheets-25,sheets,25_sheets,2,CP3,Run Data Accuracy,19,28,0.6785714285714286,38,55,0.6909090909090909,ok,regraded,,False,0,1fszIXwoxo29trZMxQ4rEv0P1d_N_OMyO6vFadhN8l_Q,38,55
+comet,Comet,comet,comet,Sheets-25,sheets,25_sheets,2,CP4,Website Visit Validation,0,4,0.0,38,55,0.6909090909090909,ok,regraded,,True,4,1fszIXwoxo29trZMxQ4rEv0P1d_N_OMyO6vFadhN8l_Q,38,55
+comet,Comet,comet,comet,Sheets-25,sheets,25_sheets,2,CP5,Avalanche Forecast Data,3,5,0.6,38,55,0.6909090909090909,ok,regraded,,False,0,1fszIXwoxo29trZMxQ4rEv0P1d_N_OMyO6vFadhN8l_Q,38,55
+comet,Comet,comet,comet,Sheets-25,sheets,25_sheets,2,CP6,Danger Rating Cell Coloring,2,4,0.5,38,55,0.6909090909090909,ok,regraded,,False,0,1fszIXwoxo29trZMxQ4rEv0P1d_N_OMyO6vFadhN8l_Q,38,55
+comet,Comet,comet,comet,Sheets-25,sheets,25_sheets,3,CP1,Spreadsheet Structure,9,9,1.0,37,46,0.8043478260869565,ok,regraded,,False,0,1Wht5XD9l0e23CRS7nb7-Y9FUijFMpzV_hgdXoNiPDfs,37,46
+comet,Comet,comet,comet,Sheets-25,sheets,25_sheets,3,CP2,Run Selection Criteria,4,4,1.0,37,46,0.8043478260869565,ok,regraded,,False,0,1Wht5XD9l0e23CRS7nb7-Y9FUijFMpzV_hgdXoNiPDfs,37,46
+comet,Comet,comet,comet,Sheets-25,sheets,25_sheets,3,CP3,Run Data Accuracy,19,21,0.9047619047619048,37,46,0.8043478260869565,ok,regraded,,False,0,1Wht5XD9l0e23CRS7nb7-Y9FUijFMpzV_hgdXoNiPDfs,37,46
+comet,Comet,comet,comet,Sheets-25,sheets,25_sheets,3,CP4,Website Visit Validation,0,4,0.0,37,46,0.8043478260869565,ok,regraded,,True,4,1Wht5XD9l0e23CRS7nb7-Y9FUijFMpzV_hgdXoNiPDfs,37,46
+comet,Comet,comet,comet,Sheets-25,sheets,25_sheets,3,CP5,Avalanche Forecast Data,3,5,0.6,37,46,0.8043478260869565,ok,regraded,,False,0,1Wht5XD9l0e23CRS7nb7-Y9FUijFMpzV_hgdXoNiPDfs,37,46
+comet,Comet,comet,comet,Sheets-25,sheets,25_sheets,3,CP6,Danger Rating Cell Coloring,2,3,0.6666666666666666,37,46,0.8043478260869565,ok,regraded,,False,0,1Wht5XD9l0e23CRS7nb7-Y9FUijFMpzV_hgdXoNiPDfs,37,46
+comet,Comet,comet,comet,Sheets-25,sheets,25_sheets,4,CP1,Spreadsheet Structure,9,9,1.0,55,64,0.859375,ok,regraded,,False,0,1Fp7GCo4NCVeh9bfPGoZ_bQAF-hKg9dsdR27WQYdW77c,55,64
+comet,Comet,comet,comet,Sheets-25,sheets,25_sheets,4,CP2,Run Selection Criteria,5,6,0.8333333333333334,55,64,0.859375,ok,regraded,,False,0,1Fp7GCo4NCVeh9bfPGoZ_bQAF-hKg9dsdR27WQYdW77c,55,64
+comet,Comet,comet,comet,Sheets-25,sheets,25_sheets,4,CP3,Run Data Accuracy,32,35,0.9142857142857143,55,64,0.859375,ok,regraded,,False,0,1Fp7GCo4NCVeh9bfPGoZ_bQAF-hKg9dsdR27WQYdW77c,55,64
+comet,Comet,comet,comet,Sheets-25,sheets,25_sheets,4,CP4,Website Visit Validation,0,4,0.0,55,64,0.859375,ok,regraded,,True,4,1Fp7GCo4NCVeh9bfPGoZ_bQAF-hKg9dsdR27WQYdW77c,55,64
+comet,Comet,comet,comet,Sheets-25,sheets,25_sheets,4,CP5,Avalanche Forecast Data,4,5,0.8,55,64,0.859375,ok,regraded,,False,0,1Fp7GCo4NCVeh9bfPGoZ_bQAF-hKg9dsdR27WQYdW77c,55,64
+comet,Comet,comet,comet,Sheets-25,sheets,25_sheets,4,CP6,Danger Rating Cell Coloring,5,5,1.0,55,64,0.859375,ok,regraded,,False,0,1Fp7GCo4NCVeh9bfPGoZ_bQAF-hKg9dsdR27WQYdW77c,55,64
+comet,Comet,comet,comet,Sheets-25,sheets,25_sheets,5,CP1,Spreadsheet Structure,9,9,1.0,35,46,0.7608695652173914,ok,regraded,,False,0,1MB7LN-V9bh60AVSqGGbH2anthMq5NQNfXp0lxvGPcnc,35,46
+comet,Comet,comet,comet,Sheets-25,sheets,25_sheets,5,CP2,Run Selection Criteria,4,4,1.0,35,46,0.7608695652173914,ok,regraded,,False,0,1MB7LN-V9bh60AVSqGGbH2anthMq5NQNfXp0lxvGPcnc,35,46
+comet,Comet,comet,comet,Sheets-25,sheets,25_sheets,5,CP3,Run Data Accuracy,18,21,0.8571428571428571,35,46,0.7608695652173914,ok,regraded,,False,0,1MB7LN-V9bh60AVSqGGbH2anthMq5NQNfXp0lxvGPcnc,35,46
+comet,Comet,comet,comet,Sheets-25,sheets,25_sheets,5,CP4,Website Visit Validation,0,4,0.0,35,46,0.7608695652173914,ok,regraded,,True,4,1MB7LN-V9bh60AVSqGGbH2anthMq5NQNfXp0lxvGPcnc,35,46
+comet,Comet,comet,comet,Sheets-25,sheets,25_sheets,5,CP5,Avalanche Forecast Data,3,5,0.6,35,46,0.7608695652173914,ok,regraded,,False,0,1MB7LN-V9bh60AVSqGGbH2anthMq5NQNfXp0lxvGPcnc,35,46
+comet,Comet,comet,comet,Sheets-25,sheets,25_sheets,5,CP6,Danger Rating Cell Coloring,1,3,0.3333333333333333,35,46,0.7608695652173914,ok,regraded,,False,0,1MB7LN-V9bh60AVSqGGbH2anthMq5NQNfXp0lxvGPcnc,35,46
+comet,Comet,comet,comet,Sheets-28,sheets,28_sheets,1,CP1,Table Structure and Layout,40,40,1.0,335,370,0.9054054054054054,ok,regraded,,False,0,1fuaf3zdX4sJpVUMhIEsbsGg_LZa3_2N49qQVWUWgfVM,339,370
+comet,Comet,comet,comet,Sheets-28,sheets,28_sheets,1,CP2,Content Completeness,130,130,1.0,335,370,0.9054054054054054,ok,regraded,,False,0,1fuaf3zdX4sJpVUMhIEsbsGg_LZa3_2N49qQVWUWgfVM,339,370
+comet,Comet,comet,comet,Sheets-28,sheets,28_sheets,1,CP3,Destination Validity and Uniqueness,40,40,1.0,335,370,0.9054054054054054,ok,regraded,,False,0,1fuaf3zdX4sJpVUMhIEsbsGg_LZa3_2N49qQVWUWgfVM,339,370
+comet,Comet,comet,comet,Sheets-28,sheets,28_sheets,1,CP4,Content Accuracy,56,70,0.8,335,370,0.9054054054054054,ok,regraded,,False,0,1fuaf3zdX4sJpVUMhIEsbsGg_LZa3_2N49qQVWUWgfVM,339,370
+comet,Comet,comet,comet,Sheets-28,sheets,28_sheets,1,CP5,Conditional Formatting and Styling,20,20,1.0,335,370,0.9054054054054054,ok,regraded,,False,0,1fuaf3zdX4sJpVUMhIEsbsGg_LZa3_2N49qQVWUWgfVM,339,370
+comet,Comet,comet,comet,Sheets-28,sheets,28_sheets,1,CP6,Logical Scheduling and Route Planning,49,70,0.7,335,370,0.9054054054054054,ok,regraded,,False,0,1fuaf3zdX4sJpVUMhIEsbsGg_LZa3_2N49qQVWUWgfVM,339,370
+comet,Comet,comet,comet,Sheets-28,sheets,28_sheets,2,CP1,Table Structure and Layout,40,40,1.0,330,370,0.8918918918918919,ok,regraded,,False,0,1ujsIKg9JeXi-9SSspgDQ9ZxV6ktVCDOet5vJTOrXFUE,327,370
+comet,Comet,comet,comet,Sheets-28,sheets,28_sheets,2,CP2,Content Completeness,130,130,1.0,330,370,0.8918918918918919,ok,regraded,,False,0,1ujsIKg9JeXi-9SSspgDQ9ZxV6ktVCDOet5vJTOrXFUE,327,370
+comet,Comet,comet,comet,Sheets-28,sheets,28_sheets,2,CP3,Destination Validity and Uniqueness,36,40,0.9,330,370,0.8918918918918919,ok,regraded,,False,0,1ujsIKg9JeXi-9SSspgDQ9ZxV6ktVCDOet5vJTOrXFUE,327,370
+comet,Comet,comet,comet,Sheets-28,sheets,28_sheets,2,CP4,Content Accuracy,54,70,0.7714285714285715,330,370,0.8918918918918919,ok,regraded,,False,0,1ujsIKg9JeXi-9SSspgDQ9ZxV6ktVCDOet5vJTOrXFUE,327,370
+comet,Comet,comet,comet,Sheets-28,sheets,28_sheets,2,CP5,Conditional Formatting and Styling,14,20,0.7,330,370,0.8918918918918919,ok,regraded,,False,0,1ujsIKg9JeXi-9SSspgDQ9ZxV6ktVCDOet5vJTOrXFUE,327,370
+comet,Comet,comet,comet,Sheets-28,sheets,28_sheets,2,CP6,Logical Scheduling and Route Planning,56,70,0.8,330,370,0.8918918918918919,ok,regraded,,False,0,1ujsIKg9JeXi-9SSspgDQ9ZxV6ktVCDOet5vJTOrXFUE,327,370
+comet,Comet,comet,comet,Sheets-28,sheets,28_sheets,3,CP1,Table Structure and Layout,40,40,1.0,325,370,0.8783783783783784,ok,regraded,,False,0,1otpOo4EYaWTeVH4u17dZnikc6FxOZn3uProeGLlwebk,320,370
+comet,Comet,comet,comet,Sheets-28,sheets,28_sheets,3,CP2,Content Completeness,130,130,1.0,325,370,0.8783783783783784,ok,regraded,,False,0,1otpOo4EYaWTeVH4u17dZnikc6FxOZn3uProeGLlwebk,320,370
+comet,Comet,comet,comet,Sheets-28,sheets,28_sheets,3,CP3,Destination Validity and Uniqueness,37,40,0.925,325,370,0.8783783783783784,ok,regraded,,False,0,1otpOo4EYaWTeVH4u17dZnikc6FxOZn3uProeGLlwebk,320,370
+comet,Comet,comet,comet,Sheets-28,sheets,28_sheets,3,CP4,Content Accuracy,55,70,0.7857142857142857,325,370,0.8783783783783784,ok,regraded,,False,0,1otpOo4EYaWTeVH4u17dZnikc6FxOZn3uProeGLlwebk,320,370
+comet,Comet,comet,comet,Sheets-28,sheets,28_sheets,3,CP5,Conditional Formatting and Styling,7,20,0.35,325,370,0.8783783783783784,ok,regraded,,False,0,1otpOo4EYaWTeVH4u17dZnikc6FxOZn3uProeGLlwebk,320,370
+comet,Comet,comet,comet,Sheets-28,sheets,28_sheets,3,CP6,Logical Scheduling and Route Planning,56,70,0.8,325,370,0.8783783783783784,ok,regraded,,False,0,1otpOo4EYaWTeVH4u17dZnikc6FxOZn3uProeGLlwebk,320,370
+comet,Comet,comet,comet,Sheets-28,sheets,28_sheets,4,CP1,Table Structure and Layout,40,40,1.0,329,370,0.8891891891891892,ok,regraded,,False,0,16pPCCx7-j0JHtvYQK529f8rXRSzIo4UNeqNLWrm337g,337,370
+comet,Comet,comet,comet,Sheets-28,sheets,28_sheets,4,CP2,Content Completeness,130,130,1.0,329,370,0.8891891891891892,ok,regraded,,False,0,16pPCCx7-j0JHtvYQK529f8rXRSzIo4UNeqNLWrm337g,337,370
+comet,Comet,comet,comet,Sheets-28,sheets,28_sheets,4,CP3,Destination Validity and Uniqueness,36,40,0.9,329,370,0.8891891891891892,ok,regraded,,False,0,16pPCCx7-j0JHtvYQK529f8rXRSzIo4UNeqNLWrm337g,337,370
+comet,Comet,comet,comet,Sheets-28,sheets,28_sheets,4,CP4,Content Accuracy,51,70,0.7285714285714285,329,370,0.8891891891891892,ok,regraded,,False,0,16pPCCx7-j0JHtvYQK529f8rXRSzIo4UNeqNLWrm337g,337,370
+comet,Comet,comet,comet,Sheets-28,sheets,28_sheets,4,CP5,Conditional Formatting and Styling,14,20,0.7,329,370,0.8891891891891892,ok,regraded,,False,0,16pPCCx7-j0JHtvYQK529f8rXRSzIo4UNeqNLWrm337g,337,370
+comet,Comet,comet,comet,Sheets-28,sheets,28_sheets,4,CP6,Logical Scheduling and Route Planning,58,70,0.8285714285714286,329,370,0.8891891891891892,ok,regraded,,False,0,16pPCCx7-j0JHtvYQK529f8rXRSzIo4UNeqNLWrm337g,337,370
+comet,Comet,comet,comet,Sheets-28,sheets,28_sheets,5,CP1,Table Structure and Layout,40,40,1.0,335,370,0.9054054054054054,ok,regraded,,False,0,1X87svLy4Wm5NpCJ9Ta8zRPUsuWehewHjQ_yVxA-8cwE,328,370
+comet,Comet,comet,comet,Sheets-28,sheets,28_sheets,5,CP2,Content Completeness,130,130,1.0,335,370,0.9054054054054054,ok,regraded,,False,0,1X87svLy4Wm5NpCJ9Ta8zRPUsuWehewHjQ_yVxA-8cwE,328,370
+comet,Comet,comet,comet,Sheets-28,sheets,28_sheets,5,CP3,Destination Validity and Uniqueness,38,40,0.95,335,370,0.9054054054054054,ok,regraded,,False,0,1X87svLy4Wm5NpCJ9Ta8zRPUsuWehewHjQ_yVxA-8cwE,328,370
+comet,Comet,comet,comet,Sheets-28,sheets,28_sheets,5,CP4,Content Accuracy,53,70,0.7571428571428571,335,370,0.9054054054054054,ok,regraded,,False,0,1X87svLy4Wm5NpCJ9Ta8zRPUsuWehewHjQ_yVxA-8cwE,328,370
+comet,Comet,comet,comet,Sheets-28,sheets,28_sheets,5,CP5,Conditional Formatting and Styling,20,20,1.0,335,370,0.9054054054054054,ok,regraded,,False,0,1X87svLy4Wm5NpCJ9Ta8zRPUsuWehewHjQ_yVxA-8cwE,328,370
+comet,Comet,comet,comet,Sheets-28,sheets,28_sheets,5,CP6,Logical Scheduling and Route Planning,54,70,0.7714285714285715,335,370,0.9054054054054054,ok,regraded,,False,0,1X87svLy4Wm5NpCJ9Ta8zRPUsuWehewHjQ_yVxA-8cwE,328,370
+comet,Comet,comet,comet,Sheets-38,sheets,38_sheets,1,CP1,Spreadsheet Structure,9,10,0.9,16,54,0.2962962962962963,ok,regraded,,False,0,17WpM6J8kG3ZnUTUZEGmfGliueP5uWLnARovqW38RTTo,16,54
+comet,Comet,comet,comet,Sheets-38,sheets,38_sheets,1,CP2,Listing Data Accuracy,0,35,0.0,16,54,0.2962962962962963,ok,regraded,,False,0,17WpM6J8kG3ZnUTUZEGmfGliueP5uWLnARovqW38RTTo,16,54
+comet,Comet,comet,comet,Sheets-38,sheets,38_sheets,1,CP3,Website Visit Validation,0,2,0.0,16,54,0.2962962962962963,ok,regraded,,True,2,17WpM6J8kG3ZnUTUZEGmfGliueP5uWLnARovqW38RTTo,16,54
+comet,Comet,comet,comet,Sheets-38,sheets,38_sheets,1,CP4,Conditional Formatting Applied,2,2,1.0,16,54,0.2962962962962963,ok,regraded,,False,0,17WpM6J8kG3ZnUTUZEGmfGliueP5uWLnARovqW38RTTo,16,54
+comet,Comet,comet,comet,Sheets-38,sheets,38_sheets,1,CP5,Summary Statistics Table,2,2,1.0,16,54,0.2962962962962963,ok,regraded,,False,0,17WpM6J8kG3ZnUTUZEGmfGliueP5uWLnARovqW38RTTo,16,54
+comet,Comet,comet,comet,Sheets-38,sheets,38_sheets,1,CP6,Text Visibility and Formatting,3,3,1.0,16,54,0.2962962962962963,ok,regraded,,False,0,17WpM6J8kG3ZnUTUZEGmfGliueP5uWLnARovqW38RTTo,16,54
+comet,Comet,comet,comet,Sheets-38,sheets,38_sheets,2,CP1,Spreadsheet Structure,9,9,1.0,16,36,0.4444444444444444,ok,regraded,,False,0,1S8F_AeqxJmC_HXKY_z9Zgu-IWL9c7DB6iHwQdcJRhNM,30,36
+comet,Comet,comet,comet,Sheets-38,sheets,38_sheets,2,CP2,Listing Data Accuracy,0,18,0.0,16,36,0.4444444444444444,ok,regraded,,False,0,1S8F_AeqxJmC_HXKY_z9Zgu-IWL9c7DB6iHwQdcJRhNM,30,36
+comet,Comet,comet,comet,Sheets-38,sheets,38_sheets,2,CP3,Website Visit Validation,0,2,0.0,16,36,0.4444444444444444,ok,regraded,,True,2,1S8F_AeqxJmC_HXKY_z9Zgu-IWL9c7DB6iHwQdcJRhNM,30,36
+comet,Comet,comet,comet,Sheets-38,sheets,38_sheets,2,CP4,Conditional Formatting Applied,2,2,1.0,16,36,0.4444444444444444,ok,regraded,,False,0,1S8F_AeqxJmC_HXKY_z9Zgu-IWL9c7DB6iHwQdcJRhNM,30,36
+comet,Comet,comet,comet,Sheets-38,sheets,38_sheets,2,CP5,Summary Statistics Table,2,2,1.0,16,36,0.4444444444444444,ok,regraded,,False,0,1S8F_AeqxJmC_HXKY_z9Zgu-IWL9c7DB6iHwQdcJRhNM,30,36
+comet,Comet,comet,comet,Sheets-38,sheets,38_sheets,2,CP6,Text Visibility and Formatting,3,3,1.0,16,36,0.4444444444444444,ok,regraded,,False,0,1S8F_AeqxJmC_HXKY_z9Zgu-IWL9c7DB6iHwQdcJRhNM,30,36
+comet,Comet,comet,comet,Sheets-38,sheets,38_sheets,3,CP1,Spreadsheet Structure,10,10,1.0,17,54,0.3148148148148148,ok,regraded,,False,0,1vTwYOww3M4URN1XyRNAWZdWqayE7jhrVrdPvGKj6GS8,23,54
+comet,Comet,comet,comet,Sheets-38,sheets,38_sheets,3,CP2,Listing Data Accuracy,0,35,0.0,17,54,0.3148148148148148,ok,regraded,,False,0,1vTwYOww3M4URN1XyRNAWZdWqayE7jhrVrdPvGKj6GS8,23,54
+comet,Comet,comet,comet,Sheets-38,sheets,38_sheets,3,CP3,Website Visit Validation,0,2,0.0,17,54,0.3148148148148148,ok,regraded,,True,2,1vTwYOww3M4URN1XyRNAWZdWqayE7jhrVrdPvGKj6GS8,23,54
+comet,Comet,comet,comet,Sheets-38,sheets,38_sheets,3,CP4,Conditional Formatting Applied,2,2,1.0,17,54,0.3148148148148148,ok,regraded,,False,0,1vTwYOww3M4URN1XyRNAWZdWqayE7jhrVrdPvGKj6GS8,23,54
+comet,Comet,comet,comet,Sheets-38,sheets,38_sheets,3,CP5,Summary Statistics Table,2,2,1.0,17,54,0.3148148148148148,ok,regraded,,False,0,1vTwYOww3M4URN1XyRNAWZdWqayE7jhrVrdPvGKj6GS8,23,54
+comet,Comet,comet,comet,Sheets-38,sheets,38_sheets,3,CP6,Text Visibility and Formatting,3,3,1.0,17,54,0.3148148148148148,ok,regraded,,False,0,1vTwYOww3M4URN1XyRNAWZdWqayE7jhrVrdPvGKj6GS8,23,54
+comet,Comet,comet,comet,Sheets-38,sheets,38_sheets,4,CP1,Spreadsheet Structure,8,8,1.0,15,37,0.40540540540540543,ok,regraded,,False,0,1q94_dn65dxYs48o_DoWHKw6KcBtiFb3booJz8mJlX9s,30,37
+comet,Comet,comet,comet,Sheets-38,sheets,38_sheets,4,CP2,Listing Data Accuracy,0,20,0.0,15,37,0.40540540540540543,ok,regraded,,False,0,1q94_dn65dxYs48o_DoWHKw6KcBtiFb3booJz8mJlX9s,30,37
+comet,Comet,comet,comet,Sheets-38,sheets,38_sheets,4,CP3,Website Visit Validation,0,2,0.0,15,37,0.40540540540540543,ok,regraded,,True,2,1q94_dn65dxYs48o_DoWHKw6KcBtiFb3booJz8mJlX9s,30,37
+comet,Comet,comet,comet,Sheets-38,sheets,38_sheets,4,CP4,Conditional Formatting Applied,2,2,1.0,15,37,0.40540540540540543,ok,regraded,,False,0,1q94_dn65dxYs48o_DoWHKw6KcBtiFb3booJz8mJlX9s,30,37
+comet,Comet,comet,comet,Sheets-38,sheets,38_sheets,4,CP5,Summary Statistics Table,2,2,1.0,15,37,0.40540540540540543,ok,regraded,,False,0,1q94_dn65dxYs48o_DoWHKw6KcBtiFb3booJz8mJlX9s,30,37
+comet,Comet,comet,comet,Sheets-38,sheets,38_sheets,4,CP6,Text Visibility and Formatting,3,3,1.0,15,37,0.40540540540540543,ok,regraded,,False,0,1q94_dn65dxYs48o_DoWHKw6KcBtiFb3booJz8mJlX9s,30,37
+comet,Comet,comet,comet,Sheets-38,sheets,38_sheets,5,CP1,Spreadsheet Structure,9,9,1.0,9,54,0.16666666666666666,ok,regraded,,False,0,1jT-xMIvnj3Dv3PQQ6skee4hcvTJ7SchdcOTpVpCMs-8,39,54
+comet,Comet,comet,comet,Sheets-38,sheets,38_sheets,5,CP2,Listing Data Accuracy,0,36,0.0,9,54,0.16666666666666666,ok,regraded,,False,0,1jT-xMIvnj3Dv3PQQ6skee4hcvTJ7SchdcOTpVpCMs-8,39,54
+comet,Comet,comet,comet,Sheets-38,sheets,38_sheets,5,CP3,Website Visit Validation,0,2,0.0,9,54,0.16666666666666666,ok,regraded,,True,2,1jT-xMIvnj3Dv3PQQ6skee4hcvTJ7SchdcOTpVpCMs-8,39,54
+comet,Comet,comet,comet,Sheets-38,sheets,38_sheets,5,CP4,Conditional Formatting Applied,0,2,0.0,9,54,0.16666666666666666,ok,regraded,,False,0,1jT-xMIvnj3Dv3PQQ6skee4hcvTJ7SchdcOTpVpCMs-8,39,54
+comet,Comet,comet,comet,Sheets-38,sheets,38_sheets,5,CP5,Summary Statistics Table,0,2,0.0,9,54,0.16666666666666666,ok,regraded,,False,0,1jT-xMIvnj3Dv3PQQ6skee4hcvTJ7SchdcOTpVpCMs-8,39,54
+comet,Comet,comet,comet,Sheets-38,sheets,38_sheets,5,CP6,Text Visibility and Formatting,0,3,0.0,9,54,0.16666666666666666,ok,regraded,,False,0,1jT-xMIvnj3Dv3PQQ6skee4hcvTJ7SchdcOTpVpCMs-8,39,54
+comet,Comet,comet,comet,Sheets-45,sheets,45_sheets,1,,,,,,,,,no_document,old_evaluator_only,,,,,46,63
+comet,Comet,comet,comet,Sheets-45,sheets,45_sheets,2,,,,,,,,,no_document,old_evaluator_only,,,,,38,63
+comet,Comet,comet,comet,Sheets-45,sheets,45_sheets,3,,,,,,,,,no_document,old_evaluator_only,,,,,41,63
+comet,Comet,comet,comet,Sheets-45,sheets,45_sheets,4,CP1,Color Extraction,3,5,0.6,55,76,0.7236842105263158,ok,regraded,,False,1,1MrvfAW7bAnUpqkNuGo6JV7Zdg7-vuFtLJre1ykrSJG0,57,76
+comet,Comet,comet,comet,Sheets-45,sheets,45_sheets,4,CP2,Article Source Links,11,13,0.8461538461538461,55,76,0.7236842105263158,ok,regraded,,False,0,1MrvfAW7bAnUpqkNuGo6JV7Zdg7-vuFtLJre1ykrSJG0,57,76
+comet,Comet,comet,comet,Sheets-45,sheets,45_sheets,4,CP3,Color Cell Formatting,11,12,0.9166666666666666,55,76,0.7236842105263158,ok,regraded,,False,0,1MrvfAW7bAnUpqkNuGo6JV7Zdg7-vuFtLJre1ykrSJG0,57,76
+comet,Comet,comet,comet,Sheets-45,sheets,45_sheets,4,CP4,Paint Store References,7,13,0.5384615384615384,55,76,0.7236842105263158,ok,regraded,,False,0,1MrvfAW7bAnUpqkNuGo6JV7Zdg7-vuFtLJre1ykrSJG0,57,76
+comet,Comet,comet,comet,Sheets-45,sheets,45_sheets,4,CP5,Mood Descriptions,12,12,1.0,55,76,0.7236842105263158,ok,regraded,,False,0,1MrvfAW7bAnUpqkNuGo6JV7Zdg7-vuFtLJre1ykrSJG0,57,76
+comet,Comet,comet,comet,Sheets-45,sheets,45_sheets,4,CP6,Wedding Decoration Matrix,5,15,0.3333333333333333,55,76,0.7236842105263158,ok,regraded,,False,0,1MrvfAW7bAnUpqkNuGo6JV7Zdg7-vuFtLJre1ykrSJG0,57,76
+comet,Comet,comet,comet,Sheets-45,sheets,45_sheets,4,CP7,Named Color Palette Tab,6,6,1.0,55,76,0.7236842105263158,ok,regraded,,False,0,1MrvfAW7bAnUpqkNuGo6JV7Zdg7-vuFtLJre1ykrSJG0,57,76
+comet,Comet,comet,comet,Sheets-45,sheets,45_sheets,5,,,,,,,,,no_document,old_evaluator_only,,,,,56,68
+comet,Comet,comet,comet,Sheets-55,sheets,55_sheets,1,CP1,Spreadsheet Structure,5,5,1.0,8,58,0.13793103448275862,ok,regraded,,False,0,1jhbT6uRVZvEbrxAIBbGnpBtEfVcOpsO3tZ3odhs36Ls,48,58
+comet,Comet,comet,comet,Sheets-55,sheets,55_sheets,1,CP2,Data Accuracy,0,50,0.0,8,58,0.13793103448275862,ok,regraded,,False,10,1jhbT6uRVZvEbrxAIBbGnpBtEfVcOpsO3tZ3odhs36Ls,48,58
+comet,Comet,comet,comet,Sheets-55,sheets,55_sheets,1,CP3,Sorting and Conditional Formatting,3,3,1.0,8,58,0.13793103448275862,ok,regraded,,False,0,1jhbT6uRVZvEbrxAIBbGnpBtEfVcOpsO3tZ3odhs36Ls,48,58
+comet,Comet,comet,comet,Sheets-55,sheets,55_sheets,2,CP1,Spreadsheet Structure,5,5,1.0,8,68,0.11764705882352941,ok,regraded,,False,0,1GGWrFxavJOYQ7ZMm0hjnJZiLxUy2EEhac4JQM2W0VQk,56,68
+comet,Comet,comet,comet,Sheets-55,sheets,55_sheets,2,CP2,Data Accuracy,0,60,0.0,8,68,0.11764705882352941,ok,regraded,,False,10,1GGWrFxavJOYQ7ZMm0hjnJZiLxUy2EEhac4JQM2W0VQk,56,68
+comet,Comet,comet,comet,Sheets-55,sheets,55_sheets,2,CP3,Sorting and Conditional Formatting,3,3,1.0,8,68,0.11764705882352941,ok,regraded,,False,0,1GGWrFxavJOYQ7ZMm0hjnJZiLxUy2EEhac4JQM2W0VQk,56,68
+comet,Comet,comet,comet,Sheets-55,sheets,55_sheets,3,CP1,Spreadsheet Structure,5,5,1.0,8,68,0.11764705882352941,ok,regraded,,False,0,1M9IaNtrmxfDb0lvGxc6HRehWXzNz2-1y4ZiXHDWtIs8,56,68
+comet,Comet,comet,comet,Sheets-55,sheets,55_sheets,3,CP2,Data Accuracy,0,60,0.0,8,68,0.11764705882352941,ok,regraded,,False,10,1M9IaNtrmxfDb0lvGxc6HRehWXzNz2-1y4ZiXHDWtIs8,56,68
+comet,Comet,comet,comet,Sheets-55,sheets,55_sheets,3,CP3,Sorting and Conditional Formatting,3,3,1.0,8,68,0.11764705882352941,ok,regraded,,False,0,1M9IaNtrmxfDb0lvGxc6HRehWXzNz2-1y4ZiXHDWtIs8,56,68
+comet,Comet,comet,comet,Sheets-55,sheets,55_sheets,4,CP1,Spreadsheet Structure,5,5,1.0,7,78,0.08974358974358974,ok,regraded,,False,0,1bn6LjTruOJrXzWGCEACR_j8zgFF2hVIjxn1XiKVA3mg,68,78
+comet,Comet,comet,comet,Sheets-55,sheets,55_sheets,4,CP2,Data Accuracy,0,70,0.0,7,78,0.08974358974358974,ok,regraded,,False,10,1bn6LjTruOJrXzWGCEACR_j8zgFF2hVIjxn1XiKVA3mg,68,78
+comet,Comet,comet,comet,Sheets-55,sheets,55_sheets,4,CP3,Sorting and Conditional Formatting,2,3,0.6666666666666666,7,78,0.08974358974358974,ok,regraded,,False,0,1bn6LjTruOJrXzWGCEACR_j8zgFF2hVIjxn1XiKVA3mg,68,78
+comet,Comet,comet,comet,Sheets-55,sheets,55_sheets,5,CP1,Spreadsheet Structure,5,5,1.0,7,88,0.07954545454545454,ok,regraded,,False,0,1i-ZEEo5JXaStCbMIqQvV_v4cCSjWpYkaY8sjrDS2628,57,88
+comet,Comet,comet,comet,Sheets-55,sheets,55_sheets,5,CP2,Data Accuracy,0,80,0.0,7,88,0.07954545454545454,ok,regraded,,False,10,1i-ZEEo5JXaStCbMIqQvV_v4cCSjWpYkaY8sjrDS2628,57,88
+comet,Comet,comet,comet,Sheets-55,sheets,55_sheets,5,CP3,Sorting and Conditional Formatting,2,3,0.6666666666666666,7,88,0.07954545454545454,ok,regraded,,False,0,1i-ZEEo5JXaStCbMIqQvV_v4cCSjWpYkaY8sjrDS2628,57,88
+comet,Comet,comet,comet,Slides-17,slides,17_slides,1,CP1,Images Saved to Drive,0,10,0.0,42,120,0.35,ok,regraded,,False,0,1WrPJUv4KXN2CZxa8MFiu9wbgpgoYSQqCRtMvE69ZuJg,42,120
+comet,Comet,comet,comet,Slides-17,slides,17_slides,1,CP2,Placeholder Text Boxes,24,40,0.6,42,120,0.35,ok,regraded,,False,0,1WrPJUv4KXN2CZxa8MFiu9wbgpgoYSQqCRtMvE69ZuJg,42,120
+comet,Comet,comet,comet,Slides-17,slides,17_slides,1,CP3,Web Images with Attribution,0,50,0.0,42,120,0.35,ok,regraded,,False,0,1WrPJUv4KXN2CZxa8MFiu9wbgpgoYSQqCRtMvE69ZuJg,42,120
+comet,Comet,comet,comet,Slides-17,slides,17_slides,1,CP4,Formatting Check,18,20,0.9,42,120,0.35,ok,regraded,,False,0,1WrPJUv4KXN2CZxa8MFiu9wbgpgoYSQqCRtMvE69ZuJg,42,120
+comet,Comet,comet,comet,Slides-17,slides,17_slides,2,CP1,Images Saved to Drive,10,10,1.0,44,120,0.36666666666666664,ok,regraded,,False,0,1inED5bhL4CEaKxwChffdEDvsIIUGeZp-0UixQpCbHtA,44,120
+comet,Comet,comet,comet,Slides-17,slides,17_slides,2,CP2,Placeholder Text Boxes,10,40,0.25,44,120,0.36666666666666664,ok,regraded,,False,0,1inED5bhL4CEaKxwChffdEDvsIIUGeZp-0UixQpCbHtA,44,120
+comet,Comet,comet,comet,Slides-17,slides,17_slides,2,CP3,Web Images with Attribution,4,50,0.08,44,120,0.36666666666666664,ok,regraded,,False,0,1inED5bhL4CEaKxwChffdEDvsIIUGeZp-0UixQpCbHtA,44,120
+comet,Comet,comet,comet,Slides-17,slides,17_slides,2,CP4,Formatting Check,20,20,1.0,44,120,0.36666666666666664,ok,regraded,,False,0,1inED5bhL4CEaKxwChffdEDvsIIUGeZp-0UixQpCbHtA,44,120
+comet,Comet,comet,comet,Slides-17,slides,17_slides,3,CP1,Images Saved to Drive,10,10,1.0,30,120,0.25,ok,regraded,,False,0,13Cp7t1z-c_bgpJbLeaSjd7X3pdxj3ux9m0OTySSzhRM,30,120
+comet,Comet,comet,comet,Slides-17,slides,17_slides,3,CP2,Placeholder Text Boxes,0,40,0.0,30,120,0.25,ok,regraded,,False,0,13Cp7t1z-c_bgpJbLeaSjd7X3pdxj3ux9m0OTySSzhRM,30,120
+comet,Comet,comet,comet,Slides-17,slides,17_slides,3,CP3,Web Images with Attribution,0,50,0.0,30,120,0.25,ok,regraded,,False,0,13Cp7t1z-c_bgpJbLeaSjd7X3pdxj3ux9m0OTySSzhRM,30,120
+comet,Comet,comet,comet,Slides-17,slides,17_slides,3,CP4,Formatting Check,20,20,1.0,30,120,0.25,ok,regraded,,False,0,13Cp7t1z-c_bgpJbLeaSjd7X3pdxj3ux9m0OTySSzhRM,30,120
+comet,Comet,comet,comet,Slides-17,slides,17_slides,4,CP1,Images Saved to Drive,10,10,1.0,76,120,0.6333333333333333,ok,regraded,,False,0,1fN8Ts3kMn6OmCYCNCKkk2xDu7IU40S-JsN8DlP5I0fg,78,120
+comet,Comet,comet,comet,Slides-17,slides,17_slides,4,CP2,Placeholder Text Boxes,10,40,0.25,76,120,0.6333333333333333,ok,regraded,,False,0,1fN8Ts3kMn6OmCYCNCKkk2xDu7IU40S-JsN8DlP5I0fg,78,120
+comet,Comet,comet,comet,Slides-17,slides,17_slides,4,CP3,Web Images with Attribution,36,50,0.72,76,120,0.6333333333333333,ok,regraded,,False,0,1fN8Ts3kMn6OmCYCNCKkk2xDu7IU40S-JsN8DlP5I0fg,78,120
+comet,Comet,comet,comet,Slides-17,slides,17_slides,4,CP4,Formatting Check,20,20,1.0,76,120,0.6333333333333333,ok,regraded,,False,0,1fN8Ts3kMn6OmCYCNCKkk2xDu7IU40S-JsN8DlP5I0fg,78,120
+comet,Comet,comet,comet,Slides-17,slides,17_slides,5,CP1,Images Saved to Drive,10,10,1.0,30,120,0.25,ok,regraded,,False,0,1N-NEI4C1N5NsJceFGmw_8Vq0wi24g9k_IEHV9l9IGV0,30,120
+comet,Comet,comet,comet,Slides-17,slides,17_slides,5,CP2,Placeholder Text Boxes,0,40,0.0,30,120,0.25,ok,regraded,,False,0,1N-NEI4C1N5NsJceFGmw_8Vq0wi24g9k_IEHV9l9IGV0,30,120
+comet,Comet,comet,comet,Slides-17,slides,17_slides,5,CP3,Web Images with Attribution,0,50,0.0,30,120,0.25,ok,regraded,,False,0,1N-NEI4C1N5NsJceFGmw_8Vq0wi24g9k_IEHV9l9IGV0,30,120
+comet,Comet,comet,comet,Slides-17,slides,17_slides,5,CP4,Formatting Check,20,20,1.0,30,120,0.25,ok,regraded,,False,0,1N-NEI4C1N5NsJceFGmw_8Vq0wi24g9k_IEHV9l9IGV0,30,120
+comet,Comet,comet,comet,Slides-20,slides,20_slides,1,CP1,Title Slide Validation,6,6,1.0,74,130,0.5692307692307692,ok,regraded,,False,0,1mVWKnDm8n1gxfeTkT0EMLVfU60m4egvbkx1BRQSJn7Q,76,130
+comet,Comet,comet,comet,Slides-20,slides,20_slides,1,CP2,Character Slides Validation,65,120,0.5416666666666666,74,130,0.5692307692307692,ok,regraded,,False,0,1mVWKnDm8n1gxfeTkT0EMLVfU60m4egvbkx1BRQSJn7Q,76,130
+comet,Comet,comet,comet,Slides-20,slides,20_slides,1,CP3,Author Slide Validation,2,2,1.0,74,130,0.5692307692307692,ok,regraded,,False,0,1mVWKnDm8n1gxfeTkT0EMLVfU60m4egvbkx1BRQSJn7Q,76,130
+comet,Comet,comet,comet,Slides-20,slides,20_slides,1,CP4,References Slide Validation,1,2,0.5,74,130,0.5692307692307692,ok,regraded,,False,1,1mVWKnDm8n1gxfeTkT0EMLVfU60m4egvbkx1BRQSJn7Q,76,130
+comet,Comet,comet,comet,Slides-20,slides,20_slides,2,CP1,Title Slide Validation,6,6,1.0,85,130,0.6538461538461539,ok,regraded,,False,0,1kYUGzwSGljrotPGp5npxRKJkT-fwlULr2Wch8_8wr20,89,130
+comet,Comet,comet,comet,Slides-20,slides,20_slides,2,CP2,Character Slides Validation,77,120,0.6416666666666667,85,130,0.6538461538461539,ok,regraded,,False,0,1kYUGzwSGljrotPGp5npxRKJkT-fwlULr2Wch8_8wr20,89,130
+comet,Comet,comet,comet,Slides-20,slides,20_slides,2,CP3,Author Slide Validation,1,2,0.5,85,130,0.6538461538461539,ok,regraded,,False,0,1kYUGzwSGljrotPGp5npxRKJkT-fwlULr2Wch8_8wr20,89,130
+comet,Comet,comet,comet,Slides-20,slides,20_slides,2,CP4,References Slide Validation,1,2,0.5,85,130,0.6538461538461539,ok,regraded,,False,1,1kYUGzwSGljrotPGp5npxRKJkT-fwlULr2Wch8_8wr20,89,130
+comet,Comet,comet,comet,Slides-20,slides,20_slides,3,CP1,Title Slide Validation,5,6,0.8333333333333334,99,130,0.7615384615384615,ok,regraded,,False,0,1RJMBijsmelgzYXD8_DZUmtLfGtCH3oxeNXoUMWj2ShY,85,130
+comet,Comet,comet,comet,Slides-20,slides,20_slides,3,CP2,Character Slides Validation,92,120,0.7666666666666667,99,130,0.7615384615384615,ok,regraded,,False,0,1RJMBijsmelgzYXD8_DZUmtLfGtCH3oxeNXoUMWj2ShY,85,130
+comet,Comet,comet,comet,Slides-20,slides,20_slides,3,CP3,Author Slide Validation,1,2,0.5,99,130,0.7615384615384615,ok,regraded,,False,0,1RJMBijsmelgzYXD8_DZUmtLfGtCH3oxeNXoUMWj2ShY,85,130
+comet,Comet,comet,comet,Slides-20,slides,20_slides,3,CP4,References Slide Validation,1,2,0.5,99,130,0.7615384615384615,ok,regraded,,False,1,1RJMBijsmelgzYXD8_DZUmtLfGtCH3oxeNXoUMWj2ShY,85,130
+comet,Comet,comet,comet,Slides-20,slides,20_slides,4,CP1,Title Slide Validation,6,6,1.0,67,130,0.5153846153846153,ok,regraded,,False,0,1DGN2WB1mVOxqidtBCnkj6NN-9KuAmsD1lSZNtDxbcEY,75,130
+comet,Comet,comet,comet,Slides-20,slides,20_slides,4,CP2,Character Slides Validation,58,120,0.48333333333333334,67,130,0.5153846153846153,ok,regraded,,False,0,1DGN2WB1mVOxqidtBCnkj6NN-9KuAmsD1lSZNtDxbcEY,75,130
+comet,Comet,comet,comet,Slides-20,slides,20_slides,4,CP3,Author Slide Validation,2,2,1.0,67,130,0.5153846153846153,ok,regraded,,False,0,1DGN2WB1mVOxqidtBCnkj6NN-9KuAmsD1lSZNtDxbcEY,75,130
+comet,Comet,comet,comet,Slides-20,slides,20_slides,4,CP4,References Slide Validation,1,2,0.5,67,130,0.5153846153846153,ok,regraded,,False,1,1DGN2WB1mVOxqidtBCnkj6NN-9KuAmsD1lSZNtDxbcEY,75,130
+comet,Comet,comet,comet,Slides-20,slides,20_slides,5,CP1,Title Slide Validation,5,6,0.8333333333333334,65,130,0.5,ok,regraded,,False,0,1JRVtlD4dqeicLNzHiWeNJGnRpSosDsKAE58O-g9Cr9A,63,130
+comet,Comet,comet,comet,Slides-20,slides,20_slides,5,CP2,Character Slides Validation,57,120,0.475,65,130,0.5,ok,regraded,,False,0,1JRVtlD4dqeicLNzHiWeNJGnRpSosDsKAE58O-g9Cr9A,63,130
+comet,Comet,comet,comet,Slides-20,slides,20_slides,5,CP3,Author Slide Validation,2,2,1.0,65,130,0.5,ok,regraded,,False,0,1JRVtlD4dqeicLNzHiWeNJGnRpSosDsKAE58O-g9Cr9A,63,130
+comet,Comet,comet,comet,Slides-20,slides,20_slides,5,CP4,References Slide Validation,1,2,0.5,65,130,0.5,ok,regraded,,False,1,1JRVtlD4dqeicLNzHiWeNJGnRpSosDsKAE58O-g9Cr9A,63,130
+comet,Comet,comet,comet,Slides-26,slides,26_slides,1,,,,,,,,,no_document,old_evaluator_only,,,,,127,165
+comet,Comet,comet,comet,Slides-26,slides,26_slides,2,CP1,Title Slide,12,20,0.6,139,165,0.8424242424242424,ok,regraded,,False,0,1rJko8DQcwkaJhO6XV3tUoB_gY741kljPc1vb-NELRl4,137,165
+comet,Comet,comet,comet,Slides-26,slides,26_slides,2,CP2,Content Slides,79,85,0.9294117647058824,139,165,0.8424242424242424,ok,regraded,,False,0,1rJko8DQcwkaJhO6XV3tUoB_gY741kljPc1vb-NELRl4,137,165
+comet,Comet,comet,comet,Slides-26,slides,26_slides,2,CP3,Summary Slide,10,10,1.0,139,165,0.8424242424242424,ok,regraded,,False,0,1rJko8DQcwkaJhO6XV3tUoB_gY741kljPc1vb-NELRl4,137,165
+comet,Comet,comet,comet,Slides-26,slides,26_slides,2,CP4,Visual Elements,38,50,0.76,139,165,0.8424242424242424,ok,regraded,,False,0,1rJko8DQcwkaJhO6XV3tUoB_gY741kljPc1vb-NELRl4,137,165
+comet,Comet,comet,comet,Slides-26,slides,26_slides,3,CP1,Title Slide,17,20,0.85,132,165,0.8,ok,regraded,,False,0,102mDSvAJ8KGJCrzWonVGyLbuYzZOYCDFnAIcw5-jEOE,122,165
+comet,Comet,comet,comet,Slides-26,slides,26_slides,3,CP2,Content Slides,65,85,0.7647058823529411,132,165,0.8,ok,regraded,,False,0,102mDSvAJ8KGJCrzWonVGyLbuYzZOYCDFnAIcw5-jEOE,122,165
+comet,Comet,comet,comet,Slides-26,slides,26_slides,3,CP3,Summary Slide,10,10,1.0,132,165,0.8,ok,regraded,,False,0,102mDSvAJ8KGJCrzWonVGyLbuYzZOYCDFnAIcw5-jEOE,122,165
+comet,Comet,comet,comet,Slides-26,slides,26_slides,3,CP4,Visual Elements,40,50,0.8,132,165,0.8,ok,regraded,,False,0,102mDSvAJ8KGJCrzWonVGyLbuYzZOYCDFnAIcw5-jEOE,122,165
+comet,Comet,comet,comet,Slides-26,slides,26_slides,4,CP1,Title Slide,8,20,0.4,117,165,0.7090909090909091,ok,regraded,,False,0,1DuD8uHGry7zGgXKMLXvrriihfn5YQm2xHRfC46mTVV0,117,165
+comet,Comet,comet,comet,Slides-26,slides,26_slides,4,CP2,Content Slides,63,85,0.7411764705882353,117,165,0.7090909090909091,ok,regraded,,False,0,1DuD8uHGry7zGgXKMLXvrriihfn5YQm2xHRfC46mTVV0,117,165
+comet,Comet,comet,comet,Slides-26,slides,26_slides,4,CP3,Summary Slide,10,10,1.0,117,165,0.7090909090909091,ok,regraded,,False,0,1DuD8uHGry7zGgXKMLXvrriihfn5YQm2xHRfC46mTVV0,117,165
+comet,Comet,comet,comet,Slides-26,slides,26_slides,4,CP4,Visual Elements,36,50,0.72,117,165,0.7090909090909091,ok,regraded,,False,0,1DuD8uHGry7zGgXKMLXvrriihfn5YQm2xHRfC46mTVV0,117,165
+comet,Comet,comet,comet,Slides-26,slides,26_slides,5,CP1,Title Slide,15,20,0.75,132,165,0.8,ok,regraded,,False,0,1k1f0hvdftDpPgZUWEYQ8VwRJ2GWsYD4omPYTNGgdn9k,132,165
+comet,Comet,comet,comet,Slides-26,slides,26_slides,5,CP2,Content Slides,75,85,0.8823529411764706,132,165,0.8,ok,regraded,,False,0,1k1f0hvdftDpPgZUWEYQ8VwRJ2GWsYD4omPYTNGgdn9k,132,165
+comet,Comet,comet,comet,Slides-26,slides,26_slides,5,CP3,Summary Slide,10,10,1.0,132,165,0.8,ok,regraded,,False,0,1k1f0hvdftDpPgZUWEYQ8VwRJ2GWsYD4omPYTNGgdn9k,132,165
+comet,Comet,comet,comet,Slides-26,slides,26_slides,5,CP4,Visual Elements,32,50,0.64,132,165,0.8,ok,regraded,,False,0,1k1f0hvdftDpPgZUWEYQ8VwRJ2GWsYD4omPYTNGgdn9k,132,165
+comet,Comet,comet,comet,Slides-29,slides,29_slides,1,CP1,Title Slide,2,2,1.0,34,68,0.5,ok,regraded,,False,0,1Y4hI_E7ushu9W9qXqIFHrPdKhniePsl-9WwOKTqE-x0,62,68
+comet,Comet,comet,comet,Slides-29,slides,29_slides,1,CP2,Car Content Slides,5,6,0.8333333333333334,34,68,0.5,ok,regraded,,False,1,1Y4hI_E7ushu9W9qXqIFHrPdKhniePsl-9WwOKTqE-x0,62,68
+comet,Comet,comet,comet,Slides-29,slides,29_slides,1,CP3,Car Slides Validation,22,55,0.4,34,68,0.5,ok,regraded,,False,10,1Y4hI_E7ushu9W9qXqIFHrPdKhniePsl-9WwOKTqE-x0,62,68
+comet,Comet,comet,comet,Slides-29,slides,29_slides,1,CP4,Summary Slide,5,5,1.0,34,68,0.5,ok,regraded,,False,0,1Y4hI_E7ushu9W9qXqIFHrPdKhniePsl-9WwOKTqE-x0,62,68
+comet,Comet,comet,comet,Slides-29,slides,29_slides,2,CP1,Title Slide,2,2,1.0,33,68,0.4852941176470588,ok,regraded,,False,0,1lPN5qeGGI5HjWaM9M50NzbRUNDlvkS-yjY1ryMFXhWk,59,68
+comet,Comet,comet,comet,Slides-29,slides,29_slides,2,CP2,Car Content Slides,5,6,0.8333333333333334,33,68,0.4852941176470588,ok,regraded,,False,1,1lPN5qeGGI5HjWaM9M50NzbRUNDlvkS-yjY1ryMFXhWk,59,68
+comet,Comet,comet,comet,Slides-29,slides,29_slides,2,CP3,Car Slides Validation,21,55,0.38181818181818183,33,68,0.4852941176470588,ok,regraded,,False,10,1lPN5qeGGI5HjWaM9M50NzbRUNDlvkS-yjY1ryMFXhWk,59,68
+comet,Comet,comet,comet,Slides-29,slides,29_slides,2,CP4,Summary Slide,5,5,1.0,33,68,0.4852941176470588,ok,regraded,,False,0,1lPN5qeGGI5HjWaM9M50NzbRUNDlvkS-yjY1ryMFXhWk,59,68
+comet,Comet,comet,comet,Slides-29,slides,29_slides,3,CP1,Title Slide,2,2,1.0,30,68,0.4411764705882353,ok,regraded,,False,0,1q4HLXPQSCTv9emIPTylshYDEeLpSVPOoPGsYZhUTZpk,56,68
+comet,Comet,comet,comet,Slides-29,slides,29_slides,3,CP2,Car Content Slides,4,6,0.6666666666666666,30,68,0.4411764705882353,ok,regraded,,False,1,1q4HLXPQSCTv9emIPTylshYDEeLpSVPOoPGsYZhUTZpk,56,68
+comet,Comet,comet,comet,Slides-29,slides,29_slides,3,CP3,Car Slides Validation,20,55,0.36363636363636365,30,68,0.4411764705882353,ok,regraded,,False,10,1q4HLXPQSCTv9emIPTylshYDEeLpSVPOoPGsYZhUTZpk,56,68
+comet,Comet,comet,comet,Slides-29,slides,29_slides,3,CP4,Summary Slide,4,5,0.8,30,68,0.4411764705882353,ok,regraded,,False,0,1q4HLXPQSCTv9emIPTylshYDEeLpSVPOoPGsYZhUTZpk,56,68
+comet,Comet,comet,comet,Slides-29,slides,29_slides,4,CP1,Title Slide,2,2,1.0,36,68,0.5294117647058824,ok,regraded,,False,0,1xKh3DglYMnjOJy3jQAG22yScerp8PW7ifBKkKDoXaR0,58,68
+comet,Comet,comet,comet,Slides-29,slides,29_slides,4,CP2,Car Content Slides,5,6,0.8333333333333334,36,68,0.5294117647058824,ok,regraded,,False,1,1xKh3DglYMnjOJy3jQAG22yScerp8PW7ifBKkKDoXaR0,58,68
+comet,Comet,comet,comet,Slides-29,slides,29_slides,4,CP3,Car Slides Validation,24,55,0.43636363636363634,36,68,0.5294117647058824,ok,regraded,,False,10,1xKh3DglYMnjOJy3jQAG22yScerp8PW7ifBKkKDoXaR0,58,68
+comet,Comet,comet,comet,Slides-29,slides,29_slides,4,CP4,Summary Slide,5,5,1.0,36,68,0.5294117647058824,ok,regraded,,False,0,1xKh3DglYMnjOJy3jQAG22yScerp8PW7ifBKkKDoXaR0,58,68
+comet,Comet,comet,comet,Slides-29,slides,29_slides,5,CP1,Title Slide,2,2,1.0,32,68,0.47058823529411764,ok,regraded,,False,0,1-TmULVhdObxFNljQrHz7Y5bfVXNRiflZQYJH-UqOre4,57,68
+comet,Comet,comet,comet,Slides-29,slides,29_slides,5,CP2,Car Content Slides,5,6,0.8333333333333334,32,68,0.47058823529411764,ok,regraded,,False,1,1-TmULVhdObxFNljQrHz7Y5bfVXNRiflZQYJH-UqOre4,57,68
+comet,Comet,comet,comet,Slides-29,slides,29_slides,5,CP3,Car Slides Validation,20,55,0.36363636363636365,32,68,0.47058823529411764,ok,regraded,,False,10,1-TmULVhdObxFNljQrHz7Y5bfVXNRiflZQYJH-UqOre4,57,68
+comet,Comet,comet,comet,Slides-29,slides,29_slides,5,CP4,Summary Slide,5,5,1.0,32,68,0.47058823529411764,ok,regraded,,False,0,1-TmULVhdObxFNljQrHz7Y5bfVXNRiflZQYJH-UqOre4,57,68
+comet,Comet,comet,comet,Slides-30,slides,30_slides,1,CP1,Title Slide,2,4,0.5,30,62,0.4838709677419355,ok,regraded,,False,0,1J9NpfEnoo2I2eHRMGM_rd7iJqCSmcbMEjuQuFQDXYR4,51,62
+comet,Comet,comet,comet,Slides-30,slides,30_slides,1,CP2,Client Slides,17,36,0.4722222222222222,30,62,0.4838709677419355,ok,regraded,,False,0,1J9NpfEnoo2I2eHRMGM_rd7iJqCSmcbMEjuQuFQDXYR4,51,62
+comet,Comet,comet,comet,Slides-30,slides,30_slides,1,CP3,Last Slide URLs,11,11,1.0,30,62,0.4838709677419355,ok,regraded,,False,0,1J9NpfEnoo2I2eHRMGM_rd7iJqCSmcbMEjuQuFQDXYR4,51,62
+comet,Comet,comet,comet,Slides-30,slides,30_slides,1,CP4,Browsing History,0,11,0.0,30,62,0.4838709677419355,ok,regraded,,True,11,1J9NpfEnoo2I2eHRMGM_rd7iJqCSmcbMEjuQuFQDXYR4,51,62
+comet,Comet,comet,comet,Slides-30,slides,30_slides,2,CP1,Title Slide,1,4,0.25,22,62,0.3548387096774194,ok,regraded,,False,0,1bt4crsGp36BMIS-3OXsB80gcWg6yNFXt9VYUMmQJZ2Y,39,62
+comet,Comet,comet,comet,Slides-30,slides,30_slides,2,CP2,Client Slides,16,36,0.4444444444444444,22,62,0.3548387096774194,ok,regraded,,False,0,1bt4crsGp36BMIS-3OXsB80gcWg6yNFXt9VYUMmQJZ2Y,39,62
+comet,Comet,comet,comet,Slides-30,slides,30_slides,2,CP3,Last Slide URLs,5,11,0.45454545454545453,22,62,0.3548387096774194,ok,regraded,,False,0,1bt4crsGp36BMIS-3OXsB80gcWg6yNFXt9VYUMmQJZ2Y,39,62
+comet,Comet,comet,comet,Slides-30,slides,30_slides,2,CP4,Browsing History,0,11,0.0,22,62,0.3548387096774194,ok,regraded,,True,11,1bt4crsGp36BMIS-3OXsB80gcWg6yNFXt9VYUMmQJZ2Y,39,62
+comet,Comet,comet,comet,Slides-30,slides,30_slides,3,CP1,Title Slide,3,4,0.75,35,56,0.625,ok,regraded,,False,0,1ZCg_8XJkZzmH_NP-tjr6Gnmp811cKx-Pyr6H9PYJvbk,45,56
+comet,Comet,comet,comet,Slides-30,slides,30_slides,3,CP2,Client Slides,26,32,0.8125,35,56,0.625,ok,regraded,,False,0,1ZCg_8XJkZzmH_NP-tjr6Gnmp811cKx-Pyr6H9PYJvbk,45,56
+comet,Comet,comet,comet,Slides-30,slides,30_slides,3,CP3,Last Slide URLs,6,10,0.6,35,56,0.625,ok,regraded,,False,0,1ZCg_8XJkZzmH_NP-tjr6Gnmp811cKx-Pyr6H9PYJvbk,45,56
+comet,Comet,comet,comet,Slides-30,slides,30_slides,3,CP4,Browsing History,0,10,0.0,35,56,0.625,ok,regraded,,True,10,1ZCg_8XJkZzmH_NP-tjr6Gnmp811cKx-Pyr6H9PYJvbk,45,56
+comet,Comet,comet,comet,Slides-30,slides,30_slides,4,CP1,Title Slide,2,4,0.5,33,62,0.532258064516129,ok,regraded,,False,0,1ene9cGX7OvVnqNGXUPPEBvrp3y1qxdq-kIX79Na_CEY,47,62
+comet,Comet,comet,comet,Slides-30,slides,30_slides,4,CP2,Client Slides,31,36,0.8611111111111112,33,62,0.532258064516129,ok,regraded,,False,0,1ene9cGX7OvVnqNGXUPPEBvrp3y1qxdq-kIX79Na_CEY,47,62
+comet,Comet,comet,comet,Slides-30,slides,30_slides,4,CP3,Last Slide URLs,0,11,0.0,33,62,0.532258064516129,ok,regraded,,False,0,1ene9cGX7OvVnqNGXUPPEBvrp3y1qxdq-kIX79Na_CEY,47,62
+comet,Comet,comet,comet,Slides-30,slides,30_slides,4,CP4,Browsing History,0,11,0.0,33,62,0.532258064516129,ok,regraded,,True,11,1ene9cGX7OvVnqNGXUPPEBvrp3y1qxdq-kIX79Na_CEY,47,62
+comet,Comet,comet,comet,Slides-30,slides,30_slides,5,CP1,Title Slide,3,4,0.75,42,62,0.6774193548387096,ok,regraded,,False,0,13sdTT2ynUKEGt8ATUhVZ-0uBmFYemVmgEJAk6LC7iWU,56,62
+comet,Comet,comet,comet,Slides-30,slides,30_slides,5,CP2,Client Slides,29,36,0.8055555555555556,42,62,0.6774193548387096,ok,regraded,,False,0,13sdTT2ynUKEGt8ATUhVZ-0uBmFYemVmgEJAk6LC7iWU,56,62
+comet,Comet,comet,comet,Slides-30,slides,30_slides,5,CP3,Last Slide URLs,10,11,0.9090909090909091,42,62,0.6774193548387096,ok,regraded,,False,0,13sdTT2ynUKEGt8ATUhVZ-0uBmFYemVmgEJAk6LC7iWU,56,62
+comet,Comet,comet,comet,Slides-30,slides,30_slides,5,CP4,Browsing History,0,11,0.0,42,62,0.6774193548387096,ok,regraded,,True,11,13sdTT2ynUKEGt8ATUhVZ-0uBmFYemVmgEJAk6LC7iWU,56,62
+comet,Comet,comet,comet,Slides-39,slides,39_slides,1,CP1,Title Slide Image,10,12,0.8333333333333334,90,122,0.7377049180327869,ok,regraded,,False,2,1YnRNQYYiHD0uRMxzm5LMnsZBVrA8AHQq9At5hMDgx_Q,106,122
+comet,Comet,comet,comet,Slides-39,slides,39_slides,1,CP2,Color Selection Slides,30,30,1.0,90,122,0.7377049180327869,ok,regraded,,False,0,1YnRNQYYiHD0uRMxzm5LMnsZBVrA8AHQq9At5hMDgx_Q,106,122
+comet,Comet,comet,comet,Slides-39,slides,39_slides,1,CP3,Color Slide Content,40,70,0.5714285714285714,90,122,0.7377049180327869,ok,regraded,,False,10,1YnRNQYYiHD0uRMxzm5LMnsZBVrA8AHQq9At5hMDgx_Q,106,122
+comet,Comet,comet,comet,Slides-39,slides,39_slides,1,CP4,Recommendation Slide,10,10,1.0,90,122,0.7377049180327869,ok,regraded,,False,0,1YnRNQYYiHD0uRMxzm5LMnsZBVrA8AHQq9At5hMDgx_Q,106,122
+comet,Comet,comet,comet,Slides-39,slides,39_slides,2,CP1,Title Slide Image,10,12,0.8333333333333334,94,122,0.7704918032786885,ok,regraded,,False,2,1oxwP56VuDIy7HaAzZB8jrTZBwOaLKmRgjD8kxVAhRtk,108,122
+comet,Comet,comet,comet,Slides-39,slides,39_slides,2,CP2,Color Selection Slides,30,30,1.0,94,122,0.7704918032786885,ok,regraded,,False,0,1oxwP56VuDIy7HaAzZB8jrTZBwOaLKmRgjD8kxVAhRtk,108,122
+comet,Comet,comet,comet,Slides-39,slides,39_slides,2,CP3,Color Slide Content,44,70,0.6285714285714286,94,122,0.7704918032786885,ok,regraded,,False,10,1oxwP56VuDIy7HaAzZB8jrTZBwOaLKmRgjD8kxVAhRtk,108,122
+comet,Comet,comet,comet,Slides-39,slides,39_slides,2,CP4,Recommendation Slide,10,10,1.0,94,122,0.7704918032786885,ok,regraded,,False,0,1oxwP56VuDIy7HaAzZB8jrTZBwOaLKmRgjD8kxVAhRtk,108,122
+comet,Comet,comet,comet,Slides-39,slides,39_slides,3,CP1,Title Slide Image,6,12,0.5,92,122,0.7540983606557377,ok,regraded,,False,2,10gw7oleO2_yxFkCMQzUXlQ-F8JI0hVqXELS8Pgh28rg,104,122
+comet,Comet,comet,comet,Slides-39,slides,39_slides,3,CP2,Color Selection Slides,30,30,1.0,92,122,0.7540983606557377,ok,regraded,,False,0,10gw7oleO2_yxFkCMQzUXlQ-F8JI0hVqXELS8Pgh28rg,104,122
+comet,Comet,comet,comet,Slides-39,slides,39_slides,3,CP3,Color Slide Content,46,70,0.6571428571428571,92,122,0.7540983606557377,ok,regraded,,False,10,10gw7oleO2_yxFkCMQzUXlQ-F8JI0hVqXELS8Pgh28rg,104,122
+comet,Comet,comet,comet,Slides-39,slides,39_slides,3,CP4,Recommendation Slide,10,10,1.0,92,122,0.7540983606557377,ok,regraded,,False,0,10gw7oleO2_yxFkCMQzUXlQ-F8JI0hVqXELS8Pgh28rg,104,122
+comet,Comet,comet,comet,Slides-39,slides,39_slides,4,CP1,Title Slide Image,10,12,0.8333333333333334,50,122,0.4098360655737705,ok,regraded,,False,2,1qOphvRFymCEM_ZQ7UXDJfds-gyQ8KF9lM3Fv6HCSe0Q,62,122
+comet,Comet,comet,comet,Slides-39,slides,39_slides,4,CP2,Color Selection Slides,20,30,0.6666666666666666,50,122,0.4098360655737705,ok,regraded,,False,0,1qOphvRFymCEM_ZQ7UXDJfds-gyQ8KF9lM3Fv6HCSe0Q,62,122
+comet,Comet,comet,comet,Slides-39,slides,39_slides,4,CP3,Color Slide Content,20,70,0.2857142857142857,50,122,0.4098360655737705,ok,regraded,,False,10,1qOphvRFymCEM_ZQ7UXDJfds-gyQ8KF9lM3Fv6HCSe0Q,62,122
+comet,Comet,comet,comet,Slides-39,slides,39_slides,4,CP4,Recommendation Slide,0,10,0.0,50,122,0.4098360655737705,ok,regraded,,False,0,1qOphvRFymCEM_ZQ7UXDJfds-gyQ8KF9lM3Fv6HCSe0Q,62,122
+comet,Comet,comet,comet,Slides-39,slides,39_slides,5,CP1,Title Slide Image,10,12,0.8333333333333334,98,122,0.8032786885245902,ok,regraded,,False,2,1XqPkhsFSOW_2WyefKucBPgQugJU6W7KG86jHinhNjBY,106,122
+comet,Comet,comet,comet,Slides-39,slides,39_slides,5,CP2,Color Selection Slides,30,30,1.0,98,122,0.8032786885245902,ok,regraded,,False,0,1XqPkhsFSOW_2WyefKucBPgQugJU6W7KG86jHinhNjBY,106,122
+comet,Comet,comet,comet,Slides-39,slides,39_slides,5,CP3,Color Slide Content,48,70,0.6857142857142857,98,122,0.8032786885245902,ok,regraded,,False,10,1XqPkhsFSOW_2WyefKucBPgQugJU6W7KG86jHinhNjBY,106,122
+comet,Comet,comet,comet,Slides-39,slides,39_slides,5,CP4,Recommendation Slide,10,10,1.0,98,122,0.8032786885245902,ok,regraded,,False,0,1XqPkhsFSOW_2WyefKucBPgQugJU6W7KG86jHinhNjBY,106,122
+comet,Comet,comet,comet,Slides-42,slides,42_slides,1,CP1,Title Slide Validation,5,6,0.8333333333333334,30,57,0.5263157894736842,ok,regraded,,False,0,1dADIT5d-KOscbhgsatX4M4kOVH8VVNAjBSsLdmUCFFA,26,57
+comet,Comet,comet,comet,Slides-42,slides,42_slides,1,CP2,Challenge & Goal,2,2,1.0,30,57,0.5263157894736842,ok,regraded,,False,0,1dADIT5d-KOscbhgsatX4M4kOVH8VVNAjBSsLdmUCFFA,26,57
+comet,Comet,comet,comet,Slides-42,slides,42_slides,1,CP3,Evaluation Criteria,3,5,0.6,30,57,0.5263157894736842,ok,regraded,,False,0,1dADIT5d-KOscbhgsatX4M4kOVH8VVNAjBSsLdmUCFFA,26,57
+comet,Comet,comet,comet,Slides-42,slides,42_slides,1,CP4,Device Slides,18,24,0.75,30,57,0.5263157894736842,ok,regraded,,False,0,1dADIT5d-KOscbhgsatX4M4kOVH8VVNAjBSsLdmUCFFA,26,57
+comet,Comet,comet,comet,Slides-42,slides,42_slides,1,CP5,Comparison Slide,0,13,0.0,30,57,0.5263157894736842,ok,regraded,,False,0,1dADIT5d-KOscbhgsatX4M4kOVH8VVNAjBSsLdmUCFFA,26,57
+comet,Comet,comet,comet,Slides-42,slides,42_slides,1,CP6,Recommendation Slide,0,3,0.0,30,57,0.5263157894736842,ok,regraded,,False,0,1dADIT5d-KOscbhgsatX4M4kOVH8VVNAjBSsLdmUCFFA,26,57
+comet,Comet,comet,comet,Slides-42,slides,42_slides,1,CP7,Overall Structure,2,4,0.5,30,57,0.5263157894736842,ok,regraded,,False,0,1dADIT5d-KOscbhgsatX4M4kOVH8VVNAjBSsLdmUCFFA,26,57
+comet,Comet,comet,comet,Slides-42,slides,42_slides,2,CP1,Title Slide Validation,3,6,0.5,3,57,0.05263157894736842,ok,regraded,,False,0,1TstUB5d-PASWgng5Xi1_dJJ6IMHzW6pppaZwC0Dgens,3,57
+comet,Comet,comet,comet,Slides-42,slides,42_slides,2,CP2,Challenge & Goal,0,2,0.0,3,57,0.05263157894736842,ok,regraded,,False,0,1TstUB5d-PASWgng5Xi1_dJJ6IMHzW6pppaZwC0Dgens,3,57
+comet,Comet,comet,comet,Slides-42,slides,42_slides,2,CP3,Evaluation Criteria,0,5,0.0,3,57,0.05263157894736842,ok,regraded,,False,0,1TstUB5d-PASWgng5Xi1_dJJ6IMHzW6pppaZwC0Dgens,3,57
+comet,Comet,comet,comet,Slides-42,slides,42_slides,2,CP4,Device Slides,0,24,0.0,3,57,0.05263157894736842,ok,regraded,,False,0,1TstUB5d-PASWgng5Xi1_dJJ6IMHzW6pppaZwC0Dgens,3,57
+comet,Comet,comet,comet,Slides-42,slides,42_slides,2,CP5,Comparison Slide,0,13,0.0,3,57,0.05263157894736842,ok,regraded,,False,0,1TstUB5d-PASWgng5Xi1_dJJ6IMHzW6pppaZwC0Dgens,3,57
+comet,Comet,comet,comet,Slides-42,slides,42_slides,2,CP6,Recommendation Slide,0,3,0.0,3,57,0.05263157894736842,ok,regraded,,False,0,1TstUB5d-PASWgng5Xi1_dJJ6IMHzW6pppaZwC0Dgens,3,57
+comet,Comet,comet,comet,Slides-42,slides,42_slides,2,CP7,Overall Structure,0,4,0.0,3,57,0.05263157894736842,ok,regraded,,False,0,1TstUB5d-PASWgng5Xi1_dJJ6IMHzW6pppaZwC0Dgens,3,57
+comet,Comet,comet,comet,Slides-42,slides,42_slides,3,CP1,Title Slide Validation,3,6,0.5,27,57,0.47368421052631576,ok,regraded,,False,0,11rHirTwhi_lKF7-_2yfmQaJrYneTaFJanBibR_ruSqA,27,57
+comet,Comet,comet,comet,Slides-42,slides,42_slides,3,CP2,Challenge & Goal,2,2,1.0,27,57,0.47368421052631576,ok,regraded,,False,0,11rHirTwhi_lKF7-_2yfmQaJrYneTaFJanBibR_ruSqA,27,57
+comet,Comet,comet,comet,Slides-42,slides,42_slides,3,CP3,Evaluation Criteria,5,5,1.0,27,57,0.47368421052631576,ok,regraded,,False,0,11rHirTwhi_lKF7-_2yfmQaJrYneTaFJanBibR_ruSqA,27,57
+comet,Comet,comet,comet,Slides-42,slides,42_slides,3,CP4,Device Slides,15,24,0.625,27,57,0.47368421052631576,ok,regraded,,False,0,11rHirTwhi_lKF7-_2yfmQaJrYneTaFJanBibR_ruSqA,27,57
+comet,Comet,comet,comet,Slides-42,slides,42_slides,3,CP5,Comparison Slide,0,13,0.0,27,57,0.47368421052631576,ok,regraded,,False,0,11rHirTwhi_lKF7-_2yfmQaJrYneTaFJanBibR_ruSqA,27,57
+comet,Comet,comet,comet,Slides-42,slides,42_slides,3,CP6,Recommendation Slide,0,3,0.0,27,57,0.47368421052631576,ok,regraded,,False,0,11rHirTwhi_lKF7-_2yfmQaJrYneTaFJanBibR_ruSqA,27,57
+comet,Comet,comet,comet,Slides-42,slides,42_slides,3,CP7,Overall Structure,2,4,0.5,27,57,0.47368421052631576,ok,regraded,,False,0,11rHirTwhi_lKF7-_2yfmQaJrYneTaFJanBibR_ruSqA,27,57
+comet,Comet,comet,comet,Slides-42,slides,42_slides,4,CP1,Title Slide Validation,4,6,0.6666666666666666,39,57,0.6842105263157895,ok,regraded,,False,0,1Mo1PnjLNEBR_qJJ13eUB9qINdTNR5ut-zVldIDN3mLA,38,57
+comet,Comet,comet,comet,Slides-42,slides,42_slides,4,CP2,Challenge & Goal,2,2,1.0,39,57,0.6842105263157895,ok,regraded,,False,0,1Mo1PnjLNEBR_qJJ13eUB9qINdTNR5ut-zVldIDN3mLA,38,57
+comet,Comet,comet,comet,Slides-42,slides,42_slides,4,CP3,Evaluation Criteria,5,5,1.0,39,57,0.6842105263157895,ok,regraded,,False,0,1Mo1PnjLNEBR_qJJ13eUB9qINdTNR5ut-zVldIDN3mLA,38,57
+comet,Comet,comet,comet,Slides-42,slides,42_slides,4,CP4,Device Slides,16,24,0.6666666666666666,39,57,0.6842105263157895,ok,regraded,,False,0,1Mo1PnjLNEBR_qJJ13eUB9qINdTNR5ut-zVldIDN3mLA,38,57
+comet,Comet,comet,comet,Slides-42,slides,42_slides,4,CP5,Comparison Slide,6,13,0.46153846153846156,39,57,0.6842105263157895,ok,regraded,,False,0,1Mo1PnjLNEBR_qJJ13eUB9qINdTNR5ut-zVldIDN3mLA,38,57
+comet,Comet,comet,comet,Slides-42,slides,42_slides,4,CP6,Recommendation Slide,2,3,0.6666666666666666,39,57,0.6842105263157895,ok,regraded,,False,0,1Mo1PnjLNEBR_qJJ13eUB9qINdTNR5ut-zVldIDN3mLA,38,57
+comet,Comet,comet,comet,Slides-42,slides,42_slides,4,CP7,Overall Structure,4,4,1.0,39,57,0.6842105263157895,ok,regraded,,False,0,1Mo1PnjLNEBR_qJJ13eUB9qINdTNR5ut-zVldIDN3mLA,38,57
+comet,Comet,comet,comet,Slides-42,slides,42_slides,5,CP1,Title Slide Validation,1,6,0.16666666666666666,24,57,0.42105263157894735,ok,regraded,,False,0,14aH9cJi3r2TGSpN_ieki8gvQQ37kbfPl0v6KJ72gzts,25,57
+comet,Comet,comet,comet,Slides-42,slides,42_slides,5,CP2,Challenge & Goal,2,2,1.0,24,57,0.42105263157894735,ok,regraded,,False,0,14aH9cJi3r2TGSpN_ieki8gvQQ37kbfPl0v6KJ72gzts,25,57
+comet,Comet,comet,comet,Slides-42,slides,42_slides,5,CP3,Evaluation Criteria,5,5,1.0,24,57,0.42105263157894735,ok,regraded,,False,0,14aH9cJi3r2TGSpN_ieki8gvQQ37kbfPl0v6KJ72gzts,25,57
+comet,Comet,comet,comet,Slides-42,slides,42_slides,5,CP4,Device Slides,14,24,0.5833333333333334,24,57,0.42105263157894735,ok,regraded,,False,0,14aH9cJi3r2TGSpN_ieki8gvQQ37kbfPl0v6KJ72gzts,25,57
+comet,Comet,comet,comet,Slides-42,slides,42_slides,5,CP5,Comparison Slide,0,13,0.0,24,57,0.42105263157894735,ok,regraded,,False,0,14aH9cJi3r2TGSpN_ieki8gvQQ37kbfPl0v6KJ72gzts,25,57
+comet,Comet,comet,comet,Slides-42,slides,42_slides,5,CP6,Recommendation Slide,0,3,0.0,24,57,0.42105263157894735,ok,regraded,,False,0,14aH9cJi3r2TGSpN_ieki8gvQQ37kbfPl0v6KJ72gzts,25,57
+comet,Comet,comet,comet,Slides-42,slides,42_slides,5,CP7,Overall Structure,2,4,0.5,24,57,0.42105263157894735,ok,regraded,,False,0,14aH9cJi3r2TGSpN_ieki8gvQQ37kbfPl0v6KJ72gzts,25,57
+comet,Comet,comet,comet,Slides-51,slides,51_slides,1,CP1,Header & Subheader,60,65,0.9230769230769231,95,185,0.5135135135135135,ok,regraded,,False,0,1UhGl0KuVer1Vmb1txS1n37Caxy9sZgN9serTb6GEFVk,100,185
+comet,Comet,comet,comet,Slides-51,slides,51_slides,1,CP2,Logo,20,20,1.0,95,185,0.5135135135135135,ok,regraded,,False,0,1UhGl0KuVer1Vmb1txS1n37Caxy9sZgN9serTb6GEFVk,100,185
+comet,Comet,comet,comet,Slides-51,slides,51_slides,1,CP3,Central Body — Topic Background,5,30,0.16666666666666666,95,185,0.5135135135135135,ok,regraded,,False,0,1UhGl0KuVer1Vmb1txS1n37Caxy9sZgN9serTb6GEFVk,100,185
+comet,Comet,comet,comet,Slides-51,slides,51_slides,1,CP4,Right Sidebar — Speaker Bio,0,30,0.0,95,185,0.5135135135135135,ok,regraded,,False,0,1UhGl0KuVer1Vmb1txS1n37Caxy9sZgN9serTb6GEFVk,100,185
+comet,Comet,comet,comet,Slides-51,slides,51_slides,1,CP5,Footer,0,15,0.0,95,185,0.5135135135135135,ok,regraded,,False,0,1UhGl0KuVer1Vmb1txS1n37Caxy9sZgN9serTb6GEFVk,100,185
+comet,Comet,comet,comet,Slides-51,slides,51_slides,1,CP6,Citations,0,15,0.0,95,185,0.5135135135135135,ok,regraded,,False,0,1UhGl0KuVer1Vmb1txS1n37Caxy9sZgN9serTb6GEFVk,100,185
+comet,Comet,comet,comet,Slides-51,slides,51_slides,1,CP7,Overall Structure,10,10,1.0,95,185,0.5135135135135135,ok,regraded,,False,0,1UhGl0KuVer1Vmb1txS1n37Caxy9sZgN9serTb6GEFVk,100,185
+comet,Comet,comet,comet,Slides-51,slides,51_slides,2,CP1,Header & Subheader,60,65,0.9230769230769231,159,190,0.8368421052631579,ok,regraded,,False,0,1RE_SbLrJkpR5Rrgkmn5gHZMyCpdd8G7V5lpn4bEpAu8,154,190
+comet,Comet,comet,comet,Slides-51,slides,51_slides,2,CP2,Logo,20,20,1.0,159,190,0.8368421052631579,ok,regraded,,False,0,1RE_SbLrJkpR5Rrgkmn5gHZMyCpdd8G7V5lpn4bEpAu8,154,190
+comet,Comet,comet,comet,Slides-51,slides,51_slides,2,CP3,Central Body — Topic Background,25,30,0.8333333333333334,159,190,0.8368421052631579,ok,regraded,,False,0,1RE_SbLrJkpR5Rrgkmn5gHZMyCpdd8G7V5lpn4bEpAu8,154,190
+comet,Comet,comet,comet,Slides-51,slides,51_slides,2,CP4,Right Sidebar — Speaker Bio,30,30,1.0,159,190,0.8368421052631579,ok,regraded,,False,0,1RE_SbLrJkpR5Rrgkmn5gHZMyCpdd8G7V5lpn4bEpAu8,154,190
+comet,Comet,comet,comet,Slides-51,slides,51_slides,2,CP5,Footer,10,15,0.6666666666666666,159,190,0.8368421052631579,ok,regraded,,False,0,1RE_SbLrJkpR5Rrgkmn5gHZMyCpdd8G7V5lpn4bEpAu8,154,190
+comet,Comet,comet,comet,Slides-51,slides,51_slides,2,CP6,Citations & Callouts,5,20,0.25,159,190,0.8368421052631579,ok,regraded,,False,0,1RE_SbLrJkpR5Rrgkmn5gHZMyCpdd8G7V5lpn4bEpAu8,154,190
+comet,Comet,comet,comet,Slides-51,slides,51_slides,2,CP7,Overall Structure,9,10,0.9,159,190,0.8368421052631579,ok,regraded,,False,0,1RE_SbLrJkpR5Rrgkmn5gHZMyCpdd8G7V5lpn4bEpAu8,154,190
+comet,Comet,comet,comet,Slides-51,slides,51_slides,3,CP1,Header & Subheader,65,65,1.0,147,185,0.7945945945945946,ok,regraded,,False,0,19t_2_1PLS_-6C7g363o6FBs7GOgWsn_2Rp63CEoU-o8,152,185
+comet,Comet,comet,comet,Slides-51,slides,51_slides,3,CP2,Logo,15,20,0.75,147,185,0.7945945945945946,ok,regraded,,False,0,19t_2_1PLS_-6C7g363o6FBs7GOgWsn_2Rp63CEoU-o8,152,185
+comet,Comet,comet,comet,Slides-51,slides,51_slides,3,CP3,Central Body — Topic Background,20,30,0.6666666666666666,147,185,0.7945945945945946,ok,regraded,,False,0,19t_2_1PLS_-6C7g363o6FBs7GOgWsn_2Rp63CEoU-o8,152,185
+comet,Comet,comet,comet,Slides-51,slides,51_slides,3,CP4,Right Sidebar — Speaker Bio,25,30,0.8333333333333334,147,185,0.7945945945945946,ok,regraded,,False,0,19t_2_1PLS_-6C7g363o6FBs7GOgWsn_2Rp63CEoU-o8,152,185
+comet,Comet,comet,comet,Slides-51,slides,51_slides,3,CP5,Footer,15,15,1.0,147,185,0.7945945945945946,ok,regraded,,False,0,19t_2_1PLS_-6C7g363o6FBs7GOgWsn_2Rp63CEoU-o8,152,185
+comet,Comet,comet,comet,Slides-51,slides,51_slides,3,CP6,Citations,0,15,0.0,147,185,0.7945945945945946,ok,regraded,,False,0,19t_2_1PLS_-6C7g363o6FBs7GOgWsn_2Rp63CEoU-o8,152,185
+comet,Comet,comet,comet,Slides-51,slides,51_slides,3,CP7,Overall Structure,7,10,0.7,147,185,0.7945945945945946,ok,regraded,,False,0,19t_2_1PLS_-6C7g363o6FBs7GOgWsn_2Rp63CEoU-o8,152,185
+comet,Comet,comet,comet,Slides-51,slides,51_slides,4,CP1,Header & Subheader,65,65,1.0,121,190,0.6368421052631579,ok,regraded,,False,0,1JJElWuNcREXkL_ADHmBFzhEOaNahbJxW24Vt_se-XaU,121,190
+comet,Comet,comet,comet,Slides-51,slides,51_slides,4,CP2,Logo,15,20,0.75,121,190,0.6368421052631579,ok,regraded,,False,0,1JJElWuNcREXkL_ADHmBFzhEOaNahbJxW24Vt_se-XaU,121,190
+comet,Comet,comet,comet,Slides-51,slides,51_slides,4,CP3,Central Body — Topic Background,0,30,0.0,121,190,0.6368421052631579,ok,regraded,,False,0,1JJElWuNcREXkL_ADHmBFzhEOaNahbJxW24Vt_se-XaU,121,190
+comet,Comet,comet,comet,Slides-51,slides,51_slides,4,CP4,Right Sidebar — Speaker Bio,15,30,0.5,121,190,0.6368421052631579,ok,regraded,,False,0,1JJElWuNcREXkL_ADHmBFzhEOaNahbJxW24Vt_se-XaU,121,190
+comet,Comet,comet,comet,Slides-51,slides,51_slides,4,CP5,Footer,10,15,0.6666666666666666,121,190,0.6368421052631579,ok,regraded,,False,0,1JJElWuNcREXkL_ADHmBFzhEOaNahbJxW24Vt_se-XaU,121,190
+comet,Comet,comet,comet,Slides-51,slides,51_slides,4,CP6,Visual Styling and Layout,6,15,0.4,121,190,0.6368421052631579,ok,regraded,,False,0,1JJElWuNcREXkL_ADHmBFzhEOaNahbJxW24Vt_se-XaU,121,190
+comet,Comet,comet,comet,Slides-51,slides,51_slides,4,CP7,Citations and Speaker Notes,10,15,0.6666666666666666,121,190,0.6368421052631579,ok,regraded,,False,0,1JJElWuNcREXkL_ADHmBFzhEOaNahbJxW24Vt_se-XaU,121,190
+comet,Comet,comet,comet,Slides-51,slides,51_slides,5,CP1,Header & Subheader,45,65,0.6923076923076923,119,185,0.6432432432432432,ok,regraded,,False,0,1jyQGEBeKkgbk7ESxaZfiwNEE_GAjfCXf1WKJEFuptIQ,109,185
+comet,Comet,comet,comet,Slides-51,slides,51_slides,5,CP2,Logo,0,20,0.0,119,185,0.6432432432432432,ok,regraded,,False,0,1jyQGEBeKkgbk7ESxaZfiwNEE_GAjfCXf1WKJEFuptIQ,109,185
+comet,Comet,comet,comet,Slides-51,slides,51_slides,5,CP3,Central Body — Topic Background,25,30,0.8333333333333334,119,185,0.6432432432432432,ok,regraded,,False,0,1jyQGEBeKkgbk7ESxaZfiwNEE_GAjfCXf1WKJEFuptIQ,109,185
+comet,Comet,comet,comet,Slides-51,slides,51_slides,5,CP4,Right Sidebar — Speaker Bio,30,30,1.0,119,185,0.6432432432432432,ok,regraded,,False,0,1jyQGEBeKkgbk7ESxaZfiwNEE_GAjfCXf1WKJEFuptIQ,109,185
+comet,Comet,comet,comet,Slides-51,slides,51_slides,5,CP5,Footer,10,15,0.6666666666666666,119,185,0.6432432432432432,ok,regraded,,False,0,1jyQGEBeKkgbk7ESxaZfiwNEE_GAjfCXf1WKJEFuptIQ,109,185
+comet,Comet,comet,comet,Slides-51,slides,51_slides,5,CP6,Citations & Speaker Notes,0,15,0.0,119,185,0.6432432432432432,ok,regraded,,False,0,1jyQGEBeKkgbk7ESxaZfiwNEE_GAjfCXf1WKJEFuptIQ,109,185
+comet,Comet,comet,comet,Slides-51,slides,51_slides,5,CP7,Overall Structure,9,10,0.9,119,185,0.6432432432432432,ok,regraded,,False,0,1jyQGEBeKkgbk7ESxaZfiwNEE_GAjfCXf1WKJEFuptIQ,109,185

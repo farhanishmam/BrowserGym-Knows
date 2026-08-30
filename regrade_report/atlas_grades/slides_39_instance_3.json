@@ -1,0 +1,472 @@
+{
+  "split": "slides_39",
+  "instance": 3,
+  "doc_id": "1Cdi7E6q8mlHPkZn0LRW00y0veX2fgHAZki_dElHFeEc",
+  "client_doc_id": null,
+  "task_family": "slides_39_Personal_Lookbook_PaintColors",
+  "workspace_kind": "slides",
+  "status": "ok",
+  "seconds": 23.2,
+  "reward": 0.4098360655737705,
+  "score_result": 50,
+  "score_total": 122,
+  "score_fraction": 0.4098360655737705,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Title Slide Image",
+      "result": 6,
+      "total": 12,
+      "fraction": 0.5,
+      "execution_time": 7.660614013671875,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Title is Room/Project",
+          "success": true,
+          "score": 2,
+          "max_score": 2,
+          "details": "Title: 'Bedroom', Expected room type: 'bedroom' (match)",
+          "execution_time": 8.0108642578125e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "One Image on Title Slide",
+          "success": true,
+          "score": 2,
+          "max_score": 2,
+          "details": "Found 1 image(s)",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Image Coverage >= 70%",
+          "success": false,
+          "score": 0,
+          "max_score": 4,
+          "details": "Image covers 53.9% of slide area",
+          "execution_time": 1.6927719116210938e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 4,
+          "name": "Browsing History Check",
+          "success": false,
+          "score": 0,
+          "max_score": 2,
+          "details": "No evidence of image search for 'bedroom'",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 5,
+          "name": "Image Relevance (VLM)",
+          "success": true,
+          "score": 2,
+          "max_score": 2,
+          "details": "1/1 image(s) relevant to 'bedroom'",
+          "execution_time": 3.6037299633026123,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Color Selection Slides",
+      "result": 20,
+      "total": 30,
+      "fraction": 0.6666666666666666,
+      "execution_time": 1.2376298904418945,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Color Slide Count (5-10)",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "Found 3 color slide(s)",
+          "execution_time": 9.5367431640625e-07,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Color Name Titles",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "3/3 content slides have titles: Blue, Green, Gray",
+          "execution_time": 1.1920928955078125e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Colors Distinct & Appropriate (LLM)",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "3/3 valid: Blue (pass); Green (pass); Gray (pass)",
+          "execution_time": 1.2376017570495605,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Color Slide Content",
+      "result": 24,
+      "total": 70,
+      "fraction": 0.34285714285714286,
+      "execution_time": 13.633585214614868,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Browsing History for Color Images",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/3 color searches found: Blue (missing); Green (missing); Gray (missing)",
+          "execution_time": 3.814697265625e-06,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 2,
+          "name": "Two Images Per Slide",
+          "success": false,
+          "score": 6,
+          "max_score": 10,
+          "details": "2/3 slides have exactly 2 images: Blue: 2 img(s); Green: 2 img(s); Gray: 0 img(s)",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Image Positioning (BL + BR)",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/3 correct: Blue: bottom_right, other; Green: bottom_right; Gray: no images",
+          "execution_time": 1.6927719116210938e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 4,
+          "name": "Image Relevance (VLM)",
+          "success": false,
+          "score": 6,
+          "max_score": 10,
+          "details": "2/3 relevant: Blue: 2/2 relevant; Green: 2/2 relevant; Gray: no images",
+          "execution_time": 8.107478141784668,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "ALT Text Has Source URL",
+          "success": false,
+          "score": 6,
+          "max_score": 10,
+          "details": "2/3 slides: Blue: 2/2 have URLs; Green: 2/2 have URLs; Gray: 0/0 have URLs",
+          "execution_time": 0.0005960464477539062,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Two Images Are Unique",
+          "success": false,
+          "score": 6,
+          "max_score": 10,
+          "details": "2/3 slides have unique images: Blue: unique; Green: unique; Gray: only 0 image(s)",
+          "execution_time": 0.4631168842315674,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 6,
+          "name": "Image Source Match (ALT URL)",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/3 slides verified: Blue: 0/2 matched, 2 download failed; Green: 0/2 matched, 2 download failed; Gray: 0/0 matched",
+          "execution_time": 5.525421142578125,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Recommendation Slide",
+      "result": 0,
+      "total": 10,
+      "fraction": 0.0,
+      "execution_time": 1.811981201171875e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Recommendation Slide Exists (Last)",
+          "success": false,
+          "score": 0,
+          "max_score": 2,
+          "details": "No recommendation slide found",
+          "execution_time": 0.0,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "\"{COLOR} is the best choice\" Text",
+          "success": false,
+          "score": 0,
+          "max_score": 3,
+          "details": "No recommendation slide found",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 3,
+          "name": "Color Matches Previous Option",
+          "success": false,
+          "score": 0,
+          "max_score": 3,
+          "details": "No recommendation slide found",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 4,
+          "name": "Large Font",
+          "success": false,
+          "score": 0,
+          "max_score": 2,
+          "details": "No recommendation slide found",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 122,
+      "result": 50
+    },
+    "checkpoints": [
+      {
+        "name": "Title Slide Image",
+        "score": "6/12",
+        "execution_time": 7.660614013671875,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Title is Room/Project",
+            "success": true,
+            "details": "Title: 'Bedroom', Expected room type: 'bedroom' (match)",
+            "score": 2,
+            "max_score": 2,
+            "execution_time": 8.0108642578125e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "One Image on Title Slide",
+            "success": true,
+            "details": "Found 1 image(s)",
+            "score": 2,
+            "max_score": 2,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Image Coverage >= 70%",
+            "success": false,
+            "details": "Image covers 53.9% of slide area",
+            "score": 0,
+            "max_score": 4,
+            "execution_time": 1.6927719116210938e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 4,
+            "name": "Browsing History Check",
+            "success": false,
+            "details": "No evidence of image search for 'bedroom'",
+            "score": 0,
+            "max_score": 2,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 5,
+            "name": "Image Relevance (VLM)",
+            "success": true,
+            "details": "1/1 image(s) relevant to 'bedroom'",
+            "score": 2,
+            "max_score": 2,
+            "execution_time": 3.6037299633026123,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Color Selection Slides",
+        "score": "20/30",
+        "execution_time": 1.2376298904418945,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Color Slide Count (5-10)",
+            "success": false,
+            "details": "Found 3 color slide(s)",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 9.5367431640625e-07,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Color Name Titles",
+            "success": true,
+            "details": "3/3 content slides have titles: Blue, Green, Gray",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 1.1920928955078125e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Colors Distinct & Appropriate (LLM)",
+            "success": true,
+            "details": "3/3 valid: Blue (pass); Green (pass); Gray (pass)",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 1.2376017570495605,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Color Slide Content",
+        "score": "24/70",
+        "execution_time": 13.633585214614868,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Browsing History for Color Images",
+            "success": false,
+            "details": "0/3 color searches found: Blue (missing); Green (missing); Gray (missing)",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 3.814697265625e-06,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 2,
+            "name": "Two Images Per Slide",
+            "success": false,
+            "details": "2/3 slides have exactly 2 images: Blue: 2 img(s); Green: 2 img(s); Gray: 0 img(s)",
+            "score": 6,
+            "max_score": 10,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Image Positioning (BL + BR)",
+            "success": false,
+            "details": "0/3 correct: Blue: bottom_right, other; Green: bottom_right; Gray: no images",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 1.6927719116210938e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 4,
+            "name": "Image Relevance (VLM)",
+            "success": false,
+            "details": "2/3 relevant: Blue: 2/2 relevant; Green: 2/2 relevant; Gray: no images",
+            "score": 6,
+            "max_score": 10,
+            "execution_time": 8.107478141784668,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "ALT Text Has Source URL",
+            "success": false,
+            "details": "2/3 slides: Blue: 2/2 have URLs; Green: 2/2 have URLs; Gray: 0/0 have URLs",
+            "score": 6,
+            "max_score": 10,
+            "execution_time": 0.0005960464477539062,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Two Images Are Unique",
+            "success": false,
+            "details": "2/3 slides have unique images: Blue: unique; Green: unique; Gray: only 0 image(s)",
+            "score": 6,
+            "max_score": 10,
+            "execution_time": 0.4631168842315674,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 6,
+            "name": "Image Source Match (ALT URL)",
+            "success": false,
+            "details": "0/3 slides verified: Blue: 0/2 matched, 2 download failed; Green: 0/2 matched, 2 download failed; Gray: 0/0 matched",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 5.525421142578125,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Recommendation Slide",
+        "score": "0/10",
+        "execution_time": 1.811981201171875e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Recommendation Slide Exists (Last)",
+            "success": false,
+            "details": "No recommendation slide found",
+            "score": 0,
+            "max_score": 2,
+            "execution_time": 0.0,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "\"{COLOR} is the best choice\" Text",
+            "success": false,
+            "details": "No recommendation slide found",
+            "score": 0,
+            "max_score": 3,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 3,
+            "name": "Color Matches Previous Option",
+            "success": false,
+            "details": "No recommendation slide found",
+            "score": 0,
+            "max_score": 3,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 4,
+            "name": "Large Font",
+            "success": false,
+            "details": "No recommendation slide found",
+            "score": 0,
+            "max_score": 2,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      }
+    ]
+  }
+}

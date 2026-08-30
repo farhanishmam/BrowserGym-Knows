@@ -1,0 +1,689 @@
+{
+  "split": "sheets_7",
+  "instance": 5,
+  "doc_id": "1LI-w4GItPPJT4oi4687k5IG4WqHMWoS655D9eDDjqgs",
+  "client_doc_id": null,
+  "task_family": "sheets_7_running_analysis",
+  "workspace_kind": "sheets",
+  "status": "ok",
+  "seconds": 5.3,
+  "reward": 0.5892857142857143,
+  "score_result": 33,
+  "score_total": 56,
+  "score_fraction": 0.5892857142857143,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Data Table Structure",
+      "result": 3,
+      "total": 4,
+      "fraction": 0.75,
+      "execution_time": 0.010505914688110352,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Activity Date Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column: 'Date'",
+          "execution_time": 0.00029166539510091144,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Total Sets Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column: 'Total Sets'",
+          "execution_time": 0.00029166539510091144,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Total Reps Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column: 'Total Reps'",
+          "execution_time": 0.00029166539510091144,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Content Visibility",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Truncated cells: Row 1, Col 19: 'Avg Vertical Oscillation...'; Row 1, Col 20: 'Avg Ground Contact Time...'; Row 1, Col 21: 'Normalized Power\u00ae (NP\u00ae)...'; Row 1, Col 22: 'Training Stress Score\u00ae...'; Row 58, Col 4: 'Salt Lake City Running...' (+4 more)",
+          "execution_time": 0.009568929672241211,
+          "category": "spatial"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Data Table Content Accuracy",
+      "result": 30,
+      "total": 30,
+      "fraction": 1.0,
+      "execution_time": 0.025269031524658203,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Date Match",
+          "success": false,
+          "score": 12,
+          "max_score": 10,
+          "details": "283/219 dates match (129%), 12/10 pts",
+          "execution_time": 0.004012902577718099,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Total Sets Match",
+          "success": false,
+          "score": 9,
+          "max_score": 10,
+          "details": "218/219 sets match (100%), 9/10 pts",
+          "execution_time": 0.004012902577718099,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Total Reps Match",
+          "success": false,
+          "score": 9,
+          "max_score": 10,
+          "details": "218/219 reps match (100%), 9/10 pts",
+          "execution_time": 0.004012902577718099,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Sets Over Time Plot",
+      "result": 0,
+      "total": 12,
+      "fraction": 0.0,
+      "execution_time": 3.814697265625e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Step 1",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not identify sets chart by title, axis labels, or series data",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 2,
+          "name": "Step 2",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not identify sets chart by title, axis labels, or series data",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 3,
+          "name": "Step 3",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not identify sets chart by title, axis labels, or series data",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 4,
+          "name": "Step 4",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not identify sets chart by title, axis labels, or series data",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 5,
+          "name": "Step 5",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not identify sets chart by title, axis labels, or series data",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 6,
+          "name": "Step 6",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not identify sets chart by title, axis labels, or series data",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 7,
+          "name": "Step 7",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not identify sets chart by title, axis labels, or series data",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 8,
+          "name": "Step 8",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not identify sets chart by title, axis labels, or series data",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 9,
+          "name": "Step 9",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not identify sets chart by title, axis labels, or series data",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 10,
+          "name": "Step 10",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not identify sets chart by title, axis labels, or series data",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 11,
+          "name": "Step 11",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not identify sets chart by title, axis labels, or series data",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 12,
+          "name": "Step 12",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not identify sets chart by title, axis labels, or series data",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Cumulative Reps Plot",
+      "result": 0,
+      "total": 6,
+      "fraction": 0.0,
+      "execution_time": 1.0013580322265625e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Step 1",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not identify cumulative reps chart by title or axis labels",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 2,
+          "name": "Step 2",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not identify cumulative reps chart by title or axis labels",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 3,
+          "name": "Step 3",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not identify cumulative reps chart by title or axis labels",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 4,
+          "name": "Step 4",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not identify cumulative reps chart by title or axis labels",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 5,
+          "name": "Step 5",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not identify cumulative reps chart by title or axis labels",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 6,
+          "name": "Step 6",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not identify cumulative reps chart by title or axis labels",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Website Visit Validation",
+      "result": 0,
+      "total": 4,
+      "fraction": 0.0,
+      "execution_time": 5.0067901611328125e-06,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Adult Sets URL Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Cutler URL Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "Adult Sets Content Valid",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "Cutler Content Valid",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 56,
+      "result": 33
+    },
+    "checkpoints": [
+      {
+        "name": "Data Table Structure",
+        "score": "3/4",
+        "execution_time": 0.010505914688110352,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Activity Date Column",
+            "success": true,
+            "details": "Found column: 'Date'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.00029166539510091144,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Total Sets Column",
+            "success": true,
+            "details": "Found column: 'Total Sets'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.00029166539510091144,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Total Reps Column",
+            "success": true,
+            "details": "Found column: 'Total Reps'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.00029166539510091144,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Content Visibility",
+            "success": false,
+            "details": "Truncated cells: Row 1, Col 19: 'Avg Vertical Oscillation...'; Row 1, Col 20: 'Avg Ground Contact Time...'; Row 1, Col 21: 'Normalized Power\u00ae (NP\u00ae)...'; Row 1, Col 22: 'Training Stress Score\u00ae...'; Row 58, Col 4: 'Salt Lake City Running...' (+4 more)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.009568929672241211,
+            "category": "spatial"
+          }
+        ]
+      },
+      {
+        "name": "Data Table Content Accuracy",
+        "score": "30/30",
+        "execution_time": 0.025269031524658203,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Date Match",
+            "success": false,
+            "details": "283/219 dates match (129%), 12/10 pts",
+            "score": 12,
+            "max_score": 10,
+            "execution_time": 0.004012902577718099,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Total Sets Match",
+            "success": false,
+            "details": "218/219 sets match (100%), 9/10 pts",
+            "score": 9,
+            "max_score": 10,
+            "execution_time": 0.004012902577718099,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Total Reps Match",
+            "success": false,
+            "details": "218/219 reps match (100%), 9/10 pts",
+            "score": 9,
+            "max_score": 10,
+            "execution_time": 0.004012902577718099,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Sets Over Time Plot",
+        "score": "0/12",
+        "execution_time": 3.814697265625e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Step 1",
+            "success": false,
+            "details": "Could not identify sets chart by title, axis labels, or series data",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 2,
+            "name": "Step 2",
+            "success": false,
+            "details": "Could not identify sets chart by title, axis labels, or series data",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 3,
+            "name": "Step 3",
+            "success": false,
+            "details": "Could not identify sets chart by title, axis labels, or series data",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 4,
+            "name": "Step 4",
+            "success": false,
+            "details": "Could not identify sets chart by title, axis labels, or series data",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 5,
+            "name": "Step 5",
+            "success": false,
+            "details": "Could not identify sets chart by title, axis labels, or series data",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 6,
+            "name": "Step 6",
+            "success": false,
+            "details": "Could not identify sets chart by title, axis labels, or series data",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 7,
+            "name": "Step 7",
+            "success": false,
+            "details": "Could not identify sets chart by title, axis labels, or series data",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 8,
+            "name": "Step 8",
+            "success": false,
+            "details": "Could not identify sets chart by title, axis labels, or series data",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 9,
+            "name": "Step 9",
+            "success": false,
+            "details": "Could not identify sets chart by title, axis labels, or series data",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 10,
+            "name": "Step 10",
+            "success": false,
+            "details": "Could not identify sets chart by title, axis labels, or series data",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 11,
+            "name": "Step 11",
+            "success": false,
+            "details": "Could not identify sets chart by title, axis labels, or series data",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 12,
+            "name": "Step 12",
+            "success": false,
+            "details": "Could not identify sets chart by title, axis labels, or series data",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Cumulative Reps Plot",
+        "score": "0/6",
+        "execution_time": 1.0013580322265625e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Step 1",
+            "success": false,
+            "details": "Could not identify cumulative reps chart by title or axis labels",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 2,
+            "name": "Step 2",
+            "success": false,
+            "details": "Could not identify cumulative reps chart by title or axis labels",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 3,
+            "name": "Step 3",
+            "success": false,
+            "details": "Could not identify cumulative reps chart by title or axis labels",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 4,
+            "name": "Step 4",
+            "success": false,
+            "details": "Could not identify cumulative reps chart by title or axis labels",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 5,
+            "name": "Step 5",
+            "success": false,
+            "details": "Could not identify cumulative reps chart by title or axis labels",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 6,
+            "name": "Step 6",
+            "success": false,
+            "details": "Could not identify cumulative reps chart by title or axis labels",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Website Visit Validation",
+        "score": "0/4",
+        "execution_time": 5.0067901611328125e-06,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Adult Sets URL Visited",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Cutler URL Visited",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "Adult Sets Content Valid",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "Cutler Content Valid",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      }
+    ]
+  }
+}

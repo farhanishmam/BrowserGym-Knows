@@ -1,0 +1,783 @@
+{
+  "split": "sheets_45",
+  "instance": 4,
+  "doc_id": "1MrvfAW7bAnUpqkNuGo6JV7Zdg7-vuFtLJre1ykrSJG0",
+  "client_doc_id": null,
+  "task_family": "sheets_45_Personal_WeddingPlanner_weddingcolorpallette",
+  "workspace_kind": "sheets",
+  "status": "ok",
+  "seconds": 165.2,
+  "reward": 0.7236842105263158,
+  "score_result": 55,
+  "score_total": 76,
+  "score_fraction": 0.7236842105263158,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Color Extraction",
+      "result": 3,
+      "total": 5,
+      "fraction": 0.6,
+      "execution_time": 12.078098773956299,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Vertical Color List",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Color list found in col 0, rows 1-18.",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Top-Left Placement",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Color list starts at row 1.",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Minimum Unique Colors",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "18 unique color names found.",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 4,
+          "name": "Article Research",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Only 0 wedding-color article(s) found in 0 browsing-history entries (expected >= 3).",
+          "execution_time": null,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 5,
+          "name": "Color Category Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Only 15/18 colors classified into burgundy/rust/mustard (83%). Unrecognised: ['Crimson', 'Vermillion', 'Marigold']",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Article Source Links",
+      "result": 11,
+      "total": 13,
+      "fraction": 0.8461538461538461,
+      "execution_time": 12.315207958221436,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "URL Column Type",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 18 populated cells in col 1 contain URLs.",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Per-Row Link Presence",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 18 colours have a link.",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Links Functional",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 18 URLs are reachable.",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Content Relevance",
+          "success": false,
+          "score": 8,
+          "max_score": 10,
+          "details": "Only 15/18 links lead to relevant content (8/10 pts). Irrelevant for: ['Sienna', 'Vermillion', 'Butterscotch']",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Color Cell Formatting",
+      "result": 11,
+      "total": 12,
+      "fraction": 0.9166666666666666,
+      "execution_time": 29.37732195854187,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Fill Column Type",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Fill column is a colour-fill column (18 fills, no text-only cells).",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Visual Match",
+          "success": false,
+          "score": 4,
+          "max_score": 5,
+          "details": "Only 17/18 fills visually match their named colours (4/5 pts). Failed: ['Mustard Yellow']",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Hex Matches colorhexa",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "18/18 hex values are consistent with colorhexa.com (5/5 pts).",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Full Coverage",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 18 colors have a corresponding fill.",
+          "execution_time": null,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Paint Store References",
+      "result": 7,
+      "total": 13,
+      "fraction": 0.5384615384615384,
+      "execution_time": 49.51273512840271,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "URL Column Type",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 18 populated cells in col 3 contain URLs.",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Per-Color Link Presence",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 18 colours have a link.",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Links Functional",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "1/18 URLs are not reachable (no content could be retrieved): ['https://www.behr.com/consumer/ColorDetailView/PPU1-10']",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Content Relevance",
+          "success": false,
+          "score": 5,
+          "max_score": 10,
+          "details": "Only 9/18 links lead to relevant content (5/10 pts). Irrelevant for: ['Merlot', 'Wine', 'Crimson (URL unreachable)', 'Deep Ruby', 'Rust']",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Mood Descriptions",
+      "result": 12,
+      "total": 12,
+      "fraction": 1.0,
+      "execution_time": 9.461337089538574,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Per-Color Mood Presence",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 18 colours have a mood description.",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Single Sentence",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "All 18 mood cells are a single sentence (5/5 pts).",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Mood Content",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "All 18 mood cells describe the colour's mood/feeling (5/5 pts).",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Distinct Mood Variety",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 18 mood descriptions are unique.",
+          "execution_time": null,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Wedding Decoration Matrix",
+      "result": 5,
+      "total": 15,
+      "fraction": 0.3333333333333333,
+      "execution_time": 46.350610971450806,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Decoration Types",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "5 decoration types found: ['Bridesmaid Dress', 'Bouquet', 'Table Linen', 'Wedding Cake', 'Invitations']",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Header Color Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "18 header colours match the original list.",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Header Color Order",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 18 matched headers follow the colour-list order.",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 4,
+          "name": "Image Coverage",
+          "success": true,
+          "score": 2,
+          "max_score": 2,
+          "details": "90/90 cells contain images (100%).",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "VLM Image Verification",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "Only 3/90 sampled images are real photos of the correct decoration in the correct colour (0/10 pts).",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "name": "Named Color Palette Tab",
+      "result": 6,
+      "total": 6,
+      "fraction": 1.0,
+      "execution_time": 3.2174558639526367,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Palette Tab Exists",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Palette tab found: 'Sheet2'.",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Minimum Palette Rows",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "17 palette rows found.",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Creative Palette Name",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 17 palette rows have a creative name.",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Exactly N Cells Per Row",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 17 rows have exactly 3 colour cells.",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 5,
+          "name": "Background Fills Not Text",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "51/51 palette cells use background fills (100%).",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Colors From Original List",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "51/51 palette colours match the original list (100%).",
+          "execution_time": null,
+          "category": "fuzzy_match"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 76,
+      "result": 55
+    },
+    "checkpoints": [
+      {
+        "name": "Color Extraction",
+        "score": "3/5",
+        "execution_time": 12.078098773956299,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Vertical Color List",
+            "success": true,
+            "details": "Color list found in col 0, rows 1-18.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Top-Left Placement",
+            "success": true,
+            "details": "Color list starts at row 1.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Minimum Unique Colors",
+            "success": true,
+            "details": "18 unique color names found.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 4,
+            "name": "Article Research",
+            "success": false,
+            "details": "Only 0 wedding-color article(s) found in 0 browsing-history entries (expected >= 3).",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 5,
+            "name": "Color Category Match",
+            "success": false,
+            "details": "Only 15/18 colors classified into burgundy/rust/mustard (83%). Unrecognised: ['Crimson', 'Vermillion', 'Marigold']",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Article Source Links",
+        "score": "11/13",
+        "execution_time": 12.315207958221436,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "URL Column Type",
+            "success": true,
+            "details": "All 18 populated cells in col 1 contain URLs.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Per-Row Link Presence",
+            "success": true,
+            "details": "All 18 colours have a link.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Links Functional",
+            "success": true,
+            "details": "All 18 URLs are reachable.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Content Relevance",
+            "success": false,
+            "details": "Only 15/18 links lead to relevant content (8/10 pts). Irrelevant for: ['Sienna', 'Vermillion', 'Butterscotch']",
+            "score": 8,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Color Cell Formatting",
+        "score": "11/12",
+        "execution_time": 29.37732195854187,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Fill Column Type",
+            "success": true,
+            "details": "Fill column is a colour-fill column (18 fills, no text-only cells).",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Visual Match",
+            "success": false,
+            "details": "Only 17/18 fills visually match their named colours (4/5 pts). Failed: ['Mustard Yellow']",
+            "score": 4,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Hex Matches colorhexa",
+            "success": true,
+            "details": "18/18 hex values are consistent with colorhexa.com (5/5 pts).",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Full Coverage",
+            "success": true,
+            "details": "All 18 colors have a corresponding fill.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Paint Store References",
+        "score": "7/13",
+        "execution_time": 49.51273512840271,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "URL Column Type",
+            "success": true,
+            "details": "All 18 populated cells in col 3 contain URLs.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Per-Color Link Presence",
+            "success": true,
+            "details": "All 18 colours have a link.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Links Functional",
+            "success": false,
+            "details": "1/18 URLs are not reachable (no content could be retrieved): ['https://www.behr.com/consumer/ColorDetailView/PPU1-10']",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Content Relevance",
+            "success": false,
+            "details": "Only 9/18 links lead to relevant content (5/10 pts). Irrelevant for: ['Merlot', 'Wine', 'Crimson (URL unreachable)', 'Deep Ruby', 'Rust']",
+            "score": 5,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Mood Descriptions",
+        "score": "12/12",
+        "execution_time": 9.461337089538574,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Per-Color Mood Presence",
+            "success": true,
+            "details": "All 18 colours have a mood description.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Single Sentence",
+            "success": true,
+            "details": "All 18 mood cells are a single sentence (5/5 pts).",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Mood Content",
+            "success": true,
+            "details": "All 18 mood cells describe the colour's mood/feeling (5/5 pts).",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Distinct Mood Variety",
+            "success": true,
+            "details": "All 18 mood descriptions are unique.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Wedding Decoration Matrix",
+        "score": "5/15",
+        "execution_time": 46.350610971450806,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Decoration Types",
+            "success": true,
+            "details": "5 decoration types found: ['Bridesmaid Dress', 'Bouquet', 'Table Linen', 'Wedding Cake', 'Invitations']",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Header Color Match",
+            "success": true,
+            "details": "18 header colours match the original list.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Header Color Order",
+            "success": true,
+            "details": "All 18 matched headers follow the colour-list order.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 4,
+            "name": "Image Coverage",
+            "success": true,
+            "details": "90/90 cells contain images (100%).",
+            "score": 2,
+            "max_score": 2,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "VLM Image Verification",
+            "success": false,
+            "details": "Only 3/90 sampled images are real photos of the correct decoration in the correct colour (0/10 pts).",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Named Color Palette Tab",
+        "score": "6/6",
+        "execution_time": 3.2174558639526367,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Palette Tab Exists",
+            "success": true,
+            "details": "Palette tab found: 'Sheet2'.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Minimum Palette Rows",
+            "success": true,
+            "details": "17 palette rows found.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Creative Palette Name",
+            "success": true,
+            "details": "All 17 palette rows have a creative name.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Exactly N Cells Per Row",
+            "success": true,
+            "details": "All 17 rows have exactly 3 colour cells.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 5,
+            "name": "Background Fills Not Text",
+            "success": true,
+            "details": "51/51 palette cells use background fills (100%).",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Colors From Original List",
+            "success": true,
+            "details": "51/51 palette colours match the original list (100%).",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "fuzzy_match"
+          }
+        ]
+      }
+    ]
+  }
+}

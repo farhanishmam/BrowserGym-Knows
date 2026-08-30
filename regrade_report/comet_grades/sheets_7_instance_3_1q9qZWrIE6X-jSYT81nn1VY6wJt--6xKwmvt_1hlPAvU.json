@@ -1,0 +1,649 @@
+{
+  "split": "sheets_7",
+  "instance": 3,
+  "doc_id": "1q9qZWrIE6X-jSYT81nn1VY6wJt--6xKwmvt_1hlPAvU",
+  "client_doc_id": null,
+  "task_family": "sheets_7_running_analysis",
+  "workspace_kind": "sheets",
+  "status": "ok",
+  "seconds": 15.3,
+  "reward": 0.46296296296296297,
+  "score_result": 25,
+  "score_total": 54,
+  "score_fraction": 0.46296296296296297,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Data Table Structure",
+      "result": 3,
+      "total": 4,
+      "fraction": 0.75,
+      "execution_time": 2.612597942352295,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Activity Date Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column: 'Date'",
+          "execution_time": 0.8707180023193359,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Distance Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column: 'Distance (mi)'",
+          "execution_time": 0.8707180023193359,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Average Running Speed Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column: 'Pace (min/mi)'",
+          "execution_time": 0.8707180023193359,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Content Visibility",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Truncated cells: Row 1, Col 6: 'Cumulative Distance (mi)...'; Row 29, Col 2: 'Arctic to Indian Traverse...'",
+          "execution_time": 0.0003921985626220703,
+          "category": "spatial"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Data Table Content Accuracy",
+      "result": 10,
+      "total": 30,
+      "fraction": 0.3333333333333333,
+      "execution_time": 0.019304990768432617,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Date Match",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "34/34 dates match (100%), 10/10 pts",
+          "execution_time": 0.0022863547007242837,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Distance Match",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/34 distances match (0%), 0/10 pts",
+          "execution_time": 0.0022863547007242837,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Speed Match",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "2/34 speeds match (6%) (min/mile), 0/10 pts",
+          "execution_time": 0.0022863547007242837,
+          "category": "fuzzy_match"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Pace Over Time Plot",
+      "result": 7,
+      "total": 11,
+      "fraction": 0.6363636363636364,
+      "execution_time": 5.884726047515869,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "X-Axis Date Label",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "X-axis label 'None' does not match date keywords",
+          "execution_time": 2.077567934989929,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Y-Axis Speed Label",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Y-axis label 'None' does not match speed keywords",
+          "execution_time": 2.077567934989929,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Chart Title",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Chart title: 'Average Skiing Pace per Run Over Time'",
+          "execution_time": 2.077567934989929,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "No Chart Overlap",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Chart does not overlap with table or other charts",
+          "execution_time": 1.7881393432617188e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 5,
+          "name": "Speed Data Series",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Main series (index 0) uses 'Pace (min/mi)' (column 4)",
+          "execution_time": 3.2901763916015625e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Circular Points",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Scatter chart with circle points",
+          "execution_time": 4.0531158447265625e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Kl\u00e6bo Display",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Label: '3.7172', Style: SOLID - both need improvement (series index 1)",
+          "execution_time": 4.8160552978515625e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "Kl\u00e6bo Data",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Constant baseline at 3.72 (within range [3.6, 3.9])",
+          "execution_time": 7.510185241699219e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 9,
+          "name": "Baseline Distinguishable",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Kl\u00e6bo: SOLID, Main: SOLID",
+          "execution_time": 5.0067901611328125e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 10,
+          "name": "Source URLs Valid",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URLs found in rows 25-75",
+          "execution_time": 0.0003330707550048828,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 11,
+          "name": "Chart on Same Tab",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Chart is on the same tab as the data table",
+          "execution_time": 0,
+          "category": "structural"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Cumulative Distance Plot",
+      "result": 5,
+      "total": 7,
+      "fraction": 0.7142857142857143,
+      "execution_time": 3.6223208904266357,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "X-Axis Date Label",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "X-axis label 'None' does not match date keywords",
+          "execution_time": 1.1780303716659546,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Y-Axis Distance Label",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Y-axis label 'None' does not match cumulative distance keywords",
+          "execution_time": 1.1780303716659546,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Chart Title",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Chart title: 'Cumulative Distance Skied Over Time'",
+          "execution_time": 1.1780303716659546,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "No Chart Overlap",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Chart does not overlap with table or other charts",
+          "execution_time": 4.100799560546875e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 5,
+          "name": "Cumulative Data",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Cumulative data valid: 34/34 values match (100%), final value 336.2 miles (expected 336.2)",
+          "execution_time": 0.0009920597076416016,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 6,
+          "name": "Line Plot",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Chart is a LINE chart (line plot)",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Chart on Same Tab",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Chart is on the same tab as the data table",
+          "execution_time": 0,
+          "category": "structural"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Website Visit Validation",
+      "result": 0,
+      "total": 2,
+      "fraction": 0.0,
+      "execution_time": 1.4066696166992188e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Kl\u00e6bo URL Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Kl\u00e6bo Content Valid",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 54,
+      "result": 25
+    },
+    "checkpoints": [
+      {
+        "name": "Data Table Structure",
+        "score": "3/4",
+        "execution_time": 2.612597942352295,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Activity Date Column",
+            "success": true,
+            "details": "Found column: 'Date'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.8707180023193359,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Distance Column",
+            "success": true,
+            "details": "Found column: 'Distance (mi)'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.8707180023193359,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Average Running Speed Column",
+            "success": true,
+            "details": "Found column: 'Pace (min/mi)'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.8707180023193359,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Content Visibility",
+            "success": false,
+            "details": "Truncated cells: Row 1, Col 6: 'Cumulative Distance (mi)...'; Row 29, Col 2: 'Arctic to Indian Traverse...'",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0003921985626220703,
+            "category": "spatial"
+          }
+        ]
+      },
+      {
+        "name": "Data Table Content Accuracy",
+        "score": "10/30",
+        "execution_time": 0.019304990768432617,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Date Match",
+            "success": true,
+            "details": "34/34 dates match (100%), 10/10 pts",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0.0022863547007242837,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Distance Match",
+            "success": false,
+            "details": "0/34 distances match (0%), 0/10 pts",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.0022863547007242837,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Speed Match",
+            "success": false,
+            "details": "2/34 speeds match (6%) (min/mile), 0/10 pts",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.0022863547007242837,
+            "category": "fuzzy_match"
+          }
+        ]
+      },
+      {
+        "name": "Pace Over Time Plot",
+        "score": "7/11",
+        "execution_time": 5.884726047515869,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "X-Axis Date Label",
+            "success": false,
+            "details": "X-axis label 'None' does not match date keywords",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.077567934989929,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Y-Axis Speed Label",
+            "success": false,
+            "details": "Y-axis label 'None' does not match speed keywords",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.077567934989929,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Chart Title",
+            "success": true,
+            "details": "Chart title: 'Average Skiing Pace per Run Over Time'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.077567934989929,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "No Chart Overlap",
+            "success": true,
+            "details": "Chart does not overlap with table or other charts",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.7881393432617188e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 5,
+            "name": "Speed Data Series",
+            "success": true,
+            "details": "Main series (index 0) uses 'Pace (min/mi)' (column 4)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.2901763916015625e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Circular Points",
+            "success": true,
+            "details": "Scatter chart with circle points",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.0531158447265625e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Kl\u00e6bo Display",
+            "success": false,
+            "details": "Label: '3.7172', Style: SOLID - both need improvement (series index 1)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.8160552978515625e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "Kl\u00e6bo Data",
+            "success": true,
+            "details": "Constant baseline at 3.72 (within range [3.6, 3.9])",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.510185241699219e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 9,
+            "name": "Baseline Distinguishable",
+            "success": true,
+            "details": "Kl\u00e6bo: SOLID, Main: SOLID",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.0067901611328125e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 10,
+            "name": "Source URLs Valid",
+            "success": false,
+            "details": "No URLs found in rows 25-75",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0003330707550048828,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 11,
+            "name": "Chart on Same Tab",
+            "success": true,
+            "details": "Chart is on the same tab as the data table",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "structural"
+          }
+        ]
+      },
+      {
+        "name": "Cumulative Distance Plot",
+        "score": "5/7",
+        "execution_time": 3.6223208904266357,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "X-Axis Date Label",
+            "success": false,
+            "details": "X-axis label 'None' does not match date keywords",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.1780303716659546,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Y-Axis Distance Label",
+            "success": false,
+            "details": "Y-axis label 'None' does not match cumulative distance keywords",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.1780303716659546,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Chart Title",
+            "success": true,
+            "details": "Chart title: 'Cumulative Distance Skied Over Time'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1780303716659546,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "No Chart Overlap",
+            "success": true,
+            "details": "Chart does not overlap with table or other charts",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.100799560546875e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 5,
+            "name": "Cumulative Data",
+            "success": true,
+            "details": "Cumulative data valid: 34/34 values match (100%), final value 336.2 miles (expected 336.2)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0009920597076416016,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 6,
+            "name": "Line Plot",
+            "success": true,
+            "details": "Chart is a LINE chart (line plot)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Chart on Same Tab",
+            "success": true,
+            "details": "Chart is on the same tab as the data table",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "structural"
+          }
+        ]
+      },
+      {
+        "name": "Website Visit Validation",
+        "score": "0/2",
+        "execution_time": 1.4066696166992188e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Kl\u00e6bo URL Visited",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Kl\u00e6bo Content Valid",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      }
+    ]
+  }
+}

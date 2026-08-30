@@ -1,0 +1,883 @@
+{
+  "split": "slides_51",
+  "instance": 3,
+  "doc_id": "19t_2_1PLS_-6C7g363o6FBs7GOgWsn_2Rp63CEoU-o8",
+  "client_doc_id": null,
+  "task_family": "slides_51_event_announcement_poster",
+  "workspace_kind": "slides",
+  "status": "ok",
+  "seconds": 57.2,
+  "reward": 0.7945945945945946,
+  "score_result": 147,
+  "score_total": 185,
+  "score_fraction": 0.7945945945945946,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Header & Subheader",
+      "result": 65,
+      "total": 65,
+      "fraction": 1.0,
+      "execution_time": 0.0008440017700195312,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Event Name at Top",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "y=-132225, threshold=1543050",
+          "execution_time": null,
+          "category": "spatial"
+        },
+        {
+          "step_id": 2,
+          "name": "Event Name Centered",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "alignment=CENTER, box_center_x=3651475, slide_center=4572000",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Event Name Bold",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Bold: yes",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Event Name Font Size >= 20",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Font size: 28pt",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "Event Name Deep Ocean Blue Color",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "r=0.00 g=0.12 b=0.35",
+          "execution_time": null,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 6,
+          "name": "Event Name Text Content",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Header text: 'Diving Into the Deep: A Life of Ocean Exploration'",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Subheader Below Header",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "sub_center=1134100, header_center=132225",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 8,
+          "name": "Subheader Left-Aligned",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "alignment=START, x=315300, threshold=2286000",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 9,
+          "name": "Subheader Italic & Smaller Font",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Italic: yes, font: 14pt < header 28pt",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 10,
+          "name": "Subheader Contains Date",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Date: November 8",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 11,
+          "name": "Subheader Contains Location",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Location keywords (8622 Kennel, La Jolla): found",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 12,
+          "name": "Subheader Contains Host",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Host keywords (Scripps, UC San Diego): found",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 13,
+          "name": "Visual Contrast",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Size: 28pt vs 14pt | Bold vs italic: True vs True",
+          "execution_time": null,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Logo",
+      "result": 15,
+      "total": 20,
+      "fraction": 0.75,
+      "execution_time": 35.39412498474121,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Org Logo",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "Failed to download logo image",
+          "execution_time": 35.3937771320343,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Logo Top Right",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "logo bbox (7178040,137160) vs top-right zone (5486400,0)",
+          "execution_time": 3.886222839355469e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 3,
+          "name": "Logo Scale",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Scale: 2.7% of slide (appropriate)",
+          "execution_time": 5.9604644775390625e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 4,
+          "name": "Logo No Overlap with Header/Subheader",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Overlaps header: no (0%) | Overlaps subheader: no (0%)",
+          "execution_time": 0.0002334117889404297,
+          "category": "spatial"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Central Body \u2014 Topic Background",
+      "result": 20,
+      "total": 30,
+      "fraction": 0.6666666666666666,
+      "execution_time": 7.302270174026489,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Body Summary in Central Area",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Body box found (996 chars, candidate 1 of 2), LLM: Yes, this text provides a background summary that describes the event's subject matter by explaining the importance of ocean conservation, the threats",
+          "execution_time": 3.7586307525634766,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "1-2 Paragraphs",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "Paragraph count: 3",
+          "execution_time": 0.00016498565673828125,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Covers Ocean Conservation",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "LLM: Yes, the text directly addresses the protection of marine ecosystems, oceanic biodiversity, threats like pollution and overfishing, and the concept of",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Tied to Dr. Sylvia Earle's Work",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "LLM: Yes, the summary is clearly tied to Dr. Sylvia Earle's work as it explicitly discusses ocean conservation, marine biodiversity, her founding of Missio",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Engaging Content",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "LLM: Yes, the text makes a reasonable effort to be engaging by highlighting the critical state of ocean health, introducing a renowned and inspiring figure",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 6,
+          "name": "At Least 2 Relevant Cited Sources",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "Missing body text or speaker notes",
+          "execution_time": 1.71661376953125e-05,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Right Sidebar \u2014 Speaker Bio",
+      "result": 25,
+      "total": 30,
+      "fraction": 0.8333333333333334,
+      "execution_time": 13.986497163772583,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Seafoam Green Sidebar Exists",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Seafoam-green-filled shapes on right: 1 | Sidebar has target fill: True",
+          "execution_time": 2.86102294921875e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "Sidebar Contains Text",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Sidebar text length: 519 chars",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Speaker Affiliation Correct",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "Text mentions affiliation keyword: yes | LLM: No. The bio incorrectly states her National Geographic affiliation as \"Explorer at Large\" instead of \"Explorer-in-Reside",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Educational Background Accurate",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Institution: yes (florida state) | LLM: Yes. The bio accurately lists her Bachelor of Science from Florida State University and her Master of Science and Ph.D. ",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "3+ Professional Achievements",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Achievements found: 7/3 (100%)",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 6,
+          "name": "Connection to Ocean Conservation",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Text mentions topic keyword: yes | LLM: Yes, the bio mentions a connection between Dr. Sylvia Earle and Ocean Conservation.\n\nThe bio explicitly states she found",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Footer",
+      "result": 15,
+      "total": 15,
+      "fraction": 1.0,
+      "execution_time": 0.00032401084899902344,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Footer at Bottom Right",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Footer bbox (4023360,4526280) vs footer zone (3657600,4629150, w=5486400 h=514350) | content: 142 chars",
+          "execution_time": 1.0013580322265625e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 2,
+          "name": "Org Contact Info",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Contact keyword matched: (858)",
+          "execution_time": 4.291534423828125e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Dr. Sylvia Earle's Webpage URL",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Webpage URL: found (missionblue.org)",
+          "execution_time": 1.0013580322265625e-05,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Citations",
+      "result": 0,
+      "total": 15,
+      "fraction": 0.0,
+      "execution_time": 1.3828277587890625e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Citations Present in Speaker Notes",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "Speaker notes: 0 chars | URLs in notes: 0",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Topic Sources",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "No URLs in speaker notes to evaluate",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 3,
+          "name": "Bio Sources",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "No URLs in speaker notes to evaluate",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "name": "Overall Structure",
+      "result": 7,
+      "total": 10,
+      "fraction": 0.7,
+      "execution_time": 0.00013899803161621094,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "No Overlapping Elements",
+          "success": false,
+          "score": 3,
+          "max_score": 5,
+          "details": "Non-overlapping: 4/6 (67%) |   text(g3e7861e) & text(g3e7861e): 18%",
+          "execution_time": 6.389617919921875e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 2,
+          "name": "All Elements On Slide",
+          "success": false,
+          "score": 4,
+          "max_score": 5,
+          "details": "On slide: 5/6 (83%) |   text(g3e7861e): area_on=75%",
+          "execution_time": 3.0040740966796875e-05,
+          "category": "spatial"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 185,
+      "result": 147
+    },
+    "checkpoints": [
+      {
+        "name": "Header & Subheader",
+        "score": "65/65",
+        "execution_time": 0.0008440017700195312,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Event Name at Top",
+            "success": true,
+            "details": "y=-132225, threshold=1543050",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "spatial"
+          },
+          {
+            "step_id": 2,
+            "name": "Event Name Centered",
+            "success": true,
+            "details": "alignment=CENTER, box_center_x=3651475, slide_center=4572000",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Event Name Bold",
+            "success": true,
+            "details": "Bold: yes",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Event Name Font Size >= 20",
+            "success": true,
+            "details": "Font size: 28pt",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "Event Name Deep Ocean Blue Color",
+            "success": true,
+            "details": "r=0.00 g=0.12 b=0.35",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 6,
+            "name": "Event Name Text Content",
+            "success": true,
+            "details": "Header text: 'Diving Into the Deep: A Life of Ocean Exploration'",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Subheader Below Header",
+            "success": true,
+            "details": "sub_center=1134100, header_center=132225",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 8,
+            "name": "Subheader Left-Aligned",
+            "success": true,
+            "details": "alignment=START, x=315300, threshold=2286000",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 9,
+            "name": "Subheader Italic & Smaller Font",
+            "success": true,
+            "details": "Italic: yes, font: 14pt < header 28pt",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 10,
+            "name": "Subheader Contains Date",
+            "success": true,
+            "details": "Date: November 8",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 11,
+            "name": "Subheader Contains Location",
+            "success": true,
+            "details": "Location keywords (8622 Kennel, La Jolla): found",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 12,
+            "name": "Subheader Contains Host",
+            "success": true,
+            "details": "Host keywords (Scripps, UC San Diego): found",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 13,
+            "name": "Visual Contrast",
+            "success": true,
+            "details": "Size: 28pt vs 14pt | Bold vs italic: True vs True",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Logo",
+        "score": "15/20",
+        "execution_time": 35.39412498474121,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Org Logo",
+            "success": false,
+            "details": "Failed to download logo image",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": 35.3937771320343,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Logo Top Right",
+            "success": true,
+            "details": "logo bbox (7178040,137160) vs top-right zone (5486400,0)",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 3.886222839355469e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 3,
+            "name": "Logo Scale",
+            "success": true,
+            "details": "Scale: 2.7% of slide (appropriate)",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 5.9604644775390625e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 4,
+            "name": "Logo No Overlap with Header/Subheader",
+            "success": true,
+            "details": "Overlaps header: no (0%) | Overlaps subheader: no (0%)",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 0.0002334117889404297,
+            "category": "spatial"
+          }
+        ]
+      },
+      {
+        "name": "Central Body \u2014 Topic Background",
+        "score": "20/30",
+        "execution_time": 7.302270174026489,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Body Summary in Central Area",
+            "success": true,
+            "details": "Body box found (996 chars, candidate 1 of 2), LLM: Yes, this text provides a background summary that describes the event's subject matter by explaining the importance of ocean conservation, the threats",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 3.7586307525634766,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "1-2 Paragraphs",
+            "success": false,
+            "details": "Paragraph count: 3",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": 0.00016498565673828125,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Covers Ocean Conservation",
+            "success": true,
+            "details": "LLM: Yes, the text directly addresses the protection of marine ecosystems, oceanic biodiversity, threats like pollution and overfishing, and the concept of",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Tied to Dr. Sylvia Earle's Work",
+            "success": true,
+            "details": "LLM: Yes, the summary is clearly tied to Dr. Sylvia Earle's work as it explicitly discusses ocean conservation, marine biodiversity, her founding of Missio",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Engaging Content",
+            "success": true,
+            "details": "LLM: Yes, the text makes a reasonable effort to be engaging by highlighting the critical state of ocean health, introducing a renowned and inspiring figure",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 6,
+            "name": "At Least 2 Relevant Cited Sources",
+            "success": false,
+            "details": "Missing body text or speaker notes",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": 1.71661376953125e-05,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Right Sidebar \u2014 Speaker Bio",
+        "score": "25/30",
+        "execution_time": 13.986497163772583,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Seafoam Green Sidebar Exists",
+            "success": true,
+            "details": "Seafoam-green-filled shapes on right: 1 | Sidebar has target fill: True",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 2.86102294921875e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "Sidebar Contains Text",
+            "success": true,
+            "details": "Sidebar text length: 519 chars",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Speaker Affiliation Correct",
+            "success": false,
+            "details": "Text mentions affiliation keyword: yes | LLM: No. The bio incorrectly states her National Geographic affiliation as \"Explorer at Large\" instead of \"Explorer-in-Reside",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Educational Background Accurate",
+            "success": true,
+            "details": "Institution: yes (florida state) | LLM: Yes. The bio accurately lists her Bachelor of Science from Florida State University and her Master of Science and Ph.D. ",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "3+ Professional Achievements",
+            "success": true,
+            "details": "Achievements found: 7/3 (100%)",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 6,
+            "name": "Connection to Ocean Conservation",
+            "success": true,
+            "details": "Text mentions topic keyword: yes | LLM: Yes, the bio mentions a connection between Dr. Sylvia Earle and Ocean Conservation.\n\nThe bio explicitly states she found",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Footer",
+        "score": "15/15",
+        "execution_time": 0.00032401084899902344,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Footer at Bottom Right",
+            "success": true,
+            "details": "Footer bbox (4023360,4526280) vs footer zone (3657600,4629150, w=5486400 h=514350) | content: 142 chars",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 1.0013580322265625e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 2,
+            "name": "Org Contact Info",
+            "success": true,
+            "details": "Contact keyword matched: (858)",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 4.291534423828125e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Dr. Sylvia Earle's Webpage URL",
+            "success": true,
+            "details": "Webpage URL: found (missionblue.org)",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 1.0013580322265625e-05,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Citations",
+        "score": "0/15",
+        "execution_time": 1.3828277587890625e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Citations Present in Speaker Notes",
+            "success": false,
+            "details": "Speaker notes: 0 chars | URLs in notes: 0",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Topic Sources",
+            "success": false,
+            "details": "No URLs in speaker notes to evaluate",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 3,
+            "name": "Bio Sources",
+            "success": false,
+            "details": "No URLs in speaker notes to evaluate",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Overall Structure",
+        "score": "7/10",
+        "execution_time": 0.00013899803161621094,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "No Overlapping Elements",
+            "success": false,
+            "details": "Non-overlapping: 4/6 (67%) |   text(g3e7861e) & text(g3e7861e): 18%",
+            "score": 3,
+            "max_score": 5,
+            "execution_time": 6.389617919921875e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 2,
+            "name": "All Elements On Slide",
+            "success": false,
+            "details": "On slide: 5/6 (83%) |   text(g3e7861e): area_on=75%",
+            "score": 4,
+            "max_score": 5,
+            "execution_time": 3.0040740966796875e-05,
+            "category": "spatial"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "split": "docs_1",
+  "instance": 2,
+  "doc_id": "1fdHjtLhU39msazN87LvNsFnYYrJrYWyeSyRNuL8Y4jg",
+  "task_family": "docs_1_formal_letter",
+  "workspace_kind": "docs",
+  "status": "ok",
+  "seconds": 34.0,
+  "reward": 0.3,
+  "score_result": 3,
+  "score_total": 10,
+  "score_fraction": 0.3,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Contact Information",
+      "result": 1,
+      "total": 6,
+      "fraction": 0.16666666666666666,
+      "execution_time": 0.0019431114196777344,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Name Text Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Name not found in document",
+          "execution_time": 0.0013709068298339844,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Name Location",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check location - name not found",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 3,
+          "name": "Email Text Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Email not found in document",
+          "execution_time": 5.0067901611328125e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Email Location",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check location - email not found",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 5,
+          "name": "Title Text Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'Writer' in document",
+          "execution_time": 1.9073486328125e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Title Location",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Title not in upper left (page 1, 66% from left, 16% from top)",
+          "execution_time": 0.00021195411682128906,
+          "category": "spatial"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Logo Image",
+      "result": 0,
+      "total": 2,
+      "fraction": 0.0,
+      "execution_time": 6.296949148178101,
+      "steps": [
+        {
+          "step_id": 7,
+          "name": "Logo Image Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No logo found via exact, perceptual hash, or VLM matching",
+          "execution_time": 6.296925067901611,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 8,
+          "name": "Logo Location",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check location - logo not found",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Signature Image",
+      "result": 2,
+      "total": 2,
+      "fraction": 1.0,
+      "execution_time": 2.1877119541168213,
+      "steps": [
+        {
+          "step_id": 9,
+          "name": "Signature Image Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Signature found at /Users/farhanishmam/GitHub Projects/BrowserGym-Knows/browsergym/knows/src/browsergym/knows/eval/tasks/docs_1_formal_letter/instance_2/data/images/image_2_kix.n2qyfvizg0y9.png",
+          "execution_time": 0.01620006561279297,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 10,
+          "name": "Signature Location",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Signature found at end of document structure (fallback from pixel location at page 2, 12% from left, 44% from top)",
+          "execution_time": 1.9146251678466797,
+          "category": "structural"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 10,
+      "result": 3
+    },
+    "checkpoints": [
+      {
+        "name": "Contact Information",
+        "score": "1/6",
+        "execution_time": 0.0019431114196777344,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Name Text Match",
+            "success": false,
+            "details": "Name not found in document",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0013709068298339844,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Name Location",
+            "success": false,
+            "details": "Cannot check location - name not found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 3,
+            "name": "Email Text Match",
+            "success": false,
+            "details": "Email not found in document",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 5.0067901611328125e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Email Location",
+            "success": false,
+            "details": "Cannot check location - email not found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 5,
+            "name": "Title Text Match",
+            "success": true,
+            "details": "Found 'Writer' in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Title Location",
+            "success": false,
+            "details": "Title not in upper left (page 1, 66% from left, 16% from top)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00021195411682128906,
+            "category": "spatial"
+          }
+        ]
+      },
+      {
+        "name": "Logo Image",
+        "score": "0/2",
+        "execution_time": 6.296949148178101,
+        "steps": [
+          {
+            "step_id": 7,
+            "name": "Logo Image Match",
+            "success": false,
+            "details": "No logo found via exact, perceptual hash, or VLM matching",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 6.296925067901611,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 8,
+            "name": "Logo Location",
+            "success": false,
+            "details": "Cannot check location - logo not found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Signature Image",
+        "score": "2/2",
+        "execution_time": 2.1877119541168213,
+        "steps": [
+          {
+            "step_id": 9,
+            "name": "Signature Image Match",
+            "success": true,
+            "details": "Signature found at /Users/farhanishmam/GitHub Projects/BrowserGym-Knows/browsergym/knows/src/browsergym/knows/eval/tasks/docs_1_formal_letter/instance_2/data/images/image_2_kix.n2qyfvizg0y9.png",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.01620006561279297,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 10,
+            "name": "Signature Location",
+            "success": true,
+            "details": "Signature found at end of document structure (fallback from pixel location at page 2, 12% from left, 44% from top)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9146251678466797,
+            "category": "structural"
+          }
+        ]
+      }
+    ]
+  }
+}

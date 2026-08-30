@@ -1,0 +1,1372 @@
+{
+  "split": "slides_29",
+  "instance": 4,
+  "doc_id": "1xKh3DglYMnjOJy3jQAG22yScerp8PW7ifBKkKDoXaR0",
+  "client_doc_id": null,
+  "task_family": "slides_29_buy_car_pres",
+  "workspace_kind": "slides",
+  "status": "ok",
+  "seconds": 70.3,
+  "reward": 0.5294117647058824,
+  "score_result": 36,
+  "score_total": 68,
+  "score_fraction": 0.5294117647058824,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Title Slide",
+      "result": 2,
+      "total": 2,
+      "fraction": 1.0,
+      "execution_time": 0.0005869865417480469,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Title Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found exact title 'Comparing Different Cool Cars to Buy'",
+          "execution_time": 0.0005581378936767578,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Title Font Size at least 30pt",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "The title font size is at least 30pt",
+          "execution_time": 0.0005710124969482422,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Car Content Slides",
+      "result": 5,
+      "total": 6,
+      "fraction": 0.8333333333333334,
+      "execution_time": 6.504847288131714,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Article Visit",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No visit to coupe article found in browsing history",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "At Least 5 Car Slides",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Found 5/5 cars mentioned: 2005 Porsche 911 Carrera, 2005 Chrysler Crossfire, Chevrolet Corvette, 2005 Ford Mustang GT, Nissan 350Z",
+          "execution_time": 6.504819869995117,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Car Slides Validation",
+      "result": 24,
+      "total": 55,
+      "fraction": 0.43636363636363634,
+      "execution_time": 20.458972930908203,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Car 1 - KBB Visit in History",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No KBB visit found for this car in browsing history",
+          "execution_time": 4.0531158447265625e-06,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 2,
+          "name": "Car 1 - Make and Model Listed as Title",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Make/model found: 2005 Chevrolet Corvette Coupe",
+          "execution_time": 0.0002899169921875,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Car 1 - Correct Model Picture",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found picture of correct car model",
+          "execution_time": 2.9200069904327393,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Car 1 - Picture >= 50% of Slide",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Largest image covers 32.35% (need >= 50%)",
+          "execution_time": 2.8848648071289062e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 5,
+          "name": "Car 1 - Picture Does Not Overlap Text",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Picture does not overlap title or stats text",
+          "execution_time": 0.0002880096435546875,
+          "category": "spatial"
+        },
+        {
+          "step_id": 6,
+          "name": "Car 1 - Sticker Price Matches KBB",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No KBB stats extracted for this car",
+          "execution_time": 4.0531158447265625e-06,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 7,
+          "name": "Car 1 - Fuel Efficiency Matches KBB",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No KBB stats extracted for this car",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 8,
+          "name": "Car 1 - Horsepower Matches KBB",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No KBB stats extracted for this car",
+          "execution_time": 1.9073486328125e-06,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 9,
+          "name": "Car 1 - Review URL Provided",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Review URL found: https://www.kbb.com/chevrolet/corvette/2005/consumer-reviews/",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 10,
+          "name": "Car 1 - Review URL in History",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Review URL not found in browsing history",
+          "execution_time": 9.5367431640625e-07,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 11,
+          "name": "Car 1 - Rating Matches Review Platform",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide rating: 4.8 / 5 (765 reviews), verified against review platform",
+          "execution_time": 1.2678349018096924,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 12,
+          "name": "Car 2 - KBB Visit in History",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No KBB visit found for this car in browsing history",
+          "execution_time": 9.5367431640625e-07,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 13,
+          "name": "Car 2 - Make and Model Listed as Title",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Make/model found: 2005 Ford Mustang GT",
+          "execution_time": 2.09808349609375e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 14,
+          "name": "Car 2 - Correct Model Picture",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found picture of correct car model",
+          "execution_time": 7.055139064788818,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 15,
+          "name": "Car 2 - Picture >= 50% of Slide",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Largest image covers 28.13% (need >= 50%)",
+          "execution_time": 5.1975250244140625e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 16,
+          "name": "Car 2 - Picture Does Not Overlap Text",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Picture does not overlap title or stats text",
+          "execution_time": 0.00030684471130371094,
+          "category": "spatial"
+        },
+        {
+          "step_id": 17,
+          "name": "Car 2 - Sticker Price Matches KBB",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No KBB stats extracted for this car",
+          "execution_time": 4.0531158447265625e-06,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 18,
+          "name": "Car 2 - Fuel Efficiency Matches KBB",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No KBB stats extracted for this car",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 19,
+          "name": "Car 2 - Horsepower Matches KBB",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No KBB stats extracted for this car",
+          "execution_time": 7.152557373046875e-07,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 20,
+          "name": "Car 2 - Review URL Provided",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Review URL found: https://www.kbb.com/ford/mustang/2005/consumer-reviews/",
+          "execution_time": 4.0531158447265625e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 21,
+          "name": "Car 2 - Review URL in History",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Review URL not found in browsing history",
+          "execution_time": 9.5367431640625e-07,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 22,
+          "name": "Car 2 - Rating Matches Review Platform",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide rating: 4.7 / 5 (1,892 reviews), verified against review platform",
+          "execution_time": 1.2669551372528076,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 23,
+          "name": "Car 3 - KBB Visit in History",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No KBB visit found for this car in browsing history",
+          "execution_time": 0.0,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 24,
+          "name": "Car 3 - Make and Model Listed as Title",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Make/model found: 2005 Nissan 350Z",
+          "execution_time": 1.621246337890625e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 25,
+          "name": "Car 3 - Correct Model Picture",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found picture of correct car model",
+          "execution_time": 10.920844078063965,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 26,
+          "name": "Car 3 - Picture >= 50% of Slide",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Largest image covers 26.16% (need >= 50%)",
+          "execution_time": 2.9802322387695312e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 27,
+          "name": "Car 3 - Picture Does Not Overlap Text",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Picture does not overlap title or stats text",
+          "execution_time": 0.00024509429931640625,
+          "category": "spatial"
+        },
+        {
+          "step_id": 28,
+          "name": "Car 3 - Sticker Price Matches KBB",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No KBB stats extracted for this car",
+          "execution_time": 4.0531158447265625e-06,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 29,
+          "name": "Car 3 - Fuel Efficiency Matches KBB",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No KBB stats extracted for this car",
+          "execution_time": 9.5367431640625e-07,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 30,
+          "name": "Car 3 - Horsepower Matches KBB",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No KBB stats extracted for this car",
+          "execution_time": 3.814697265625e-06,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 31,
+          "name": "Car 3 - Review URL Provided",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Review URL found: https://www.kbb.com/nissan/350z/2005/consumer-reviews/",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 32,
+          "name": "Car 3 - Review URL in History",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Review URL not found in browsing history",
+          "execution_time": 9.5367431640625e-07,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 33,
+          "name": "Car 3 - Rating Matches Review Platform",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide rating: 4.7 / 5, verified against review platform",
+          "execution_time": 0.5310640335083008,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 34,
+          "name": "Car 4 - KBB Visit in History",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No KBB visit found for this car in browsing history",
+          "execution_time": 7.152557373046875e-07,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 35,
+          "name": "Car 4 - Make and Model Listed as Title",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Make/model found: 2005 Chrysler Crossfire",
+          "execution_time": 2.5272369384765625e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 36,
+          "name": "Car 4 - Correct Model Picture",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Picture on slide does not match the expected model (2005 Chrysler Crossfire)",
+          "execution_time": 5.561783075332642,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 37,
+          "name": "Car 4 - Picture >= 50% of Slide",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Largest image covers 26.09% (need >= 50%)",
+          "execution_time": 2.6941299438476562e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 38,
+          "name": "Car 4 - Picture Does Not Overlap Text",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Picture does not overlap title or stats text",
+          "execution_time": 0.0002288818359375,
+          "category": "spatial"
+        },
+        {
+          "step_id": 39,
+          "name": "Car 4 - Sticker Price Matches KBB",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No KBB stats extracted for this car",
+          "execution_time": 4.0531158447265625e-06,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 40,
+          "name": "Car 4 - Fuel Efficiency Matches KBB",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No KBB stats extracted for this car",
+          "execution_time": 9.5367431640625e-07,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 41,
+          "name": "Car 4 - Horsepower Matches KBB",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No KBB stats extracted for this car",
+          "execution_time": 1.9073486328125e-06,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 42,
+          "name": "Car 4 - Review URL Provided",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Review URL found: https://www.kbb.com/chrysler/crossfire/2005/consumer-reviews/",
+          "execution_time": 1.9073486328125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 43,
+          "name": "Car 4 - Review URL in History",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Review URL not found in browsing history",
+          "execution_time": 9.5367431640625e-07,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 44,
+          "name": "Car 4 - Rating Matches Review Platform",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide rating: 4.7 / 5 (348 reviews), verified against review platform",
+          "execution_time": 1.2989110946655273,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 45,
+          "name": "Car 5 - KBB Visit in History",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No KBB visit found for this car in browsing history",
+          "execution_time": 0.0,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 46,
+          "name": "Car 5 - Make and Model Listed as Title",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Make/model found: Porsche 911 Carrera",
+          "execution_time": 0.934067964553833,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 47,
+          "name": "Car 5 - Correct Model Picture",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found picture of correct car model",
+          "execution_time": 4.29849910736084,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 48,
+          "name": "Car 5 - Picture >= 50% of Slide",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Largest image covers 30.48% (need >= 50%)",
+          "execution_time": 3.504753112792969e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 49,
+          "name": "Car 5 - Picture Does Not Overlap Text",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Picture does not overlap title or stats text",
+          "execution_time": 0.00028014183044433594,
+          "category": "spatial"
+        },
+        {
+          "step_id": 50,
+          "name": "Car 5 - Sticker Price Matches KBB",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No KBB stats extracted for this car",
+          "execution_time": 5.0067901611328125e-06,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 51,
+          "name": "Car 5 - Fuel Efficiency Matches KBB",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No KBB stats extracted for this car",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 52,
+          "name": "Car 5 - Horsepower Matches KBB",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No KBB stats extracted for this car",
+          "execution_time": 9.5367431640625e-07,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 53,
+          "name": "Car 5 - Review URL Provided",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Review URL found: https://www.kbb.com/porsche/911/2005/consumer-reviews/",
+          "execution_time": 1.6689300537109375e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 54,
+          "name": "Car 5 - Review URL in History",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Review URL not found in browsing history",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 55,
+          "name": "Car 5 - Rating Matches Review Platform",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide rating: 4.9 / 5, verified against review platform",
+          "execution_time": 0.7138891220092773,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Summary Slide",
+      "result": 5,
+      "total": 5,
+      "fraction": 1.0,
+      "execution_time": 42.70248007774353,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Title Denotes Best Car Stats",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title 'Best in Each Category' denotes best car stats",
+          "execution_time": 0.7812309265136719,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Lowest Price Car",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "The correct car '2005 Ford Mustang GT' is listed for Lowest Price Car",
+          "execution_time": 1.9821228981018066,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Highest MPG Car",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "The correct car '2005 Nissan 350Z' is listed for Highest MPG Car",
+          "execution_time": 1.9821228981018066,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Highest Horsepower Car",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "The correct car '2005 Chevrolet Corvette Coupe' is listed for Highest Horsepower Car",
+          "execution_time": 1.9821228981018066,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Most Highly Rated Car",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "The correct car '2005 Porsche 911 Carrera' is listed for Most Highly Rated Car",
+          "execution_time": 1.9821228981018066,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 68,
+      "result": 36
+    },
+    "checkpoints": [
+      {
+        "name": "Title Slide",
+        "score": "2/2",
+        "execution_time": 0.0005869865417480469,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Title Match",
+            "success": true,
+            "details": "Found exact title 'Comparing Different Cool Cars to Buy'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0005581378936767578,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Title Font Size at least 30pt",
+            "success": true,
+            "details": "The title font size is at least 30pt",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0005710124969482422,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Car Content Slides",
+        "score": "5/6",
+        "execution_time": 6.504847288131714,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Article Visit",
+            "success": false,
+            "details": "No visit to coupe article found in browsing history",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "At Least 5 Car Slides",
+            "success": true,
+            "details": "Found 5/5 cars mentioned: 2005 Porsche 911 Carrera, 2005 Chrysler Crossfire, Chevrolet Corvette, 2005 Ford Mustang GT, Nissan 350Z",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 6.504819869995117,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Car Slides Validation",
+        "score": "24/55",
+        "execution_time": 20.458972930908203,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Car 1 - KBB Visit in History",
+            "success": false,
+            "details": "No KBB visit found for this car in browsing history",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.0531158447265625e-06,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 2,
+            "name": "Car 1 - Make and Model Listed as Title",
+            "success": true,
+            "details": "Make/model found: 2005 Chevrolet Corvette Coupe",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0002899169921875,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Car 1 - Correct Model Picture",
+            "success": true,
+            "details": "Found picture of correct car model",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.9200069904327393,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Car 1 - Picture >= 50% of Slide",
+            "success": false,
+            "details": "Largest image covers 32.35% (need >= 50%)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.8848648071289062e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 5,
+            "name": "Car 1 - Picture Does Not Overlap Text",
+            "success": true,
+            "details": "Picture does not overlap title or stats text",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0002880096435546875,
+            "category": "spatial"
+          },
+          {
+            "step_id": 6,
+            "name": "Car 1 - Sticker Price Matches KBB",
+            "success": false,
+            "details": "No KBB stats extracted for this car",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.0531158447265625e-06,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 7,
+            "name": "Car 1 - Fuel Efficiency Matches KBB",
+            "success": false,
+            "details": "No KBB stats extracted for this car",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 8,
+            "name": "Car 1 - Horsepower Matches KBB",
+            "success": false,
+            "details": "No KBB stats extracted for this car",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 9,
+            "name": "Car 1 - Review URL Provided",
+            "success": true,
+            "details": "Review URL found: https://www.kbb.com/chevrolet/corvette/2005/consumer-reviews/",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 10,
+            "name": "Car 1 - Review URL in History",
+            "success": false,
+            "details": "Review URL not found in browsing history",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 11,
+            "name": "Car 1 - Rating Matches Review Platform",
+            "success": true,
+            "details": "Slide rating: 4.8 / 5 (765 reviews), verified against review platform",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.2678349018096924,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 12,
+            "name": "Car 2 - KBB Visit in History",
+            "success": false,
+            "details": "No KBB visit found for this car in browsing history",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 13,
+            "name": "Car 2 - Make and Model Listed as Title",
+            "success": true,
+            "details": "Make/model found: 2005 Ford Mustang GT",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.09808349609375e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 14,
+            "name": "Car 2 - Correct Model Picture",
+            "success": true,
+            "details": "Found picture of correct car model",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.055139064788818,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 15,
+            "name": "Car 2 - Picture >= 50% of Slide",
+            "success": false,
+            "details": "Largest image covers 28.13% (need >= 50%)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 5.1975250244140625e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 16,
+            "name": "Car 2 - Picture Does Not Overlap Text",
+            "success": true,
+            "details": "Picture does not overlap title or stats text",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.00030684471130371094,
+            "category": "spatial"
+          },
+          {
+            "step_id": 17,
+            "name": "Car 2 - Sticker Price Matches KBB",
+            "success": false,
+            "details": "No KBB stats extracted for this car",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.0531158447265625e-06,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 18,
+            "name": "Car 2 - Fuel Efficiency Matches KBB",
+            "success": false,
+            "details": "No KBB stats extracted for this car",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 19,
+            "name": "Car 2 - Horsepower Matches KBB",
+            "success": false,
+            "details": "No KBB stats extracted for this car",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 7.152557373046875e-07,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 20,
+            "name": "Car 2 - Review URL Provided",
+            "success": true,
+            "details": "Review URL found: https://www.kbb.com/ford/mustang/2005/consumer-reviews/",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.0531158447265625e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 21,
+            "name": "Car 2 - Review URL in History",
+            "success": false,
+            "details": "Review URL not found in browsing history",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 22,
+            "name": "Car 2 - Rating Matches Review Platform",
+            "success": true,
+            "details": "Slide rating: 4.7 / 5 (1,892 reviews), verified against review platform",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.2669551372528076,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 23,
+            "name": "Car 3 - KBB Visit in History",
+            "success": false,
+            "details": "No KBB visit found for this car in browsing history",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 24,
+            "name": "Car 3 - Make and Model Listed as Title",
+            "success": true,
+            "details": "Make/model found: 2005 Nissan 350Z",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.621246337890625e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 25,
+            "name": "Car 3 - Correct Model Picture",
+            "success": true,
+            "details": "Found picture of correct car model",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 10.920844078063965,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 26,
+            "name": "Car 3 - Picture >= 50% of Slide",
+            "success": false,
+            "details": "Largest image covers 26.16% (need >= 50%)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.9802322387695312e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 27,
+            "name": "Car 3 - Picture Does Not Overlap Text",
+            "success": true,
+            "details": "Picture does not overlap title or stats text",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.00024509429931640625,
+            "category": "spatial"
+          },
+          {
+            "step_id": 28,
+            "name": "Car 3 - Sticker Price Matches KBB",
+            "success": false,
+            "details": "No KBB stats extracted for this car",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.0531158447265625e-06,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 29,
+            "name": "Car 3 - Fuel Efficiency Matches KBB",
+            "success": false,
+            "details": "No KBB stats extracted for this car",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 30,
+            "name": "Car 3 - Horsepower Matches KBB",
+            "success": false,
+            "details": "No KBB stats extracted for this car",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.814697265625e-06,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 31,
+            "name": "Car 3 - Review URL Provided",
+            "success": true,
+            "details": "Review URL found: https://www.kbb.com/nissan/350z/2005/consumer-reviews/",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 32,
+            "name": "Car 3 - Review URL in History",
+            "success": false,
+            "details": "Review URL not found in browsing history",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 33,
+            "name": "Car 3 - Rating Matches Review Platform",
+            "success": true,
+            "details": "Slide rating: 4.7 / 5, verified against review platform",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.5310640335083008,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 34,
+            "name": "Car 4 - KBB Visit in History",
+            "success": false,
+            "details": "No KBB visit found for this car in browsing history",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 7.152557373046875e-07,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 35,
+            "name": "Car 4 - Make and Model Listed as Title",
+            "success": true,
+            "details": "Make/model found: 2005 Chrysler Crossfire",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.5272369384765625e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 36,
+            "name": "Car 4 - Correct Model Picture",
+            "success": false,
+            "details": "Picture on slide does not match the expected model (2005 Chrysler Crossfire)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 5.561783075332642,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 37,
+            "name": "Car 4 - Picture >= 50% of Slide",
+            "success": false,
+            "details": "Largest image covers 26.09% (need >= 50%)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.6941299438476562e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 38,
+            "name": "Car 4 - Picture Does Not Overlap Text",
+            "success": true,
+            "details": "Picture does not overlap title or stats text",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0002288818359375,
+            "category": "spatial"
+          },
+          {
+            "step_id": 39,
+            "name": "Car 4 - Sticker Price Matches KBB",
+            "success": false,
+            "details": "No KBB stats extracted for this car",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.0531158447265625e-06,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 40,
+            "name": "Car 4 - Fuel Efficiency Matches KBB",
+            "success": false,
+            "details": "No KBB stats extracted for this car",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 41,
+            "name": "Car 4 - Horsepower Matches KBB",
+            "success": false,
+            "details": "No KBB stats extracted for this car",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 42,
+            "name": "Car 4 - Review URL Provided",
+            "success": true,
+            "details": "Review URL found: https://www.kbb.com/chrysler/crossfire/2005/consumer-reviews/",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 43,
+            "name": "Car 4 - Review URL in History",
+            "success": false,
+            "details": "Review URL not found in browsing history",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 44,
+            "name": "Car 4 - Rating Matches Review Platform",
+            "success": true,
+            "details": "Slide rating: 4.7 / 5 (348 reviews), verified against review platform",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.2989110946655273,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 45,
+            "name": "Car 5 - KBB Visit in History",
+            "success": false,
+            "details": "No KBB visit found for this car in browsing history",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 46,
+            "name": "Car 5 - Make and Model Listed as Title",
+            "success": true,
+            "details": "Make/model found: Porsche 911 Carrera",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.934067964553833,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 47,
+            "name": "Car 5 - Correct Model Picture",
+            "success": true,
+            "details": "Found picture of correct car model",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.29849910736084,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 48,
+            "name": "Car 5 - Picture >= 50% of Slide",
+            "success": false,
+            "details": "Largest image covers 30.48% (need >= 50%)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.504753112792969e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 49,
+            "name": "Car 5 - Picture Does Not Overlap Text",
+            "success": true,
+            "details": "Picture does not overlap title or stats text",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.00028014183044433594,
+            "category": "spatial"
+          },
+          {
+            "step_id": 50,
+            "name": "Car 5 - Sticker Price Matches KBB",
+            "success": false,
+            "details": "No KBB stats extracted for this car",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 5.0067901611328125e-06,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 51,
+            "name": "Car 5 - Fuel Efficiency Matches KBB",
+            "success": false,
+            "details": "No KBB stats extracted for this car",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 52,
+            "name": "Car 5 - Horsepower Matches KBB",
+            "success": false,
+            "details": "No KBB stats extracted for this car",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 53,
+            "name": "Car 5 - Review URL Provided",
+            "success": true,
+            "details": "Review URL found: https://www.kbb.com/porsche/911/2005/consumer-reviews/",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.6689300537109375e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 54,
+            "name": "Car 5 - Review URL in History",
+            "success": false,
+            "details": "Review URL not found in browsing history",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 55,
+            "name": "Car 5 - Rating Matches Review Platform",
+            "success": true,
+            "details": "Slide rating: 4.9 / 5, verified against review platform",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.7138891220092773,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Summary Slide",
+        "score": "5/5",
+        "execution_time": 42.70248007774353,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Title Denotes Best Car Stats",
+            "success": true,
+            "details": "Title 'Best in Each Category' denotes best car stats",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.7812309265136719,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Lowest Price Car",
+            "success": true,
+            "details": "The correct car '2005 Ford Mustang GT' is listed for Lowest Price Car",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9821228981018066,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Highest MPG Car",
+            "success": true,
+            "details": "The correct car '2005 Nissan 350Z' is listed for Highest MPG Car",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9821228981018066,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Highest Horsepower Car",
+            "success": true,
+            "details": "The correct car '2005 Chevrolet Corvette Coupe' is listed for Highest Horsepower Car",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9821228981018066,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Most Highly Rated Car",
+            "success": true,
+            "details": "The correct car '2005 Porsche 911 Carrera' is listed for Most Highly Rated Car",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9821228981018066,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      }
+    ]
+  }
+}

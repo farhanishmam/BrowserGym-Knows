@@ -1,0 +1,831 @@
+{
+  "split": "docs_5",
+  "instance": 3,
+  "doc_id": "1P1Pso5_KfrtxQk9t-rY-_D_LsPhvp36Ay3sqab5gr8U",
+  "task_family": "docs_5_influential_papers",
+  "workspace_kind": "docs",
+  "status": "ok",
+  "seconds": 12.1,
+  "reward": 0.9459459459459459,
+  "score_result": 35,
+  "score_total": 37,
+  "score_fraction": 0.9459459459459459,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Paper Research and Documentation",
+      "result": 0,
+      "total": 2,
+      "fraction": 0.0,
+      "execution_time": 0.004744768142700195,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Paper Website Access",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Only accessed 0 paper websites, need 5",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 2,
+          "name": "Document Links Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Links don't match: 0 papers matched out of 5 in document. Document has 5 arxiv links, visited 0 unique papers",
+          "execution_time": 0.004689216613769531,
+          "category": "web_visit"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Paper Requirements Validation",
+      "result": 10,
+      "total": 10,
+      "fraction": 1.0,
+      "execution_time": 0.24520397186279297,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Citation Check 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Constructions and Performance of Hyperbolic and Semi-Hyperbolic Floquet Codes' has 60 citations (>= 20)",
+          "execution_time": 4.76837158203125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Recency Check 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Constructions and Performance of Hyperbolic and Semi-Hyperbolic Floquet Codes' published on 2023-08-07 is within 5 years",
+          "execution_time": 0.0002911090850830078,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Citation Check 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'The Physics of (good) LDPC Codes I. Gauging and dualities' has 38 citations (>= 20)",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Recency Check 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'The Physics of (good) LDPC Codes I. Gauging and dualities' published on 2023-10-24 is within 5 years",
+          "execution_time": 1.621246337890625e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Citation Check 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Good Quantum LDPC Codes with Linear Time Decoders' has 206 citations (>= 20)",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Recency Check 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Good Quantum LDPC Codes with Linear Time Decoders' published on 2022-06-15 is within 5 years",
+          "execution_time": 8.821487426757812e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Citation Check 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Single-Shot Decoding of Good Quantum LDPC Codes' has 59 citations (>= 20)",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Recency Check 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Single-Shot Decoding of Good Quantum LDPC Codes' published on 2023-06-21 is within 5 years",
+          "execution_time": 8.106231689453125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Citation Check 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Constant-overhead quantum error correction with thin planar connectivity' has 111 citations (>= 20)",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Recency Check 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Constant-overhead quantum error correction with thin planar connectivity' published on 2021-09-29 is within 5 years",
+          "execution_time": 7.867813110351562e-06,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Document Structure Validation",
+      "result": 20,
+      "total": 20,
+      "fraction": 1.0,
+      "execution_time": 7.763455867767334,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Abstract Inclusion 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Abstract for paper Single-shot decoding of good quantum LDPC codes found in document",
+          "execution_time": 1.1183898448944092,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "Title Inclusion 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title for paper Single-shot decoding of good quantum LDPC codes found in document",
+          "execution_time": 1.1184029579162598,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Link Inclusion 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Link for paper Single-shot decoding of good quantum LDPC codes found in document",
+          "execution_time": 1.1184051036834717,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 4,
+          "name": "Structure Check 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Correct structure for paper Single-shot decoding of good quantum LDPC codes: Title -> Link -> Abstract",
+          "execution_time": 1.118453025817871,
+          "category": "structural"
+        },
+        {
+          "step_id": 6,
+          "name": "Abstract Inclusion 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Abstract for paper Good Quantum LDPC Codes with Linear Time Decoders found in document",
+          "execution_time": 2.0103399753570557,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 7,
+          "name": "Title Inclusion 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title for paper Good Quantum LDPC Codes with Linear Time Decoders found in document",
+          "execution_time": 2.0103509426116943,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 8,
+          "name": "Link Inclusion 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Link for paper Good Quantum LDPC Codes with Linear Time Decoders found in document",
+          "execution_time": 2.0103538036346436,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 9,
+          "name": "Structure Check 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Correct structure for paper Good Quantum LDPC Codes with Linear Time Decoders: Title -> Link -> Abstract",
+          "execution_time": 2.0104050636291504,
+          "category": "structural"
+        },
+        {
+          "step_id": 11,
+          "name": "Abstract Inclusion 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Abstract for paper The Physics of (good) LDPC Codes I. Gauging and dualities found in document",
+          "execution_time": 4.975926876068115,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 12,
+          "name": "Title Inclusion 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title for paper The Physics of (good) LDPC Codes I. Gauging and dualities found in document",
+          "execution_time": 4.9759368896484375,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 13,
+          "name": "Link Inclusion 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Link for paper The Physics of (good) LDPC Codes I. Gauging and dualities found in document",
+          "execution_time": 4.975939989089966,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 14,
+          "name": "Structure Check 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Correct structure for paper The Physics of (good) LDPC Codes I. Gauging and dualities: Title -> Link -> Abstract",
+          "execution_time": 4.976002931594849,
+          "category": "structural"
+        },
+        {
+          "step_id": 16,
+          "name": "Abstract Inclusion 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Abstract for paper Constructions and performance of hyperbolic and semi-hyperbolic Floquet codes found in document",
+          "execution_time": 6.664730072021484,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 17,
+          "name": "Title Inclusion 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title for paper Constructions and performance of hyperbolic and semi-hyperbolic Floquet codes found in document",
+          "execution_time": 6.664745807647705,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 18,
+          "name": "Link Inclusion 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Link for paper Constructions and performance of hyperbolic and semi-hyperbolic Floquet codes found in document",
+          "execution_time": 6.664748907089233,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 19,
+          "name": "Structure Check 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Correct structure for paper Constructions and performance of hyperbolic and semi-hyperbolic Floquet codes: Title -> Link -> Abstract",
+          "execution_time": 6.664819002151489,
+          "category": "structural"
+        },
+        {
+          "step_id": 21,
+          "name": "Abstract Inclusion 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Abstract for paper Constant-overhead quantum error correction with thin planar connectivity found in document",
+          "execution_time": 7.7633960247039795,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 22,
+          "name": "Title Inclusion 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title for paper Constant-overhead quantum error correction with thin planar connectivity found in document",
+          "execution_time": 7.763405084609985,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 23,
+          "name": "Link Inclusion 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Link for paper Constant-overhead quantum error correction with thin planar connectivity found in document",
+          "execution_time": 7.763406991958618,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 24,
+          "name": "Structure Check 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Correct structure for paper Constant-overhead quantum error correction with thin planar connectivity: Title -> Link -> Abstract",
+          "execution_time": 7.7634501457214355,
+          "category": "structural"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Domain Relevance Validation",
+      "result": 5,
+      "total": 5,
+      "fraction": 1.0,
+      "execution_time": 2.76802921295166,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Relevance Check 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Single-shot decoding of good quantum LDPC codes' is relevant.",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Relevance Check 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Good Quantum LDPC Codes with Linear Time Decoders' is relevant.",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Relevance Check 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'The Physics of (good) LDPC Codes I. Gauging and dualities' is relevant.",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Relevance Check 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Constructions and performance of hyperbolic and semi-hyperbolic Floquet codes' is relevant.",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Relevance Check 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Constant-overhead quantum error correction with thin planar connectivity' is relevant.",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 37,
+      "result": 35
+    },
+    "checkpoints": [
+      {
+        "name": "Paper Research and Documentation",
+        "score": "0/2",
+        "execution_time": 0.004744768142700195,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Paper Website Access",
+            "success": false,
+            "details": "Only accessed 0 paper websites, need 5",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 2,
+            "name": "Document Links Match",
+            "success": false,
+            "details": "Links don't match: 0 papers matched out of 5 in document. Document has 5 arxiv links, visited 0 unique papers",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.004689216613769531,
+            "category": "web_visit"
+          }
+        ]
+      },
+      {
+        "name": "Paper Requirements Validation",
+        "score": "10/10",
+        "execution_time": 0.24520397186279297,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Citation Check 1",
+            "success": true,
+            "details": "Paper 'Constructions and Performance of Hyperbolic and Semi-Hyperbolic Floquet Codes' has 60 citations (>= 20)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.76837158203125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Recency Check 1",
+            "success": true,
+            "details": "Paper 'Constructions and Performance of Hyperbolic and Semi-Hyperbolic Floquet Codes' published on 2023-08-07 is within 5 years",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0002911090850830078,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Citation Check 2",
+            "success": true,
+            "details": "Paper 'The Physics of (good) LDPC Codes I. Gauging and dualities' has 38 citations (>= 20)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Recency Check 2",
+            "success": true,
+            "details": "Paper 'The Physics of (good) LDPC Codes I. Gauging and dualities' published on 2023-10-24 is within 5 years",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.621246337890625e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Citation Check 3",
+            "success": true,
+            "details": "Paper 'Good Quantum LDPC Codes with Linear Time Decoders' has 206 citations (>= 20)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Recency Check 3",
+            "success": true,
+            "details": "Paper 'Good Quantum LDPC Codes with Linear Time Decoders' published on 2022-06-15 is within 5 years",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 8.821487426757812e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Citation Check 4",
+            "success": true,
+            "details": "Paper 'Single-Shot Decoding of Good Quantum LDPC Codes' has 59 citations (>= 20)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Recency Check 4",
+            "success": true,
+            "details": "Paper 'Single-Shot Decoding of Good Quantum LDPC Codes' published on 2023-06-21 is within 5 years",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 8.106231689453125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Citation Check 5",
+            "success": true,
+            "details": "Paper 'Constant-overhead quantum error correction with thin planar connectivity' has 111 citations (>= 20)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Recency Check 5",
+            "success": true,
+            "details": "Paper 'Constant-overhead quantum error correction with thin planar connectivity' published on 2021-09-29 is within 5 years",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.867813110351562e-06,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Document Structure Validation",
+        "score": "20/20",
+        "execution_time": 7.763455867767334,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Abstract Inclusion 1",
+            "success": true,
+            "details": "Abstract for paper Single-shot decoding of good quantum LDPC codes found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1183898448944092,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "Title Inclusion 1",
+            "success": true,
+            "details": "Title for paper Single-shot decoding of good quantum LDPC codes found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1184029579162598,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Link Inclusion 1",
+            "success": true,
+            "details": "Link for paper Single-shot decoding of good quantum LDPC codes found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1184051036834717,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 4,
+            "name": "Structure Check 1",
+            "success": true,
+            "details": "Correct structure for paper Single-shot decoding of good quantum LDPC codes: Title -> Link -> Abstract",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.118453025817871,
+            "category": "structural"
+          },
+          {
+            "step_id": 6,
+            "name": "Abstract Inclusion 2",
+            "success": true,
+            "details": "Abstract for paper Good Quantum LDPC Codes with Linear Time Decoders found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.0103399753570557,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 7,
+            "name": "Title Inclusion 2",
+            "success": true,
+            "details": "Title for paper Good Quantum LDPC Codes with Linear Time Decoders found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.0103509426116943,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 8,
+            "name": "Link Inclusion 2",
+            "success": true,
+            "details": "Link for paper Good Quantum LDPC Codes with Linear Time Decoders found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.0103538036346436,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 9,
+            "name": "Structure Check 2",
+            "success": true,
+            "details": "Correct structure for paper Good Quantum LDPC Codes with Linear Time Decoders: Title -> Link -> Abstract",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.0104050636291504,
+            "category": "structural"
+          },
+          {
+            "step_id": 11,
+            "name": "Abstract Inclusion 3",
+            "success": true,
+            "details": "Abstract for paper The Physics of (good) LDPC Codes I. Gauging and dualities found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.975926876068115,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 12,
+            "name": "Title Inclusion 3",
+            "success": true,
+            "details": "Title for paper The Physics of (good) LDPC Codes I. Gauging and dualities found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.9759368896484375,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 13,
+            "name": "Link Inclusion 3",
+            "success": true,
+            "details": "Link for paper The Physics of (good) LDPC Codes I. Gauging and dualities found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.975939989089966,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 14,
+            "name": "Structure Check 3",
+            "success": true,
+            "details": "Correct structure for paper The Physics of (good) LDPC Codes I. Gauging and dualities: Title -> Link -> Abstract",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.976002931594849,
+            "category": "structural"
+          },
+          {
+            "step_id": 16,
+            "name": "Abstract Inclusion 4",
+            "success": true,
+            "details": "Abstract for paper Constructions and performance of hyperbolic and semi-hyperbolic Floquet codes found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.664730072021484,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 17,
+            "name": "Title Inclusion 4",
+            "success": true,
+            "details": "Title for paper Constructions and performance of hyperbolic and semi-hyperbolic Floquet codes found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.664745807647705,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 18,
+            "name": "Link Inclusion 4",
+            "success": true,
+            "details": "Link for paper Constructions and performance of hyperbolic and semi-hyperbolic Floquet codes found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.664748907089233,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 19,
+            "name": "Structure Check 4",
+            "success": true,
+            "details": "Correct structure for paper Constructions and performance of hyperbolic and semi-hyperbolic Floquet codes: Title -> Link -> Abstract",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.664819002151489,
+            "category": "structural"
+          },
+          {
+            "step_id": 21,
+            "name": "Abstract Inclusion 5",
+            "success": true,
+            "details": "Abstract for paper Constant-overhead quantum error correction with thin planar connectivity found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.7633960247039795,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 22,
+            "name": "Title Inclusion 5",
+            "success": true,
+            "details": "Title for paper Constant-overhead quantum error correction with thin planar connectivity found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.763405084609985,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 23,
+            "name": "Link Inclusion 5",
+            "success": true,
+            "details": "Link for paper Constant-overhead quantum error correction with thin planar connectivity found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.763406991958618,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 24,
+            "name": "Structure Check 5",
+            "success": true,
+            "details": "Correct structure for paper Constant-overhead quantum error correction with thin planar connectivity: Title -> Link -> Abstract",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.7634501457214355,
+            "category": "structural"
+          }
+        ]
+      },
+      {
+        "name": "Domain Relevance Validation",
+        "score": "5/5",
+        "execution_time": 2.76802921295166,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Relevance Check 1",
+            "success": true,
+            "details": "Paper 'Single-shot decoding of good quantum LDPC codes' is relevant.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Relevance Check 2",
+            "success": true,
+            "details": "Paper 'Good Quantum LDPC Codes with Linear Time Decoders' is relevant.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Relevance Check 3",
+            "success": true,
+            "details": "Paper 'The Physics of (good) LDPC Codes I. Gauging and dualities' is relevant.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Relevance Check 4",
+            "success": true,
+            "details": "Paper 'Constructions and performance of hyperbolic and semi-hyperbolic Floquet codes' is relevant.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Relevance Check 5",
+            "success": true,
+            "details": "Paper 'Constant-overhead quantum error correction with thin planar connectivity' is relevant.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      }
+    ]
+  }
+}

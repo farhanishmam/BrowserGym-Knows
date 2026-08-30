@@ -1,0 +1,332 @@
+{
+  "split": "slides_17",
+  "instance": 2,
+  "doc_id": "1inED5bhL4CEaKxwChffdEDvsIIUGeZp-0UixQpCbHtA",
+  "client_doc_id": null,
+  "task_family": "slides_17_removeimagesaddplaceholders",
+  "workspace_kind": "slides",
+  "status": "ok",
+  "seconds": 13.1,
+  "reward": 0.36666666666666664,
+  "score_result": 44,
+  "score_total": 120,
+  "score_fraction": 0.36666666666666664,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Images Saved to Drive",
+      "result": 10,
+      "total": 10,
+      "fraction": 1.0,
+      "execution_time": 4.0726189613342285,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "All Images in Drive",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "All 11 gold images found in Drive folder",
+          "execution_time": 4.072596788406372,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Placeholder Text Boxes",
+      "result": 10,
+      "total": 40,
+      "fraction": 0.25,
+      "execution_time": 2.80940318107605,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Images Removed",
+          "success": false,
+          "score": 4,
+          "max_score": 10,
+          "details": "5/11 original image locations have no image",
+          "execution_time": 0,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "Text Boxes at Locations",
+          "success": false,
+          "score": 2,
+          "max_score": 10,
+          "details": "3/11 locations have text boxes (80% overlap required)",
+          "execution_time": 0,
+          "category": "spatial"
+        },
+        {
+          "step_id": 3,
+          "name": "Text Matches Description",
+          "success": false,
+          "score": 2,
+          "max_score": 10,
+          "details": "3/11 text boxes match expected descriptions",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Text is Red and Big",
+          "success": false,
+          "score": 2,
+          "max_score": 10,
+          "details": "3/11 text boxes have red text >= 18pt",
+          "execution_time": 1.71661376953125e-05,
+          "category": "fuzzy_match"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Web Images with Attribution",
+      "result": 4,
+      "total": 50,
+      "fraction": 0.08,
+      "execution_time": 10.219239950180054,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "New Images at Locations",
+          "success": false,
+          "score": 2,
+          "max_score": 10,
+          "details": "3/11 locations have new images (60% overlap required)",
+          "execution_time": 0,
+          "category": "spatial"
+        },
+        {
+          "step_id": 2,
+          "name": "URL Credit on Slide Under Image",
+          "success": false,
+          "score": 1,
+          "max_score": 10,
+          "details": "2/11 images have URL credits in the right location",
+          "execution_time": 0,
+          "category": "spatial"
+        },
+        {
+          "step_id": 3,
+          "name": "URL Points to Correct Image",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "1/11 URLs point to the correct replacement images as well in the correct locations.",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 4,
+          "name": "Replacement Matches Original",
+          "success": false,
+          "score": 1,
+          "max_score": 10,
+          "details": "2/11 replacement images are reasonable substitutes for originals as well in the correct locations.",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Image Covers Text Box",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/11 new images fully cover text placeholders (80% required)",
+          "execution_time": 3.790855407714844e-05,
+          "category": "spatial"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Formatting Check",
+      "result": 20,
+      "total": 20,
+      "fraction": 1.0,
+      "execution_time": 5.0067901611328125e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "No Extra Images",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "No extra images were added",
+          "execution_time": 2.4080276489257812e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "No Extra Textboxes",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "No extra textboxes were added",
+          "execution_time": 3.2901763916015625e-05,
+          "category": "structural"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 120,
+      "result": 44
+    },
+    "checkpoints": [
+      {
+        "name": "Images Saved to Drive",
+        "score": "10/10",
+        "execution_time": 4.0726189613342285,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "All Images in Drive",
+            "success": true,
+            "details": "All 11 gold images found in Drive folder",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 4.072596788406372,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Placeholder Text Boxes",
+        "score": "10/40",
+        "execution_time": 2.80940318107605,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Images Removed",
+            "success": false,
+            "details": "5/11 original image locations have no image",
+            "score": 4,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "Text Boxes at Locations",
+            "success": false,
+            "details": "3/11 locations have text boxes (80% overlap required)",
+            "score": 2,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "spatial"
+          },
+          {
+            "step_id": 3,
+            "name": "Text Matches Description",
+            "success": false,
+            "details": "3/11 text boxes match expected descriptions",
+            "score": 2,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Text is Red and Big",
+            "success": false,
+            "details": "3/11 text boxes have red text >= 18pt",
+            "score": 2,
+            "max_score": 10,
+            "execution_time": 1.71661376953125e-05,
+            "category": "fuzzy_match"
+          }
+        ]
+      },
+      {
+        "name": "Web Images with Attribution",
+        "score": "4/50",
+        "execution_time": 10.219239950180054,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "New Images at Locations",
+            "success": false,
+            "details": "3/11 locations have new images (60% overlap required)",
+            "score": 2,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "spatial"
+          },
+          {
+            "step_id": 2,
+            "name": "URL Credit on Slide Under Image",
+            "success": false,
+            "details": "2/11 images have URL credits in the right location",
+            "score": 1,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "spatial"
+          },
+          {
+            "step_id": 3,
+            "name": "URL Points to Correct Image",
+            "success": false,
+            "details": "1/11 URLs point to the correct replacement images as well in the correct locations.",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 4,
+            "name": "Replacement Matches Original",
+            "success": false,
+            "details": "2/11 replacement images are reasonable substitutes for originals as well in the correct locations.",
+            "score": 1,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Image Covers Text Box",
+            "success": false,
+            "details": "0/11 new images fully cover text placeholders (80% required)",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 3.790855407714844e-05,
+            "category": "spatial"
+          }
+        ]
+      },
+      {
+        "name": "Formatting Check",
+        "score": "20/20",
+        "execution_time": 5.0067901611328125e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "No Extra Images",
+            "success": true,
+            "details": "No extra images were added",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 2.4080276489257812e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "No Extra Textboxes",
+            "success": true,
+            "details": "No extra textboxes were added",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 3.2901763916015625e-05,
+            "category": "structural"
+          }
+        ]
+      }
+    ]
+  }
+}

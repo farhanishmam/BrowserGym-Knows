@@ -1,0 +1,729 @@
+{
+  "split": "sheets_7",
+  "instance": 2,
+  "doc_id": "1Peyxm6X6a8PUf8RG-IaEoGQP9fAvWRkyfSZ6XB3_k6Q",
+  "client_doc_id": null,
+  "task_family": "sheets_7_running_analysis",
+  "workspace_kind": "sheets",
+  "status": "ok",
+  "seconds": 20.5,
+  "reward": 0.5344827586206896,
+  "score_result": 31,
+  "score_total": 58,
+  "score_fraction": 0.5344827586206896,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Data Table Structure",
+      "result": 3,
+      "total": 4,
+      "fraction": 0.75,
+      "execution_time": 5.973321914672852,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Activity Date Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column: 'Activity Date'",
+          "execution_time": 1.9901129404703777,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Distance Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column: 'Distance (mi)'",
+          "execution_time": 1.9901129404703777,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Average Running Speed Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column: 'Kiplimo Avg (min/mile)'",
+          "execution_time": 1.9901129404703777,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Content Visibility",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Truncated cells: Row 1, Col 6: 'Cumulative Distance (mi)...'; Row 1, Col 7: 'Intermediate Baseline (min/mil...'; Row 2, Col 1: 'Jan 15, 2024, 5:50:12 PM...'; Row 3, Col 1: 'Jan 19, 2024, 4:15:25 AM...'; Row 4, Col 1: 'Jan 20, 2024, 8:14:20 PM...' (+165 more)",
+          "execution_time": 0.0029180049896240234,
+          "category": "spatial"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Data Table Content Accuracy",
+      "result": 9,
+      "total": 30,
+      "fraction": 0.3,
+      "execution_time": 0.025220870971679688,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Date Match",
+          "success": false,
+          "score": 9,
+          "max_score": 10,
+          "details": "168/169 dates match (99%), 9/10 pts",
+          "execution_time": 0.0021810531616210938,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Distance Match",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/169 distances match (0%), 0/10 pts",
+          "execution_time": 0.0021810531616210938,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Speed Match",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/169 speeds match (0%), 0/10 pts",
+          "execution_time": 0.0021810531616210938,
+          "category": "fuzzy_match"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Speed Over Time Plot",
+      "result": 12,
+      "total": 13,
+      "fraction": 0.9230769230769231,
+      "execution_time": 4.996167182922363,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "X-Axis Date Label",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "X-axis label: 'Date'",
+          "execution_time": 0.4787657856941223,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Y-Axis Speed Label",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Y-axis label: 'Pace (min/mile)'",
+          "execution_time": 0.4787657856941223,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Chart Title",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Chart title: 'Average Running Pace Over Time'",
+          "execution_time": 0.4787657856941223,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "No Chart Overlap",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Chart does not overlap with table or other charts",
+          "execution_time": 2.4080276489257812e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 5,
+          "name": "Speed Data Series",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Main series (index 2) uses 'Pace (min/mile)' (column 4)",
+          "execution_time": 3.5762786865234375e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Circular Points",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Scatter chart with circle points",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Male 30 Half-Marathon Display",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Label: 'Intermediate Baseline (min/mile)' OK, but line style is SOLID (series index 0)",
+          "execution_time": 4.100799560546875e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "Male 30 Half-Marathon Data",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Constant baseline at 7.90 (within range [7.0, 9.0])",
+          "execution_time": 0.00036406517028808594,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 9,
+          "name": "Kiplimo Display",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Label: 'Kiplimo Avg (min/mile)', Style: SOLID (series index 1)",
+          "execution_time": 1.0013580322265625e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 10,
+          "name": "Kiplimo Data",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Constant baseline at 4.39 (within range [4.15, 4.45])",
+          "execution_time": 0.00011396408081054688,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 11,
+          "name": "Baselines Distinguishable",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Male 30 Half-Marathon: SOLID, Kiplimo: SOLID, Main: SOLID",
+          "execution_time": 5.0067901611328125e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 12,
+          "name": "Source URLs Valid",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 1 accessible source URL(s)",
+          "execution_time": 0.6380972862243652,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 13,
+          "name": "Chart on Same Tab",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Chart is on the same tab as the data table",
+          "execution_time": 0,
+          "category": "structural"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Cumulative Distance Plot",
+      "result": 7,
+      "total": 7,
+      "fraction": 1.0,
+      "execution_time": 7.073922157287598,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "X-Axis Date Label",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "X-axis label: 'Date'",
+          "execution_time": 1.1845552921295166,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Y-Axis Distance Label",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Y-axis label: 'Cumulative Distance (mi)'",
+          "execution_time": 1.1845552921295166,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Chart Title",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Chart title: 'Cumulative Running Distance Over Time'",
+          "execution_time": 1.1845552921295166,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "No Chart Overlap",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Chart does not overlap with table or other charts",
+          "execution_time": 3.910064697265625e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 5,
+          "name": "Cumulative Data",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Cumulative data valid: 152/168 values match (90%), final value 798.0 miles (expected 799.0)",
+          "execution_time": 0.0012638568878173828,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 6,
+          "name": "Line Plot",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Chart is a LINE chart (line plot)",
+          "execution_time": 1.9073486328125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Chart on Same Tab",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Chart is on the same tab as the data table",
+          "execution_time": 0,
+          "category": "structural"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Website Visit Validation",
+      "result": 0,
+      "total": 4,
+      "fraction": 0.0,
+      "execution_time": 1.0967254638671875e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Male 30 Half-Marathon URL Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Kiplimo URL Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "Male 30 Half-Marathon Content Valid",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "Kiplimo Content Valid",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 58,
+      "result": 31
+    },
+    "checkpoints": [
+      {
+        "name": "Data Table Structure",
+        "score": "3/4",
+        "execution_time": 5.973321914672852,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Activity Date Column",
+            "success": true,
+            "details": "Found column: 'Activity Date'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9901129404703777,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Distance Column",
+            "success": true,
+            "details": "Found column: 'Distance (mi)'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9901129404703777,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Average Running Speed Column",
+            "success": true,
+            "details": "Found column: 'Kiplimo Avg (min/mile)'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9901129404703777,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Content Visibility",
+            "success": false,
+            "details": "Truncated cells: Row 1, Col 6: 'Cumulative Distance (mi)...'; Row 1, Col 7: 'Intermediate Baseline (min/mil...'; Row 2, Col 1: 'Jan 15, 2024, 5:50:12 PM...'; Row 3, Col 1: 'Jan 19, 2024, 4:15:25 AM...'; Row 4, Col 1: 'Jan 20, 2024, 8:14:20 PM...' (+165 more)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0029180049896240234,
+            "category": "spatial"
+          }
+        ]
+      },
+      {
+        "name": "Data Table Content Accuracy",
+        "score": "9/30",
+        "execution_time": 0.025220870971679688,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Date Match",
+            "success": false,
+            "details": "168/169 dates match (99%), 9/10 pts",
+            "score": 9,
+            "max_score": 10,
+            "execution_time": 0.0021810531616210938,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Distance Match",
+            "success": false,
+            "details": "0/169 distances match (0%), 0/10 pts",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.0021810531616210938,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Speed Match",
+            "success": false,
+            "details": "0/169 speeds match (0%), 0/10 pts",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.0021810531616210938,
+            "category": "fuzzy_match"
+          }
+        ]
+      },
+      {
+        "name": "Speed Over Time Plot",
+        "score": "12/13",
+        "execution_time": 4.996167182922363,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "X-Axis Date Label",
+            "success": true,
+            "details": "X-axis label: 'Date'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.4787657856941223,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Y-Axis Speed Label",
+            "success": true,
+            "details": "Y-axis label: 'Pace (min/mile)'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.4787657856941223,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Chart Title",
+            "success": true,
+            "details": "Chart title: 'Average Running Pace Over Time'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.4787657856941223,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "No Chart Overlap",
+            "success": true,
+            "details": "Chart does not overlap with table or other charts",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.4080276489257812e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 5,
+            "name": "Speed Data Series",
+            "success": true,
+            "details": "Main series (index 2) uses 'Pace (min/mile)' (column 4)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.5762786865234375e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Circular Points",
+            "success": true,
+            "details": "Scatter chart with circle points",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Male 30 Half-Marathon Display",
+            "success": false,
+            "details": "Label: 'Intermediate Baseline (min/mile)' OK, but line style is SOLID (series index 0)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.100799560546875e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "Male 30 Half-Marathon Data",
+            "success": true,
+            "details": "Constant baseline at 7.90 (within range [7.0, 9.0])",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.00036406517028808594,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 9,
+            "name": "Kiplimo Display",
+            "success": true,
+            "details": "Label: 'Kiplimo Avg (min/mile)', Style: SOLID (series index 1)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.0013580322265625e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 10,
+            "name": "Kiplimo Data",
+            "success": true,
+            "details": "Constant baseline at 4.39 (within range [4.15, 4.45])",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.00011396408081054688,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 11,
+            "name": "Baselines Distinguishable",
+            "success": true,
+            "details": "Male 30 Half-Marathon: SOLID, Kiplimo: SOLID, Main: SOLID",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.0067901611328125e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 12,
+            "name": "Source URLs Valid",
+            "success": true,
+            "details": "Found 1 accessible source URL(s)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.6380972862243652,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 13,
+            "name": "Chart on Same Tab",
+            "success": true,
+            "details": "Chart is on the same tab as the data table",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "structural"
+          }
+        ]
+      },
+      {
+        "name": "Cumulative Distance Plot",
+        "score": "7/7",
+        "execution_time": 7.073922157287598,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "X-Axis Date Label",
+            "success": true,
+            "details": "X-axis label: 'Date'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1845552921295166,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Y-Axis Distance Label",
+            "success": true,
+            "details": "Y-axis label: 'Cumulative Distance (mi)'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1845552921295166,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Chart Title",
+            "success": true,
+            "details": "Chart title: 'Cumulative Running Distance Over Time'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1845552921295166,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "No Chart Overlap",
+            "success": true,
+            "details": "Chart does not overlap with table or other charts",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.910064697265625e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 5,
+            "name": "Cumulative Data",
+            "success": true,
+            "details": "Cumulative data valid: 152/168 values match (90%), final value 798.0 miles (expected 799.0)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0012638568878173828,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 6,
+            "name": "Line Plot",
+            "success": true,
+            "details": "Chart is a LINE chart (line plot)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Chart on Same Tab",
+            "success": true,
+            "details": "Chart is on the same tab as the data table",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "structural"
+          }
+        ]
+      },
+      {
+        "name": "Website Visit Validation",
+        "score": "0/4",
+        "execution_time": 1.0967254638671875e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Male 30 Half-Marathon URL Visited",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Kiplimo URL Visited",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "Male 30 Half-Marathon Content Valid",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "Kiplimo Content Valid",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      }
+    ]
+  }
+}

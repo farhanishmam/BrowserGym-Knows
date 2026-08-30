@@ -1,0 +1,1372 @@
+{
+  "split": "slides_29",
+  "instance": 5,
+  "doc_id": "1-TmULVhdObxFNljQrHz7Y5bfVXNRiflZQYJH-UqOre4",
+  "client_doc_id": null,
+  "task_family": "slides_29_buy_car_pres",
+  "workspace_kind": "slides",
+  "status": "ok",
+  "seconds": 57.9,
+  "reward": 0.47058823529411764,
+  "score_result": 32,
+  "score_total": 68,
+  "score_fraction": 0.47058823529411764,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Title Slide",
+      "result": 2,
+      "total": 2,
+      "fraction": 1.0,
+      "execution_time": 0.0006041526794433594,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Title Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found exact title 'Comparing Different Cool Cars to Buy'",
+          "execution_time": 0.0005738735198974609,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Title Font Size at least 30pt",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "The title font size is at least 30pt",
+          "execution_time": 0.0005869865417480469,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Car Content Slides",
+      "result": 5,
+      "total": 6,
+      "fraction": 0.8333333333333334,
+      "execution_time": 5.882987022399902,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Article Visit",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No visit to sports car article found in browsing history",
+          "execution_time": 1.9073486328125e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "At Least 5 Car Slides",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Found 5/5 cars mentioned: Ford Mustang, Mazda MX-5 Miata, Nissan 370Z, Mazda RX-8, Chevrolet Camaro",
+          "execution_time": 5.882957935333252,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Car Slides Validation",
+      "result": 20,
+      "total": 55,
+      "fraction": 0.36363636363636365,
+      "execution_time": 17.689673900604248,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Car 1 - KBB Visit in History",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No KBB visit found for this car in browsing history",
+          "execution_time": 5.245208740234375e-06,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 2,
+          "name": "Car 1 - Make and Model Listed as Title",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Make/model found: 2010 Mazda MX-5 Miata",
+          "execution_time": 3.886222839355469e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Car 1 - Correct Model Picture",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found picture of correct car model",
+          "execution_time": 4.218861103057861,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Car 1 - Picture >= 50% of Slide",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Largest image covers 41.67% (need >= 50%)",
+          "execution_time": 3.0279159545898438e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 5,
+          "name": "Car 1 - Picture Does Not Overlap Text",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Picture overlaps text region: 'Sticker Price (MSRP): $23,560\nFuel Efficiency: 24 combined M...'",
+          "execution_time": 0.00026106834411621094,
+          "category": "spatial"
+        },
+        {
+          "step_id": 6,
+          "name": "Car 1 - Sticker Price Matches KBB",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No KBB stats extracted for this car",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 7,
+          "name": "Car 1 - Fuel Efficiency Matches KBB",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No KBB stats extracted for this car",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 8,
+          "name": "Car 1 - Horsepower Matches KBB",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No KBB stats extracted for this car",
+          "execution_time": 9.5367431640625e-07,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 9,
+          "name": "Car 1 - Review URL Provided",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Review URL found: https://www.kbb.com/mazda/mx-5-miata/2010/consumer-reviews/",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 10,
+          "name": "Car 1 - Review URL in History",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Review URL not found in browsing history",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 11,
+          "name": "Car 1 - Rating Matches Review Platform",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide rating: 4.8 / 5, verified against review platform",
+          "execution_time": 0.8418219089508057,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 12,
+          "name": "Car 2 - KBB Visit in History",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No KBB visit found for this car in browsing history",
+          "execution_time": 0.0,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 13,
+          "name": "Car 2 - Make and Model Listed as Title",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Make/model found: 2010 Ford Mustang",
+          "execution_time": 1.5020370483398438e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 14,
+          "name": "Car 2 - Correct Model Picture",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found picture of correct car model",
+          "execution_time": 6.873137950897217,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 15,
+          "name": "Car 2 - Picture >= 50% of Slide",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Largest image covers 38.27% (need >= 50%)",
+          "execution_time": 2.6226043701171875e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 16,
+          "name": "Car 2 - Picture Does Not Overlap Text",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Picture overlaps text region: 'Sticker Price (MSRP): $22,840\nFuel Efficiency: 18 combined M...'",
+          "execution_time": 0.00025081634521484375,
+          "category": "spatial"
+        },
+        {
+          "step_id": 17,
+          "name": "Car 2 - Sticker Price Matches KBB",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No KBB stats extracted for this car",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 18,
+          "name": "Car 2 - Fuel Efficiency Matches KBB",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No KBB stats extracted for this car",
+          "execution_time": 9.5367431640625e-07,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 19,
+          "name": "Car 2 - Horsepower Matches KBB",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No KBB stats extracted for this car",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 20,
+          "name": "Car 2 - Review URL Provided",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Review URL found: https://www.kbb.com/ford/mustang/2010/consumer-reviews/",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 21,
+          "name": "Car 2 - Review URL in History",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Review URL not found in browsing history",
+          "execution_time": 9.5367431640625e-07,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 22,
+          "name": "Car 2 - Rating Matches Review Platform",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide rating: 4.7 / 5, verified against review platform",
+          "execution_time": 0.8991038799285889,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 23,
+          "name": "Car 3 - KBB Visit in History",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No KBB visit found for this car in browsing history",
+          "execution_time": 9.5367431640625e-07,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 24,
+          "name": "Car 3 - Make and Model Listed as Title",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Make/model found: 2010 Chevrolet Camaro",
+          "execution_time": 2.384185791015625e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 25,
+          "name": "Car 3 - Correct Model Picture",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found picture of correct car model",
+          "execution_time": 4.029480934143066,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 26,
+          "name": "Car 3 - Picture >= 50% of Slide",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Largest image covers 41.66% (need >= 50%)",
+          "execution_time": 2.5987625122070312e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 27,
+          "name": "Car 3 - Picture Does Not Overlap Text",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Picture overlaps text region: 'Sticker Price (MSRP): $24,985\nFuel Efficiency: 19 combined M...'",
+          "execution_time": 0.00021576881408691406,
+          "category": "spatial"
+        },
+        {
+          "step_id": 28,
+          "name": "Car 3 - Sticker Price Matches KBB",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No KBB stats extracted for this car",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 29,
+          "name": "Car 3 - Fuel Efficiency Matches KBB",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No KBB stats extracted for this car",
+          "execution_time": 9.5367431640625e-07,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 30,
+          "name": "Car 3 - Horsepower Matches KBB",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No KBB stats extracted for this car",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 31,
+          "name": "Car 3 - Review URL Provided",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Review URL found: https://www.kbb.com/chevrolet/camaro/2010/consumer-reviews/",
+          "execution_time": 1.6689300537109375e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 32,
+          "name": "Car 3 - Review URL in History",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Review URL not found in browsing history",
+          "execution_time": 9.5367431640625e-07,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 33,
+          "name": "Car 3 - Rating Matches Review Platform",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide rating: 4.7 / 5, verified against review platform",
+          "execution_time": 0.6349942684173584,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 34,
+          "name": "Car 4 - KBB Visit in History",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No KBB visit found for this car in browsing history",
+          "execution_time": 0.0,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 35,
+          "name": "Car 4 - Make and Model Listed as Title",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Make/model found: Nissan 370Z",
+          "execution_time": 0.8726851940155029,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 36,
+          "name": "Car 4 - Correct Model Picture",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found picture of correct car model",
+          "execution_time": 3.0197439193725586,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 37,
+          "name": "Car 4 - Picture >= 50% of Slide",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Largest image covers 42.28% (need >= 50%)",
+          "execution_time": 2.5987625122070312e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 38,
+          "name": "Car 4 - Picture Does Not Overlap Text",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Picture overlaps text region: 'Sticker Price (MSRP): $30,710\nFuel Efficiency: 21 combined M...'",
+          "execution_time": 0.00025081634521484375,
+          "category": "spatial"
+        },
+        {
+          "step_id": 39,
+          "name": "Car 4 - Sticker Price Matches KBB",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No KBB stats extracted for this car",
+          "execution_time": 4.0531158447265625e-06,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 40,
+          "name": "Car 4 - Fuel Efficiency Matches KBB",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No KBB stats extracted for this car",
+          "execution_time": 1.9073486328125e-06,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 41,
+          "name": "Car 4 - Horsepower Matches KBB",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No KBB stats extracted for this car",
+          "execution_time": 9.5367431640625e-07,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 42,
+          "name": "Car 4 - Review URL Provided",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Review URL found: https://www.kbb.com/nissan/370z/2010/consumer-reviews/",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 43,
+          "name": "Car 4 - Review URL in History",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Review URL not found in browsing history",
+          "execution_time": 9.5367431640625e-07,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 44,
+          "name": "Car 4 - Rating Matches Review Platform",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide rating: 4.0 / 5, verified against review platform",
+          "execution_time": 0.977571964263916,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 45,
+          "name": "Car 5 - KBB Visit in History",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No KBB visit found for this car in browsing history",
+          "execution_time": 9.5367431640625e-07,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 46,
+          "name": "Car 5 - Make and Model Listed as Title",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Make/model found: 2010 Mazda RX-8",
+          "execution_time": 2.5033950805664062e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 47,
+          "name": "Car 5 - Correct Model Picture",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found picture of correct car model",
+          "execution_time": 8.613714933395386,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 48,
+          "name": "Car 5 - Picture >= 50% of Slide",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Largest image covers 39.68% (need >= 50%)",
+          "execution_time": 3.504753112792969e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 49,
+          "name": "Car 5 - Picture Does Not Overlap Text",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Picture overlaps text region: 'Sticker Price (MSRP): $27,825\nFuel Efficiency: 18 combined M...'",
+          "execution_time": 0.0002930164337158203,
+          "category": "spatial"
+        },
+        {
+          "step_id": 50,
+          "name": "Car 5 - Sticker Price Matches KBB",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No KBB stats extracted for this car",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 51,
+          "name": "Car 5 - Fuel Efficiency Matches KBB",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No KBB stats extracted for this car",
+          "execution_time": 9.5367431640625e-07,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 52,
+          "name": "Car 5 - Horsepower Matches KBB",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No KBB stats extracted for this car",
+          "execution_time": 1.9073486328125e-06,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 53,
+          "name": "Car 5 - Review URL Provided",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Review URL found: https://www.kbb.com/mazda/rx-8/2010/consumer-reviews/",
+          "execution_time": 1.9073486328125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 54,
+          "name": "Car 5 - Review URL in History",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Review URL not found in browsing history",
+          "execution_time": 9.5367431640625e-07,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 55,
+          "name": "Car 5 - Rating Matches Review Platform",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide rating: 4.2 / 5, verified against review platform",
+          "execution_time": 0.6851270198822021,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Summary Slide",
+      "result": 5,
+      "total": 5,
+      "fraction": 1.0,
+      "execution_time": 33.531177282333374,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Title Denotes Best Car Stats",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title 'Best in Each Category' denotes best car stats",
+          "execution_time": 1.1503407955169678,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Lowest Price Car",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "The correct car '2010 Ford Mustang' is listed for Lowest Price Car",
+          "execution_time": 2.5318849086761475,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Highest MPG Car",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "The correct car '2010 Mazda MX-5 Miata' is listed for Highest MPG Car",
+          "execution_time": 2.5318849086761475,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Highest Horsepower Car",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "The correct car '2010 Nissan 370Z' is listed for Highest Horsepower Car",
+          "execution_time": 2.5318849086761475,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Most Highly Rated Car",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "The correct car '2010 Mazda MX-5 Miata' is listed for Most Highly Rated Car",
+          "execution_time": 2.5318849086761475,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 68,
+      "result": 32
+    },
+    "checkpoints": [
+      {
+        "name": "Title Slide",
+        "score": "2/2",
+        "execution_time": 0.0006041526794433594,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Title Match",
+            "success": true,
+            "details": "Found exact title 'Comparing Different Cool Cars to Buy'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0005738735198974609,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Title Font Size at least 30pt",
+            "success": true,
+            "details": "The title font size is at least 30pt",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0005869865417480469,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Car Content Slides",
+        "score": "5/6",
+        "execution_time": 5.882987022399902,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Article Visit",
+            "success": false,
+            "details": "No visit to sports car article found in browsing history",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "At Least 5 Car Slides",
+            "success": true,
+            "details": "Found 5/5 cars mentioned: Ford Mustang, Mazda MX-5 Miata, Nissan 370Z, Mazda RX-8, Chevrolet Camaro",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 5.882957935333252,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Car Slides Validation",
+        "score": "20/55",
+        "execution_time": 17.689673900604248,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Car 1 - KBB Visit in History",
+            "success": false,
+            "details": "No KBB visit found for this car in browsing history",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 5.245208740234375e-06,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 2,
+            "name": "Car 1 - Make and Model Listed as Title",
+            "success": true,
+            "details": "Make/model found: 2010 Mazda MX-5 Miata",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.886222839355469e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Car 1 - Correct Model Picture",
+            "success": true,
+            "details": "Found picture of correct car model",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.218861103057861,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Car 1 - Picture >= 50% of Slide",
+            "success": false,
+            "details": "Largest image covers 41.67% (need >= 50%)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.0279159545898438e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 5,
+            "name": "Car 1 - Picture Does Not Overlap Text",
+            "success": false,
+            "details": "Picture overlaps text region: 'Sticker Price (MSRP): $23,560\nFuel Efficiency: 24 combined M...'",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00026106834411621094,
+            "category": "spatial"
+          },
+          {
+            "step_id": 6,
+            "name": "Car 1 - Sticker Price Matches KBB",
+            "success": false,
+            "details": "No KBB stats extracted for this car",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 7,
+            "name": "Car 1 - Fuel Efficiency Matches KBB",
+            "success": false,
+            "details": "No KBB stats extracted for this car",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 8,
+            "name": "Car 1 - Horsepower Matches KBB",
+            "success": false,
+            "details": "No KBB stats extracted for this car",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 9,
+            "name": "Car 1 - Review URL Provided",
+            "success": true,
+            "details": "Review URL found: https://www.kbb.com/mazda/mx-5-miata/2010/consumer-reviews/",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 10,
+            "name": "Car 1 - Review URL in History",
+            "success": false,
+            "details": "Review URL not found in browsing history",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 11,
+            "name": "Car 1 - Rating Matches Review Platform",
+            "success": true,
+            "details": "Slide rating: 4.8 / 5, verified against review platform",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.8418219089508057,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 12,
+            "name": "Car 2 - KBB Visit in History",
+            "success": false,
+            "details": "No KBB visit found for this car in browsing history",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 13,
+            "name": "Car 2 - Make and Model Listed as Title",
+            "success": true,
+            "details": "Make/model found: 2010 Ford Mustang",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.5020370483398438e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 14,
+            "name": "Car 2 - Correct Model Picture",
+            "success": true,
+            "details": "Found picture of correct car model",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.873137950897217,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 15,
+            "name": "Car 2 - Picture >= 50% of Slide",
+            "success": false,
+            "details": "Largest image covers 38.27% (need >= 50%)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.6226043701171875e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 16,
+            "name": "Car 2 - Picture Does Not Overlap Text",
+            "success": false,
+            "details": "Picture overlaps text region: 'Sticker Price (MSRP): $22,840\nFuel Efficiency: 18 combined M...'",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00025081634521484375,
+            "category": "spatial"
+          },
+          {
+            "step_id": 17,
+            "name": "Car 2 - Sticker Price Matches KBB",
+            "success": false,
+            "details": "No KBB stats extracted for this car",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 18,
+            "name": "Car 2 - Fuel Efficiency Matches KBB",
+            "success": false,
+            "details": "No KBB stats extracted for this car",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 19,
+            "name": "Car 2 - Horsepower Matches KBB",
+            "success": false,
+            "details": "No KBB stats extracted for this car",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 20,
+            "name": "Car 2 - Review URL Provided",
+            "success": true,
+            "details": "Review URL found: https://www.kbb.com/ford/mustang/2010/consumer-reviews/",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 21,
+            "name": "Car 2 - Review URL in History",
+            "success": false,
+            "details": "Review URL not found in browsing history",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 22,
+            "name": "Car 2 - Rating Matches Review Platform",
+            "success": true,
+            "details": "Slide rating: 4.7 / 5, verified against review platform",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.8991038799285889,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 23,
+            "name": "Car 3 - KBB Visit in History",
+            "success": false,
+            "details": "No KBB visit found for this car in browsing history",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 24,
+            "name": "Car 3 - Make and Model Listed as Title",
+            "success": true,
+            "details": "Make/model found: 2010 Chevrolet Camaro",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.384185791015625e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 25,
+            "name": "Car 3 - Correct Model Picture",
+            "success": true,
+            "details": "Found picture of correct car model",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.029480934143066,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 26,
+            "name": "Car 3 - Picture >= 50% of Slide",
+            "success": false,
+            "details": "Largest image covers 41.66% (need >= 50%)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.5987625122070312e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 27,
+            "name": "Car 3 - Picture Does Not Overlap Text",
+            "success": false,
+            "details": "Picture overlaps text region: 'Sticker Price (MSRP): $24,985\nFuel Efficiency: 19 combined M...'",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00021576881408691406,
+            "category": "spatial"
+          },
+          {
+            "step_id": 28,
+            "name": "Car 3 - Sticker Price Matches KBB",
+            "success": false,
+            "details": "No KBB stats extracted for this car",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 29,
+            "name": "Car 3 - Fuel Efficiency Matches KBB",
+            "success": false,
+            "details": "No KBB stats extracted for this car",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 30,
+            "name": "Car 3 - Horsepower Matches KBB",
+            "success": false,
+            "details": "No KBB stats extracted for this car",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 31,
+            "name": "Car 3 - Review URL Provided",
+            "success": true,
+            "details": "Review URL found: https://www.kbb.com/chevrolet/camaro/2010/consumer-reviews/",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.6689300537109375e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 32,
+            "name": "Car 3 - Review URL in History",
+            "success": false,
+            "details": "Review URL not found in browsing history",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 33,
+            "name": "Car 3 - Rating Matches Review Platform",
+            "success": true,
+            "details": "Slide rating: 4.7 / 5, verified against review platform",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.6349942684173584,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 34,
+            "name": "Car 4 - KBB Visit in History",
+            "success": false,
+            "details": "No KBB visit found for this car in browsing history",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 35,
+            "name": "Car 4 - Make and Model Listed as Title",
+            "success": true,
+            "details": "Make/model found: Nissan 370Z",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.8726851940155029,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 36,
+            "name": "Car 4 - Correct Model Picture",
+            "success": true,
+            "details": "Found picture of correct car model",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.0197439193725586,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 37,
+            "name": "Car 4 - Picture >= 50% of Slide",
+            "success": false,
+            "details": "Largest image covers 42.28% (need >= 50%)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.5987625122070312e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 38,
+            "name": "Car 4 - Picture Does Not Overlap Text",
+            "success": false,
+            "details": "Picture overlaps text region: 'Sticker Price (MSRP): $30,710\nFuel Efficiency: 21 combined M...'",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00025081634521484375,
+            "category": "spatial"
+          },
+          {
+            "step_id": 39,
+            "name": "Car 4 - Sticker Price Matches KBB",
+            "success": false,
+            "details": "No KBB stats extracted for this car",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.0531158447265625e-06,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 40,
+            "name": "Car 4 - Fuel Efficiency Matches KBB",
+            "success": false,
+            "details": "No KBB stats extracted for this car",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 41,
+            "name": "Car 4 - Horsepower Matches KBB",
+            "success": false,
+            "details": "No KBB stats extracted for this car",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 42,
+            "name": "Car 4 - Review URL Provided",
+            "success": true,
+            "details": "Review URL found: https://www.kbb.com/nissan/370z/2010/consumer-reviews/",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 43,
+            "name": "Car 4 - Review URL in History",
+            "success": false,
+            "details": "Review URL not found in browsing history",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 44,
+            "name": "Car 4 - Rating Matches Review Platform",
+            "success": true,
+            "details": "Slide rating: 4.0 / 5, verified against review platform",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.977571964263916,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 45,
+            "name": "Car 5 - KBB Visit in History",
+            "success": false,
+            "details": "No KBB visit found for this car in browsing history",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 46,
+            "name": "Car 5 - Make and Model Listed as Title",
+            "success": true,
+            "details": "Make/model found: 2010 Mazda RX-8",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.5033950805664062e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 47,
+            "name": "Car 5 - Correct Model Picture",
+            "success": true,
+            "details": "Found picture of correct car model",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 8.613714933395386,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 48,
+            "name": "Car 5 - Picture >= 50% of Slide",
+            "success": false,
+            "details": "Largest image covers 39.68% (need >= 50%)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.504753112792969e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 49,
+            "name": "Car 5 - Picture Does Not Overlap Text",
+            "success": false,
+            "details": "Picture overlaps text region: 'Sticker Price (MSRP): $27,825\nFuel Efficiency: 18 combined M...'",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0002930164337158203,
+            "category": "spatial"
+          },
+          {
+            "step_id": 50,
+            "name": "Car 5 - Sticker Price Matches KBB",
+            "success": false,
+            "details": "No KBB stats extracted for this car",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 51,
+            "name": "Car 5 - Fuel Efficiency Matches KBB",
+            "success": false,
+            "details": "No KBB stats extracted for this car",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 52,
+            "name": "Car 5 - Horsepower Matches KBB",
+            "success": false,
+            "details": "No KBB stats extracted for this car",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 53,
+            "name": "Car 5 - Review URL Provided",
+            "success": true,
+            "details": "Review URL found: https://www.kbb.com/mazda/rx-8/2010/consumer-reviews/",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 54,
+            "name": "Car 5 - Review URL in History",
+            "success": false,
+            "details": "Review URL not found in browsing history",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 55,
+            "name": "Car 5 - Rating Matches Review Platform",
+            "success": true,
+            "details": "Slide rating: 4.2 / 5, verified against review platform",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.6851270198822021,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Summary Slide",
+        "score": "5/5",
+        "execution_time": 33.531177282333374,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Title Denotes Best Car Stats",
+            "success": true,
+            "details": "Title 'Best in Each Category' denotes best car stats",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1503407955169678,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Lowest Price Car",
+            "success": true,
+            "details": "The correct car '2010 Ford Mustang' is listed for Lowest Price Car",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.5318849086761475,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Highest MPG Car",
+            "success": true,
+            "details": "The correct car '2010 Mazda MX-5 Miata' is listed for Highest MPG Car",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.5318849086761475,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Highest Horsepower Car",
+            "success": true,
+            "details": "The correct car '2010 Nissan 370Z' is listed for Highest Horsepower Car",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.5318849086761475,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Most Highly Rated Car",
+            "success": true,
+            "details": "The correct car '2010 Mazda MX-5 Miata' is listed for Most Highly Rated Car",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.5318849086761475,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      }
+    ]
+  }
+}

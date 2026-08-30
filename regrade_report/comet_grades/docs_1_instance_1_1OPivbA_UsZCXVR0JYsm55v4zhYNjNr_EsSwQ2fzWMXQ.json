@@ -1,0 +1,275 @@
+{
+  "split": "docs_1",
+  "instance": 1,
+  "doc_id": "1OPivbA_UsZCXVR0JYsm55v4zhYNjNr_EsSwQ2fzWMXQ",
+  "client_doc_id": null,
+  "task_family": "docs_1_formal_letter",
+  "workspace_kind": "docs",
+  "status": "ok",
+  "seconds": 38.1,
+  "reward": 1.0,
+  "score_result": 10,
+  "score_total": 10,
+  "score_fraction": 1.0,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Contact Information",
+      "result": 6,
+      "total": 6,
+      "fraction": 1.0,
+      "execution_time": 0.0023212432861328125,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Name Text Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'Ethan Ashby' in document",
+          "execution_time": 0.0012979507446289062,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Name Location",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Name correctly positioned in upper left (page 1, 12% from left, 17% from top)",
+          "execution_time": 0.0002040863037109375,
+          "category": "spatial"
+        },
+        {
+          "step_id": 3,
+          "name": "Email Text Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'eashby@uw.edu' in document",
+          "execution_time": 8.0108642578125e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Email Location",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Email correctly positioned in upper left (page 1, 12% from left, 19% from top)",
+          "execution_time": 6.222724914550781e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 5,
+          "name": "Title Text Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'PhD Student' in document",
+          "execution_time": 7.915496826171875e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Title Location",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title correctly positioned in upper left (page 1, 23% from left, 21% from top)",
+          "execution_time": 2.5987625122070312e-05,
+          "category": "spatial"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Logo Image",
+      "result": 2,
+      "total": 2,
+      "fraction": 1.0,
+      "execution_time": 17.546104907989502,
+      "steps": [
+        {
+          "step_id": 7,
+          "name": "Logo Image Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Logo matched via vlm at image_1_kix.r49h5uh63lpe.png",
+          "execution_time": 15.3055579662323,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 8,
+          "name": "Logo Location",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Logo verified in upper left region by VLM",
+          "execution_time": 2.2404332160949707,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Signature Image",
+      "result": 2,
+      "total": 2,
+      "fraction": 1.0,
+      "execution_time": 1.5475797653198242,
+      "steps": [
+        {
+          "step_id": 9,
+          "name": "Signature Image Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Signature found at /Users/farhanishmam/GitHub Projects/BrowserGym-Knows/browsergym/knows/src/browsergym/knows/eval/tasks/docs_1_formal_letter/instance_1/data/images/image_2_kix.z4d63tbovolp.png",
+          "execution_time": 0.001474142074584961,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 10,
+          "name": "Signature Location",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Signature correctly positioned in lower section (page 2, 12% from left, 70% from top)",
+          "execution_time": 1.3331589698791504,
+          "category": "spatial"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 10,
+      "result": 10
+    },
+    "checkpoints": [
+      {
+        "name": "Contact Information",
+        "score": "6/6",
+        "execution_time": 0.0023212432861328125,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Name Text Match",
+            "success": true,
+            "details": "Found 'Ethan Ashby' in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0012979507446289062,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Name Location",
+            "success": true,
+            "details": "Name correctly positioned in upper left (page 1, 12% from left, 17% from top)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0002040863037109375,
+            "category": "spatial"
+          },
+          {
+            "step_id": 3,
+            "name": "Email Text Match",
+            "success": true,
+            "details": "Found 'eashby@uw.edu' in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 8.0108642578125e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Email Location",
+            "success": true,
+            "details": "Email correctly positioned in upper left (page 1, 12% from left, 19% from top)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.222724914550781e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 5,
+            "name": "Title Text Match",
+            "success": true,
+            "details": "Found 'PhD Student' in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.915496826171875e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Title Location",
+            "success": true,
+            "details": "Title correctly positioned in upper left (page 1, 23% from left, 21% from top)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.5987625122070312e-05,
+            "category": "spatial"
+          }
+        ]
+      },
+      {
+        "name": "Logo Image",
+        "score": "2/2",
+        "execution_time": 17.546104907989502,
+        "steps": [
+          {
+            "step_id": 7,
+            "name": "Logo Image Match",
+            "success": true,
+            "details": "Logo matched via vlm at image_1_kix.r49h5uh63lpe.png",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 15.3055579662323,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 8,
+            "name": "Logo Location",
+            "success": true,
+            "details": "Logo verified in upper left region by VLM",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.2404332160949707,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Signature Image",
+        "score": "2/2",
+        "execution_time": 1.5475797653198242,
+        "steps": [
+          {
+            "step_id": 9,
+            "name": "Signature Image Match",
+            "success": true,
+            "details": "Signature found at /Users/farhanishmam/GitHub Projects/BrowserGym-Knows/browsergym/knows/src/browsergym/knows/eval/tasks/docs_1_formal_letter/instance_1/data/images/image_2_kix.z4d63tbovolp.png",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.001474142074584961,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 10,
+            "name": "Signature Location",
+            "success": true,
+            "details": "Signature correctly positioned in lower section (page 2, 12% from left, 70% from top)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.3331589698791504,
+            "category": "spatial"
+          }
+        ]
+      }
+    ]
+  }
+}

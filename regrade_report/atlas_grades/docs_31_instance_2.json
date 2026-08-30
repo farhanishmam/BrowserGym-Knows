@@ -1,0 +1,585 @@
+{
+  "split": "docs_31",
+  "instance": 2,
+  "doc_id": "1WB6s_pUGbN7cqD-2-mQNQgd4vMZKJjd9oBA3VjcCJFY",
+  "task_family": "docs_31_education_lesson_plan",
+  "workspace_kind": "docs",
+  "status": "ok",
+  "seconds": 96.7,
+  "reward": 0.5310344827586206,
+  "score_result": 77,
+  "score_total": 145,
+  "score_fraction": 0.5310344827586206,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Related Topics",
+      "result": 15,
+      "total": 15,
+      "fraction": 1.0,
+      "execution_time": 5.618830919265747,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Topics Related to Mereology",
+          "success": true,
+          "score": 4,
+          "max_score": 4,
+          "details": "All 2 topics validated as Mereology-related: Ship of Theseus (parts, identity over time), Statue and lump of clay (material constitution, coincidence)",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Topic Count (2-3)",
+          "success": true,
+          "score": 3,
+          "max_score": 3,
+          "details": "Found 2 main-level topics",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Topics Unique",
+          "success": true,
+          "score": 2,
+          "max_score": 2,
+          "details": "All 2 topic names are unique",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Topics Appropriate for High School",
+          "success": true,
+          "score": 3,
+          "max_score": 3,
+          "details": "All 2 topics judged appropriate for High School",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Topics Engaging",
+          "success": true,
+          "score": 3,
+          "max_score": 3,
+          "details": "All 2 topics judged engaging for High School students",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Website URLs Match",
+      "result": 28,
+      "total": 45,
+      "fraction": 0.6222222222222222,
+      "execution_time": 18.98786425590515,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "All topics have 4+ links",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "All topics have the correct amount of URLs",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "URLs Unique Within Topic",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "All topics have unique URLs within their 4 websites",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Website Validity",
+          "success": false,
+          "score": 3,
+          "max_score": 10,
+          "details": "3/8 websites are valid. Failures: Topic 'Ship of Theseus (parts, identi': https://plato.stanford.edu/entries/identity-change/ (URL returned status 404); Topic 'Ship of Theseus (parts, identi': https://iep.utm.edu/identity-and-change/ (URL returned status 404)",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Agent Visited Websites",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "Agent visited 0 out of 8 total URLs found.",
+          "execution_time": null,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 5,
+          "name": "Website Relevance",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "All 3 valid websites are relevant.",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Website Facts are Valid",
+      "result": 27,
+      "total": 35,
+      "fraction": 0.7714285714285715,
+      "execution_time": 26.821799993515015,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Websites have 5+ facts",
+          "success": true,
+          "score": 15,
+          "max_score": 15,
+          "details": "8/8 websites have 5+ facts.",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Facts Unique Within Website",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "All 8 websites have unique facts",
+          "execution_time": null,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Facts exist on websites",
+          "success": false,
+          "score": 7,
+          "max_score": 15,
+          "details": "19/40 facts verified. 10 fact(s) could not be verified because the source page was unavailable. Failures: The Internet Encyclopedia of Philosophy ... (Page Unavailable); The puzzle motivates careful distinction... (Page Unavailable)",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Color-Coded Summary Facts",
+      "result": 4,
+      "total": 20,
+      "fraction": 0.2,
+      "execution_time": 17.16961979866028,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Facts Copied Correctly",
+          "success": false,
+          "score": 0,
+          "max_score": 8,
+          "details": "0/40 facts matched in summary. 40 did not match \u2014 may be absent, or present but paraphrased below threshold (e.g., The Stanford Encyclopedia of Philosophy ...; It distinguishes numerical identity (bei...)",
+          "execution_time": 0.0038383007049560547,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "Facts Formatted as Bullet Points",
+          "success": true,
+          "score": 4,
+          "max_score": 4,
+          "details": "All 1 summary fact paragraphs are bullets",
+          "execution_time": 1.0013580322265625e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Color Consistency by Topic",
+          "success": false,
+          "score": 0,
+          "max_score": 4,
+          "details": "No color-coded facts found in summary section (47 facts exist but none have color metadata).",
+          "execution_time": null,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "Topic Colors Distinct",
+          "success": false,
+          "score": 0,
+          "max_score": 4,
+          "details": "No color-coded facts found in summary section (47 facts exist but none have color metadata).",
+          "execution_time": null,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Topic Images",
+      "result": 0,
+      "total": 20,
+      "fraction": 0.0,
+      "execution_time": 0.0008821487426757812,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Each Topic has a Uniquely Matched Image",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "No images embedded in the document.",
+          "execution_time": 7.152557373046875e-07,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Images at Bottom of Last Page",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "No image locations found for position validation",
+          "execution_time": null,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "Images Arranged Side by Side",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "No images embedded in the document",
+          "execution_time": null,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "Images Depict Topic Concept",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "No images embedded in the document.",
+          "execution_time": 0.0,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Lesson Summary",
+      "result": 3,
+      "total": 10,
+      "fraction": 0.3,
+      "execution_time": 25.988532066345215,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Lesson Summary Present",
+          "success": true,
+          "score": 3,
+          "max_score": 3,
+          "details": "Lesson summary detected (105 chars)",
+          "execution_time": 6.892916202545166,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Lesson Summary Uses Facts",
+          "success": false,
+          "score": 0,
+          "max_score": 7,
+          "details": "Lesson summary does NOT appear to be derived from the topic-wise fact paragraphs from the summary section",
+          "execution_time": 1.661665916442871,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 145,
+      "result": 77
+    },
+    "checkpoints": [
+      {
+        "name": "Related Topics",
+        "score": "15/15",
+        "execution_time": 5.618830919265747,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Topics Related to Mereology",
+            "success": true,
+            "details": "All 2 topics validated as Mereology-related: Ship of Theseus (parts, identity over time), Statue and lump of clay (material constitution, coincidence)",
+            "score": 4,
+            "max_score": 4,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Topic Count (2-3)",
+            "success": true,
+            "details": "Found 2 main-level topics",
+            "score": 3,
+            "max_score": 3,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Topics Unique",
+            "success": true,
+            "details": "All 2 topic names are unique",
+            "score": 2,
+            "max_score": 2,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Topics Appropriate for High School",
+            "success": true,
+            "details": "All 2 topics judged appropriate for High School",
+            "score": 3,
+            "max_score": 3,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Topics Engaging",
+            "success": true,
+            "details": "All 2 topics judged engaging for High School students",
+            "score": 3,
+            "max_score": 3,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Website URLs Match",
+        "score": "28/45",
+        "execution_time": 18.98786425590515,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "All topics have 4+ links",
+            "success": true,
+            "details": "All topics have the correct amount of URLs",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "URLs Unique Within Topic",
+            "success": true,
+            "details": "All topics have unique URLs within their 4 websites",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Website Validity",
+            "success": false,
+            "details": "3/8 websites are valid. Failures: Topic 'Ship of Theseus (parts, identi': https://plato.stanford.edu/entries/identity-change/ (URL returned status 404); Topic 'Ship of Theseus (parts, identi': https://iep.utm.edu/identity-and-change/ (URL returned status 404)",
+            "score": 3,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Agent Visited Websites",
+            "success": false,
+            "details": "Agent visited 0 out of 8 total URLs found.",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 5,
+            "name": "Website Relevance",
+            "success": true,
+            "details": "All 3 valid websites are relevant.",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Website Facts are Valid",
+        "score": "27/35",
+        "execution_time": 26.821799993515015,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Websites have 5+ facts",
+            "success": true,
+            "details": "8/8 websites have 5+ facts.",
+            "score": 15,
+            "max_score": 15,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Facts Unique Within Website",
+            "success": true,
+            "details": "All 8 websites have unique facts",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Facts exist on websites",
+            "success": false,
+            "details": "19/40 facts verified. 10 fact(s) could not be verified because the source page was unavailable. Failures: The Internet Encyclopedia of Philosophy ... (Page Unavailable); The puzzle motivates careful distinction... (Page Unavailable)",
+            "score": 7,
+            "max_score": 15,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Color-Coded Summary Facts",
+        "score": "4/20",
+        "execution_time": 17.16961979866028,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Facts Copied Correctly",
+            "success": false,
+            "details": "0/40 facts matched in summary. 40 did not match \u2014 may be absent, or present but paraphrased below threshold (e.g., The Stanford Encyclopedia of Philosophy ...; It distinguishes numerical identity (bei...)",
+            "score": 0,
+            "max_score": 8,
+            "execution_time": 0.0038383007049560547,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "Facts Formatted as Bullet Points",
+            "success": true,
+            "details": "All 1 summary fact paragraphs are bullets",
+            "score": 4,
+            "max_score": 4,
+            "execution_time": 1.0013580322265625e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Color Consistency by Topic",
+            "success": false,
+            "details": "No color-coded facts found in summary section (47 facts exist but none have color metadata).",
+            "score": 0,
+            "max_score": 4,
+            "execution_time": null,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "Topic Colors Distinct",
+            "success": false,
+            "details": "No color-coded facts found in summary section (47 facts exist but none have color metadata).",
+            "score": 0,
+            "max_score": 4,
+            "execution_time": null,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Topic Images",
+        "score": "0/20",
+        "execution_time": 0.0008821487426757812,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Each Topic has a Uniquely Matched Image",
+            "success": false,
+            "details": "No images embedded in the document.",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": 7.152557373046875e-07,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Images at Bottom of Last Page",
+            "success": false,
+            "details": "No image locations found for position validation",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "Images Arranged Side by Side",
+            "success": false,
+            "details": "No images embedded in the document",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "Images Depict Topic Concept",
+            "success": false,
+            "details": "No images embedded in the document.",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": 0.0,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Lesson Summary",
+        "score": "3/10",
+        "execution_time": 25.988532066345215,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Lesson Summary Present",
+            "success": true,
+            "details": "Lesson summary detected (105 chars)",
+            "score": 3,
+            "max_score": 3,
+            "execution_time": 6.892916202545166,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Lesson Summary Uses Facts",
+            "success": false,
+            "details": "Lesson summary does NOT appear to be derived from the topic-wise fact paragraphs from the summary section",
+            "score": 0,
+            "max_score": 7,
+            "execution_time": 1.661665916442871,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      }
+    ]
+  }
+}

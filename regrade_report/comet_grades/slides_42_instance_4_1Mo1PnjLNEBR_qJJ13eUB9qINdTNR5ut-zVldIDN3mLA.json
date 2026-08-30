@@ -1,0 +1,1283 @@
+{
+  "split": "slides_42",
+  "instance": 4,
+  "doc_id": "1Mo1PnjLNEBR_qJJ13eUB9qINdTNR5ut-zVldIDN3mLA",
+  "client_doc_id": null,
+  "task_family": "slides_42_personal_none_product_comparison",
+  "workspace_kind": "slides",
+  "status": "ok",
+  "seconds": 228.8,
+  "reward": 0.6842105263157895,
+  "score_result": 39,
+  "score_total": 57,
+  "score_fraction": 0.6842105263157895,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Title Slide Validation",
+      "result": 4,
+      "total": 6,
+      "fraction": 0.6666666666666666,
+      "execution_time": 12.585105180740356,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Title Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found title 'A Gift for Hiroshi!'",
+          "execution_time": 0.00030112266540527344,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Title Is Bold",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title text is bold",
+          "execution_time": 2.7179718017578125e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Subtitle Includes All Ink Brands",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Subtitle lists all 3 ink brands",
+          "execution_time": 6.29425048828125e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Portland Tattoo Image Found",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid Portland tattoo scene image found",
+          "execution_time": 12.541851043701172,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Title Left of Image",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Skipping position check: no valid Portland tattoo image",
+          "execution_time": 1.9073486328125e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 6,
+          "name": "Charcoal/Gold/Crimson Colors",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Portland tattoo aesthetic color found on slide (background uses deep charcoal)",
+          "execution_time": 4.38690185546875e-05,
+          "category": "fuzzy_match"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Challenge & Goal",
+      "result": 2,
+      "total": 2,
+      "fraction": 1.0,
+      "execution_time": 3.2941508293151855,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Explains Challenge",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found challenge explanation",
+          "execution_time": 1.8420360088348389,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Explains Goal",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found goal explanation",
+          "execution_time": 1.452089786529541,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Evaluation Criteria",
+      "result": 5,
+      "total": 5,
+      "fraction": 1.0,
+      "execution_time": 0.0002162456512451172,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Color vibrancy and consistency across skin tones",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found Color vibrancy and consistency across skin tones",
+          "execution_time": 6.29425048828125e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Ink longevity and resistance to fading over time",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found Ink longevity and resistance to fading over time",
+          "execution_time": 4.482269287109375e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Safety certifications and vegan/cruelty-free status",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found Safety certifications and vegan/cruelty-free status",
+          "execution_time": 3.981590270996094e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Viscosity and needle compatibility for different styles",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found Viscosity and needle compatibility for different styles",
+          "execution_time": 1.9073486328125e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "Range of available shades and mixing flexibility",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found Range of available shades and mixing flexibility",
+          "execution_time": 2.002716064453125e-05,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Device Slides",
+      "result": 16,
+      "total": 24,
+      "fraction": 0.6666666666666666,
+      "execution_time": 41.152796030044556,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Device 1 - Device Name as Title",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "The title is the device name (Intenze Ink)",
+          "execution_time": 1.5020370483398438e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Device 1 - Source Link(s) in Slide",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "The slide contains at least one source",
+          "execution_time": 0.0010807514190673828,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Device 1 - Product Images",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No images found on the slide",
+          "execution_time": 5.1021575927734375e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Device 1 - Product Images From Sources",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide images available to compare against source",
+          "execution_time": 4.202514171600342,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 5,
+          "name": "Device 2 - Device Name as Title",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "The title is the device name (Eternal Ink)",
+          "execution_time": 3.2901763916015625e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Device 2 - Source Link(s) in Slide",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "The slide contains at least one source",
+          "execution_time": 9.703636169433594e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Device 2 - Product Images",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No images found on the slide",
+          "execution_time": 3.5762786865234375e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "Device 2 - Product Images From Sources",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide images available to compare against source",
+          "execution_time": 6.899031162261963,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 9,
+          "name": "Device 3 - Device Name as Title",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "The title is the device name (Dynamic Ink)",
+          "execution_time": 1.9788742065429688e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 10,
+          "name": "Device 3 - Source Link(s) in Slide",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "The slide contains at least one source",
+          "execution_time": 5.984306335449219e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 11,
+          "name": "Device 3 - Product Images",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No images found on the slide",
+          "execution_time": 2.002716064453125e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 12,
+          "name": "Device 3 - Product Images From Sources",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide images available to compare against source",
+          "execution_time": 4.8973228931427,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 13,
+          "name": "Device 1 - Key Features",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Key features found for device 1",
+          "execution_time": 6.9141387939453125e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 14,
+          "name": "Device 1 - Pros",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Pros found for device 1",
+          "execution_time": 1.9073486328125e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 15,
+          "name": "Device 1 - Cons",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Cons found for device 1",
+          "execution_time": 9.5367431640625e-07,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 16,
+          "name": "Device 2 - Key Features",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Key features found for device 2",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 17,
+          "name": "Device 2 - Pros",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Pros found for device 2",
+          "execution_time": 9.5367431640625e-07,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 18,
+          "name": "Device 2 - Cons",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Cons found for device 2",
+          "execution_time": 7.152557373046875e-07,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 19,
+          "name": "Device 3 - Key Features",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Key features found for device 3",
+          "execution_time": 1.9073486328125e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 20,
+          "name": "Device 3 - Pros",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Pros found for device 3",
+          "execution_time": 9.5367431640625e-07,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 21,
+          "name": "Device 3 - Cons",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Cons found for device 3",
+          "execution_time": 9.5367431640625e-07,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 22,
+          "name": "Device 1 - Content From Sources",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "70.0% of listed features found in sources",
+          "execution_time": 0.0003681182861328125,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 23,
+          "name": "Device 2 - Content From Sources",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Only 50.0% of listed features is from sources",
+          "execution_time": 8.106231689453125e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 24,
+          "name": "Device 3 - Content From Sources",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Only 17.0% of listed features is from sources",
+          "execution_time": 4.291534423828125e-06,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Comparison Slide",
+      "result": 6,
+      "total": 13,
+      "fraction": 0.46153846153846156,
+      "execution_time": 145.40546584129333,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Table Has 3 Columns",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Table has 4 columns, expected 3",
+          "execution_time": 7.152557373046875e-07,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "All Ink Brands as Headers",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All ink brands found as column headers",
+          "execution_time": 8.606910705566406e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Found color vibrancy Row",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "The color vibrancy category is covered in table",
+          "execution_time": 1.0967254638671875e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Found ink longevity Row",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "The ink longevity category is covered in table",
+          "execution_time": 4.76837158203125e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Found safety certifications Row",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "The safety certifications category is covered in table",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 6,
+          "name": "Found viscosity Row",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "The viscosity category is covered in table",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 7,
+          "name": "Found range of shades Row",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "The range of shades category is covered in table",
+          "execution_time": 1.9073486328125e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 8,
+          "name": "Green, Yellow, and Red as Color Coding Scheme",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Unknown colors found in table: unknown",
+          "execution_time": 9.393692016601562e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 9,
+          "name": "color vibrancy - Correct Color Coding",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Colors are not correctly assigned for color vibrancy",
+          "execution_time": 5.984306335449219e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 10,
+          "name": "ink longevity - Correct Color Coding",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No table row located for ink longevity",
+          "execution_time": 9.5367431640625e-07,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 11,
+          "name": "safety certifications - Correct Color Coding",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No table row located for safety certifications",
+          "execution_time": 9.5367431640625e-07,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 12,
+          "name": "viscosity - Correct Color Coding",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No table row located for viscosity",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 13,
+          "name": "range of shades - Correct Color Coding",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No table row located for range of shades",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Recommendation Slide",
+      "result": 2,
+      "total": 3,
+      "fraction": 0.6666666666666666,
+      "execution_time": 19.07089614868164,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "All Ink Brands Mentioned",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All three correct ink brands discussed in the slide",
+          "execution_time": 5.3021931648254395,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Summaries Align with Comparison Data",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Some device summaries are inconsistent with the source information or missing",
+          "execution_time": 11.976401329040527,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Recommendations Based on Artist Styles",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All recommendations are valid",
+          "execution_time": 1.7922286987304688,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "name": "Overall Structure",
+      "result": 4,
+      "total": 4,
+      "fraction": 1.0,
+      "execution_time": 6.735899925231934,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Exactly 8 Slides",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found exactly 8 slides",
+          "execution_time": 7.3909759521484375e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Correct Titles and Order",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide titles and order are correct.",
+          "execution_time": 1.605525016784668,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Tone Is Creative and Respectful of the Craft",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Tone is creative/respectful/easy to understand",
+          "execution_time": 2.572516918182373,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Audience-Tailored Content",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Content is tailored to the stated audience",
+          "execution_time": 2.5577609539031982,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 57,
+      "result": 39
+    },
+    "checkpoints": [
+      {
+        "name": "Title Slide Validation",
+        "score": "4/6",
+        "execution_time": 12.585105180740356,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Title Match",
+            "success": true,
+            "details": "Found title 'A Gift for Hiroshi!'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.00030112266540527344,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Title Is Bold",
+            "success": true,
+            "details": "Title text is bold",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.7179718017578125e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Subtitle Includes All Ink Brands",
+            "success": true,
+            "details": "Subtitle lists all 3 ink brands",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.29425048828125e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Portland Tattoo Image Found",
+            "success": false,
+            "details": "No valid Portland tattoo scene image found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 12.541851043701172,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Title Left of Image",
+            "success": false,
+            "details": "Skipping position check: no valid Portland tattoo image",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 6,
+            "name": "Charcoal/Gold/Crimson Colors",
+            "success": true,
+            "details": "Portland tattoo aesthetic color found on slide (background uses deep charcoal)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.38690185546875e-05,
+            "category": "fuzzy_match"
+          }
+        ]
+      },
+      {
+        "name": "Challenge & Goal",
+        "score": "2/2",
+        "execution_time": 3.2941508293151855,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Explains Challenge",
+            "success": true,
+            "details": "Found challenge explanation",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.8420360088348389,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Explains Goal",
+            "success": true,
+            "details": "Found goal explanation",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.452089786529541,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Evaluation Criteria",
+        "score": "5/5",
+        "execution_time": 0.0002162456512451172,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Color vibrancy and consistency across skin tones",
+            "success": true,
+            "details": "Found Color vibrancy and consistency across skin tones",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.29425048828125e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Ink longevity and resistance to fading over time",
+            "success": true,
+            "details": "Found Ink longevity and resistance to fading over time",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.482269287109375e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Safety certifications and vegan/cruelty-free status",
+            "success": true,
+            "details": "Found Safety certifications and vegan/cruelty-free status",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.981590270996094e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Viscosity and needle compatibility for different styles",
+            "success": true,
+            "details": "Found Viscosity and needle compatibility for different styles",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "Range of available shades and mixing flexibility",
+            "success": true,
+            "details": "Found Range of available shades and mixing flexibility",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.002716064453125e-05,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Device Slides",
+        "score": "16/24",
+        "execution_time": 41.152796030044556,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Device 1 - Device Name as Title",
+            "success": true,
+            "details": "The title is the device name (Intenze Ink)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.5020370483398438e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Device 1 - Source Link(s) in Slide",
+            "success": true,
+            "details": "The slide contains at least one source",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0010807514190673828,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Device 1 - Product Images",
+            "success": false,
+            "details": "No images found on the slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 5.1021575927734375e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Device 1 - Product Images From Sources",
+            "success": false,
+            "details": "No slide images available to compare against source",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.202514171600342,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 5,
+            "name": "Device 2 - Device Name as Title",
+            "success": true,
+            "details": "The title is the device name (Eternal Ink)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.2901763916015625e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Device 2 - Source Link(s) in Slide",
+            "success": true,
+            "details": "The slide contains at least one source",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.703636169433594e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Device 2 - Product Images",
+            "success": false,
+            "details": "No images found on the slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.5762786865234375e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "Device 2 - Product Images From Sources",
+            "success": false,
+            "details": "No slide images available to compare against source",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 6.899031162261963,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 9,
+            "name": "Device 3 - Device Name as Title",
+            "success": true,
+            "details": "The title is the device name (Dynamic Ink)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9788742065429688e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 10,
+            "name": "Device 3 - Source Link(s) in Slide",
+            "success": true,
+            "details": "The slide contains at least one source",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.984306335449219e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 11,
+            "name": "Device 3 - Product Images",
+            "success": false,
+            "details": "No images found on the slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.002716064453125e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 12,
+            "name": "Device 3 - Product Images From Sources",
+            "success": false,
+            "details": "No slide images available to compare against source",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.8973228931427,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 13,
+            "name": "Device 1 - Key Features",
+            "success": true,
+            "details": "Key features found for device 1",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.9141387939453125e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 14,
+            "name": "Device 1 - Pros",
+            "success": true,
+            "details": "Pros found for device 1",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 15,
+            "name": "Device 1 - Cons",
+            "success": true,
+            "details": "Cons found for device 1",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 16,
+            "name": "Device 2 - Key Features",
+            "success": true,
+            "details": "Key features found for device 2",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 17,
+            "name": "Device 2 - Pros",
+            "success": true,
+            "details": "Pros found for device 2",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 18,
+            "name": "Device 2 - Cons",
+            "success": true,
+            "details": "Cons found for device 2",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.152557373046875e-07,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 19,
+            "name": "Device 3 - Key Features",
+            "success": true,
+            "details": "Key features found for device 3",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 20,
+            "name": "Device 3 - Pros",
+            "success": true,
+            "details": "Pros found for device 3",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 21,
+            "name": "Device 3 - Cons",
+            "success": true,
+            "details": "Cons found for device 3",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 22,
+            "name": "Device 1 - Content From Sources",
+            "success": true,
+            "details": "70.0% of listed features found in sources",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0003681182861328125,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 23,
+            "name": "Device 2 - Content From Sources",
+            "success": false,
+            "details": "Only 50.0% of listed features is from sources",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 8.106231689453125e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 24,
+            "name": "Device 3 - Content From Sources",
+            "success": false,
+            "details": "Only 17.0% of listed features is from sources",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.291534423828125e-06,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Comparison Slide",
+        "score": "6/13",
+        "execution_time": 145.40546584129333,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Table Has 3 Columns",
+            "success": false,
+            "details": "Table has 4 columns, expected 3",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 7.152557373046875e-07,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "All Ink Brands as Headers",
+            "success": true,
+            "details": "All ink brands found as column headers",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 8.606910705566406e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Found color vibrancy Row",
+            "success": true,
+            "details": "The color vibrancy category is covered in table",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.0967254638671875e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Found ink longevity Row",
+            "success": true,
+            "details": "The ink longevity category is covered in table",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.76837158203125e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Found safety certifications Row",
+            "success": true,
+            "details": "The safety certifications category is covered in table",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 6,
+            "name": "Found viscosity Row",
+            "success": true,
+            "details": "The viscosity category is covered in table",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 7,
+            "name": "Found range of shades Row",
+            "success": true,
+            "details": "The range of shades category is covered in table",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 8,
+            "name": "Green, Yellow, and Red as Color Coding Scheme",
+            "success": false,
+            "details": "Unknown colors found in table: unknown",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.393692016601562e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 9,
+            "name": "color vibrancy - Correct Color Coding",
+            "success": false,
+            "details": "Colors are not correctly assigned for color vibrancy",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 5.984306335449219e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 10,
+            "name": "ink longevity - Correct Color Coding",
+            "success": false,
+            "details": "No table row located for ink longevity",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 11,
+            "name": "safety certifications - Correct Color Coding",
+            "success": false,
+            "details": "No table row located for safety certifications",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 12,
+            "name": "viscosity - Correct Color Coding",
+            "success": false,
+            "details": "No table row located for viscosity",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 13,
+            "name": "range of shades - Correct Color Coding",
+            "success": false,
+            "details": "No table row located for range of shades",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Recommendation Slide",
+        "score": "2/3",
+        "execution_time": 19.07089614868164,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "All Ink Brands Mentioned",
+            "success": true,
+            "details": "All three correct ink brands discussed in the slide",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.3021931648254395,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Summaries Align with Comparison Data",
+            "success": false,
+            "details": "Some device summaries are inconsistent with the source information or missing",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 11.976401329040527,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Recommendations Based on Artist Styles",
+            "success": true,
+            "details": "All recommendations are valid",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.7922286987304688,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Overall Structure",
+        "score": "4/4",
+        "execution_time": 6.735899925231934,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Exactly 8 Slides",
+            "success": true,
+            "details": "Found exactly 8 slides",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.3909759521484375e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Correct Titles and Order",
+            "success": true,
+            "details": "Slide titles and order are correct.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.605525016784668,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Tone Is Creative and Respectful of the Craft",
+            "success": true,
+            "details": "Tone is creative/respectful/easy to understand",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.572516918182373,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Audience-Tailored Content",
+            "success": true,
+            "details": "Content is tailored to the stated audience",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.5577609539031982,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      }
+    ]
+  }
+}

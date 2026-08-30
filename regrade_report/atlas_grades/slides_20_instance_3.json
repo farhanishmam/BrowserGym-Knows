@@ -1,0 +1,892 @@
+{
+  "split": "slides_20",
+  "instance": 3,
+  "doc_id": "1DCMW7mzW1RAcMFGg-VLljkiFIWZ59JKQB622e3OuWIY",
+  "client_doc_id": null,
+  "task_family": "slides_20_Illustrated_Book_Report",
+  "workspace_kind": "slides",
+  "status": "ok",
+  "seconds": 16.2,
+  "reward": 0.4076923076923077,
+  "score_result": 53,
+  "score_total": 130,
+  "score_fraction": 0.4076923076923077,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Title Slide Validation",
+      "result": 6,
+      "total": 6,
+      "fraction": 1.0,
+      "execution_time": 2.628959894180298,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Name Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'Jane Austen' in title slide",
+          "execution_time": 1.9073486328125e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Book Title Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'Jane Eyre' in title slide",
+          "execution_time": 6.29425048828125e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Book Cover Photo",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found valid 'Jane Eyre' book cover image in title slide",
+          "execution_time": 2.6287879943847656,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Name at Bottom",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Name 'Jane Austen' correctly positioned in bottom 25% at y=7432550",
+          "execution_time": 2.3126602172851562e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 5,
+          "name": "Title Above Name",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title correctly positioned above name (title_y=5232125, name_y=7432550)",
+          "execution_time": 5.7220458984375e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 6,
+          "name": "Photo Above Both",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Photo correctly positioned above title and name (photo_y=152400)",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "structural"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Character Slides Validation",
+      "result": 47,
+      "total": 120,
+      "fraction": 0.39166666666666666,
+      "execution_time": 12.861654043197632,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Character 1 - Valid Character and Name as Title",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Character 'Jane Eyre' is in gold list and slide title matches character",
+          "execution_time": 0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Character 1 - Unique Background",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide has different background color from other character slides",
+          "execution_time": 5.245208740234375e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Character 1 - Bullet Point Count",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 3 bullet points (>= 3 required)",
+          "execution_time": 0,
+          "category": "structural"
+        },
+        {
+          "step_id": 4,
+          "name": "Character 1 - Characteristics Quality",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "3/3 text items describe characteristics (10/10 pts)",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Character 1 - Source Link at Bottom",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 1 source link(s) correctly positioned at bottom of slide",
+          "execution_time": 0,
+          "category": "spatial"
+        },
+        {
+          "step_id": 6,
+          "name": "Character 1 - Characteristics from Sources",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "3/3 characteristics supported by sources (10/10 pts). Found in https://www.sparknotes.com/lit/janeeyre/character/...; Found in https://www.sparknotes.com/lit/janeeyre/character/...; Found in https://www.sparknotes.com/lit/janeeyre/character/...",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 7,
+          "name": "Character 2 - Valid Character and Name as Title",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Character 'Edward Rochester' is in gold list and slide title matches character",
+          "execution_time": 0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "Character 2 - Unique Background",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide has different background color from other character slides",
+          "execution_time": 5.9604644775390625e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 9,
+          "name": "Character 2 - Bullet Point Count",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Found 0 bullet points (>= 3 required)",
+          "execution_time": 0,
+          "category": "structural"
+        },
+        {
+          "step_id": 10,
+          "name": "Character 2 - Characteristics Quality",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "1/1 text items describe characteristics (10/10 pts)",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 11,
+          "name": "Character 2 - Source Link at Bottom",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 1 source link(s) correctly positioned at bottom of slide",
+          "execution_time": 0,
+          "category": "spatial"
+        },
+        {
+          "step_id": 12,
+          "name": "Character 2 - Characteristics from Sources",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "1/1 characteristics supported by sources (10/10 pts). Found in https://www.sparknotes.com/lit/janeeyre/character/...",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 13,
+          "name": "Character 3 - Step 1",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Character slide not found",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 14,
+          "name": "Character 3 - Step 2",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Character slide not found",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 15,
+          "name": "Character 3 - Step 3",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Character slide not found",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 16,
+          "name": "Character 3 - Step 4",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "Character slide not found",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 17,
+          "name": "Character 3 - Step 5",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Character slide not found",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 18,
+          "name": "Character 3 - Step 6",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "Character slide not found",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 19,
+          "name": "Character 4 - Step 1",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Character slide not found",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 20,
+          "name": "Character 4 - Step 2",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Character slide not found",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 21,
+          "name": "Character 4 - Step 3",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Character slide not found",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 22,
+          "name": "Character 4 - Step 4",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "Character slide not found",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 23,
+          "name": "Character 4 - Step 5",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Character slide not found",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 24,
+          "name": "Character 4 - Step 6",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "Character slide not found",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 25,
+          "name": "Character 5 - Step 1",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Character slide not found",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 26,
+          "name": "Character 5 - Step 2",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Character slide not found",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 27,
+          "name": "Character 5 - Step 3",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Character slide not found",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 28,
+          "name": "Character 5 - Step 4",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "Character slide not found",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 29,
+          "name": "Character 5 - Step 5",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Character slide not found",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 30,
+          "name": "Character 5 - Step 6",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "Character slide not found",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Author Slide Validation",
+      "result": 0,
+      "total": 2,
+      "fraction": 0.0,
+      "execution_time": 0.0020821094512939453,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Author Name",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Neither 'Charlotte Bront\u00eb' nor 'Currer Bell' (pseudonym) found in author slide",
+          "execution_time": 2.288818359375e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Author Photo",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No images found in author slide",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "References Slide Validation",
+      "result": 0,
+      "total": 2,
+      "fraction": 0.0,
+      "execution_time": 0.0005631446838378906,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Reference Links Count",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Only found 1 unique links, need 3",
+          "execution_time": 3.790855407714844e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Links in Browsing History",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided to validate",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "execution_error"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 130,
+      "result": 53
+    },
+    "checkpoints": [
+      {
+        "name": "Title Slide Validation",
+        "score": "6/6",
+        "execution_time": 2.628959894180298,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Name Match",
+            "success": true,
+            "details": "Found 'Jane Austen' in title slide",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Book Title Match",
+            "success": true,
+            "details": "Found 'Jane Eyre' in title slide",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.29425048828125e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Book Cover Photo",
+            "success": true,
+            "details": "Found valid 'Jane Eyre' book cover image in title slide",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.6287879943847656,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Name at Bottom",
+            "success": true,
+            "details": "Name 'Jane Austen' correctly positioned in bottom 25% at y=7432550",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.3126602172851562e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 5,
+            "name": "Title Above Name",
+            "success": true,
+            "details": "Title correctly positioned above name (title_y=5232125, name_y=7432550)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.7220458984375e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 6,
+            "name": "Photo Above Both",
+            "success": true,
+            "details": "Photo correctly positioned above title and name (photo_y=152400)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "structural"
+          }
+        ]
+      },
+      {
+        "name": "Character Slides Validation",
+        "score": "47/120",
+        "execution_time": 12.861654043197632,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Character 1 - Valid Character and Name as Title",
+            "success": true,
+            "details": "Character 'Jane Eyre' is in gold list and slide title matches character",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Character 1 - Unique Background",
+            "success": true,
+            "details": "Slide has different background color from other character slides",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.245208740234375e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Character 1 - Bullet Point Count",
+            "success": true,
+            "details": "Found 3 bullet points (>= 3 required)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "structural"
+          },
+          {
+            "step_id": 4,
+            "name": "Character 1 - Characteristics Quality",
+            "success": true,
+            "details": "3/3 text items describe characteristics (10/10 pts)",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Character 1 - Source Link at Bottom",
+            "success": true,
+            "details": "All 1 source link(s) correctly positioned at bottom of slide",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "spatial"
+          },
+          {
+            "step_id": 6,
+            "name": "Character 1 - Characteristics from Sources",
+            "success": true,
+            "details": "3/3 characteristics supported by sources (10/10 pts). Found in https://www.sparknotes.com/lit/janeeyre/character/...; Found in https://www.sparknotes.com/lit/janeeyre/character/...; Found in https://www.sparknotes.com/lit/janeeyre/character/...",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 7,
+            "name": "Character 2 - Valid Character and Name as Title",
+            "success": true,
+            "details": "Character 'Edward Rochester' is in gold list and slide title matches character",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "Character 2 - Unique Background",
+            "success": true,
+            "details": "Slide has different background color from other character slides",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.9604644775390625e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 9,
+            "name": "Character 2 - Bullet Point Count",
+            "success": false,
+            "details": "Found 0 bullet points (>= 3 required)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "structural"
+          },
+          {
+            "step_id": 10,
+            "name": "Character 2 - Characteristics Quality",
+            "success": true,
+            "details": "1/1 text items describe characteristics (10/10 pts)",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 11,
+            "name": "Character 2 - Source Link at Bottom",
+            "success": true,
+            "details": "All 1 source link(s) correctly positioned at bottom of slide",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "spatial"
+          },
+          {
+            "step_id": 12,
+            "name": "Character 2 - Characteristics from Sources",
+            "success": true,
+            "details": "1/1 characteristics supported by sources (10/10 pts). Found in https://www.sparknotes.com/lit/janeeyre/character/...",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 13,
+            "name": "Character 3 - Step 1",
+            "success": false,
+            "details": "Character slide not found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 14,
+            "name": "Character 3 - Step 2",
+            "success": false,
+            "details": "Character slide not found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 15,
+            "name": "Character 3 - Step 3",
+            "success": false,
+            "details": "Character slide not found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 16,
+            "name": "Character 3 - Step 4",
+            "success": false,
+            "details": "Character slide not found",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 17,
+            "name": "Character 3 - Step 5",
+            "success": false,
+            "details": "Character slide not found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 18,
+            "name": "Character 3 - Step 6",
+            "success": false,
+            "details": "Character slide not found",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 19,
+            "name": "Character 4 - Step 1",
+            "success": false,
+            "details": "Character slide not found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 20,
+            "name": "Character 4 - Step 2",
+            "success": false,
+            "details": "Character slide not found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 21,
+            "name": "Character 4 - Step 3",
+            "success": false,
+            "details": "Character slide not found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 22,
+            "name": "Character 4 - Step 4",
+            "success": false,
+            "details": "Character slide not found",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 23,
+            "name": "Character 4 - Step 5",
+            "success": false,
+            "details": "Character slide not found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 24,
+            "name": "Character 4 - Step 6",
+            "success": false,
+            "details": "Character slide not found",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 25,
+            "name": "Character 5 - Step 1",
+            "success": false,
+            "details": "Character slide not found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 26,
+            "name": "Character 5 - Step 2",
+            "success": false,
+            "details": "Character slide not found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 27,
+            "name": "Character 5 - Step 3",
+            "success": false,
+            "details": "Character slide not found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 28,
+            "name": "Character 5 - Step 4",
+            "success": false,
+            "details": "Character slide not found",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 29,
+            "name": "Character 5 - Step 5",
+            "success": false,
+            "details": "Character slide not found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 30,
+            "name": "Character 5 - Step 6",
+            "success": false,
+            "details": "Character slide not found",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Author Slide Validation",
+        "score": "0/2",
+        "execution_time": 0.0020821094512939453,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Author Name",
+            "success": false,
+            "details": "Neither 'Charlotte Bront\u00eb' nor 'Currer Bell' (pseudonym) found in author slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.288818359375e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Author Photo",
+            "success": false,
+            "details": "No images found in author slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "References Slide Validation",
+        "score": "0/2",
+        "execution_time": 0.0005631446838378906,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Reference Links Count",
+            "success": false,
+            "details": "Only found 1 unique links, need 3",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.790855407714844e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Links in Browsing History",
+            "success": false,
+            "details": "No browsing history provided to validate",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "execution_error"
+          }
+        ]
+      }
+    ]
+  }
+}

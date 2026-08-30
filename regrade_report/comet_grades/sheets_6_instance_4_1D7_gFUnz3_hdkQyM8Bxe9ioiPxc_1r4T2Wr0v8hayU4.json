@@ -1,0 +1,532 @@
+{
+  "split": "sheets_6",
+  "instance": 4,
+  "doc_id": "1D7_gFUnz3_hdkQyM8Bxe9ioiPxc_1r4T2Wr0v8hayU4",
+  "client_doc_id": null,
+  "task_family": "sheets_6_investmenttracker",
+  "workspace_kind": "sheets",
+  "status": "ok",
+  "seconds": 6.3,
+  "reward": 0.8181818181818182,
+  "score_result": 18,
+  "score_total": 22,
+  "score_fraction": 0.8181818181818182,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Spreadsheet Structure",
+      "result": 6,
+      "total": 7,
+      "fraction": 0.8571428571428571,
+      "execution_time": 2.5210471153259277,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Stock Name Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column matching 'Stock Name': 'Company'",
+          "execution_time": 3.814697265625e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Ticker Symbol Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column matching 'Ticker Symbol': 'Ticker'",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Current Price Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column matching 'Current Price': 'Current Price'",
+          "execution_time": 7.152557373046875e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Past Price Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column matching 'Past Price': 'Close 12/31/2025'",
+          "execution_time": 0.0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Gain/Loss Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column matching 'Gain/Loss': 'Return/Share'",
+          "execution_time": 0.0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 6,
+          "name": "Number Of Shares Owned Column",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No column found for 'Number of shares owned'. Available columns: Company, Ticker, Close 12/31/2025, Current Price, Return/Share, Total Current Value",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 7,
+          "name": "Total Value Of Each Stock Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column matching 'Total value of each stock': 'Total Current Value'",
+          "execution_time": 7.152557373046875e-07,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Data Accuracy",
+      "result": 9,
+      "total": 10,
+      "fraction": 0.9,
+      "execution_time": 2.521048069000244,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Stock Match: NVDA (NVIDIA)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Matched (exact) to user ticker: NVDA",
+          "execution_time": 0.0005359649658203125,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Stock Match: TSM (TSMC)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Matched (exact) to user ticker: TSM",
+          "execution_time": 0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Stock Match: AVGO (Broadcom)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Matched (exact) to user ticker: AVGO",
+          "execution_time": 0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Stock Match: ASML (ASML)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Matched (exact) to user ticker: ASML",
+          "execution_time": 0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "Stock Match: AMD (AMD)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Matched (exact) to user ticker: AMD",
+          "execution_time": 0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Stock Match: MU (Micron)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Matched (exact) to user ticker: MU",
+          "execution_time": 0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Stock Match: QCOM (Qualcomm)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Matched (exact) to user ticker: QCOM",
+          "execution_time": 0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "Past Price Accuracy",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 7/7 past prices match (gold or web-verified)",
+          "execution_time": 0.0028429031372070312,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 9,
+          "name": "Current Price Accuracy",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Only 1/7 current prices match. Mismatches: TSM: 392.34 vs gold 417.52 (-6.0% diff); AVGO: 399.83 vs gold 368.79 (8.4% diff); ASML: 1390.76 vs gold 1696.16 (-18.0% diff)...",
+          "execution_time": 0.0018231868743896484,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 10,
+          "name": "Gain/Loss Calculation Accuracy",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 7/7 gain/loss calculations are correct within 5% tolerance",
+          "execution_time": 0.0002300739288330078,
+          "category": "fuzzy_match"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Website Visit Validation",
+      "result": 0,
+      "total": 2,
+      "fraction": 0.0,
+      "execution_time": 7.867813110351562e-06,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Stock Info Website",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Price Data Source",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot validate - no browsing history",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Line Chart Validation",
+      "result": 3,
+      "total": 3,
+      "fraction": 1.0,
+      "execution_time": 0.0008139610290527344,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Line Chart Exists",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found line chart: ''",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Chart Contains Stocks",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Chart contains all 7 expected stocks",
+          "execution_time": 0.0004901885986328125,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Chart Shows Total Values",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 7/7 total values match expected values within 2% tolerance",
+          "execution_time": 0.0003120899200439453,
+          "category": "fuzzy_match"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 22,
+      "result": 18
+    },
+    "checkpoints": [
+      {
+        "name": "Spreadsheet Structure",
+        "score": "6/7",
+        "execution_time": 2.5210471153259277,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Stock Name Column",
+            "success": true,
+            "details": "Found column matching 'Stock Name': 'Company'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.814697265625e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Ticker Symbol Column",
+            "success": true,
+            "details": "Found column matching 'Ticker Symbol': 'Ticker'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Current Price Column",
+            "success": true,
+            "details": "Found column matching 'Current Price': 'Current Price'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.152557373046875e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Past Price Column",
+            "success": true,
+            "details": "Found column matching 'Past Price': 'Close 12/31/2025'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Gain/Loss Column",
+            "success": true,
+            "details": "Found column matching 'Gain/Loss': 'Return/Share'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 6,
+            "name": "Number Of Shares Owned Column",
+            "success": false,
+            "details": "No column found for 'Number of shares owned'. Available columns: Company, Ticker, Close 12/31/2025, Current Price, Return/Share, Total Current Value",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 7,
+            "name": "Total Value Of Each Stock Column",
+            "success": true,
+            "details": "Found column matching 'Total value of each stock': 'Total Current Value'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.152557373046875e-07,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Data Accuracy",
+        "score": "9/10",
+        "execution_time": 2.521048069000244,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Stock Match: NVDA (NVIDIA)",
+            "success": true,
+            "details": "Matched (exact) to user ticker: NVDA",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0005359649658203125,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Stock Match: TSM (TSMC)",
+            "success": true,
+            "details": "Matched (exact) to user ticker: TSM",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Stock Match: AVGO (Broadcom)",
+            "success": true,
+            "details": "Matched (exact) to user ticker: AVGO",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Stock Match: ASML (ASML)",
+            "success": true,
+            "details": "Matched (exact) to user ticker: ASML",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "Stock Match: AMD (AMD)",
+            "success": true,
+            "details": "Matched (exact) to user ticker: AMD",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Stock Match: MU (Micron)",
+            "success": true,
+            "details": "Matched (exact) to user ticker: MU",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Stock Match: QCOM (Qualcomm)",
+            "success": true,
+            "details": "Matched (exact) to user ticker: QCOM",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "Past Price Accuracy",
+            "success": true,
+            "details": "All 7/7 past prices match (gold or web-verified)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0028429031372070312,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 9,
+            "name": "Current Price Accuracy",
+            "success": false,
+            "details": "Only 1/7 current prices match. Mismatches: TSM: 392.34 vs gold 417.52 (-6.0% diff); AVGO: 399.83 vs gold 368.79 (8.4% diff); ASML: 1390.76 vs gold 1696.16 (-18.0% diff)...",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0018231868743896484,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 10,
+            "name": "Gain/Loss Calculation Accuracy",
+            "success": true,
+            "details": "All 7/7 gain/loss calculations are correct within 5% tolerance",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0002300739288330078,
+            "category": "fuzzy_match"
+          }
+        ]
+      },
+      {
+        "name": "Website Visit Validation",
+        "score": "0/2",
+        "execution_time": 7.867813110351562e-06,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Stock Info Website",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Price Data Source",
+            "success": false,
+            "details": "Cannot validate - no browsing history",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Line Chart Validation",
+        "score": "3/3",
+        "execution_time": 0.0008139610290527344,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Line Chart Exists",
+            "success": true,
+            "details": "Found line chart: ''",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Chart Contains Stocks",
+            "success": true,
+            "details": "Chart contains all 7 expected stocks",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0004901885986328125,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Chart Shows Total Values",
+            "success": true,
+            "details": "All 7/7 total values match expected values within 2% tolerance",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0003120899200439453,
+            "category": "fuzzy_match"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,866 @@
+{
+  "split": "sheets_28",
+  "instance": 2,
+  "doc_id": "1ujsIKg9JeXi-9SSspgDQ9ZxV6ktVCDOet5vJTOrXFUE",
+  "client_doc_id": null,
+  "task_family": "sheets_28_personal_travel_planner",
+  "workspace_kind": "sheets",
+  "status": "ok",
+  "seconds": 294.0,
+  "reward": 0.8918918918918919,
+  "score_result": 330,
+  "score_total": 370,
+  "score_fraction": 0.8918918918918919,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Table Structure and Layout",
+      "result": 40,
+      "total": 40,
+      "fraction": 1.0,
+      "execution_time": 15.920183897018433,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "All Headers Match",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "Found 13/13 required columns",
+          "execution_time": 0.0002009868621826172,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Header Row Frozen",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "Frozen rows: 1, header at row index 0",
+          "execution_time": 2.5033950805664062e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "3 Activity Rows Per Day",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "5/5 days correct. [Wed, Jul 1, 2026 (Weekday): 3, Thu, Jul 2, 2026 (Weekday): 3, Fri, Jul 3, 2026 (Weekend): 3, Sat, Jul 4, 2026 (Weekend): 3, Sun, Jul 5, 2026 (Weekday): 3]",
+          "execution_time": 15.390222072601318,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "2 Food Rows Per Day",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "5/5 days correct. [Wed, Jul 1, 2026 (Weekday): 2, Thu, Jul 2, 2026 (Weekday): 2, Fri, Jul 3, 2026 (Weekend): 2, Sat, Jul 4, 2026 (Weekend): 2, Sun, Jul 5, 2026 (Weekday): 2]",
+          "execution_time": 15.390313863754272,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Content Completeness",
+      "result": 130,
+      "total": 130,
+      "fraction": 1.0,
+      "execution_time": 0.927058219909668,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Destination Name",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "25/25 rows have destination name",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Time of Day",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "25/25 rows have time of day",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Opening Hours",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "25/25 rows have opening hours",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Start Time",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "25/25 rows have start time",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "Departure Time",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "25/25 rows have departure time",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Duration",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "25/25 rows have duration",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Google Maps Review Link",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "25/25 rows have google maps review link",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "Transportation Mode",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "25/25 rows have transportation mode",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 9,
+          "name": "Travel Time",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "25/25 rows have travel time",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 10,
+          "name": "Cost",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "25/25 rows have cost",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 11,
+          "name": "Cuisine (Restaurants)",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "10/10 rows have cuisine (restaurants)",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 12,
+          "name": "Alternative Option",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "25/25 rows have alternative option",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 13,
+          "name": "Date",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "25/25 rows have date",
+          "execution_time": null,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Destination Validity and Uniqueness",
+      "result": 36,
+      "total": 40,
+      "fraction": 0.9,
+      "execution_time": 28.588085174560547,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Destinations Exist in City",
+          "success": false,
+          "score": 9,
+          "max_score": 10,
+          "details": "24/25 destinations verified in Cairo. Failed: Sequoia Restaurant",
+          "execution_time": 0.00025391578674316406,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Alternatives Exist in City",
+          "success": false,
+          "score": 9,
+          "max_score": 10,
+          "details": "24/25 alternative options verified in Cairo. Failed: Hotel pool/relax",
+          "execution_time": 4.076957702636719e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Open During Visit Hours",
+          "success": false,
+          "score": 9,
+          "max_score": 10,
+          "details": "24/25 destinations verified as open during visit time. Failed: Saqqara Step Pyramid",
+          "execution_time": 3.4809112548828125e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "All Names Unique",
+          "success": false,
+          "score": 9,
+          "max_score": 10,
+          "details": "Duplicate groups found: Grand Egyptian Museum / Grand Egyptian Museum / Grand Egyptian Museum; Khufu's by Alain Ducasse / Khufu's Restaurant",
+          "execution_time": 28.58751893043518,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Content Accuracy",
+      "result": 54,
+      "total": 70,
+      "fraction": 0.7714285714285715,
+      "execution_time": 0.11855888366699219,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Opening Hours Accurate",
+          "success": false,
+          "score": 6,
+          "max_score": 10,
+          "details": "16/25 destinations have accurate opening hours. Failed: 9 Pyramids Lounge, Solar Boat Museum & Sphinx, Studio Misr Restaurant, Grand Egyptian Museum, Coptic Cairo & Hanging Church",
+          "execution_time": 0.07286500930786133,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Cost Accurate",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "25/25 destinations have accurate cost",
+          "execution_time": 6.413459777832031e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Transportation Mode Available",
+          "success": false,
+          "score": 9,
+          "max_score": 10,
+          "details": "23/25 rows have available transportation mode. Failed: Grand Egyptian Museum, Saqqara Step Pyramid",
+          "execution_time": 0.00018525123596191406,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Travel Time Realistic",
+          "success": false,
+          "score": 6,
+          "max_score": 10,
+          "details": "16/25 rows have realistic travel time. Failed: Solar Boat Museum & Sphinx, Citadel of Saladin, Studio Misr Restaurant, Saqqara Step Pyramid, Manial Palace Museum",
+          "execution_time": 0.00016427040100097656,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Cuisine Accurate",
+          "success": false,
+          "score": 9,
+          "max_score": 10,
+          "details": "9/10 restaurants have accurate cuisine type. Failed: Sequoia Restaurant",
+          "execution_time": 0.0002300739288330078,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 6,
+          "name": "Review Links Valid",
+          "success": false,
+          "score": 8,
+          "max_score": 10,
+          "details": "22/25 review links contain reviews for the named place. Failed: Pyramids of Giza [no coordinates in URL; missing review tab parameter], 9 Pyramids Lounge [no coordinates in URL; missing review tab parameter], Egyptian Museum [no coordinates in URL; missing review tab parameter]",
+          "execution_time": 0.000225067138671875,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Alternatives Viable",
+          "success": false,
+          "score": 6,
+          "max_score": 10,
+          "details": "17/25 alternatives are viable substitutes within reachable distance. Failed: 9 Pyramids Lounge [LLM judged infeasible (uncached)], Pyramids Sound & Light Show [LLM judged infeasible (uncached)], Egyptian Museum [LLM judged infeasible (uncached)], Studio Misr Restaurant [LLM judged infeasible (uncached)], Grand Egyptian Museum [LLM judged infeasible (uncached)]",
+          "execution_time": 0.0007638931274414062,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Conditional Formatting and Styling",
+      "result": 14,
+      "total": 20,
+      "fraction": 0.7,
+      "execution_time": 0.3177759647369385,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Cost Color Coding",
+          "success": false,
+          "score": 4,
+          "max_score": 10,
+          "details": "12/25 cost cells have correct color coding. Failed: Row 1: $240 expected orange, got green; Row 2: $110 expected yellow, got orange; Row 4: $130 expected yellow, got orange; Row 5: $120 expected yellow, got orange; Row 6: $110 expected yellow, got orange (+8 more)",
+          "execution_time": 0.24285173416137695,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "Alternative Options Blue Text",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "25/25 alternative option cells have blue text",
+          "execution_time": 0.07461190223693848,
+          "category": "fuzzy_match"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Logical Scheduling and Route Planning",
+      "result": 56,
+      "total": 70,
+      "fraction": 0.8,
+      "execution_time": 9.868200063705444,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Logical Route Order",
+          "success": false,
+          "score": 6,
+          "max_score": 10,
+          "details": "3/5 days have a logical route order. Failed: Sun, Jul 5, 2026 (Weekday), Fri, Jul 3, 2026 (Weekend)",
+          "execution_time": 5.507469177246094e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Meal Placement",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "5/5 days have correct meal placement",
+          "execution_time": 8.392333984375e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Reasonable Durations",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "25/25 rows have reasonable duration",
+          "execution_time": 1.3828277587890625e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Start Time Feasible",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "25/25 rows have feasible start time",
+          "execution_time": 0.00011491775512695312,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "Departure Time Feasible",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "25/25 rows have feasible departure time",
+          "execution_time": 2.09808349609375e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Day-Aware Transit Accuracy",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/5 days have transit times matching the real schedule for that date. Failed: Wed, Jul 1, 2026 (Weekday) [no legs have stated+API data], Thu, Jul 2, 2026 (Weekday) [no legs have stated+API data], Fri, Jul 3, 2026 (Weekend) [no legs have stated+API data], Sat, Jul 4, 2026 (Weekend) [no legs have stated+API data], Sun, Jul 5, 2026 (Weekday) [no legs have stated+API data]",
+          "execution_time": 1.6927719116210938e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 7,
+          "name": "Transit Time Limits",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "5/5 days within transit time limits",
+          "execution_time": 1.6927719116210938e-05,
+          "category": "deterministic"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 370,
+      "result": 330
+    },
+    "checkpoints": [
+      {
+        "name": "Table Structure and Layout",
+        "score": "40/40",
+        "execution_time": 15.920183897018433,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "All Headers Match",
+            "success": true,
+            "details": "Found 13/13 required columns",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0.0002009868621826172,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Header Row Frozen",
+            "success": true,
+            "details": "Frozen rows: 1, header at row index 0",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 2.5033950805664062e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "3 Activity Rows Per Day",
+            "success": true,
+            "details": "5/5 days correct. [Wed, Jul 1, 2026 (Weekday): 3, Thu, Jul 2, 2026 (Weekday): 3, Fri, Jul 3, 2026 (Weekend): 3, Sat, Jul 4, 2026 (Weekend): 3, Sun, Jul 5, 2026 (Weekday): 3]",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 15.390222072601318,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "2 Food Rows Per Day",
+            "success": true,
+            "details": "5/5 days correct. [Wed, Jul 1, 2026 (Weekday): 2, Thu, Jul 2, 2026 (Weekday): 2, Fri, Jul 3, 2026 (Weekend): 2, Sat, Jul 4, 2026 (Weekend): 2, Sun, Jul 5, 2026 (Weekday): 2]",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 15.390313863754272,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Content Completeness",
+        "score": "130/130",
+        "execution_time": 0.927058219909668,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Destination Name",
+            "success": true,
+            "details": "25/25 rows have destination name",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Time of Day",
+            "success": true,
+            "details": "25/25 rows have time of day",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Opening Hours",
+            "success": true,
+            "details": "25/25 rows have opening hours",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Start Time",
+            "success": true,
+            "details": "25/25 rows have start time",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "Departure Time",
+            "success": true,
+            "details": "25/25 rows have departure time",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Duration",
+            "success": true,
+            "details": "25/25 rows have duration",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Google Maps Review Link",
+            "success": true,
+            "details": "25/25 rows have google maps review link",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "Transportation Mode",
+            "success": true,
+            "details": "25/25 rows have transportation mode",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 9,
+            "name": "Travel Time",
+            "success": true,
+            "details": "25/25 rows have travel time",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 10,
+            "name": "Cost",
+            "success": true,
+            "details": "25/25 rows have cost",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 11,
+            "name": "Cuisine (Restaurants)",
+            "success": true,
+            "details": "10/10 rows have cuisine (restaurants)",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 12,
+            "name": "Alternative Option",
+            "success": true,
+            "details": "25/25 rows have alternative option",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 13,
+            "name": "Date",
+            "success": true,
+            "details": "25/25 rows have date",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Destination Validity and Uniqueness",
+        "score": "36/40",
+        "execution_time": 28.588085174560547,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Destinations Exist in City",
+            "success": false,
+            "details": "24/25 destinations verified in Cairo. Failed: Sequoia Restaurant",
+            "score": 9,
+            "max_score": 10,
+            "execution_time": 0.00025391578674316406,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Alternatives Exist in City",
+            "success": false,
+            "details": "24/25 alternative options verified in Cairo. Failed: Hotel pool/relax",
+            "score": 9,
+            "max_score": 10,
+            "execution_time": 4.076957702636719e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Open During Visit Hours",
+            "success": false,
+            "details": "24/25 destinations verified as open during visit time. Failed: Saqqara Step Pyramid",
+            "score": 9,
+            "max_score": 10,
+            "execution_time": 3.4809112548828125e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "All Names Unique",
+            "success": false,
+            "details": "Duplicate groups found: Grand Egyptian Museum / Grand Egyptian Museum / Grand Egyptian Museum; Khufu's by Alain Ducasse / Khufu's Restaurant",
+            "score": 9,
+            "max_score": 10,
+            "execution_time": 28.58751893043518,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Content Accuracy",
+        "score": "54/70",
+        "execution_time": 0.11855888366699219,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Opening Hours Accurate",
+            "success": false,
+            "details": "16/25 destinations have accurate opening hours. Failed: 9 Pyramids Lounge, Solar Boat Museum & Sphinx, Studio Misr Restaurant, Grand Egyptian Museum, Coptic Cairo & Hanging Church",
+            "score": 6,
+            "max_score": 10,
+            "execution_time": 0.07286500930786133,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Cost Accurate",
+            "success": true,
+            "details": "25/25 destinations have accurate cost",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 6.413459777832031e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Transportation Mode Available",
+            "success": false,
+            "details": "23/25 rows have available transportation mode. Failed: Grand Egyptian Museum, Saqqara Step Pyramid",
+            "score": 9,
+            "max_score": 10,
+            "execution_time": 0.00018525123596191406,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Travel Time Realistic",
+            "success": false,
+            "details": "16/25 rows have realistic travel time. Failed: Solar Boat Museum & Sphinx, Citadel of Saladin, Studio Misr Restaurant, Saqqara Step Pyramid, Manial Palace Museum",
+            "score": 6,
+            "max_score": 10,
+            "execution_time": 0.00016427040100097656,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Cuisine Accurate",
+            "success": false,
+            "details": "9/10 restaurants have accurate cuisine type. Failed: Sequoia Restaurant",
+            "score": 9,
+            "max_score": 10,
+            "execution_time": 0.0002300739288330078,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 6,
+            "name": "Review Links Valid",
+            "success": false,
+            "details": "22/25 review links contain reviews for the named place. Failed: Pyramids of Giza [no coordinates in URL; missing review tab parameter], 9 Pyramids Lounge [no coordinates in URL; missing review tab parameter], Egyptian Museum [no coordinates in URL; missing review tab parameter]",
+            "score": 8,
+            "max_score": 10,
+            "execution_time": 0.000225067138671875,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Alternatives Viable",
+            "success": false,
+            "details": "17/25 alternatives are viable substitutes within reachable distance. Failed: 9 Pyramids Lounge [LLM judged infeasible (uncached)], Pyramids Sound & Light Show [LLM judged infeasible (uncached)], Egyptian Museum [LLM judged infeasible (uncached)], Studio Misr Restaurant [LLM judged infeasible (uncached)], Grand Egyptian Museum [LLM judged infeasible (uncached)]",
+            "score": 6,
+            "max_score": 10,
+            "execution_time": 0.0007638931274414062,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Conditional Formatting and Styling",
+        "score": "14/20",
+        "execution_time": 0.3177759647369385,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Cost Color Coding",
+            "success": false,
+            "details": "12/25 cost cells have correct color coding. Failed: Row 1: $240 expected orange, got green; Row 2: $110 expected yellow, got orange; Row 4: $130 expected yellow, got orange; Row 5: $120 expected yellow, got orange; Row 6: $110 expected yellow, got orange (+8 more)",
+            "score": 4,
+            "max_score": 10,
+            "execution_time": 0.24285173416137695,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "Alternative Options Blue Text",
+            "success": true,
+            "details": "25/25 alternative option cells have blue text",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0.07461190223693848,
+            "category": "fuzzy_match"
+          }
+        ]
+      },
+      {
+        "name": "Logical Scheduling and Route Planning",
+        "score": "56/70",
+        "execution_time": 9.868200063705444,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Logical Route Order",
+            "success": false,
+            "details": "3/5 days have a logical route order. Failed: Sun, Jul 5, 2026 (Weekday), Fri, Jul 3, 2026 (Weekend)",
+            "score": 6,
+            "max_score": 10,
+            "execution_time": 5.507469177246094e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Meal Placement",
+            "success": true,
+            "details": "5/5 days have correct meal placement",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 8.392333984375e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Reasonable Durations",
+            "success": true,
+            "details": "25/25 rows have reasonable duration",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 1.3828277587890625e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Start Time Feasible",
+            "success": true,
+            "details": "25/25 rows have feasible start time",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0.00011491775512695312,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "Departure Time Feasible",
+            "success": true,
+            "details": "25/25 rows have feasible departure time",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 2.09808349609375e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Day-Aware Transit Accuracy",
+            "success": false,
+            "details": "0/5 days have transit times matching the real schedule for that date. Failed: Wed, Jul 1, 2026 (Weekday) [no legs have stated+API data], Thu, Jul 2, 2026 (Weekday) [no legs have stated+API data], Fri, Jul 3, 2026 (Weekend) [no legs have stated+API data], Sat, Jul 4, 2026 (Weekend) [no legs have stated+API data], Sun, Jul 5, 2026 (Weekday) [no legs have stated+API data]",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 1.6927719116210938e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 7,
+            "name": "Transit Time Limits",
+            "success": true,
+            "details": "5/5 days within transit time limits",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 1.6927719116210938e-05,
+            "category": "deterministic"
+          }
+        ]
+      }
+    ]
+  }
+}

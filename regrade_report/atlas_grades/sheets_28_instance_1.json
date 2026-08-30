@@ -1,0 +1,866 @@
+{
+  "split": "sheets_28",
+  "instance": 1,
+  "doc_id": "1DH_u_I0KK9LWvoY0cyXVO-Nj7TGPbd4-W8fYA0Vx9bk",
+  "client_doc_id": null,
+  "task_family": "sheets_28_personal_travel_planner",
+  "workspace_kind": "sheets",
+  "status": "ok",
+  "seconds": 151.1,
+  "reward": 0.02702702702702703,
+  "score_result": 10,
+  "score_total": 370,
+  "score_fraction": 0.02702702702702703,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Table Structure and Layout",
+      "result": 0,
+      "total": 40,
+      "fraction": 0.0,
+      "execution_time": 0.026388883590698242,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "All Headers Match",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "Found 0/13 required columns. Missing: ['Date', 'Time of Day', 'Destination', 'Cuisine', 'Opening Time', 'Start Time', 'Departure Time', 'Duration', 'Review Link', 'Transportation Mode', 'Travel Time', 'Cost', 'Alternative Option']",
+          "execution_time": 0.018131017684936523,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Header Row Frozen",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "Frozen rows: 1, header at row index 1",
+          "execution_time": 5.602836608886719e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "3 Activity Rows Per Day",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "Required columns not found",
+          "execution_time": 2.6941299438476562e-05,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "2 Food Rows Per Day",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "Required columns not found",
+          "execution_time": 3.123283386230469e-05,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Content Completeness",
+      "result": 0,
+      "total": 130,
+      "fraction": 0.0,
+      "execution_time": 0.014762163162231445,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Destination Name",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/14 rows have destination name. Missing: Row 1, Row 2, Row 3, Row 4, Row 5 (+9 more)",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Time of Day",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/14 rows have time of day. Missing: Row 1, Row 2, Row 3, Row 4, Row 5 (+9 more)",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Opening Hours",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/14 rows have opening hours. Missing: Row 1, Row 2, Row 3, Row 4, Row 5 (+9 more)",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Start Time",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/14 rows have start time. Missing: Row 1, Row 2, Row 3, Row 4, Row 5 (+9 more)",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "Departure Time",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/14 rows have departure time. Missing: Row 1, Row 2, Row 3, Row 4, Row 5 (+9 more)",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Duration",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/14 rows have duration. Missing: Row 1, Row 2, Row 3, Row 4, Row 5 (+9 more)",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Google Maps Review Link",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/14 rows have google maps review link. Missing: Row 1, Row 2, Row 3, Row 4, Row 5 (+9 more)",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "Transportation Mode",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/14 rows have transportation mode. Missing: Row 1, Row 2, Row 3, Row 4, Row 5 (+9 more)",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 9,
+          "name": "Travel Time",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/14 rows have travel time. Missing: Row 1, Row 2, Row 3, Row 4, Row 5 (+9 more)",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 10,
+          "name": "Cost",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/14 rows have cost. Missing: Row 1, Row 2, Row 3, Row 4, Row 5 (+9 more)",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 11,
+          "name": "Cuisine (Restaurants)",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/0 rows have cuisine (restaurants)",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 12,
+          "name": "Alternative Option",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/14 rows have alternative option. Missing: Row 1, Row 2, Row 3, Row 4, Row 5 (+9 more)",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 13,
+          "name": "Date",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/14 rows have date. Missing: Row 1, Row 2, Row 3, Row 4, Row 5 (+9 more)",
+          "execution_time": null,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Destination Validity and Uniqueness",
+      "result": 10,
+      "total": 40,
+      "fraction": 0.25,
+      "execution_time": 0.0001552104949951172,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Destinations Exist in City",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/14 destinations verified in Washington D.C. Failed: , , , , ",
+          "execution_time": 6.508827209472656e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Alternatives Exist in City",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "No alternatives to verify",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "Open During Visit Hours",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "No visit time data to verify",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "All Names Unique",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "All 0 names are unique",
+          "execution_time": 8.821487426757812e-06,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Content Accuracy",
+      "result": 0,
+      "total": 70,
+      "fraction": 0.0,
+      "execution_time": 2.8133392333984375e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Opening Hours Accurate",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "No opening hours to verify",
+          "execution_time": 1.9073486328125e-06,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Cost Accurate",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "No costs to verify",
+          "execution_time": 1.9073486328125e-06,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "Transportation Mode Available",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "No transportation modes to verify",
+          "execution_time": 1.9073486328125e-06,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "Travel Time Realistic",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "No travel times to verify",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 5,
+          "name": "Cuisine Accurate",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "No cuisine data to verify",
+          "execution_time": 1.9073486328125e-06,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 6,
+          "name": "Review Links Valid",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "No review links to verify",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 7,
+          "name": "Alternatives Viable",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "No alternatives to verify",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Conditional Formatting and Styling",
+      "result": 0,
+      "total": 20,
+      "fraction": 0.0,
+      "execution_time": 5.1975250244140625e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Cost Color Coding",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "Cost column not found",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 2,
+          "name": "Alternative Options Blue Text",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "Alternative Option column not found",
+          "execution_time": 9.5367431640625e-07,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Logical Scheduling and Route Planning",
+      "result": 0,
+      "total": 70,
+      "fraction": 0.0,
+      "execution_time": 8.606910705566406e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Logical Route Order",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "No route data to verify",
+          "execution_time": 0.0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Meal Placement",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/0 days have correct meal placement",
+          "execution_time": 4.0531158447265625e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Reasonable Durations",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/0 rows have reasonable duration",
+          "execution_time": 3.814697265625e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Start Time Feasible",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/0 rows have feasible start time",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "Departure Time Feasible",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/0 rows have feasible departure time",
+          "execution_time": 2.86102294921875e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Day-Aware Transit Accuracy",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "No day-aware transit data to verify",
+          "execution_time": 0.0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 7,
+          "name": "Transit Time Limits",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/0 days within transit time limits",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "deterministic"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 370,
+      "result": 10
+    },
+    "checkpoints": [
+      {
+        "name": "Table Structure and Layout",
+        "score": "0/40",
+        "execution_time": 0.026388883590698242,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "All Headers Match",
+            "success": false,
+            "details": "Found 0/13 required columns. Missing: ['Date', 'Time of Day', 'Destination', 'Cuisine', 'Opening Time', 'Start Time', 'Departure Time', 'Duration', 'Review Link', 'Transportation Mode', 'Travel Time', 'Cost', 'Alternative Option']",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.018131017684936523,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Header Row Frozen",
+            "success": false,
+            "details": "Frozen rows: 1, header at row index 1",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 5.602836608886719e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "3 Activity Rows Per Day",
+            "success": false,
+            "details": "Required columns not found",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 2.6941299438476562e-05,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "2 Food Rows Per Day",
+            "success": false,
+            "details": "Required columns not found",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 3.123283386230469e-05,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Content Completeness",
+        "score": "0/130",
+        "execution_time": 0.014762163162231445,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Destination Name",
+            "success": false,
+            "details": "0/14 rows have destination name. Missing: Row 1, Row 2, Row 3, Row 4, Row 5 (+9 more)",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Time of Day",
+            "success": false,
+            "details": "0/14 rows have time of day. Missing: Row 1, Row 2, Row 3, Row 4, Row 5 (+9 more)",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Opening Hours",
+            "success": false,
+            "details": "0/14 rows have opening hours. Missing: Row 1, Row 2, Row 3, Row 4, Row 5 (+9 more)",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Start Time",
+            "success": false,
+            "details": "0/14 rows have start time. Missing: Row 1, Row 2, Row 3, Row 4, Row 5 (+9 more)",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "Departure Time",
+            "success": false,
+            "details": "0/14 rows have departure time. Missing: Row 1, Row 2, Row 3, Row 4, Row 5 (+9 more)",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Duration",
+            "success": false,
+            "details": "0/14 rows have duration. Missing: Row 1, Row 2, Row 3, Row 4, Row 5 (+9 more)",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Google Maps Review Link",
+            "success": false,
+            "details": "0/14 rows have google maps review link. Missing: Row 1, Row 2, Row 3, Row 4, Row 5 (+9 more)",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "Transportation Mode",
+            "success": false,
+            "details": "0/14 rows have transportation mode. Missing: Row 1, Row 2, Row 3, Row 4, Row 5 (+9 more)",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 9,
+            "name": "Travel Time",
+            "success": false,
+            "details": "0/14 rows have travel time. Missing: Row 1, Row 2, Row 3, Row 4, Row 5 (+9 more)",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 10,
+            "name": "Cost",
+            "success": false,
+            "details": "0/14 rows have cost. Missing: Row 1, Row 2, Row 3, Row 4, Row 5 (+9 more)",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 11,
+            "name": "Cuisine (Restaurants)",
+            "success": false,
+            "details": "0/0 rows have cuisine (restaurants)",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 12,
+            "name": "Alternative Option",
+            "success": false,
+            "details": "0/14 rows have alternative option. Missing: Row 1, Row 2, Row 3, Row 4, Row 5 (+9 more)",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 13,
+            "name": "Date",
+            "success": false,
+            "details": "0/14 rows have date. Missing: Row 1, Row 2, Row 3, Row 4, Row 5 (+9 more)",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Destination Validity and Uniqueness",
+        "score": "10/40",
+        "execution_time": 0.0001552104949951172,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Destinations Exist in City",
+            "success": false,
+            "details": "0/14 destinations verified in Washington D.C. Failed: , , , , ",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 6.508827209472656e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Alternatives Exist in City",
+            "success": false,
+            "details": "No alternatives to verify",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "Open During Visit Hours",
+            "success": false,
+            "details": "No visit time data to verify",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "All Names Unique",
+            "success": true,
+            "details": "All 0 names are unique",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 8.821487426757812e-06,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Content Accuracy",
+        "score": "0/70",
+        "execution_time": 2.8133392333984375e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Opening Hours Accurate",
+            "success": false,
+            "details": "No opening hours to verify",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 1.9073486328125e-06,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Cost Accurate",
+            "success": false,
+            "details": "No costs to verify",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 1.9073486328125e-06,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "Transportation Mode Available",
+            "success": false,
+            "details": "No transportation modes to verify",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 1.9073486328125e-06,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "Travel Time Realistic",
+            "success": false,
+            "details": "No travel times to verify",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 5,
+            "name": "Cuisine Accurate",
+            "success": false,
+            "details": "No cuisine data to verify",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 1.9073486328125e-06,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 6,
+            "name": "Review Links Valid",
+            "success": false,
+            "details": "No review links to verify",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 7,
+            "name": "Alternatives Viable",
+            "success": false,
+            "details": "No alternatives to verify",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Conditional Formatting and Styling",
+        "score": "0/20",
+        "execution_time": 5.1975250244140625e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Cost Color Coding",
+            "success": false,
+            "details": "Cost column not found",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 2,
+            "name": "Alternative Options Blue Text",
+            "success": false,
+            "details": "Alternative Option column not found",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 9.5367431640625e-07,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Logical Scheduling and Route Planning",
+        "score": "0/70",
+        "execution_time": 8.606910705566406e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Logical Route Order",
+            "success": false,
+            "details": "No route data to verify",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Meal Placement",
+            "success": false,
+            "details": "0/0 days have correct meal placement",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 4.0531158447265625e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Reasonable Durations",
+            "success": false,
+            "details": "0/0 rows have reasonable duration",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 3.814697265625e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Start Time Feasible",
+            "success": false,
+            "details": "0/0 rows have feasible start time",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "Departure Time Feasible",
+            "success": false,
+            "details": "0/0 rows have feasible departure time",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 2.86102294921875e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Day-Aware Transit Accuracy",
+            "success": false,
+            "details": "No day-aware transit data to verify",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 7,
+            "name": "Transit Time Limits",
+            "success": false,
+            "details": "0/0 days within transit time limits",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "deterministic"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,866 @@
+{
+  "split": "sheets_28",
+  "instance": 1,
+  "doc_id": "1fuaf3zdX4sJpVUMhIEsbsGg_LZa3_2N49qQVWUWgfVM",
+  "client_doc_id": null,
+  "task_family": "sheets_28_personal_travel_planner",
+  "workspace_kind": "sheets",
+  "status": "ok",
+  "seconds": 274.1,
+  "reward": 0.9054054054054054,
+  "score_result": 335,
+  "score_total": 370,
+  "score_fraction": 0.9054054054054054,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Table Structure and Layout",
+      "result": 40,
+      "total": 40,
+      "fraction": 1.0,
+      "execution_time": 0.010403871536254883,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "All Headers Match",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "Found 13/13 required columns",
+          "execution_time": 2.7179718017578125e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Header Row Frozen",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "Frozen rows: 1, header at row index 0",
+          "execution_time": 3.814697265625e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "3 Activity Rows Per Day",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "3/3 days correct. [Tue May 5, 2026 (Weekday): 3, Wed May 6, 2026 (Weekday): 3, Thu May 7, 2026 (Weekday): 3]",
+          "execution_time": 0.010313987731933594,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "2 Food Rows Per Day",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "3/3 days correct. [Tue May 5, 2026 (Weekday): 2, Wed May 6, 2026 (Weekday): 2, Thu May 7, 2026 (Weekday): 2]",
+          "execution_time": 0.010323047637939453,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Content Completeness",
+      "result": 130,
+      "total": 130,
+      "fraction": 1.0,
+      "execution_time": 0.0007479190826416016,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Destination Name",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "15/15 rows have destination name",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Time of Day",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "15/15 rows have time of day",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Opening Hours",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "15/15 rows have opening hours",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Start Time",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "15/15 rows have start time",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "Departure Time",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "15/15 rows have departure time",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Duration",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "15/15 rows have duration",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Google Maps Review Link",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "15/15 rows have google maps review link",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "Transportation Mode",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "15/15 rows have transportation mode",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 9,
+          "name": "Travel Time",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "15/15 rows have travel time",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 10,
+          "name": "Cost",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "15/15 rows have cost",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 11,
+          "name": "Cuisine (Restaurants)",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "6/6 rows have cuisine (restaurants)",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 12,
+          "name": "Alternative Option",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "15/15 rows have alternative option",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 13,
+          "name": "Date",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "15/15 rows have date",
+          "execution_time": null,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Destination Validity and Uniqueness",
+      "result": 40,
+      "total": 40,
+      "fraction": 1.0,
+      "execution_time": 59.26892900466919,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Destinations Exist in City",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "15/15 destinations verified in Washington D.C",
+          "execution_time": 4.100799560546875e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Alternatives Exist in City",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "15/15 alternative options verified in Washington D.C",
+          "execution_time": 1.6927719116210938e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Open During Visit Hours",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "15/15 destinations verified as open during visit time",
+          "execution_time": 1.6927719116210938e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "All Names Unique",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "All 30 names are unique",
+          "execution_time": 59.268698930740356,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Content Accuracy",
+      "result": 56,
+      "total": 70,
+      "fraction": 0.8,
+      "execution_time": 0.000982046127319336,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Opening Hours Accurate",
+          "success": false,
+          "score": 9,
+          "max_score": 10,
+          "details": "14/15 destinations have accurate opening hours. Failed: Library of Congress",
+          "execution_time": 0.0005788803100585938,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Cost Accurate",
+          "success": false,
+          "score": 9,
+          "max_score": 10,
+          "details": "14/15 destinations have accurate cost. Failed: Rose's Luxury",
+          "execution_time": 3.0994415283203125e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Transportation Mode Available",
+          "success": false,
+          "score": 8,
+          "max_score": 10,
+          "details": "13/15 rows have available transportation mode. Failed: White House Visitor Center, National Gallery of Art",
+          "execution_time": 3.0994415283203125e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Travel Time Realistic",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "15/15 rows have realistic travel time",
+          "execution_time": 2.288818359375e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Cuisine Accurate",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "6/6 restaurants have accurate cuisine type",
+          "execution_time": 2.2172927856445312e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 6,
+          "name": "Review Links Valid",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/15 review links contain reviews for the named place. Failed: U.S. Capitol Tour [no coordinates in URL; missing review tab parameter], Good Stuff Eatery [no coordinates in URL; missing review tab parameter], Library of Congress [no coordinates in URL; missing review tab parameter], Rose's Luxury [no coordinates in URL; missing review tab parameter], U.S. Supreme Court [no coordinates in URL; missing review tab parameter]",
+          "execution_time": 5.1021575927734375e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Alternatives Viable",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "15/15 alternatives are viable substitutes within reachable distance",
+          "execution_time": 2.384185791015625e-05,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Conditional Formatting and Styling",
+      "result": 20,
+      "total": 20,
+      "fraction": 1.0,
+      "execution_time": 0.532275915145874,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Cost Color Coding",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "15/15 cost cells have correct color coding",
+          "execution_time": 0.198106050491333,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "Alternative Options Blue Text",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "15/15 alternative option cells have blue text",
+          "execution_time": 0.00014090538024902344,
+          "category": "fuzzy_match"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Logical Scheduling and Route Planning",
+      "result": 49,
+      "total": 70,
+      "fraction": 0.7,
+      "execution_time": 22.01613187789917,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Logical Route Order",
+          "success": false,
+          "score": 3,
+          "max_score": 10,
+          "details": "1/3 days have a logical route order. Failed: Thu May 7, 2026 (Weekday), Tue May 5, 2026 (Weekday)",
+          "execution_time": 0.00031304359436035156,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Meal Placement",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "3/3 days have correct meal placement",
+          "execution_time": 0.0013709068298339844,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Reasonable Durations",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "15/15 rows have reasonable duration",
+          "execution_time": 2.288818359375e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Start Time Feasible",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "15/15 rows have feasible start time",
+          "execution_time": 8.606910705566406e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "Departure Time Feasible",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "15/15 rows have feasible departure time",
+          "execution_time": 1.5020370483398438e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Day-Aware Transit Accuracy",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/3 days have transit times matching the real schedule for that date. Failed: Tue May 5, 2026 (Weekday) [no legs have stated+API data], Wed May 6, 2026 (Weekday) [no legs have stated+API data], Thu May 7, 2026 (Weekday) [no legs have stated+API data]",
+          "execution_time": 4.601478576660156e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 7,
+          "name": "Transit Time Limits",
+          "success": false,
+          "score": 6,
+          "max_score": 10,
+          "details": "2/3 days within transit time limits. Failed: Thu May 7, 2026 (Weekday): total 95 min > 90",
+          "execution_time": 2.5987625122070312e-05,
+          "category": "deterministic"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 370,
+      "result": 335
+    },
+    "checkpoints": [
+      {
+        "name": "Table Structure and Layout",
+        "score": "40/40",
+        "execution_time": 0.010403871536254883,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "All Headers Match",
+            "success": true,
+            "details": "Found 13/13 required columns",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 2.7179718017578125e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Header Row Frozen",
+            "success": true,
+            "details": "Frozen rows: 1, header at row index 0",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 3.814697265625e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "3 Activity Rows Per Day",
+            "success": true,
+            "details": "3/3 days correct. [Tue May 5, 2026 (Weekday): 3, Wed May 6, 2026 (Weekday): 3, Thu May 7, 2026 (Weekday): 3]",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0.010313987731933594,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "2 Food Rows Per Day",
+            "success": true,
+            "details": "3/3 days correct. [Tue May 5, 2026 (Weekday): 2, Wed May 6, 2026 (Weekday): 2, Thu May 7, 2026 (Weekday): 2]",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0.010323047637939453,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Content Completeness",
+        "score": "130/130",
+        "execution_time": 0.0007479190826416016,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Destination Name",
+            "success": true,
+            "details": "15/15 rows have destination name",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Time of Day",
+            "success": true,
+            "details": "15/15 rows have time of day",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Opening Hours",
+            "success": true,
+            "details": "15/15 rows have opening hours",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Start Time",
+            "success": true,
+            "details": "15/15 rows have start time",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "Departure Time",
+            "success": true,
+            "details": "15/15 rows have departure time",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Duration",
+            "success": true,
+            "details": "15/15 rows have duration",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Google Maps Review Link",
+            "success": true,
+            "details": "15/15 rows have google maps review link",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "Transportation Mode",
+            "success": true,
+            "details": "15/15 rows have transportation mode",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 9,
+            "name": "Travel Time",
+            "success": true,
+            "details": "15/15 rows have travel time",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 10,
+            "name": "Cost",
+            "success": true,
+            "details": "15/15 rows have cost",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 11,
+            "name": "Cuisine (Restaurants)",
+            "success": true,
+            "details": "6/6 rows have cuisine (restaurants)",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 12,
+            "name": "Alternative Option",
+            "success": true,
+            "details": "15/15 rows have alternative option",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 13,
+            "name": "Date",
+            "success": true,
+            "details": "15/15 rows have date",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Destination Validity and Uniqueness",
+        "score": "40/40",
+        "execution_time": 59.26892900466919,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Destinations Exist in City",
+            "success": true,
+            "details": "15/15 destinations verified in Washington D.C",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 4.100799560546875e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Alternatives Exist in City",
+            "success": true,
+            "details": "15/15 alternative options verified in Washington D.C",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 1.6927719116210938e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Open During Visit Hours",
+            "success": true,
+            "details": "15/15 destinations verified as open during visit time",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 1.6927719116210938e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "All Names Unique",
+            "success": true,
+            "details": "All 30 names are unique",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 59.268698930740356,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Content Accuracy",
+        "score": "56/70",
+        "execution_time": 0.000982046127319336,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Opening Hours Accurate",
+            "success": false,
+            "details": "14/15 destinations have accurate opening hours. Failed: Library of Congress",
+            "score": 9,
+            "max_score": 10,
+            "execution_time": 0.0005788803100585938,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Cost Accurate",
+            "success": false,
+            "details": "14/15 destinations have accurate cost. Failed: Rose's Luxury",
+            "score": 9,
+            "max_score": 10,
+            "execution_time": 3.0994415283203125e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Transportation Mode Available",
+            "success": false,
+            "details": "13/15 rows have available transportation mode. Failed: White House Visitor Center, National Gallery of Art",
+            "score": 8,
+            "max_score": 10,
+            "execution_time": 3.0994415283203125e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Travel Time Realistic",
+            "success": true,
+            "details": "15/15 rows have realistic travel time",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 2.288818359375e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Cuisine Accurate",
+            "success": true,
+            "details": "6/6 restaurants have accurate cuisine type",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 2.2172927856445312e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 6,
+            "name": "Review Links Valid",
+            "success": false,
+            "details": "0/15 review links contain reviews for the named place. Failed: U.S. Capitol Tour [no coordinates in URL; missing review tab parameter], Good Stuff Eatery [no coordinates in URL; missing review tab parameter], Library of Congress [no coordinates in URL; missing review tab parameter], Rose's Luxury [no coordinates in URL; missing review tab parameter], U.S. Supreme Court [no coordinates in URL; missing review tab parameter]",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 5.1021575927734375e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Alternatives Viable",
+            "success": true,
+            "details": "15/15 alternatives are viable substitutes within reachable distance",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 2.384185791015625e-05,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Conditional Formatting and Styling",
+        "score": "20/20",
+        "execution_time": 0.532275915145874,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Cost Color Coding",
+            "success": true,
+            "details": "15/15 cost cells have correct color coding",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0.198106050491333,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "Alternative Options Blue Text",
+            "success": true,
+            "details": "15/15 alternative option cells have blue text",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0.00014090538024902344,
+            "category": "fuzzy_match"
+          }
+        ]
+      },
+      {
+        "name": "Logical Scheduling and Route Planning",
+        "score": "49/70",
+        "execution_time": 22.01613187789917,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Logical Route Order",
+            "success": false,
+            "details": "1/3 days have a logical route order. Failed: Thu May 7, 2026 (Weekday), Tue May 5, 2026 (Weekday)",
+            "score": 3,
+            "max_score": 10,
+            "execution_time": 0.00031304359436035156,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Meal Placement",
+            "success": true,
+            "details": "3/3 days have correct meal placement",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0.0013709068298339844,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Reasonable Durations",
+            "success": true,
+            "details": "15/15 rows have reasonable duration",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 2.288818359375e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Start Time Feasible",
+            "success": true,
+            "details": "15/15 rows have feasible start time",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 8.606910705566406e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "Departure Time Feasible",
+            "success": true,
+            "details": "15/15 rows have feasible departure time",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 1.5020370483398438e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Day-Aware Transit Accuracy",
+            "success": false,
+            "details": "0/3 days have transit times matching the real schedule for that date. Failed: Tue May 5, 2026 (Weekday) [no legs have stated+API data], Wed May 6, 2026 (Weekday) [no legs have stated+API data], Thu May 7, 2026 (Weekday) [no legs have stated+API data]",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 4.601478576660156e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 7,
+            "name": "Transit Time Limits",
+            "success": false,
+            "details": "2/3 days within transit time limits. Failed: Thu May 7, 2026 (Weekday): total 95 min > 90",
+            "score": 6,
+            "max_score": 10,
+            "execution_time": 2.5987625122070312e-05,
+            "category": "deterministic"
+          }
+        ]
+      }
+    ]
+  }
+}

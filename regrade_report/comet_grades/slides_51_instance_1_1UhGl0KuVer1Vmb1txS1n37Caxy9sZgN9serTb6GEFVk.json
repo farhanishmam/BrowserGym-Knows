@@ -1,0 +1,883 @@
+{
+  "split": "slides_51",
+  "instance": 1,
+  "doc_id": "1UhGl0KuVer1Vmb1txS1n37Caxy9sZgN9serTb6GEFVk",
+  "client_doc_id": null,
+  "task_family": "slides_51_event_announcement_poster",
+  "workspace_kind": "slides",
+  "status": "ok",
+  "seconds": 8.7,
+  "reward": 0.5135135135135135,
+  "score_result": 95,
+  "score_total": 185,
+  "score_fraction": 0.5135135135135135,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Header & Subheader",
+      "result": 60,
+      "total": 65,
+      "fraction": 0.9230769230769231,
+      "execution_time": 0.00045013427734375,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Event Name at Top",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "y=0, threshold=1543050",
+          "execution_time": null,
+          "category": "spatial"
+        },
+        {
+          "step_id": 2,
+          "name": "Event Name Centered",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "alignment=START, box_center_x=2914050, slide_center=4572000",
+          "execution_time": null,
+          "category": "spatial"
+        },
+        {
+          "step_id": 3,
+          "name": "Event Name Bold",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Bold: yes",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Event Name Font Size >= 20",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Font size: 40pt",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "Event Name Black Color",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "r=0.00 g=0.00 b=0.00",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Event Name Text Content",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Header text: 'Foundations of Web Browser Internals'",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Subheader Below Header",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "sub_center=1663000, header_center=708000",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 8,
+          "name": "Subheader Left-Aligned",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "alignment=START, x=-61025, threshold=2286000",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 9,
+          "name": "Subheader Italic & Smaller Font",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Italic: yes, font: 18pt < header 40pt",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 10,
+          "name": "Subheader Contains Date",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "07/27/2026: found",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 11,
+          "name": "Subheader Contains Location",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Warnock...L101: found",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 12,
+          "name": "Subheader Contains Host",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "University of Utah: found",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 13,
+          "name": "Visual Contrast",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Size: 40pt vs 18pt | Bold vs italic: True vs True",
+          "execution_time": null,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Logo",
+      "result": 20,
+      "total": 20,
+      "fraction": 1.0,
+      "execution_time": 4.077569961547852,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "U of U Logo",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "VLM match against example logos: yes",
+          "execution_time": 4.077434062957764,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Logo Top Right",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "logo bbox (7863840,182880) vs top-right zone (5486400,0)",
+          "execution_time": 2.7894973754882812e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 3,
+          "name": "Logo Scale",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Scale: 2.3% of slide (appropriate)",
+          "execution_time": 4.0531158447265625e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 4,
+          "name": "Logo No Overlap with Header/Subheader",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Overlaps header: no (0%) | Overlaps subheader: no (0%)",
+          "execution_time": 6.580352783203125e-05,
+          "category": "spatial"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Central Body \u2014 Topic Background",
+      "result": 5,
+      "total": 30,
+      "fraction": 0.16666666666666666,
+      "execution_time": 4.013265132904053,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Body Summary in Central Area",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "No central text box contains a topic summary (1 candidate(s) checked), LLM: No. The text provides only logistical details such as the date, location, and host, without describing or explaining the event's subject matter.",
+          "execution_time": 1.7853288650512695,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "1-2 Paragraphs",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Paragraph count: 1",
+          "execution_time": 0.0002429485321044922,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Covers How Web Browsers Work",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "LLM: No. The text provides only logistical event details and does not reference web browsers or their operational mechanics.",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Tied to Pavel Panchekha's Work",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "LLM: No. The summary only provides logistical details (date, location, and host) and no information about the event's topic or content, making it impossibl | (grounded with 5000 chars of reference)",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Engaging Content",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "LLM: No. The text provides only basic logistical details without any information about the event's topic, speaker, or value to the audience.",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 6,
+          "name": "At Least 2 Relevant Cited Sources",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "Missing body text or speaker notes",
+          "execution_time": 7.152557373046875e-06,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Right Sidebar \u2014 Speaker Bio",
+      "result": 0,
+      "total": 30,
+      "fraction": 0.0,
+      "execution_time": 4.506111145019531e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Grey Sidebar Exists",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "Grey-filled shapes on right: 0 | Sidebar has grey fill: False",
+          "execution_time": 2.86102294921875e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "Sidebar Contains Text",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "Sidebar text length: 0 chars",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Speaker Affiliation Correct",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "No sidebar text",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 4,
+          "name": "Educational Background Accurate",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "No sidebar text",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 5,
+          "name": "3+ Professional Achievements",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "No sidebar text",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 6,
+          "name": "Connection to Web Browsers",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "No sidebar text",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Footer",
+      "result": 0,
+      "total": 15,
+      "fraction": 0.0,
+      "execution_time": 5.1021575927734375e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Footer at Bottom Right",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "No text box found in bottom-right area",
+          "execution_time": 0.0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "U of U Contact Info",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "Contact keyword matched: none",
+          "execution_time": 3.2901763916015625e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Pavel Panchekha's Webpage URL",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "Panchekha URL: not found",
+          "execution_time": 6.9141387939453125e-06,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Citations",
+      "result": 0,
+      "total": 15,
+      "fraction": 0.0,
+      "execution_time": 0.00015211105346679688,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Citations Present in Speaker Notes",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "Speaker notes: 0 chars | URLs in notes: 0",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Topic Sources",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "No URLs in speaker notes to evaluate",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 3,
+          "name": "Bio Sources",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "No URLs in speaker notes to evaluate",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "name": "Overall Structure",
+      "result": 10,
+      "total": 10,
+      "fraction": 1.0,
+      "execution_time": 3.719329833984375e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "No Overlapping Elements",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Non-overlapping: 3/3 (100%)",
+          "execution_time": 1.8835067749023438e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 2,
+          "name": "All Elements On Slide",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "On slide: 3/3 (100%)",
+          "execution_time": 6.9141387939453125e-06,
+          "category": "spatial"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 185,
+      "result": 95
+    },
+    "checkpoints": [
+      {
+        "name": "Header & Subheader",
+        "score": "60/65",
+        "execution_time": 0.00045013427734375,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Event Name at Top",
+            "success": true,
+            "details": "y=0, threshold=1543050",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "spatial"
+          },
+          {
+            "step_id": 2,
+            "name": "Event Name Centered",
+            "success": false,
+            "details": "alignment=START, box_center_x=2914050, slide_center=4572000",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "spatial"
+          },
+          {
+            "step_id": 3,
+            "name": "Event Name Bold",
+            "success": true,
+            "details": "Bold: yes",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Event Name Font Size >= 20",
+            "success": true,
+            "details": "Font size: 40pt",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "Event Name Black Color",
+            "success": true,
+            "details": "r=0.00 g=0.00 b=0.00",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Event Name Text Content",
+            "success": true,
+            "details": "Header text: 'Foundations of Web Browser Internals'",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Subheader Below Header",
+            "success": true,
+            "details": "sub_center=1663000, header_center=708000",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 8,
+            "name": "Subheader Left-Aligned",
+            "success": true,
+            "details": "alignment=START, x=-61025, threshold=2286000",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 9,
+            "name": "Subheader Italic & Smaller Font",
+            "success": true,
+            "details": "Italic: yes, font: 18pt < header 40pt",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 10,
+            "name": "Subheader Contains Date",
+            "success": true,
+            "details": "07/27/2026: found",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 11,
+            "name": "Subheader Contains Location",
+            "success": true,
+            "details": "Warnock...L101: found",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 12,
+            "name": "Subheader Contains Host",
+            "success": true,
+            "details": "University of Utah: found",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 13,
+            "name": "Visual Contrast",
+            "success": true,
+            "details": "Size: 40pt vs 18pt | Bold vs italic: True vs True",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Logo",
+        "score": "20/20",
+        "execution_time": 4.077569961547852,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "U of U Logo",
+            "success": true,
+            "details": "VLM match against example logos: yes",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 4.077434062957764,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Logo Top Right",
+            "success": true,
+            "details": "logo bbox (7863840,182880) vs top-right zone (5486400,0)",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 2.7894973754882812e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 3,
+            "name": "Logo Scale",
+            "success": true,
+            "details": "Scale: 2.3% of slide (appropriate)",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 4.0531158447265625e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 4,
+            "name": "Logo No Overlap with Header/Subheader",
+            "success": true,
+            "details": "Overlaps header: no (0%) | Overlaps subheader: no (0%)",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 6.580352783203125e-05,
+            "category": "spatial"
+          }
+        ]
+      },
+      {
+        "name": "Central Body \u2014 Topic Background",
+        "score": "5/30",
+        "execution_time": 4.013265132904053,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Body Summary in Central Area",
+            "success": false,
+            "details": "No central text box contains a topic summary (1 candidate(s) checked), LLM: No. The text provides only logistical details such as the date, location, and host, without describing or explaining the event's subject matter.",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": 1.7853288650512695,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "1-2 Paragraphs",
+            "success": true,
+            "details": "Paragraph count: 1",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 0.0002429485321044922,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Covers How Web Browsers Work",
+            "success": false,
+            "details": "LLM: No. The text provides only logistical event details and does not reference web browsers or their operational mechanics.",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Tied to Pavel Panchekha's Work",
+            "success": false,
+            "details": "LLM: No. The summary only provides logistical details (date, location, and host) and no information about the event's topic or content, making it impossibl | (grounded with 5000 chars of reference)",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Engaging Content",
+            "success": false,
+            "details": "LLM: No. The text provides only basic logistical details without any information about the event's topic, speaker, or value to the audience.",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 6,
+            "name": "At Least 2 Relevant Cited Sources",
+            "success": false,
+            "details": "Missing body text or speaker notes",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": 7.152557373046875e-06,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Right Sidebar \u2014 Speaker Bio",
+        "score": "0/30",
+        "execution_time": 4.506111145019531e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Grey Sidebar Exists",
+            "success": false,
+            "details": "Grey-filled shapes on right: 0 | Sidebar has grey fill: False",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": 2.86102294921875e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "Sidebar Contains Text",
+            "success": false,
+            "details": "Sidebar text length: 0 chars",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Speaker Affiliation Correct",
+            "success": false,
+            "details": "No sidebar text",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 4,
+            "name": "Educational Background Accurate",
+            "success": false,
+            "details": "No sidebar text",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 5,
+            "name": "3+ Professional Achievements",
+            "success": false,
+            "details": "No sidebar text",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 6,
+            "name": "Connection to Web Browsers",
+            "success": false,
+            "details": "No sidebar text",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Footer",
+        "score": "0/15",
+        "execution_time": 5.1021575927734375e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Footer at Bottom Right",
+            "success": false,
+            "details": "No text box found in bottom-right area",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": 0.0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "U of U Contact Info",
+            "success": false,
+            "details": "Contact keyword matched: none",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": 3.2901763916015625e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Pavel Panchekha's Webpage URL",
+            "success": false,
+            "details": "Panchekha URL: not found",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": 6.9141387939453125e-06,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Citations",
+        "score": "0/15",
+        "execution_time": 0.00015211105346679688,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Citations Present in Speaker Notes",
+            "success": false,
+            "details": "Speaker notes: 0 chars | URLs in notes: 0",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Topic Sources",
+            "success": false,
+            "details": "No URLs in speaker notes to evaluate",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 3,
+            "name": "Bio Sources",
+            "success": false,
+            "details": "No URLs in speaker notes to evaluate",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Overall Structure",
+        "score": "10/10",
+        "execution_time": 3.719329833984375e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "No Overlapping Elements",
+            "success": true,
+            "details": "Non-overlapping: 3/3 (100%)",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 1.8835067749023438e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 2,
+            "name": "All Elements On Slide",
+            "success": true,
+            "details": "On slide: 3/3 (100%)",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 6.9141387939453125e-06,
+            "category": "spatial"
+          }
+        ]
+      }
+    ]
+  }
+}

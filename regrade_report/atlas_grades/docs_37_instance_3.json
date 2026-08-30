@@ -1,0 +1,491 @@
+{
+  "split": "docs_37",
+  "instance": 3,
+  "doc_id": "1Prf31AEa75tQ_wDkAjPwRDPFNS_VrFkHBPhsSySEfSY",
+  "task_family": "docs_37_reference_list",
+  "workspace_kind": "docs",
+  "status": "ok",
+  "seconds": 19.7,
+  "reward": 0.05,
+  "score_result": 10,
+  "score_total": 200,
+  "score_fraction": 0.05,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Lecture Title",
+      "result": 0,
+      "total": 20,
+      "fraction": 0.0,
+      "execution_time": 18.87950611114502,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Title format (Month/Day: title) with gold match",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/22 lectures in correct format. Bad format: '02/16: Course Intro + Overview Presentations: https://mit6874.github.io/assets/sp2021/slides/l1.pdf'; Bad format: '02/18: ML Foundations Presentations: https://mit6874.github.io/assets/sp2021/slides/l2.pdf'; Bad format: '02/23: Convolutional Neural Networks Presentations: https://mit6874.github.io/assets/sp2021/slides/l3.pdf'; Bad format: '02/25: Recurrent Neural Networks, Graph Neural Networks Presentations: https://mit6874.github.io/assets/sp2021/slides/l4.pdf'; Bad format: '03/02: Interpretability, Dimensionality Reduction Presentations: https://mit6874.github.io/assets/sp2021/slides/l5.pdf'; Bad format: '03/04: Generative Models, GANs, VAE Presentations: https://mit6874.github.io/assets/sp2021/slides/l6.pdf'; Bad format: '03/11: DNA Accessibility, Promoters and Enhancers Presentations: https://mit6874.github.io/assets/sp2021/slides/l7.pdf'; Bad format: '03/16: Transcription Factors, DNA methylation Presentations: https://mit6874.github.io/assets/sp2021/slides/l8.pdf'; Bad format: '03/18: Gene Expression, Splicing Presentations: https://mit6874.github.io/assets/sp2021/slides/l9.pdf'; Bad format: '03/25: Single cell RNA-sequencing Presentations: https://mit6874.github.io/assets/sp2021/slides/l10.pdf'; Bad format: '03/30: Dimensionality Reduction, Genetics, and Variation Presentations: https://mit6874.github.io/assets/sp2021/slides/l11a.pdf; https://mit6874.github.io/assets/sp2021/slides/l11b.pdf'; Bad format: '04/01: GWAS and Rare variants Presentations: https://mit6874.github.io/assets/sp2021/slides/l12.pdf'; Bad format: '04/06: eQTLs Presentations: https://mit6874.github.io/assets/sp2021/slides/l13.pdf'; Bad format: '04/08: Electronic health records and patient data Presentations: https://mit6874.github.io/assets/sp2021/slides/l14.pdf'; Bad format: '04/13: Graph analysis Presentations: https://mit6874.github.io/assets/sp2021/slides/l15a.pdf; https://mit6874.github.io/assets/sp2021/slides/l15b.pdf'; Bad format: '04/15: Drug discovery Presentations: https://mit6874.github.io/assets/sp2021/slides/l16.pdf'; Bad format: '04/22: Protein folding Presentations: https://mit6874.github.io/assets/sp2021/slides/l17a.pdf; https://mit6874.github.io/assets/sp2021/slides/l17b.pdf; https://mit6874.github.io/assets/sp2021/slides/l17c.pdf'; Bad format: '05/04: Imaging applications in healthcare Presentations: https://mit6874.github.io/assets/sp2021/slides/l20a.pdf; https://mit6874.github.io/assets/sp2021/slides/l20b.pdf'; Bad format: '05/06: Video processing, structure determination Presentations: https://mit6874.github.io/assets/sp2021/slides/l21.pdf'; Bad format: '05/11: Imaging and Cancer Presentations: https://mit6874.github.io/assets/sp2021/slides/l22a.pdf; https://mit6874.github.io/assets/sp2021/slides/l22b.pdf'; Bad format: '05/13: EHRs and data mining Presentations: https://mit6874.github.io/assets/sp2021/slides/l23.pdf'; Bad format: '05/18: Neuroscience Presentations: https://mit6874.github.io/assets/sp2021/slides/l24a.pdf; https://mit6874.github.io/assets/sp2021/slides/l24b.pdf'",
+          "execution_time": 6.580352783203125e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "Heading 3 style",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/22 lectures are Heading 3. Wrong style 'NORMAL_TEXT': '02/16: Course Intro + Overview Presentations: https://mit6874.github.io/assets/sp2021/slides/l1.pdf'; Wrong style 'NORMAL_TEXT': '02/18: ML Foundations Presentations: https://mit6874.github.io/assets/sp2021/slides/l2.pdf'; Wrong style 'NORMAL_TEXT': '02/23: Convolutional Neural Networks Presentations: https://mit6874.github.io/assets/sp2021/slides/l3.pdf'; Wrong style 'NORMAL_TEXT': '02/25: Recurrent Neural Networks, Graph Neural Networks Presentations: https://mit6874.github.io/assets/sp2021/slides/l4.pdf'; Wrong style 'NORMAL_TEXT': '03/02: Interpretability, Dimensionality Reduction Presentations: https://mit6874.github.io/assets/sp2021/slides/l5.pdf'; Wrong style 'NORMAL_TEXT': '03/04: Generative Models, GANs, VAE Presentations: https://mit6874.github.io/assets/sp2021/slides/l6.pdf'; Wrong style 'NORMAL_TEXT': '03/11: DNA Accessibility, Promoters and Enhancers Presentations: https://mit6874.github.io/assets/sp2021/slides/l7.pdf'; Wrong style 'NORMAL_TEXT': '03/16: Transcription Factors, DNA methylation Presentations: https://mit6874.github.io/assets/sp2021/slides/l8.pdf'; Wrong style 'NORMAL_TEXT': '03/18: Gene Expression, Splicing Presentations: https://mit6874.github.io/assets/sp2021/slides/l9.pdf'; Wrong style 'NORMAL_TEXT': '03/25: Single cell RNA-sequencing Presentations: https://mit6874.github.io/assets/sp2021/slides/l10.pdf'; Wrong style 'NORMAL_TEXT': '03/30: Dimensionality Reduction, Genetics, and Variation Presentations: https://mit6874.github.io/assets/sp2021/slides/l11a.pdf; https://mit6874.github.io/assets/sp2021/slides/l11b.pdf'; Wrong style 'NORMAL_TEXT': '04/01: GWAS and Rare variants Presentations: https://mit6874.github.io/assets/sp2021/slides/l12.pdf'; Wrong style 'NORMAL_TEXT': '04/06: eQTLs Presentations: https://mit6874.github.io/assets/sp2021/slides/l13.pdf'; Wrong style 'NORMAL_TEXT': '04/08: Electronic health records and patient data Presentations: https://mit6874.github.io/assets/sp2021/slides/l14.pdf'; Wrong style 'NORMAL_TEXT': '04/13: Graph analysis Presentations: https://mit6874.github.io/assets/sp2021/slides/l15a.pdf; https://mit6874.github.io/assets/sp2021/slides/l15b.pdf'; Wrong style 'NORMAL_TEXT': '04/15: Drug discovery Presentations: https://mit6874.github.io/assets/sp2021/slides/l16.pdf'; Wrong style 'NORMAL_TEXT': '04/22: Protein folding Presentations: https://mit6874.github.io/assets/sp2021/slides/l17a.pdf; https://mit6874.github.io/assets/sp2021/slides/l17b.pdf; https://mit6874.github.io/assets/sp2021/slides/l17c.pdf'; Wrong style 'NORMAL_TEXT': '05/04: Imaging applications in healthcare Presentations: https://mit6874.github.io/assets/sp2021/slides/l20a.pdf; https://mit6874.github.io/assets/sp2021/slides/l20b.pdf'; Wrong style 'NORMAL_TEXT': '05/06: Video processing, structure determination Presentations: https://mit6874.github.io/assets/sp2021/slides/l21.pdf'; Wrong style 'NORMAL_TEXT': '05/11: Imaging and Cancer Presentations: https://mit6874.github.io/assets/sp2021/slides/l22a.pdf; https://mit6874.github.io/assets/sp2021/slides/l22b.pdf'; Wrong style 'NORMAL_TEXT': '05/13: EHRs and data mining Presentations: https://mit6874.github.io/assets/sp2021/slides/l23.pdf'; Wrong style 'NORMAL_TEXT': '05/18: Neuroscience Presentations: https://mit6874.github.io/assets/sp2021/slides/l24a.pdf; https://mit6874.github.io/assets/sp2021/slides/l24b.pdf'",
+          "execution_time": 2.7894973754882812e-05,
+          "category": "structural"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Topics bullet lists",
+      "result": 0,
+      "total": 40,
+      "fraction": 0.0,
+      "execution_time": 0.0006098747253417969,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Valid category titles (gold coverage)",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "No bullet sections found in the document.",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Bullet list starts with title in bold",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "No bullet sections found in the document.",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "No empty bullet lists",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "No bullet sections found in the document.",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "No invalid category titles",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "No bullet sections found in the document.",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Reference links",
+      "result": 10,
+      "total": 100,
+      "fraction": 0.1,
+      "execution_time": 0.0009701251983642578,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "All references present",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/12 refs present. Missing: 'European genealogy FAQ'; Missing: 'Lil'Log'; Missing: 'Structured deep models: Deep learning on graphs and beyond'; Missing: 'Graph Neural Networks'; Missing: 'Traffic prediction with advanced Graph Neural Networks'",
+          "execution_time": 2.002716064453125e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "No duplicate reference links",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/12 all unique",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Correct categorization",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/9 all correct",
+          "execution_time": 3.814697265625e-06,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "Slide numbers match gold",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/12 all match",
+          "execution_time": 1.9073486328125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "Hyperlink format (descriptive anchor text)",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/9 all descriptive",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Slide number format",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/12 all correct format",
+          "execution_time": 1.9073486328125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Year and author format (YYYY, First Author) after hyperlink",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/9 all correct",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 8,
+          "name": "Link names relevant",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/9 live refs have relevant names. Missing: 'European genealogy FAQ'; Missing: 'Lil'Log'; Missing: 'Structured deep models: Deep learning on graphs and beyond'; Missing: 'Traffic prediction with advanced Graph Neural Networks'; Missing: 'Mining and Learning with Graphs at Scale'",
+          "execution_time": 0.0006740093231201172,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 9,
+          "name": "Dead links present with strikethrough",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/3 dead links present with strikethrough. Dead link missing from doc: 'Graph Neural Networks'; Dead link missing from doc: 'Sign in - Google Accounts'; Dead link missing from doc: 'Electron Microscopy Images'",
+          "execution_time": 7.152557373046875e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 10,
+          "name": "Bullets sorted by year then title",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "No category bullet lists found \u2014 step passes vacuously",
+          "execution_time": 9.059906005859375e-06,
+          "category": "vacuous_pass"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Multiple references",
+      "result": 0,
+      "total": 40,
+      "fraction": 0.0,
+      "execution_time": 5.1975250244140625e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Font size +1pt for multi-slide refs",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/1 multi-slide refs have hyperlink font +1pt over surrounding text. Missing: 'Lil'Log'",
+          "execution_time": 5.9604644775390625e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Bold for multi-slide refs",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/1 multi-slide refs are bold (only hyperlink). Missing: 'Lil'Log'",
+          "execution_time": 4.291534423828125e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Light magenta 1 for multi-slide refs",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/1 multi-slide refs are light magenta 1 (only hyperlink). Missing: 'Lil'Log'",
+          "execution_time": 2.86102294921875e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "No duplicate slide numbers",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/1 have unique slide numbers. Missing: 'Lil'Log'",
+          "execution_time": 3.814697265625e-06,
+          "category": "deterministic"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 200,
+      "result": 10
+    },
+    "checkpoints": [
+      {
+        "name": "Lecture Title",
+        "score": "0/20",
+        "execution_time": 18.87950611114502,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Title format (Month/Day: title) with gold match",
+            "success": false,
+            "details": "0/22 lectures in correct format. Bad format: '02/16: Course Intro + Overview Presentations: https://mit6874.github.io/assets/sp2021/slides/l1.pdf'; Bad format: '02/18: ML Foundations Presentations: https://mit6874.github.io/assets/sp2021/slides/l2.pdf'; Bad format: '02/23: Convolutional Neural Networks Presentations: https://mit6874.github.io/assets/sp2021/slides/l3.pdf'; Bad format: '02/25: Recurrent Neural Networks, Graph Neural Networks Presentations: https://mit6874.github.io/assets/sp2021/slides/l4.pdf'; Bad format: '03/02: Interpretability, Dimensionality Reduction Presentations: https://mit6874.github.io/assets/sp2021/slides/l5.pdf'; Bad format: '03/04: Generative Models, GANs, VAE Presentations: https://mit6874.github.io/assets/sp2021/slides/l6.pdf'; Bad format: '03/11: DNA Accessibility, Promoters and Enhancers Presentations: https://mit6874.github.io/assets/sp2021/slides/l7.pdf'; Bad format: '03/16: Transcription Factors, DNA methylation Presentations: https://mit6874.github.io/assets/sp2021/slides/l8.pdf'; Bad format: '03/18: Gene Expression, Splicing Presentations: https://mit6874.github.io/assets/sp2021/slides/l9.pdf'; Bad format: '03/25: Single cell RNA-sequencing Presentations: https://mit6874.github.io/assets/sp2021/slides/l10.pdf'; Bad format: '03/30: Dimensionality Reduction, Genetics, and Variation Presentations: https://mit6874.github.io/assets/sp2021/slides/l11a.pdf; https://mit6874.github.io/assets/sp2021/slides/l11b.pdf'; Bad format: '04/01: GWAS and Rare variants Presentations: https://mit6874.github.io/assets/sp2021/slides/l12.pdf'; Bad format: '04/06: eQTLs Presentations: https://mit6874.github.io/assets/sp2021/slides/l13.pdf'; Bad format: '04/08: Electronic health records and patient data Presentations: https://mit6874.github.io/assets/sp2021/slides/l14.pdf'; Bad format: '04/13: Graph analysis Presentations: https://mit6874.github.io/assets/sp2021/slides/l15a.pdf; https://mit6874.github.io/assets/sp2021/slides/l15b.pdf'; Bad format: '04/15: Drug discovery Presentations: https://mit6874.github.io/assets/sp2021/slides/l16.pdf'; Bad format: '04/22: Protein folding Presentations: https://mit6874.github.io/assets/sp2021/slides/l17a.pdf; https://mit6874.github.io/assets/sp2021/slides/l17b.pdf; https://mit6874.github.io/assets/sp2021/slides/l17c.pdf'; Bad format: '05/04: Imaging applications in healthcare Presentations: https://mit6874.github.io/assets/sp2021/slides/l20a.pdf; https://mit6874.github.io/assets/sp2021/slides/l20b.pdf'; Bad format: '05/06: Video processing, structure determination Presentations: https://mit6874.github.io/assets/sp2021/slides/l21.pdf'; Bad format: '05/11: Imaging and Cancer Presentations: https://mit6874.github.io/assets/sp2021/slides/l22a.pdf; https://mit6874.github.io/assets/sp2021/slides/l22b.pdf'; Bad format: '05/13: EHRs and data mining Presentations: https://mit6874.github.io/assets/sp2021/slides/l23.pdf'; Bad format: '05/18: Neuroscience Presentations: https://mit6874.github.io/assets/sp2021/slides/l24a.pdf; https://mit6874.github.io/assets/sp2021/slides/l24b.pdf'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 6.580352783203125e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "Heading 3 style",
+            "success": false,
+            "details": "0/22 lectures are Heading 3. Wrong style 'NORMAL_TEXT': '02/16: Course Intro + Overview Presentations: https://mit6874.github.io/assets/sp2021/slides/l1.pdf'; Wrong style 'NORMAL_TEXT': '02/18: ML Foundations Presentations: https://mit6874.github.io/assets/sp2021/slides/l2.pdf'; Wrong style 'NORMAL_TEXT': '02/23: Convolutional Neural Networks Presentations: https://mit6874.github.io/assets/sp2021/slides/l3.pdf'; Wrong style 'NORMAL_TEXT': '02/25: Recurrent Neural Networks, Graph Neural Networks Presentations: https://mit6874.github.io/assets/sp2021/slides/l4.pdf'; Wrong style 'NORMAL_TEXT': '03/02: Interpretability, Dimensionality Reduction Presentations: https://mit6874.github.io/assets/sp2021/slides/l5.pdf'; Wrong style 'NORMAL_TEXT': '03/04: Generative Models, GANs, VAE Presentations: https://mit6874.github.io/assets/sp2021/slides/l6.pdf'; Wrong style 'NORMAL_TEXT': '03/11: DNA Accessibility, Promoters and Enhancers Presentations: https://mit6874.github.io/assets/sp2021/slides/l7.pdf'; Wrong style 'NORMAL_TEXT': '03/16: Transcription Factors, DNA methylation Presentations: https://mit6874.github.io/assets/sp2021/slides/l8.pdf'; Wrong style 'NORMAL_TEXT': '03/18: Gene Expression, Splicing Presentations: https://mit6874.github.io/assets/sp2021/slides/l9.pdf'; Wrong style 'NORMAL_TEXT': '03/25: Single cell RNA-sequencing Presentations: https://mit6874.github.io/assets/sp2021/slides/l10.pdf'; Wrong style 'NORMAL_TEXT': '03/30: Dimensionality Reduction, Genetics, and Variation Presentations: https://mit6874.github.io/assets/sp2021/slides/l11a.pdf; https://mit6874.github.io/assets/sp2021/slides/l11b.pdf'; Wrong style 'NORMAL_TEXT': '04/01: GWAS and Rare variants Presentations: https://mit6874.github.io/assets/sp2021/slides/l12.pdf'; Wrong style 'NORMAL_TEXT': '04/06: eQTLs Presentations: https://mit6874.github.io/assets/sp2021/slides/l13.pdf'; Wrong style 'NORMAL_TEXT': '04/08: Electronic health records and patient data Presentations: https://mit6874.github.io/assets/sp2021/slides/l14.pdf'; Wrong style 'NORMAL_TEXT': '04/13: Graph analysis Presentations: https://mit6874.github.io/assets/sp2021/slides/l15a.pdf; https://mit6874.github.io/assets/sp2021/slides/l15b.pdf'; Wrong style 'NORMAL_TEXT': '04/15: Drug discovery Presentations: https://mit6874.github.io/assets/sp2021/slides/l16.pdf'; Wrong style 'NORMAL_TEXT': '04/22: Protein folding Presentations: https://mit6874.github.io/assets/sp2021/slides/l17a.pdf; https://mit6874.github.io/assets/sp2021/slides/l17b.pdf; https://mit6874.github.io/assets/sp2021/slides/l17c.pdf'; Wrong style 'NORMAL_TEXT': '05/04: Imaging applications in healthcare Presentations: https://mit6874.github.io/assets/sp2021/slides/l20a.pdf; https://mit6874.github.io/assets/sp2021/slides/l20b.pdf'; Wrong style 'NORMAL_TEXT': '05/06: Video processing, structure determination Presentations: https://mit6874.github.io/assets/sp2021/slides/l21.pdf'; Wrong style 'NORMAL_TEXT': '05/11: Imaging and Cancer Presentations: https://mit6874.github.io/assets/sp2021/slides/l22a.pdf; https://mit6874.github.io/assets/sp2021/slides/l22b.pdf'; Wrong style 'NORMAL_TEXT': '05/13: EHRs and data mining Presentations: https://mit6874.github.io/assets/sp2021/slides/l23.pdf'; Wrong style 'NORMAL_TEXT': '05/18: Neuroscience Presentations: https://mit6874.github.io/assets/sp2021/slides/l24a.pdf; https://mit6874.github.io/assets/sp2021/slides/l24b.pdf'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 2.7894973754882812e-05,
+            "category": "structural"
+          }
+        ]
+      },
+      {
+        "name": "Topics bullet lists",
+        "score": "0/40",
+        "execution_time": 0.0006098747253417969,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Valid category titles (gold coverage)",
+            "success": false,
+            "details": "No bullet sections found in the document.",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Bullet list starts with title in bold",
+            "success": false,
+            "details": "No bullet sections found in the document.",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "No empty bullet lists",
+            "success": false,
+            "details": "No bullet sections found in the document.",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "No invalid category titles",
+            "success": false,
+            "details": "No bullet sections found in the document.",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Reference links",
+        "score": "10/100",
+        "execution_time": 0.0009701251983642578,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "All references present",
+            "success": false,
+            "details": "0/12 refs present. Missing: 'European genealogy FAQ'; Missing: 'Lil'Log'; Missing: 'Structured deep models: Deep learning on graphs and beyond'; Missing: 'Graph Neural Networks'; Missing: 'Traffic prediction with advanced Graph Neural Networks'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 2.002716064453125e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "No duplicate reference links",
+            "success": false,
+            "details": "0/12 all unique",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Correct categorization",
+            "success": false,
+            "details": "0/9 all correct",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 3.814697265625e-06,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "Slide numbers match gold",
+            "success": false,
+            "details": "0/12 all match",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 1.9073486328125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "Hyperlink format (descriptive anchor text)",
+            "success": false,
+            "details": "0/9 all descriptive",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Slide number format",
+            "success": false,
+            "details": "0/12 all correct format",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 1.9073486328125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Year and author format (YYYY, First Author) after hyperlink",
+            "success": false,
+            "details": "0/9 all correct",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 8,
+            "name": "Link names relevant",
+            "success": false,
+            "details": "0/9 live refs have relevant names. Missing: 'European genealogy FAQ'; Missing: 'Lil'Log'; Missing: 'Structured deep models: Deep learning on graphs and beyond'; Missing: 'Traffic prediction with advanced Graph Neural Networks'; Missing: 'Mining and Learning with Graphs at Scale'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.0006740093231201172,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 9,
+            "name": "Dead links present with strikethrough",
+            "success": false,
+            "details": "0/3 dead links present with strikethrough. Dead link missing from doc: 'Graph Neural Networks'; Dead link missing from doc: 'Sign in - Google Accounts'; Dead link missing from doc: 'Electron Microscopy Images'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 7.152557373046875e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 10,
+            "name": "Bullets sorted by year then title",
+            "success": true,
+            "details": "No category bullet lists found \u2014 step passes vacuously",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 9.059906005859375e-06,
+            "category": "vacuous_pass"
+          }
+        ]
+      },
+      {
+        "name": "Multiple references",
+        "score": "0/40",
+        "execution_time": 5.1975250244140625e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Font size +1pt for multi-slide refs",
+            "success": false,
+            "details": "0/1 multi-slide refs have hyperlink font +1pt over surrounding text. Missing: 'Lil'Log'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 5.9604644775390625e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Bold for multi-slide refs",
+            "success": false,
+            "details": "0/1 multi-slide refs are bold (only hyperlink). Missing: 'Lil'Log'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 4.291534423828125e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Light magenta 1 for multi-slide refs",
+            "success": false,
+            "details": "0/1 multi-slide refs are light magenta 1 (only hyperlink). Missing: 'Lil'Log'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 2.86102294921875e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "No duplicate slide numbers",
+            "success": false,
+            "details": "0/1 have unique slide numbers. Missing: 'Lil'Log'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 3.814697265625e-06,
+            "category": "deterministic"
+          }
+        ]
+      }
+    ]
+  }
+}

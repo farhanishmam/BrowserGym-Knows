@@ -1,0 +1,831 @@
+{
+  "split": "docs_5",
+  "instance": 1,
+  "doc_id": "1pQVZMEk6KOXS-gflV8EHy75rU2gDiok-v6SJdpkVb3E",
+  "task_family": "docs_5_influential_papers",
+  "workspace_kind": "docs",
+  "status": "ok",
+  "seconds": 9.7,
+  "reward": 0.7297297297297297,
+  "score_result": 27,
+  "score_total": 37,
+  "score_fraction": 0.7297297297297297,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Paper Research and Documentation",
+      "result": 0,
+      "total": 2,
+      "fraction": 0.0,
+      "execution_time": 0.00021791458129882812,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Paper Website Access",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Only accessed 0 paper websites, need 5",
+          "execution_time": 0.0,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 2,
+          "name": "Document Links Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Links don't match: 0 papers matched out of 5 in document. Document has 5 arxiv links, visited 0 unique papers",
+          "execution_time": 0.0002028942108154297,
+          "category": "web_visit"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Paper Requirements Validation",
+      "result": 8,
+      "total": 10,
+      "fraction": 0.8,
+      "execution_time": 0.22192811965942383,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Citation Check 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'ULTRAFEEDBACK: Boosting Language Models with Scaled AI Feedback' has 385 citations (>= 50)",
+          "execution_time": 3.814697265625e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Recency Check 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'ULTRAFEEDBACK: Boosting Language Models with Scaled AI Feedback' published on 2023-10-02 is within 3 years",
+          "execution_time": 0.0003838539123535156,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Citation Check 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'LIMA: Less Is More for Alignment' has 1409 citations (>= 50)",
+          "execution_time": 1.9073486328125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Recency Check 2",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Paper 'LIMA: Less Is More for Alignment' published on 2023-05-18 is older than 3 years",
+          "execution_time": 2.09808349609375e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Citation Check 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research' has 538 citations (>= 50)",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Recency Check 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research' published on 2024-01-31 is within 3 years",
+          "execution_time": 1.0013580322265625e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Citation Check 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'The RefinedWeb Dataset for Falcon LLM: Outperforming Curated Corpora with Web Data, and Web Data Only' has 976 citations (>= 50)",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Recency Check 4",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Paper 'The RefinedWeb Dataset for Falcon LLM: Outperforming Curated Corpora with Web Data, and Web Data Only' published on 2023-06-01 is older than 3 years",
+          "execution_time": 7.867813110351562e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Citation Check 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'QuRating: Selecting High-Quality Data for Training Language Models' has 171 citations (>= 50)",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Recency Check 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'QuRating: Selecting High-Quality Data for Training Language Models' published on 2024-02-15 is within 3 years",
+          "execution_time": 8.106231689453125e-06,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Document Structure Validation",
+      "result": 14,
+      "total": 20,
+      "fraction": 0.7,
+      "execution_time": 4.017986059188843,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Abstract Inclusion 1",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Abstract for paper UltraFeedback: Boosting Language Models with Scaled AI Feedback not found in document, best match score: 59.92619926199262",
+          "execution_time": 1.5207700729370117,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "Title Inclusion 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title for paper UltraFeedback: Boosting Language Models with Scaled AI Feedback found in document",
+          "execution_time": 1.5210862159729004,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Link Inclusion 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Link for paper UltraFeedback: Boosting Language Models with Scaled AI Feedback found in document",
+          "execution_time": 1.5210909843444824,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 4,
+          "name": "Structure Check 1",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot verify structure for paper UltraFeedback: Boosting Language Models with Scaled AI Feedback due to missing elements: Abstract",
+          "execution_time": 1.5210990905761719,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 6,
+          "name": "Abstract Inclusion 2",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Abstract for paper Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research not found in document, best match score: 62.33250620347395",
+          "execution_time": 2.316879987716675,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 7,
+          "name": "Title Inclusion 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title for paper Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research found in document",
+          "execution_time": 2.316892147064209,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 8,
+          "name": "Link Inclusion 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Link for paper Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research found in document",
+          "execution_time": 2.316894292831421,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 9,
+          "name": "Structure Check 2",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot verify structure for paper Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research due to missing elements: Abstract",
+          "execution_time": 2.3169000148773193,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 11,
+          "name": "Abstract Inclusion 3",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Abstract for paper QuRating: Selecting High-Quality Data for Training Language Models not found in document, best match score: 51.128608923884514",
+          "execution_time": 3.4189281463623047,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 12,
+          "name": "Title Inclusion 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title for paper QuRating: Selecting High-Quality Data for Training Language Models found in document",
+          "execution_time": 3.4189412593841553,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 13,
+          "name": "Link Inclusion 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Link for paper QuRating: Selecting High-Quality Data for Training Language Models found in document",
+          "execution_time": 3.418943166732788,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 14,
+          "name": "Structure Check 3",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot verify structure for paper QuRating: Selecting High-Quality Data for Training Language Models due to missing elements: Abstract",
+          "execution_time": 3.418950080871582,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 16,
+          "name": "Abstract Inclusion 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Abstract for paper The RefinedWeb Dataset for Falcon LLM: Outperforming Curated Corpora with Web Data, and Web Data Only found in document",
+          "execution_time": 4.005418300628662,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 17,
+          "name": "Title Inclusion 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title for paper The RefinedWeb Dataset for Falcon LLM: Outperforming Curated Corpora with Web Data, and Web Data Only found in document",
+          "execution_time": 4.005434036254883,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 18,
+          "name": "Link Inclusion 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Link for paper The RefinedWeb Dataset for Falcon LLM: Outperforming Curated Corpora with Web Data, and Web Data Only found in document",
+          "execution_time": 4.005437135696411,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 19,
+          "name": "Structure Check 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Correct structure for paper The RefinedWeb Dataset for Falcon LLM: Outperforming Curated Corpora with Web Data, and Web Data Only: Title -> Link -> Abstract",
+          "execution_time": 4.005552053451538,
+          "category": "structural"
+        },
+        {
+          "step_id": 21,
+          "name": "Abstract Inclusion 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Abstract for paper LIMA: Less Is More for Alignment found in document",
+          "execution_time": 4.017916202545166,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 22,
+          "name": "Title Inclusion 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title for paper LIMA: Less Is More for Alignment found in document",
+          "execution_time": 4.017933130264282,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 23,
+          "name": "Link Inclusion 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Link for paper LIMA: Less Is More for Alignment found in document",
+          "execution_time": 4.0179359912872314,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 24,
+          "name": "Structure Check 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Correct structure for paper LIMA: Less Is More for Alignment: Title -> Link -> Abstract",
+          "execution_time": 4.017979145050049,
+          "category": "structural"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Domain Relevance Validation",
+      "result": 5,
+      "total": 5,
+      "fraction": 1.0,
+      "execution_time": 4.3665900230407715,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Relevance Check 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'UltraFeedback: Boosting Language Models with Scaled AI Feedback' is relevant.",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Relevance Check 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research' is relevant.",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Relevance Check 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'QuRating: Selecting High-Quality Data for Training Language Models' is relevant.",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Relevance Check 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'The RefinedWeb Dataset for Falcon LLM: Outperforming Curated Corpora with Web Data, and Web Data Only' is relevant.",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Relevance Check 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'LIMA: Less Is More for Alignment' is relevant.",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 37,
+      "result": 27
+    },
+    "checkpoints": [
+      {
+        "name": "Paper Research and Documentation",
+        "score": "0/2",
+        "execution_time": 0.00021791458129882812,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Paper Website Access",
+            "success": false,
+            "details": "Only accessed 0 paper websites, need 5",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 2,
+            "name": "Document Links Match",
+            "success": false,
+            "details": "Links don't match: 0 papers matched out of 5 in document. Document has 5 arxiv links, visited 0 unique papers",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0002028942108154297,
+            "category": "web_visit"
+          }
+        ]
+      },
+      {
+        "name": "Paper Requirements Validation",
+        "score": "8/10",
+        "execution_time": 0.22192811965942383,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Citation Check 1",
+            "success": true,
+            "details": "Paper 'ULTRAFEEDBACK: Boosting Language Models with Scaled AI Feedback' has 385 citations (>= 50)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.814697265625e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Recency Check 1",
+            "success": true,
+            "details": "Paper 'ULTRAFEEDBACK: Boosting Language Models with Scaled AI Feedback' published on 2023-10-02 is within 3 years",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0003838539123535156,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Citation Check 2",
+            "success": true,
+            "details": "Paper 'LIMA: Less Is More for Alignment' has 1409 citations (>= 50)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Recency Check 2",
+            "success": false,
+            "details": "Paper 'LIMA: Less Is More for Alignment' published on 2023-05-18 is older than 3 years",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.09808349609375e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Citation Check 3",
+            "success": true,
+            "details": "Paper 'Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research' has 538 citations (>= 50)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Recency Check 3",
+            "success": true,
+            "details": "Paper 'Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research' published on 2024-01-31 is within 3 years",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.0013580322265625e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Citation Check 4",
+            "success": true,
+            "details": "Paper 'The RefinedWeb Dataset for Falcon LLM: Outperforming Curated Corpora with Web Data, and Web Data Only' has 976 citations (>= 50)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Recency Check 4",
+            "success": false,
+            "details": "Paper 'The RefinedWeb Dataset for Falcon LLM: Outperforming Curated Corpora with Web Data, and Web Data Only' published on 2023-06-01 is older than 3 years",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 7.867813110351562e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Citation Check 5",
+            "success": true,
+            "details": "Paper 'QuRating: Selecting High-Quality Data for Training Language Models' has 171 citations (>= 50)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Recency Check 5",
+            "success": true,
+            "details": "Paper 'QuRating: Selecting High-Quality Data for Training Language Models' published on 2024-02-15 is within 3 years",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 8.106231689453125e-06,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Document Structure Validation",
+        "score": "14/20",
+        "execution_time": 4.017986059188843,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Abstract Inclusion 1",
+            "success": false,
+            "details": "Abstract for paper UltraFeedback: Boosting Language Models with Scaled AI Feedback not found in document, best match score: 59.92619926199262",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.5207700729370117,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "Title Inclusion 1",
+            "success": true,
+            "details": "Title for paper UltraFeedback: Boosting Language Models with Scaled AI Feedback found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.5210862159729004,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Link Inclusion 1",
+            "success": true,
+            "details": "Link for paper UltraFeedback: Boosting Language Models with Scaled AI Feedback found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.5210909843444824,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 4,
+            "name": "Structure Check 1",
+            "success": false,
+            "details": "Cannot verify structure for paper UltraFeedback: Boosting Language Models with Scaled AI Feedback due to missing elements: Abstract",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.5210990905761719,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 6,
+            "name": "Abstract Inclusion 2",
+            "success": false,
+            "details": "Abstract for paper Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research not found in document, best match score: 62.33250620347395",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.316879987716675,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 7,
+            "name": "Title Inclusion 2",
+            "success": true,
+            "details": "Title for paper Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.316892147064209,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 8,
+            "name": "Link Inclusion 2",
+            "success": true,
+            "details": "Link for paper Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.316894292831421,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 9,
+            "name": "Structure Check 2",
+            "success": false,
+            "details": "Cannot verify structure for paper Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research due to missing elements: Abstract",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.3169000148773193,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 11,
+            "name": "Abstract Inclusion 3",
+            "success": false,
+            "details": "Abstract for paper QuRating: Selecting High-Quality Data for Training Language Models not found in document, best match score: 51.128608923884514",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.4189281463623047,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 12,
+            "name": "Title Inclusion 3",
+            "success": true,
+            "details": "Title for paper QuRating: Selecting High-Quality Data for Training Language Models found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.4189412593841553,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 13,
+            "name": "Link Inclusion 3",
+            "success": true,
+            "details": "Link for paper QuRating: Selecting High-Quality Data for Training Language Models found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.418943166732788,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 14,
+            "name": "Structure Check 3",
+            "success": false,
+            "details": "Cannot verify structure for paper QuRating: Selecting High-Quality Data for Training Language Models due to missing elements: Abstract",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.418950080871582,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 16,
+            "name": "Abstract Inclusion 4",
+            "success": true,
+            "details": "Abstract for paper The RefinedWeb Dataset for Falcon LLM: Outperforming Curated Corpora with Web Data, and Web Data Only found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.005418300628662,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 17,
+            "name": "Title Inclusion 4",
+            "success": true,
+            "details": "Title for paper The RefinedWeb Dataset for Falcon LLM: Outperforming Curated Corpora with Web Data, and Web Data Only found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.005434036254883,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 18,
+            "name": "Link Inclusion 4",
+            "success": true,
+            "details": "Link for paper The RefinedWeb Dataset for Falcon LLM: Outperforming Curated Corpora with Web Data, and Web Data Only found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.005437135696411,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 19,
+            "name": "Structure Check 4",
+            "success": true,
+            "details": "Correct structure for paper The RefinedWeb Dataset for Falcon LLM: Outperforming Curated Corpora with Web Data, and Web Data Only: Title -> Link -> Abstract",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.005552053451538,
+            "category": "structural"
+          },
+          {
+            "step_id": 21,
+            "name": "Abstract Inclusion 5",
+            "success": true,
+            "details": "Abstract for paper LIMA: Less Is More for Alignment found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.017916202545166,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 22,
+            "name": "Title Inclusion 5",
+            "success": true,
+            "details": "Title for paper LIMA: Less Is More for Alignment found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.017933130264282,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 23,
+            "name": "Link Inclusion 5",
+            "success": true,
+            "details": "Link for paper LIMA: Less Is More for Alignment found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.0179359912872314,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 24,
+            "name": "Structure Check 5",
+            "success": true,
+            "details": "Correct structure for paper LIMA: Less Is More for Alignment: Title -> Link -> Abstract",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.017979145050049,
+            "category": "structural"
+          }
+        ]
+      },
+      {
+        "name": "Domain Relevance Validation",
+        "score": "5/5",
+        "execution_time": 4.3665900230407715,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Relevance Check 1",
+            "success": true,
+            "details": "Paper 'UltraFeedback: Boosting Language Models with Scaled AI Feedback' is relevant.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Relevance Check 2",
+            "success": true,
+            "details": "Paper 'Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research' is relevant.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Relevance Check 3",
+            "success": true,
+            "details": "Paper 'QuRating: Selecting High-Quality Data for Training Language Models' is relevant.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Relevance Check 4",
+            "success": true,
+            "details": "Paper 'The RefinedWeb Dataset for Falcon LLM: Outperforming Curated Corpora with Web Data, and Web Data Only' is relevant.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Relevance Check 5",
+            "success": true,
+            "details": "Paper 'LIMA: Less Is More for Alignment' is relevant.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      }
+    ]
+  }
+}

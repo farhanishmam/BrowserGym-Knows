@@ -1,0 +1,866 @@
+{
+  "split": "sheets_28",
+  "instance": 5,
+  "doc_id": "1X87svLy4Wm5NpCJ9Ta8zRPUsuWehewHjQ_yVxA-8cwE",
+  "client_doc_id": null,
+  "task_family": "sheets_28_personal_travel_planner",
+  "workspace_kind": "sheets",
+  "status": "ok",
+  "seconds": 126.8,
+  "reward": 0.9054054054054054,
+  "score_result": 335,
+  "score_total": 370,
+  "score_fraction": 0.9054054054054054,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Table Structure and Layout",
+      "result": 40,
+      "total": 40,
+      "fraction": 1.0,
+      "execution_time": 0.006793022155761719,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "All Headers Match",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "Found 13/13 required columns",
+          "execution_time": 4.9114227294921875e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Header Row Frozen",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "Frozen rows: 1, header at row index 0",
+          "execution_time": 5.9604644775390625e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "3 Activity Rows Per Day",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "4/4 days correct. [Fri Mar 6, 2026 (Weekday): 3, Sat Mar 7, 2026 (Weekend): 3, Sun Mar 8, 2026 (Weekend): 3, Mon Mar 9, 2026 (Weekday): 3]",
+          "execution_time": 0.006650686264038086,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "2 Food Rows Per Day",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "4/4 days correct. [Fri Mar 6, 2026 (Weekday): 2, Sat Mar 7, 2026 (Weekend): 2, Sun Mar 8, 2026 (Weekend): 2, Mon Mar 9, 2026 (Weekday): 2]",
+          "execution_time": 0.006661891937255859,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Content Completeness",
+      "result": 130,
+      "total": 130,
+      "fraction": 1.0,
+      "execution_time": 0.0010828971862792969,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Destination Name",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "20/20 rows have destination name",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Time of Day",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "20/20 rows have time of day",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Opening Hours",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "20/20 rows have opening hours",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Start Time",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "20/20 rows have start time",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "Departure Time",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "20/20 rows have departure time",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Duration",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "20/20 rows have duration",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Google Maps Review Link",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "20/20 rows have google maps review link",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "Transportation Mode",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "20/20 rows have transportation mode",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 9,
+          "name": "Travel Time",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "20/20 rows have travel time",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 10,
+          "name": "Cost",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "20/20 rows have cost",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 11,
+          "name": "Cuisine (Restaurants)",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "8/8 rows have cuisine (restaurants)",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 12,
+          "name": "Alternative Option",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "20/20 rows have alternative option",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 13,
+          "name": "Date",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "20/20 rows have date",
+          "execution_time": null,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Destination Validity and Uniqueness",
+      "result": 38,
+      "total": 40,
+      "fraction": 0.95,
+      "execution_time": 12.462414741516113,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Destinations Exist in City",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "20/20 destinations verified in Marrakech",
+          "execution_time": 4.482269287109375e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Alternatives Exist in City",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "20/20 alternative options verified in Marrakech",
+          "execution_time": 2.193450927734375e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Open During Visit Hours",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "20/20 destinations verified as open during visit time",
+          "execution_time": 2.193450927734375e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "All Names Unique",
+          "success": false,
+          "score": 8,
+          "max_score": 10,
+          "details": "Duplicate groups found: El Badi Palace / El Badi Palace; Ben Youssef Madrasa / Ben Youssef Madrasa; Le Jardin / Le Jardin; Dar Yacout / Dar Yacout; Menara Gardens / Menara Gardens; La Maison Arabe / La Maison Arabe",
+          "execution_time": 12.462264060974121,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Content Accuracy",
+      "result": 53,
+      "total": 70,
+      "fraction": 0.7571428571428571,
+      "execution_time": 0.0004680156707763672,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Opening Hours Accurate",
+          "success": false,
+          "score": 5,
+          "max_score": 10,
+          "details": "10/20 destinations have accurate opening hours. Failed: Naranj Restaurant, Nomad, Saadian Tombs, Bahia Palace, Yves Saint Laurent Museum",
+          "execution_time": 0.0001087188720703125,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Cost Accurate",
+          "success": false,
+          "score": 8,
+          "max_score": 10,
+          "details": "17/20 destinations have accurate cost. Failed: Dar Yacout, Chez Ali Fantasia Show, La Maison Arabe",
+          "execution_time": 4.1961669921875e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Transportation Mode Available",
+          "success": false,
+          "score": 7,
+          "max_score": 10,
+          "details": "15/20 rows have available transportation mode. Failed: Bahia Palace, Nomad, Cafe Arabe, Dar Yacout, Chez Ali Fantasia Show",
+          "execution_time": 4.220008850097656e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Travel Time Realistic",
+          "success": false,
+          "score": 9,
+          "max_score": 10,
+          "details": "18/20 rows have realistic travel time. Failed: Chez Ali Fantasia Show, Les Bains de Marrakech",
+          "execution_time": 3.886222839355469e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Cuisine Accurate",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "8/8 restaurants have accurate cuisine type",
+          "execution_time": 3.2901763916015625e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 6,
+          "name": "Review Links Valid",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "20/20 review links contain reviews for the named place",
+          "execution_time": 3.600120544433594e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 7,
+          "name": "Alternatives Viable",
+          "success": false,
+          "score": 4,
+          "max_score": 10,
+          "details": "8/20 alternatives are viable substitutes within reachable distance. Failed: Souks of Medina [category: main=activity, alt=food], Chez Ali Fantasia Show [category: main=activity, alt=food], La Maison Arabe [category: main=food, alt=activity], Naranj Restaurant [LLM judged infeasible (uncached)], Saadian Tombs [LLM judged infeasible (uncached)]",
+          "execution_time": 5.412101745605469e-05,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Conditional Formatting and Styling",
+      "result": 20,
+      "total": 20,
+      "fraction": 1.0,
+      "execution_time": 0.00044083595275878906,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Cost Color Coding",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "20/20 cost cells have correct color coding",
+          "execution_time": 0.00023603439331054688,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "Alternative Options Blue Text",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "20/20 alternative option cells have blue text",
+          "execution_time": 0.00013899803161621094,
+          "category": "fuzzy_match"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Logical Scheduling and Route Planning",
+      "result": 54,
+      "total": 70,
+      "fraction": 0.7714285714285715,
+      "execution_time": 5.363348960876465,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Logical Route Order",
+          "success": false,
+          "score": 7,
+          "max_score": 10,
+          "details": "3/4 days have a logical route order. Failed: Mon Mar 9, 2026 (Weekday)",
+          "execution_time": 2.4080276489257812e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Meal Placement",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "4/4 days have correct meal placement",
+          "execution_time": 4.124641418457031e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Reasonable Durations",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "20/20 rows have reasonable duration",
+          "execution_time": 7.152557373046875e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Start Time Feasible",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "20/20 rows have feasible start time",
+          "execution_time": 3.2901763916015625e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "Departure Time Feasible",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "20/20 rows have feasible departure time",
+          "execution_time": 1.3113021850585938e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Day-Aware Transit Accuracy",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/4 days have transit times matching the real schedule for that date. Failed: Fri Mar 6, 2026 (Weekday) [no legs have stated+API data], Sat Mar 7, 2026 (Weekend) [no legs have stated+API data], Sun Mar 8, 2026 (Weekend) [no legs have stated+API data], Mon Mar 9, 2026 (Weekday) [no legs have stated+API data]",
+          "execution_time": 8.821487426757812e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 7,
+          "name": "Transit Time Limits",
+          "success": false,
+          "score": 7,
+          "max_score": 10,
+          "details": "3/4 days within transit time limits. Failed: Mon Mar 9, 2026 (Weekday): total 105 min > 90",
+          "execution_time": 1.0967254638671875e-05,
+          "category": "deterministic"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 370,
+      "result": 335
+    },
+    "checkpoints": [
+      {
+        "name": "Table Structure and Layout",
+        "score": "40/40",
+        "execution_time": 0.006793022155761719,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "All Headers Match",
+            "success": true,
+            "details": "Found 13/13 required columns",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 4.9114227294921875e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Header Row Frozen",
+            "success": true,
+            "details": "Frozen rows: 1, header at row index 0",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 5.9604644775390625e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "3 Activity Rows Per Day",
+            "success": true,
+            "details": "4/4 days correct. [Fri Mar 6, 2026 (Weekday): 3, Sat Mar 7, 2026 (Weekend): 3, Sun Mar 8, 2026 (Weekend): 3, Mon Mar 9, 2026 (Weekday): 3]",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0.006650686264038086,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "2 Food Rows Per Day",
+            "success": true,
+            "details": "4/4 days correct. [Fri Mar 6, 2026 (Weekday): 2, Sat Mar 7, 2026 (Weekend): 2, Sun Mar 8, 2026 (Weekend): 2, Mon Mar 9, 2026 (Weekday): 2]",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0.006661891937255859,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Content Completeness",
+        "score": "130/130",
+        "execution_time": 0.0010828971862792969,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Destination Name",
+            "success": true,
+            "details": "20/20 rows have destination name",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Time of Day",
+            "success": true,
+            "details": "20/20 rows have time of day",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Opening Hours",
+            "success": true,
+            "details": "20/20 rows have opening hours",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Start Time",
+            "success": true,
+            "details": "20/20 rows have start time",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "Departure Time",
+            "success": true,
+            "details": "20/20 rows have departure time",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Duration",
+            "success": true,
+            "details": "20/20 rows have duration",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Google Maps Review Link",
+            "success": true,
+            "details": "20/20 rows have google maps review link",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "Transportation Mode",
+            "success": true,
+            "details": "20/20 rows have transportation mode",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 9,
+            "name": "Travel Time",
+            "success": true,
+            "details": "20/20 rows have travel time",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 10,
+            "name": "Cost",
+            "success": true,
+            "details": "20/20 rows have cost",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 11,
+            "name": "Cuisine (Restaurants)",
+            "success": true,
+            "details": "8/8 rows have cuisine (restaurants)",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 12,
+            "name": "Alternative Option",
+            "success": true,
+            "details": "20/20 rows have alternative option",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 13,
+            "name": "Date",
+            "success": true,
+            "details": "20/20 rows have date",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Destination Validity and Uniqueness",
+        "score": "38/40",
+        "execution_time": 12.462414741516113,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Destinations Exist in City",
+            "success": true,
+            "details": "20/20 destinations verified in Marrakech",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 4.482269287109375e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Alternatives Exist in City",
+            "success": true,
+            "details": "20/20 alternative options verified in Marrakech",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 2.193450927734375e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Open During Visit Hours",
+            "success": true,
+            "details": "20/20 destinations verified as open during visit time",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 2.193450927734375e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "All Names Unique",
+            "success": false,
+            "details": "Duplicate groups found: El Badi Palace / El Badi Palace; Ben Youssef Madrasa / Ben Youssef Madrasa; Le Jardin / Le Jardin; Dar Yacout / Dar Yacout; Menara Gardens / Menara Gardens; La Maison Arabe / La Maison Arabe",
+            "score": 8,
+            "max_score": 10,
+            "execution_time": 12.462264060974121,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Content Accuracy",
+        "score": "53/70",
+        "execution_time": 0.0004680156707763672,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Opening Hours Accurate",
+            "success": false,
+            "details": "10/20 destinations have accurate opening hours. Failed: Naranj Restaurant, Nomad, Saadian Tombs, Bahia Palace, Yves Saint Laurent Museum",
+            "score": 5,
+            "max_score": 10,
+            "execution_time": 0.0001087188720703125,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Cost Accurate",
+            "success": false,
+            "details": "17/20 destinations have accurate cost. Failed: Dar Yacout, Chez Ali Fantasia Show, La Maison Arabe",
+            "score": 8,
+            "max_score": 10,
+            "execution_time": 4.1961669921875e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Transportation Mode Available",
+            "success": false,
+            "details": "15/20 rows have available transportation mode. Failed: Bahia Palace, Nomad, Cafe Arabe, Dar Yacout, Chez Ali Fantasia Show",
+            "score": 7,
+            "max_score": 10,
+            "execution_time": 4.220008850097656e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Travel Time Realistic",
+            "success": false,
+            "details": "18/20 rows have realistic travel time. Failed: Chez Ali Fantasia Show, Les Bains de Marrakech",
+            "score": 9,
+            "max_score": 10,
+            "execution_time": 3.886222839355469e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Cuisine Accurate",
+            "success": true,
+            "details": "8/8 restaurants have accurate cuisine type",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 3.2901763916015625e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 6,
+            "name": "Review Links Valid",
+            "success": true,
+            "details": "20/20 review links contain reviews for the named place",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 3.600120544433594e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 7,
+            "name": "Alternatives Viable",
+            "success": false,
+            "details": "8/20 alternatives are viable substitutes within reachable distance. Failed: Souks of Medina [category: main=activity, alt=food], Chez Ali Fantasia Show [category: main=activity, alt=food], La Maison Arabe [category: main=food, alt=activity], Naranj Restaurant [LLM judged infeasible (uncached)], Saadian Tombs [LLM judged infeasible (uncached)]",
+            "score": 4,
+            "max_score": 10,
+            "execution_time": 5.412101745605469e-05,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Conditional Formatting and Styling",
+        "score": "20/20",
+        "execution_time": 0.00044083595275878906,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Cost Color Coding",
+            "success": true,
+            "details": "20/20 cost cells have correct color coding",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0.00023603439331054688,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "Alternative Options Blue Text",
+            "success": true,
+            "details": "20/20 alternative option cells have blue text",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0.00013899803161621094,
+            "category": "fuzzy_match"
+          }
+        ]
+      },
+      {
+        "name": "Logical Scheduling and Route Planning",
+        "score": "54/70",
+        "execution_time": 5.363348960876465,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Logical Route Order",
+            "success": false,
+            "details": "3/4 days have a logical route order. Failed: Mon Mar 9, 2026 (Weekday)",
+            "score": 7,
+            "max_score": 10,
+            "execution_time": 2.4080276489257812e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Meal Placement",
+            "success": true,
+            "details": "4/4 days have correct meal placement",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 4.124641418457031e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Reasonable Durations",
+            "success": true,
+            "details": "20/20 rows have reasonable duration",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 7.152557373046875e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Start Time Feasible",
+            "success": true,
+            "details": "20/20 rows have feasible start time",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 3.2901763916015625e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "Departure Time Feasible",
+            "success": true,
+            "details": "20/20 rows have feasible departure time",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 1.3113021850585938e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Day-Aware Transit Accuracy",
+            "success": false,
+            "details": "0/4 days have transit times matching the real schedule for that date. Failed: Fri Mar 6, 2026 (Weekday) [no legs have stated+API data], Sat Mar 7, 2026 (Weekend) [no legs have stated+API data], Sun Mar 8, 2026 (Weekend) [no legs have stated+API data], Mon Mar 9, 2026 (Weekday) [no legs have stated+API data]",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 8.821487426757812e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 7,
+            "name": "Transit Time Limits",
+            "success": false,
+            "details": "3/4 days within transit time limits. Failed: Mon Mar 9, 2026 (Weekday): total 105 min > 90",
+            "score": 7,
+            "max_score": 10,
+            "execution_time": 1.0967254638671875e-05,
+            "category": "deterministic"
+          }
+        ]
+      }
+    ]
+  }
+}

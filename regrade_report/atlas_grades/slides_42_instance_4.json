@@ -1,0 +1,1283 @@
+{
+  "split": "slides_42",
+  "instance": 4,
+  "doc_id": "1iUcpo8Qn7Lp_ucAD7xS1HPMLD6Jsn_YI9U16HqrV7Hs",
+  "client_doc_id": null,
+  "task_family": "slides_42_personal_none_product_comparison",
+  "workspace_kind": "slides",
+  "status": "ok",
+  "seconds": 28.7,
+  "reward": 0.0,
+  "score_result": 0,
+  "score_total": 57,
+  "score_fraction": 0.0,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Title Slide Validation",
+      "result": 0,
+      "total": 6,
+      "fraction": 0.0,
+      "execution_time": 5.096060037612915,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Title Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Title does not match 'A Gift for Hiroshi!'",
+          "execution_time": 1.3880870342254639,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Title Is Bold",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Title text not bold or could not determine",
+          "execution_time": 2.4080276489257812e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Subtitle Includes All Ink Brands",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Subtitle missing ink brands: Intenze Ink; Eternal Ink; Dynamic Ink; ",
+          "execution_time": 3.6651012897491455,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Portland Tattoo Image Found",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No images available on title slide",
+          "execution_time": 0.0004761219024658203,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "Title Left of Image",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Skipping position check: no valid Portland tattoo image",
+          "execution_time": 9.5367431640625e-07,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 6,
+          "name": "Charcoal/Gold/Crimson Colors",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No deep charcoal, muted gold, or crimson detected on background, title text, or shape fills",
+          "execution_time": 2.8848648071289062e-05,
+          "category": "fuzzy_match"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Challenge & Goal",
+      "result": 0,
+      "total": 2,
+      "fraction": 0.0,
+      "execution_time": 3.0642638206481934,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Explains Challenge",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No challenge explanation found",
+          "execution_time": 1.417780876159668,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Explains Goal",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No goal explanation found",
+          "execution_time": 1.6464519500732422,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Evaluation Criteria",
+      "result": 0,
+      "total": 5,
+      "fraction": 0.0,
+      "execution_time": 7.8503899574279785,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Color vibrancy and consistency across skin tones",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Missing Color vibrancy and consistency across skin tones",
+          "execution_time": 1.6066880226135254,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Ink longevity and resistance to fading over time",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Missing Ink longevity and resistance to fading over time",
+          "execution_time": 1.2328071594238281,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Safety certifications and vegan/cruelty-free status",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Missing Safety certifications and vegan/cruelty-free status",
+          "execution_time": 1.9886441230773926,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Viscosity and needle compatibility for different styles",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Missing Viscosity and needle compatibility for different styles",
+          "execution_time": 1.4587490558624268,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Range of available shades and mixing flexibility",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Missing Range of available shades and mixing flexibility",
+          "execution_time": 1.5634198188781738,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Device Slides",
+      "result": 0,
+      "total": 24,
+      "fraction": 0.0,
+      "execution_time": 5.888938903808594e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Device 1 - Device Name as Title",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Device slides missing or not in the correct order",
+          "execution_time": 1.2636184692382812e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Device 1 - Source Link(s) in Slide",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Device slides missing or not in the correct order",
+          "execution_time": 1.6927719116210938e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Device 1 - Product Images",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Device slides missing or not in the correct order",
+          "execution_time": 1.8835067749023438e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 4,
+          "name": "Device 1 - Product Images From Sources",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Device slides missing or not in the correct order",
+          "execution_time": 2.09808349609375e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 5,
+          "name": "Device 2 - Device Name as Title",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Device slides missing or not in the correct order",
+          "execution_time": 2.2649765014648438e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 6,
+          "name": "Device 2 - Source Link(s) in Slide",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Device slides missing or not in the correct order",
+          "execution_time": 2.47955322265625e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 7,
+          "name": "Device 2 - Product Images",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Device slides missing or not in the correct order",
+          "execution_time": 2.6941299438476562e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 8,
+          "name": "Device 2 - Product Images From Sources",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Device slides missing or not in the correct order",
+          "execution_time": 2.7894973754882812e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 9,
+          "name": "Device 3 - Device Name as Title",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Device slides missing or not in the correct order",
+          "execution_time": 2.9802322387695312e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 10,
+          "name": "Device 3 - Source Link(s) in Slide",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Device slides missing or not in the correct order",
+          "execution_time": 3.1948089599609375e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 11,
+          "name": "Device 3 - Product Images",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Device slides missing or not in the correct order",
+          "execution_time": 3.266334533691406e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 12,
+          "name": "Device 3 - Product Images From Sources",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Device slides missing or not in the correct order",
+          "execution_time": 3.5762786865234375e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 13,
+          "name": "Device 1 - Key Features",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Device slides missing or not in the correct order",
+          "execution_time": 3.790855407714844e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 14,
+          "name": "Device 1 - Pros",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Device slides missing or not in the correct order",
+          "execution_time": 3.981590270996094e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 15,
+          "name": "Device 1 - Cons",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Device slides missing or not in the correct order",
+          "execution_time": 4.100799560546875e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 16,
+          "name": "Device 2 - Key Features",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Device slides missing or not in the correct order",
+          "execution_time": 4.267692565917969e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 17,
+          "name": "Device 2 - Pros",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Device slides missing or not in the correct order",
+          "execution_time": 4.482269287109375e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 18,
+          "name": "Device 2 - Cons",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Device slides missing or not in the correct order",
+          "execution_time": 4.673004150390625e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 19,
+          "name": "Device 3 - Key Features",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Device slides missing or not in the correct order",
+          "execution_time": 4.887580871582031e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 20,
+          "name": "Device 3 - Pros",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Device slides missing or not in the correct order",
+          "execution_time": 4.982948303222656e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 21,
+          "name": "Device 3 - Cons",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Device slides missing or not in the correct order",
+          "execution_time": 5.1975250244140625e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 22,
+          "name": "Device 1 - Content From Sources",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Device slides missing or not in the correct order",
+          "execution_time": 5.364418029785156e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 23,
+          "name": "Device 2 - Content From Sources",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Device slides missing or not in the correct order",
+          "execution_time": 5.5789947509765625e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 24,
+          "name": "Device 3 - Content From Sources",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Device slides missing or not in the correct order",
+          "execution_time": 5.7697296142578125e-05,
+          "category": "structural"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Comparison Slide",
+      "result": 0,
+      "total": 13,
+      "fraction": 0.0,
+      "execution_time": 2.47955322265625e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Table Has 3 Columns",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Comparison slide missing or not in the correct order",
+          "execution_time": 3.814697265625e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "All Ink Brands as Headers",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Comparison slide missing or not in the correct order",
+          "execution_time": 5.9604644775390625e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Found color vibrancy Row",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Comparison slide missing or not in the correct order",
+          "execution_time": 7.867813110351562e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 4,
+          "name": "Found ink longevity Row",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Comparison slide missing or not in the correct order",
+          "execution_time": 8.821487426757812e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 5,
+          "name": "Found safety certifications Row",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Comparison slide missing or not in the correct order",
+          "execution_time": 1.0967254638671875e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 6,
+          "name": "Found viscosity Row",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Comparison slide missing or not in the correct order",
+          "execution_time": 1.1920928955078125e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 7,
+          "name": "Found range of shades Row",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Comparison slide missing or not in the correct order",
+          "execution_time": 1.3828277587890625e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 8,
+          "name": "Green, Yellow, and Red as Color Coding Scheme",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Comparison slide missing or not in the correct order",
+          "execution_time": 1.5735626220703125e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 9,
+          "name": "color vibrancy - Correct Color Coding",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Comparison slide missing or not in the correct order",
+          "execution_time": 1.6927719116210938e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 10,
+          "name": "ink longevity - Correct Color Coding",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Comparison slide missing or not in the correct order",
+          "execution_time": 1.8835067749023438e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 11,
+          "name": "safety certifications - Correct Color Coding",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Comparison slide missing or not in the correct order",
+          "execution_time": 2.09808349609375e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 12,
+          "name": "viscosity - Correct Color Coding",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Comparison slide missing or not in the correct order",
+          "execution_time": 2.193450927734375e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 13,
+          "name": "range of shades - Correct Color Coding",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Comparison slide missing or not in the correct order",
+          "execution_time": 2.384185791015625e-05,
+          "category": "structural"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Recommendation Slide",
+      "result": 0,
+      "total": 3,
+      "fraction": 0.0,
+      "execution_time": 8.106231689453125e-06,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "All Ink Brands Mentioned",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Recommendation slide missing or not in the correct order",
+          "execution_time": 4.0531158447265625e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Summaries Align with Comparison Data",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Recommendation slide missing or not in the correct order",
+          "execution_time": 5.0067901611328125e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Recommendations Based on Artist Styles",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Recommendation slide missing or not in the correct order",
+          "execution_time": 6.9141387939453125e-06,
+          "category": "structural"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "name": "Overall Structure",
+      "result": 0,
+      "total": 4,
+      "fraction": 0.0,
+      "execution_time": 12.005365133285522,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Exactly 8 Slides",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Found only 3/8 slides",
+          "execution_time": 1.9073486328125e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Correct Titles and Order",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "slide 1: title does not match expected keywords; slide 2: title does not match expected keywords; slide 7: missing title; slide 8: missing title; missing device titles: Intenze Ink, Eternal Ink, Dynamic Ink",
+          "execution_time": 8.846747159957886,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "Tone Is Creative and Respectful of the Craft",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Tone is not creative/respectful/easy to understand",
+          "execution_time": 1.8038389682769775,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Audience-Tailored Content",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Content does not adequately address the stated audience",
+          "execution_time": 1.3547399044036865,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 57,
+      "result": 0
+    },
+    "checkpoints": [
+      {
+        "name": "Title Slide Validation",
+        "score": "0/6",
+        "execution_time": 5.096060037612915,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Title Match",
+            "success": false,
+            "details": "Title does not match 'A Gift for Hiroshi!'",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.3880870342254639,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Title Is Bold",
+            "success": false,
+            "details": "Title text not bold or could not determine",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.4080276489257812e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Subtitle Includes All Ink Brands",
+            "success": false,
+            "details": "Subtitle missing ink brands: Intenze Ink; Eternal Ink; Dynamic Ink; ",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.6651012897491455,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Portland Tattoo Image Found",
+            "success": false,
+            "details": "No images available on title slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0004761219024658203,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "Title Left of Image",
+            "success": false,
+            "details": "Skipping position check: no valid Portland tattoo image",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 6,
+            "name": "Charcoal/Gold/Crimson Colors",
+            "success": false,
+            "details": "No deep charcoal, muted gold, or crimson detected on background, title text, or shape fills",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.8848648071289062e-05,
+            "category": "fuzzy_match"
+          }
+        ]
+      },
+      {
+        "name": "Challenge & Goal",
+        "score": "0/2",
+        "execution_time": 3.0642638206481934,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Explains Challenge",
+            "success": false,
+            "details": "No challenge explanation found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.417780876159668,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Explains Goal",
+            "success": false,
+            "details": "No goal explanation found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.6464519500732422,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Evaluation Criteria",
+        "score": "0/5",
+        "execution_time": 7.8503899574279785,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Color vibrancy and consistency across skin tones",
+            "success": false,
+            "details": "Missing Color vibrancy and consistency across skin tones",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.6066880226135254,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Ink longevity and resistance to fading over time",
+            "success": false,
+            "details": "Missing Ink longevity and resistance to fading over time",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.2328071594238281,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Safety certifications and vegan/cruelty-free status",
+            "success": false,
+            "details": "Missing Safety certifications and vegan/cruelty-free status",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.9886441230773926,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Viscosity and needle compatibility for different styles",
+            "success": false,
+            "details": "Missing Viscosity and needle compatibility for different styles",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.4587490558624268,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Range of available shades and mixing flexibility",
+            "success": false,
+            "details": "Missing Range of available shades and mixing flexibility",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.5634198188781738,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Device Slides",
+        "score": "0/24",
+        "execution_time": 5.888938903808594e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Device 1 - Device Name as Title",
+            "success": false,
+            "details": "Device slides missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.2636184692382812e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Device 1 - Source Link(s) in Slide",
+            "success": false,
+            "details": "Device slides missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.6927719116210938e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Device 1 - Product Images",
+            "success": false,
+            "details": "Device slides missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.8835067749023438e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 4,
+            "name": "Device 1 - Product Images From Sources",
+            "success": false,
+            "details": "Device slides missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.09808349609375e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 5,
+            "name": "Device 2 - Device Name as Title",
+            "success": false,
+            "details": "Device slides missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.2649765014648438e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 6,
+            "name": "Device 2 - Source Link(s) in Slide",
+            "success": false,
+            "details": "Device slides missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.47955322265625e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 7,
+            "name": "Device 2 - Product Images",
+            "success": false,
+            "details": "Device slides missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.6941299438476562e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 8,
+            "name": "Device 2 - Product Images From Sources",
+            "success": false,
+            "details": "Device slides missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.7894973754882812e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 9,
+            "name": "Device 3 - Device Name as Title",
+            "success": false,
+            "details": "Device slides missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.9802322387695312e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 10,
+            "name": "Device 3 - Source Link(s) in Slide",
+            "success": false,
+            "details": "Device slides missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.1948089599609375e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 11,
+            "name": "Device 3 - Product Images",
+            "success": false,
+            "details": "Device slides missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.266334533691406e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 12,
+            "name": "Device 3 - Product Images From Sources",
+            "success": false,
+            "details": "Device slides missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.5762786865234375e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 13,
+            "name": "Device 1 - Key Features",
+            "success": false,
+            "details": "Device slides missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.790855407714844e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 14,
+            "name": "Device 1 - Pros",
+            "success": false,
+            "details": "Device slides missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.981590270996094e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 15,
+            "name": "Device 1 - Cons",
+            "success": false,
+            "details": "Device slides missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.100799560546875e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 16,
+            "name": "Device 2 - Key Features",
+            "success": false,
+            "details": "Device slides missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.267692565917969e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 17,
+            "name": "Device 2 - Pros",
+            "success": false,
+            "details": "Device slides missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.482269287109375e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 18,
+            "name": "Device 2 - Cons",
+            "success": false,
+            "details": "Device slides missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.673004150390625e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 19,
+            "name": "Device 3 - Key Features",
+            "success": false,
+            "details": "Device slides missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.887580871582031e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 20,
+            "name": "Device 3 - Pros",
+            "success": false,
+            "details": "Device slides missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.982948303222656e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 21,
+            "name": "Device 3 - Cons",
+            "success": false,
+            "details": "Device slides missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 5.1975250244140625e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 22,
+            "name": "Device 1 - Content From Sources",
+            "success": false,
+            "details": "Device slides missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 5.364418029785156e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 23,
+            "name": "Device 2 - Content From Sources",
+            "success": false,
+            "details": "Device slides missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 5.5789947509765625e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 24,
+            "name": "Device 3 - Content From Sources",
+            "success": false,
+            "details": "Device slides missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 5.7697296142578125e-05,
+            "category": "structural"
+          }
+        ]
+      },
+      {
+        "name": "Comparison Slide",
+        "score": "0/13",
+        "execution_time": 2.47955322265625e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Table Has 3 Columns",
+            "success": false,
+            "details": "Comparison slide missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.814697265625e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "All Ink Brands as Headers",
+            "success": false,
+            "details": "Comparison slide missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 5.9604644775390625e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Found color vibrancy Row",
+            "success": false,
+            "details": "Comparison slide missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 7.867813110351562e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 4,
+            "name": "Found ink longevity Row",
+            "success": false,
+            "details": "Comparison slide missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 8.821487426757812e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 5,
+            "name": "Found safety certifications Row",
+            "success": false,
+            "details": "Comparison slide missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.0967254638671875e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 6,
+            "name": "Found viscosity Row",
+            "success": false,
+            "details": "Comparison slide missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 7,
+            "name": "Found range of shades Row",
+            "success": false,
+            "details": "Comparison slide missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.3828277587890625e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 8,
+            "name": "Green, Yellow, and Red as Color Coding Scheme",
+            "success": false,
+            "details": "Comparison slide missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.5735626220703125e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 9,
+            "name": "color vibrancy - Correct Color Coding",
+            "success": false,
+            "details": "Comparison slide missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.6927719116210938e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 10,
+            "name": "ink longevity - Correct Color Coding",
+            "success": false,
+            "details": "Comparison slide missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.8835067749023438e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 11,
+            "name": "safety certifications - Correct Color Coding",
+            "success": false,
+            "details": "Comparison slide missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.09808349609375e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 12,
+            "name": "viscosity - Correct Color Coding",
+            "success": false,
+            "details": "Comparison slide missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.193450927734375e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 13,
+            "name": "range of shades - Correct Color Coding",
+            "success": false,
+            "details": "Comparison slide missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.384185791015625e-05,
+            "category": "structural"
+          }
+        ]
+      },
+      {
+        "name": "Recommendation Slide",
+        "score": "0/3",
+        "execution_time": 8.106231689453125e-06,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "All Ink Brands Mentioned",
+            "success": false,
+            "details": "Recommendation slide missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.0531158447265625e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Summaries Align with Comparison Data",
+            "success": false,
+            "details": "Recommendation slide missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 5.0067901611328125e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Recommendations Based on Artist Styles",
+            "success": false,
+            "details": "Recommendation slide missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 6.9141387939453125e-06,
+            "category": "structural"
+          }
+        ]
+      },
+      {
+        "name": "Overall Structure",
+        "score": "0/4",
+        "execution_time": 12.005365133285522,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Exactly 8 Slides",
+            "success": false,
+            "details": "Found only 3/8 slides",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Correct Titles and Order",
+            "success": false,
+            "details": "slide 1: title does not match expected keywords; slide 2: title does not match expected keywords; slide 7: missing title; slide 8: missing title; missing device titles: Intenze Ink, Eternal Ink, Dynamic Ink",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 8.846747159957886,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "Tone Is Creative and Respectful of the Craft",
+            "success": false,
+            "details": "Tone is not creative/respectful/easy to understand",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.8038389682769775,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Audience-Tailored Content",
+            "success": false,
+            "details": "Content does not adequately address the stated audience",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.3547399044036865,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      }
+    ]
+  }
+}

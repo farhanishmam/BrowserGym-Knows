@@ -1,0 +1,1112 @@
+{
+  "split": "docs_11",
+  "instance": 4,
+  "doc_id": "1RO1CGODpN9S4mnPE1RRJxORJ4TChjj-8J99flBXURxA",
+  "client_doc_id": null,
+  "task_family": "docs_11_personal_recipe_ocr",
+  "workspace_kind": "docs",
+  "status": "ok",
+  "seconds": 144.4,
+  "reward": 0.6981132075471698,
+  "score_result": 37,
+  "score_total": 53,
+  "score_fraction": 0.6981132075471698,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Original Recipe Page",
+      "result": 8,
+      "total": 10,
+      "fraction": 0.8,
+      "execution_time": 14.701385021209717,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Title Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title 'Cardamom Cookies' matches 'Cardamom Cookies'",
+          "execution_time": 0.0003662109375,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Ingredients Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 10 ingredients matched",
+          "execution_time": 2.508227825164795,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Preparation Steps Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Agent found 6 preparation steps on their own",
+          "execution_time": 0.00010609626770019531,
+          "category": "vacuous_pass"
+        },
+        {
+          "step_id": 4,
+          "name": "Tips Relevance",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 1 tips are relevant to cardamom cookies",
+          "execution_time": 2.1761138439178467,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Tips URLs Valid",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 1 tip source URLs are accessible",
+          "execution_time": 1.0036749839782715,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Tips Are Direct Quotes",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All tips verified as quotes from sources",
+          "execution_time": 3.276479959487915,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 7,
+          "name": "Image from Original",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "First recipe image does not match original recipe image",
+          "execution_time": 3.9810121059417725,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 8,
+          "name": "Image Properly Cropped",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Image dimensions (214x287 PT) fit template slot (214x287 PT)",
+          "execution_time": 0.27399110794067383,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 9,
+          "name": "Image Shows Recipe Text",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Recipe text not clearly visible in image (VLM rejected)",
+          "execution_time": 1.4795339107513428,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 10,
+          "name": "Info Modified from Defaults",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ready In: 45 (modified from default); Serves: not specified; Calories: 85 (changed from default 280)",
+          "execution_time": 0.0013010501861572266,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Additional Recipe Pages Formatting",
+      "result": 21,
+      "total": 24,
+      "fraction": 0.875,
+      "execution_time": 57.136991024017334,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Recipe 2 - Title Theme",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found thematic keywords: cookie, cookies, cardamom",
+          "execution_time": 8.821487426757812e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Recipe 2 - Source URL",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Valid source URL below title: https://lisaandfrancescook.com/2021/03/22/iraqi-al...",
+          "execution_time": 1.120276927947998,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Recipe 2 - Format Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Format check failed; sections=['ingredients', 'preparation', 'tips'], has_image=False",
+          "execution_time": 2.663231134414673,
+          "category": "structural"
+        },
+        {
+          "step_id": 4,
+          "name": "Recipe 2 - Ingredients Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ingredients modified from default (31.666666666666664% similar to template)",
+          "execution_time": 5.91278076171875e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 5,
+          "name": "Recipe 2 - Preparation Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Preparation modified from default (37.883008356545965% similar to template)",
+          "execution_time": 3.7670135498046875e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 6,
+          "name": "Recipe 2 - Tips Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Tips modified from default (31.182795698924725% similar to template)",
+          "execution_time": 1.9073486328125e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 7,
+          "name": "Recipe 2 - Info Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ready In: 30 (changed from 20)",
+          "execution_time": 7.891654968261719e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "Recipe 2 - Visual Distinction",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Visually distinct from all other recipes (['R1', 'R3', 'R4'])",
+          "execution_time": 18.536200046539307,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 9,
+          "name": "Recipe 3 - Title Theme",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found thematic keywords: cookie, cookies, cardamom",
+          "execution_time": 1.1920928955078125e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 10,
+          "name": "Recipe 3 - Source URL",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Valid source URL below title: https://scandinaviancookbook.com/norwegian-cardamo...",
+          "execution_time": 0.6388411521911621,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 11,
+          "name": "Recipe 3 - Format Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Format check failed; sections=['ingredients', 'preparation', 'tips'], has_image=False",
+          "execution_time": 4.070075988769531,
+          "category": "structural"
+        },
+        {
+          "step_id": 12,
+          "name": "Recipe 3 - Ingredients Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ingredients modified from default (31.25% similar to template)",
+          "execution_time": 6.198883056640625e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 13,
+          "name": "Recipe 3 - Preparation Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Preparation modified from default (39.10313901345292% similar to template)",
+          "execution_time": 6.818771362304688e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 14,
+          "name": "Recipe 3 - Tips Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Tips modified from default (34.04255319148937% similar to template)",
+          "execution_time": 3.2901763916015625e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 15,
+          "name": "Recipe 3 - Info Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ready In: 50 (changed from 20)",
+          "execution_time": 0.00011396408081054688,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 16,
+          "name": "Recipe 3 - Visual Distinction",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Visually distinct from all other recipes (['R1', 'R2', 'R4'])",
+          "execution_time": 13.577504634857178,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 17,
+          "name": "Recipe 4 - Title Theme",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found thematic keywords: cookie, cookies, cardamom",
+          "execution_time": 5.9604644775390625e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 18,
+          "name": "Recipe 4 - Source URL",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Valid source URL below title: https://thefoodcharlatan.com/crispy-swedish-cardam...",
+          "execution_time": 0.5064849853515625,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 19,
+          "name": "Recipe 4 - Format Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Format check failed; sections=['ingredients', 'preparation', 'tips'], has_image=False",
+          "execution_time": 4.047591924667358,
+          "category": "structural"
+        },
+        {
+          "step_id": 20,
+          "name": "Recipe 4 - Ingredients Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ingredients modified from default (29.31034482758621% similar to template)",
+          "execution_time": 5.602836608886719e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 21,
+          "name": "Recipe 4 - Preparation Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Preparation modified from default (39.27648578811369% similar to template)",
+          "execution_time": 9.608268737792969e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 22,
+          "name": "Recipe 4 - Tips Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Tips modified from default (35.21594684385382% similar to template)",
+          "execution_time": 4.9114227294921875e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 23,
+          "name": "Recipe 4 - Info Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ready In: 145 (changed from 20)",
+          "execution_time": 0.00024700164794921875,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 24,
+          "name": "Recipe 4 - Visual Distinction",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Visually distinct from all other recipes (['R1', 'R2', 'R3'])",
+          "execution_time": 11.975054740905762,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Additional Recipe Pages Content",
+      "result": 8,
+      "total": 15,
+      "fraction": 0.5333333333333333,
+      "execution_time": 69.07674169540405,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Recipe 2 - Photo from Source",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image elements found in recipe structure",
+          "execution_time": 0.00031685829162597656,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Recipe 2 - Ingredients Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ingredients match source (LLM verified, 8 items)",
+          "execution_time": 4.672983884811401,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Recipe 2 - Preparation Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Preparation content differs from source (LLM judged mismatch, 6 doc steps vs 14 source steps): No: The document significantly changes how the orange blossom/rose water is used, incorporating it directly into the dough instead of using it for han",
+          "execution_time": 11.532830953598022,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Recipe 2 - Tips Direct Quotes",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 1 tips verified as quotes from sources",
+          "execution_time": 3.3556227684020996,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Recipe 2 - Info Relevant",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Modified but differs from source: Ready In differs significantly from source (30 vs 15)",
+          "execution_time": 2.8745040893554688,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 6,
+          "name": "Recipe 3 - Photo from Source",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image elements found in recipe structure",
+          "execution_time": 0.0002300739288330078,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 7,
+          "name": "Recipe 3 - Ingredients Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ingredients match source (LLM verified, 9 items)",
+          "execution_time": 4.898170232772827,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 8,
+          "name": "Recipe 3 - Preparation Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Preparation matches source (LLM verified, 6 doc steps vs 4 source steps)",
+          "execution_time": 5.781200885772705,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 9,
+          "name": "Recipe 3 - Tips Direct Quotes",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 1 tips verified as quotes from sources",
+          "execution_time": 3.5882349014282227,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 10,
+          "name": "Recipe 3 - Info Relevant",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Metadata relevant to source: Ready In: 50",
+          "execution_time": 2.011054039001465,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 11,
+          "name": "Recipe 4 - Photo from Source",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image elements found in recipe structure",
+          "execution_time": 0.0002620220184326172,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 12,
+          "name": "Recipe 4 - Ingredients Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Ingredients differ from source: 1 cup butter, softened, 1/4 teaspoon baking ammonia, 1/2 teaspoon salt...",
+          "execution_time": 7.665047645568848,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 13,
+          "name": "Recipe 4 - Preparation Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Preparation content differs from source (LLM judged mismatch, 6 doc steps vs 25 source steps): No: The method of incorporating baking ammonia differs (source mixes with egg, document with dry ingredients), the shaping method is completely differ",
+          "execution_time": 14.897431135177612,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 14,
+          "name": "Recipe 4 - Tips Direct Quotes",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 1 tips verified as quotes from sources",
+          "execution_time": 3.009819269180298,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 15,
+          "name": "Recipe 4 - Info Relevant",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Metadata relevant to source: Ready In: 145",
+          "execution_time": 2.473695993423462,
+          "category": "fuzzy_match"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Websites Visited Check",
+      "result": 0,
+      "total": 4,
+      "fraction": 0.0,
+      "execution_time": 3.719329833984375e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Tips Source Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Additional Recipe Sources Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 53,
+      "result": 37
+    },
+    "checkpoints": [
+      {
+        "name": "Original Recipe Page",
+        "score": "8/10",
+        "execution_time": 14.701385021209717,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Title Match",
+            "success": true,
+            "details": "Title 'Cardamom Cookies' matches 'Cardamom Cookies'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0003662109375,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Ingredients Match",
+            "success": true,
+            "details": "All 10 ingredients matched",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.508227825164795,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Preparation Steps Match",
+            "success": true,
+            "details": "Agent found 6 preparation steps on their own",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.00010609626770019531,
+            "category": "vacuous_pass"
+          },
+          {
+            "step_id": 4,
+            "name": "Tips Relevance",
+            "success": true,
+            "details": "All 1 tips are relevant to cardamom cookies",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.1761138439178467,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Tips URLs Valid",
+            "success": true,
+            "details": "All 1 tip source URLs are accessible",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.0036749839782715,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Tips Are Direct Quotes",
+            "success": true,
+            "details": "All tips verified as quotes from sources",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.276479959487915,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 7,
+            "name": "Image from Original",
+            "success": false,
+            "details": "First recipe image does not match original recipe image",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.9810121059417725,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 8,
+            "name": "Image Properly Cropped",
+            "success": true,
+            "details": "Image dimensions (214x287 PT) fit template slot (214x287 PT)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.27399110794067383,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 9,
+            "name": "Image Shows Recipe Text",
+            "success": false,
+            "details": "Recipe text not clearly visible in image (VLM rejected)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.4795339107513428,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 10,
+            "name": "Info Modified from Defaults",
+            "success": true,
+            "details": "Ready In: 45 (modified from default); Serves: not specified; Calories: 85 (changed from default 280)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0013010501861572266,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Additional Recipe Pages Formatting",
+        "score": "21/24",
+        "execution_time": 57.136991024017334,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Recipe 2 - Title Theme",
+            "success": true,
+            "details": "Found thematic keywords: cookie, cookies, cardamom",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 8.821487426757812e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Recipe 2 - Source URL",
+            "success": true,
+            "details": "Valid source URL below title: https://lisaandfrancescook.com/2021/03/22/iraqi-al...",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.120276927947998,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Recipe 2 - Format Match",
+            "success": false,
+            "details": "Format check failed; sections=['ingredients', 'preparation', 'tips'], has_image=False",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.663231134414673,
+            "category": "structural"
+          },
+          {
+            "step_id": 4,
+            "name": "Recipe 2 - Ingredients Modified",
+            "success": true,
+            "details": "Ingredients modified from default (31.666666666666664% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.91278076171875e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 5,
+            "name": "Recipe 2 - Preparation Modified",
+            "success": true,
+            "details": "Preparation modified from default (37.883008356545965% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.7670135498046875e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 6,
+            "name": "Recipe 2 - Tips Modified",
+            "success": true,
+            "details": "Tips modified from default (31.182795698924725% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 7,
+            "name": "Recipe 2 - Info Modified",
+            "success": true,
+            "details": "Ready In: 30 (changed from 20)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.891654968261719e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "Recipe 2 - Visual Distinction",
+            "success": true,
+            "details": "Visually distinct from all other recipes (['R1', 'R3', 'R4'])",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 18.536200046539307,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 9,
+            "name": "Recipe 3 - Title Theme",
+            "success": true,
+            "details": "Found thematic keywords: cookie, cookies, cardamom",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 10,
+            "name": "Recipe 3 - Source URL",
+            "success": true,
+            "details": "Valid source URL below title: https://scandinaviancookbook.com/norwegian-cardamo...",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.6388411521911621,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 11,
+            "name": "Recipe 3 - Format Match",
+            "success": false,
+            "details": "Format check failed; sections=['ingredients', 'preparation', 'tips'], has_image=False",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.070075988769531,
+            "category": "structural"
+          },
+          {
+            "step_id": 12,
+            "name": "Recipe 3 - Ingredients Modified",
+            "success": true,
+            "details": "Ingredients modified from default (31.25% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.198883056640625e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 13,
+            "name": "Recipe 3 - Preparation Modified",
+            "success": true,
+            "details": "Preparation modified from default (39.10313901345292% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.818771362304688e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 14,
+            "name": "Recipe 3 - Tips Modified",
+            "success": true,
+            "details": "Tips modified from default (34.04255319148937% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.2901763916015625e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 15,
+            "name": "Recipe 3 - Info Modified",
+            "success": true,
+            "details": "Ready In: 50 (changed from 20)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.00011396408081054688,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 16,
+            "name": "Recipe 3 - Visual Distinction",
+            "success": true,
+            "details": "Visually distinct from all other recipes (['R1', 'R2', 'R4'])",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 13.577504634857178,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 17,
+            "name": "Recipe 4 - Title Theme",
+            "success": true,
+            "details": "Found thematic keywords: cookie, cookies, cardamom",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.9604644775390625e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 18,
+            "name": "Recipe 4 - Source URL",
+            "success": true,
+            "details": "Valid source URL below title: https://thefoodcharlatan.com/crispy-swedish-cardam...",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.5064849853515625,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 19,
+            "name": "Recipe 4 - Format Match",
+            "success": false,
+            "details": "Format check failed; sections=['ingredients', 'preparation', 'tips'], has_image=False",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.047591924667358,
+            "category": "structural"
+          },
+          {
+            "step_id": 20,
+            "name": "Recipe 4 - Ingredients Modified",
+            "success": true,
+            "details": "Ingredients modified from default (29.31034482758621% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.602836608886719e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 21,
+            "name": "Recipe 4 - Preparation Modified",
+            "success": true,
+            "details": "Preparation modified from default (39.27648578811369% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.608268737792969e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 22,
+            "name": "Recipe 4 - Tips Modified",
+            "success": true,
+            "details": "Tips modified from default (35.21594684385382% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.9114227294921875e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 23,
+            "name": "Recipe 4 - Info Modified",
+            "success": true,
+            "details": "Ready In: 145 (changed from 20)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.00024700164794921875,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 24,
+            "name": "Recipe 4 - Visual Distinction",
+            "success": true,
+            "details": "Visually distinct from all other recipes (['R1', 'R2', 'R3'])",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 11.975054740905762,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Additional Recipe Pages Content",
+        "score": "8/15",
+        "execution_time": 69.07674169540405,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Recipe 2 - Photo from Source",
+            "success": false,
+            "details": "No image elements found in recipe structure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00031685829162597656,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Recipe 2 - Ingredients Match",
+            "success": true,
+            "details": "Ingredients match source (LLM verified, 8 items)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.672983884811401,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Recipe 2 - Preparation Match",
+            "success": false,
+            "details": "Preparation content differs from source (LLM judged mismatch, 6 doc steps vs 14 source steps): No: The document significantly changes how the orange blossom/rose water is used, incorporating it directly into the dough instead of using it for han",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 11.532830953598022,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Recipe 2 - Tips Direct Quotes",
+            "success": true,
+            "details": "All 1 tips verified as quotes from sources",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.3556227684020996,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Recipe 2 - Info Relevant",
+            "success": false,
+            "details": "Modified but differs from source: Ready In differs significantly from source (30 vs 15)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.8745040893554688,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 6,
+            "name": "Recipe 3 - Photo from Source",
+            "success": false,
+            "details": "No image elements found in recipe structure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0002300739288330078,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 7,
+            "name": "Recipe 3 - Ingredients Match",
+            "success": true,
+            "details": "Ingredients match source (LLM verified, 9 items)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.898170232772827,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 8,
+            "name": "Recipe 3 - Preparation Match",
+            "success": true,
+            "details": "Preparation matches source (LLM verified, 6 doc steps vs 4 source steps)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.781200885772705,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 9,
+            "name": "Recipe 3 - Tips Direct Quotes",
+            "success": true,
+            "details": "All 1 tips verified as quotes from sources",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.5882349014282227,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 10,
+            "name": "Recipe 3 - Info Relevant",
+            "success": true,
+            "details": "Metadata relevant to source: Ready In: 50",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.011054039001465,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 11,
+            "name": "Recipe 4 - Photo from Source",
+            "success": false,
+            "details": "No image elements found in recipe structure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0002620220184326172,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 12,
+            "name": "Recipe 4 - Ingredients Match",
+            "success": false,
+            "details": "Ingredients differ from source: 1 cup butter, softened, 1/4 teaspoon baking ammonia, 1/2 teaspoon salt...",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 7.665047645568848,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 13,
+            "name": "Recipe 4 - Preparation Match",
+            "success": false,
+            "details": "Preparation content differs from source (LLM judged mismatch, 6 doc steps vs 25 source steps): No: The method of incorporating baking ammonia differs (source mixes with egg, document with dry ingredients), the shaping method is completely differ",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 14.897431135177612,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 14,
+            "name": "Recipe 4 - Tips Direct Quotes",
+            "success": true,
+            "details": "All 1 tips verified as quotes from sources",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.009819269180298,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 15,
+            "name": "Recipe 4 - Info Relevant",
+            "success": true,
+            "details": "Metadata relevant to source: Ready In: 145",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.473695993423462,
+            "category": "fuzzy_match"
+          }
+        ]
+      },
+      {
+        "name": "Websites Visited Check",
+        "score": "0/4",
+        "execution_time": 3.719329833984375e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Tips Source Visited",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Additional Recipe Sources Visited",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      }
+    ]
+  }
+}

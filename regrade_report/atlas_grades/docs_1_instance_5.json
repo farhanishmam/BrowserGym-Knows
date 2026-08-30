@@ -1,0 +1,314 @@
+{
+  "split": "docs_1",
+  "instance": 5,
+  "doc_id": "1ds97nXwW0WlD56jLDD0s7o_v-E8J6EonFg9za0o7iuc",
+  "task_family": "docs_1_formal_letter",
+  "workspace_kind": "docs",
+  "status": "ok",
+  "seconds": 40.7,
+  "reward": 0.08333333333333333,
+  "score_result": 1,
+  "score_total": 12,
+  "score_fraction": 0.08333333333333333,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Contact Information",
+      "result": 0,
+      "total": 8,
+      "fraction": 0.0,
+      "execution_time": 0.002084016799926758,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Name Text Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Name not found in document",
+          "execution_time": 0.0015842914581298828,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Name Location",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check location - name not found",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 3,
+          "name": "Email Text Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Email not found in document",
+          "execution_time": 8.177757263183594e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Email Location",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check location - email not found",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 5,
+          "name": "Github Text Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Github not found in document",
+          "execution_time": 7.510185241699219e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Github Location",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check location - github not found",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 7,
+          "name": "LinkedIn Text Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "LinkedIn not found in document",
+          "execution_time": 7.295608520507812e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "LinkedIn Location",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check location - linkedin not found",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Logo Image",
+      "result": 0,
+      "total": 2,
+      "fraction": 0.0,
+      "execution_time": 9.942986011505127,
+      "steps": [
+        {
+          "step_id": 9,
+          "name": "Logo Image Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No logo found via exact, perceptual hash, or VLM matching",
+          "execution_time": 9.942962884902954,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 10,
+          "name": "Logo Location",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check location - logo not found",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Signature Image",
+      "result": 1,
+      "total": 2,
+      "fraction": 0.5,
+      "execution_time": 3.6147191524505615,
+      "steps": [
+        {
+          "step_id": 11,
+          "name": "Signature Image Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Signature found at /Users/farhanishmam/GitHub Projects/BrowserGym-Knows/browsergym/knows/src/browsergym/knows/eval/tasks/docs_1_formal_letter/instance_5/data/images/image_2_kix.plddbw1h20q3.png",
+          "execution_time": 0.008410215377807617,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 12,
+          "name": "Signature Location",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Signature not in lower section (page 3, 12% from left, 21% from top) and not at end of document structure",
+          "execution_time": 3.3812508583068848,
+          "category": "structural"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 12,
+      "result": 1
+    },
+    "checkpoints": [
+      {
+        "name": "Contact Information",
+        "score": "0/8",
+        "execution_time": 0.002084016799926758,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Name Text Match",
+            "success": false,
+            "details": "Name not found in document",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0015842914581298828,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Name Location",
+            "success": false,
+            "details": "Cannot check location - name not found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 3,
+            "name": "Email Text Match",
+            "success": false,
+            "details": "Email not found in document",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 8.177757263183594e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Email Location",
+            "success": false,
+            "details": "Cannot check location - email not found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 5,
+            "name": "Github Text Match",
+            "success": false,
+            "details": "Github not found in document",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 7.510185241699219e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Github Location",
+            "success": false,
+            "details": "Cannot check location - github not found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 7,
+            "name": "LinkedIn Text Match",
+            "success": false,
+            "details": "LinkedIn not found in document",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 7.295608520507812e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "LinkedIn Location",
+            "success": false,
+            "details": "Cannot check location - linkedin not found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Logo Image",
+        "score": "0/2",
+        "execution_time": 9.942986011505127,
+        "steps": [
+          {
+            "step_id": 9,
+            "name": "Logo Image Match",
+            "success": false,
+            "details": "No logo found via exact, perceptual hash, or VLM matching",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.942962884902954,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 10,
+            "name": "Logo Location",
+            "success": false,
+            "details": "Cannot check location - logo not found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Signature Image",
+        "score": "1/2",
+        "execution_time": 3.6147191524505615,
+        "steps": [
+          {
+            "step_id": 11,
+            "name": "Signature Image Match",
+            "success": true,
+            "details": "Signature found at /Users/farhanishmam/GitHub Projects/BrowserGym-Knows/browsergym/knows/src/browsergym/knows/eval/tasks/docs_1_formal_letter/instance_5/data/images/image_2_kix.plddbw1h20q3.png",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.008410215377807617,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 12,
+            "name": "Signature Location",
+            "success": false,
+            "details": "Signature not in lower section (page 3, 12% from left, 21% from top) and not at end of document structure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.3812508583068848,
+            "category": "structural"
+          }
+        ]
+      }
+    ]
+  }
+}

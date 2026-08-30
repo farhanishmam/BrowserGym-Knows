@@ -1,0 +1,1272 @@
+{
+  "split": "docs_11",
+  "instance": 3,
+  "doc_id": "1V0ekmkqEk44RR-rQSg-8rx-S6SQbGXrdPoGqtqqXRLY",
+  "client_doc_id": null,
+  "task_family": "docs_11_personal_recipe_ocr",
+  "workspace_kind": "docs",
+  "status": "ok",
+  "seconds": 210.6,
+  "reward": 0.6885245901639344,
+  "score_result": 42,
+  "score_total": 61,
+  "score_fraction": 0.6885245901639344,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Original Recipe Page",
+      "result": 9,
+      "total": 10,
+      "fraction": 0.9,
+      "execution_time": 33.98729968070984,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Title Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title 'Larry's Favorite Cookies' matches 'Larry's Favorite Cookies'",
+          "execution_time": 0.0003452301025390625,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Ingredients Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 13 ingredients matched",
+          "execution_time": 3.504755973815918,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Preparation Steps Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "No gold preparation steps for this recipe; agent found 6 steps on their own",
+          "execution_time": 0.00010395050048828125,
+          "category": "vacuous_pass"
+        },
+        {
+          "step_id": 4,
+          "name": "Tips Relevance",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 3 tips are relevant to Larry's Favorite Cookies",
+          "execution_time": 8.360141038894653,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Tips URLs Valid",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "1 tip URLs not accessible: ['https://www.bettycrocker.com/recipes/ultimate-oatmeal-cookies']",
+          "execution_time": 10.973442077636719,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Tips Are Direct Quotes",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All tips verified as quotes from sources",
+          "execution_time": 7.007961988449097,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 7,
+          "name": "Image from Original",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Image matched via exact",
+          "execution_time": 0.01775503158569336,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "Image Properly Cropped",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Image dimensions (191x273 PT) fit template slot (214x287 PT)",
+          "execution_time": 0.2693030834197998,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 9,
+          "name": "Image Shows Recipe Text",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Recipe text clearly visible in image (VLM confirmed)",
+          "execution_time": 3.847811222076416,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 10,
+          "name": "Info Modified from Defaults",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ready In: 45 (modified from default); Serves: not specified; Calories: 120 (changed from default 280)",
+          "execution_time": 0.0015532970428466797,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Additional Recipe Pages Formatting",
+      "result": 27,
+      "total": 32,
+      "fraction": 0.84375,
+      "execution_time": 86.95917820930481,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Recipe 2 - Title Theme",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found thematic keywords: cookie, cookies",
+          "execution_time": 1.0967254638671875e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Recipe 2 - Source URL",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Valid source URL below title: https://sallysbakingaddiction.com/soft-chewy-oatme...",
+          "execution_time": 0.343303918838501,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Recipe 2 - Format Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Format check failed; sections=['ingredients', 'preparation', 'tips'], has_image=False",
+          "execution_time": 4.367854833602905,
+          "category": "structural"
+        },
+        {
+          "step_id": 4,
+          "name": "Recipe 2 - Ingredients Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ingredients modified from default (32.59668508287292% similar to template)",
+          "execution_time": 8.821487426757812e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 5,
+          "name": "Recipe 2 - Preparation Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Preparation modified from default (38.52691218130312% similar to template)",
+          "execution_time": 5.3882598876953125e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 6,
+          "name": "Recipe 2 - Tips Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Tips modified from default (28.037383177570096% similar to template)",
+          "execution_time": 3.409385681152344e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 7,
+          "name": "Recipe 2 - Info Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ready In: 90 (changed from 20); Calories: 160 (changed from 280)",
+          "execution_time": 0.00011396408081054688,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "Recipe 2 - Visual Distinction",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Visually distinct from all other recipes (['R1', 'R3', 'R4', 'R5'])",
+          "execution_time": 15.879580020904541,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 9,
+          "name": "Recipe 3 - Title Theme",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found thematic keywords: cookie, cookies",
+          "execution_time": 8.106231689453125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 10,
+          "name": "Recipe 3 - Source URL",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Valid source URL below title: https://www.bettycrocker.com/recipes/oatmeal-raisi...",
+          "execution_time": 0.7063121795654297,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 11,
+          "name": "Recipe 3 - Format Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Format check failed; sections=['ingredients', 'preparation', 'tips'], has_image=False",
+          "execution_time": 3.114295721054077,
+          "category": "structural"
+        },
+        {
+          "step_id": 12,
+          "name": "Recipe 3 - Ingredients Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ingredients modified from default (31.671554252199417% similar to template)",
+          "execution_time": 8.606910705566406e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 13,
+          "name": "Recipe 3 - Preparation Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Preparation modified from default (36.971484759095375% similar to template)",
+          "execution_time": 4.601478576660156e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 14,
+          "name": "Recipe 3 - Tips Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Tips modified from default (29.06976744186046% similar to template)",
+          "execution_time": 4.00543212890625e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 15,
+          "name": "Recipe 3 - Info Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ready In: 30 (changed from 20); Calories: 140 (changed from 280)",
+          "execution_time": 0.00012087821960449219,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 16,
+          "name": "Recipe 3 - Visual Distinction",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Visually distinct from all other recipes (['R1', 'R2', 'R4', 'R5'])",
+          "execution_time": 18.61088991165161,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 17,
+          "name": "Recipe 4 - Title Theme",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found thematic keywords: cookie, cookies",
+          "execution_time": 1.0013580322265625e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 18,
+          "name": "Recipe 4 - Source URL",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Valid source URL below title: https://www.bettycrocker.com/recipes/old-fashioned...",
+          "execution_time": 0.8330292701721191,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 19,
+          "name": "Recipe 4 - Format Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Format check failed; sections=['ingredients', 'preparation', 'tips'], has_image=False",
+          "execution_time": 3.829585075378418,
+          "category": "structural"
+        },
+        {
+          "step_id": 20,
+          "name": "Recipe 4 - Ingredients Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ingredients modified from default (33.10344827586207% similar to template)",
+          "execution_time": 8.821487426757812e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 21,
+          "name": "Recipe 4 - Preparation Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Preparation modified from default (37.08206686930091% similar to template)",
+          "execution_time": 6.103515625e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 22,
+          "name": "Recipe 4 - Tips Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Tips modified from default (27.072758037225043% similar to template)",
+          "execution_time": 5.030632019042969e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 23,
+          "name": "Recipe 4 - Info Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ready In: 25 (changed from 20); Calories: 110 (changed from 280)",
+          "execution_time": 0.00013184547424316406,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 24,
+          "name": "Recipe 4 - Visual Distinction",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Visually distinct from all other recipes (['R1', 'R2', 'R3', 'R5'])",
+          "execution_time": 16.697068214416504,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 25,
+          "name": "Recipe 5 - Title Theme",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found thematic keywords: cookie, cookies",
+          "execution_time": 2.47955322265625e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 26,
+          "name": "Recipe 5 - Source URL",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Valid source URL below title: https://www.bettycrocker.com/recipes/ultimate-oatm...",
+          "execution_time": 0.514153003692627,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 27,
+          "name": "Recipe 5 - Format Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Format check failed; sections=['ingredients', 'preparation', 'tips'], has_image=False",
+          "execution_time": 4.621098279953003,
+          "category": "structural"
+        },
+        {
+          "step_id": 28,
+          "name": "Recipe 5 - Ingredients Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ingredients modified from default (31.137724550898206% similar to template)",
+          "execution_time": 0.0001327991485595703,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 29,
+          "name": "Recipe 5 - Preparation Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Preparation modified from default (33.90557939914163% similar to template)",
+          "execution_time": 8.916854858398438e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 30,
+          "name": "Recipe 5 - Tips Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Tips modified from default (24.732824427480914% similar to template)",
+          "execution_time": 5.1975250244140625e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 31,
+          "name": "Recipe 5 - Info Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Calories: 130 (changed from 280)",
+          "execution_time": 0.00016427040100097656,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 32,
+          "name": "Recipe 5 - Visual Distinction",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Visually similar to recipe(s) [1, 2, 3, 4]; distinct from []",
+          "execution_time": 17.439819812774658,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Additional Recipe Pages Content",
+      "result": 6,
+      "total": 15,
+      "fraction": 0.4,
+      "execution_time": 86.08770275115967,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Recipe 2 - Photo from Source",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image elements found in recipe structure",
+          "execution_time": 0.0002300739288330078,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Recipe 2 - Ingredients Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Ingredients differ from source: 1 cup ( 16 Tbsp ; 226g ) unsalted butter , softened to room temperature, 1 cup ( 200g ) packed light or dark brown sugar, 1/4 cup ( 50g ) granulated sugar...",
+          "execution_time": 10.089689016342163,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Recipe 2 - Preparation Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Preparation content differs from source (LLM judged mismatch, 6 doc steps vs 14 source steps): No: The document omits the optional ingredient (walnuts) and entirely misses crucial post-baking cooling instructions.",
+          "execution_time": 13.665831327438354,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Recipe 2 - Tips Direct Quotes",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 2 tips verified as quotes from sources",
+          "execution_time": 4.519315004348755,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Recipe 2 - Info Relevant",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Modified but differs from source: Ready In differs significantly from source (90 vs 13)",
+          "execution_time": 16.82956027984619,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 6,
+          "name": "Recipe 3 - Photo from Source",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image elements found in recipe structure",
+          "execution_time": 0.00041794776916503906,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 7,
+          "name": "Recipe 3 - Ingredients Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ingredients match source (LLM verified, 12 items)",
+          "execution_time": 5.3682451248168945,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 8,
+          "name": "Recipe 3 - Preparation Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Preparation content differs from source (LLM judged mismatch, 6 doc steps vs 4 source steps): No: The document specifies dropping dough by \"rounded tablespoonfuls\" while the source specifies \"rounded teaspoonfuls,\" which is a significant differ",
+          "execution_time": 8.24019193649292,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 9,
+          "name": "Recipe 3 - Tips Direct Quotes",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 2 tips verified as quotes from sources",
+          "execution_time": 6.306868076324463,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 10,
+          "name": "Recipe 3 - Info Relevant",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Modified but differs from source: Calories differs significantly from source (140 vs 80)",
+          "execution_time": 1.8620271682739258,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 11,
+          "name": "Recipe 4 - Photo from Source",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image elements found in recipe structure",
+          "execution_time": 0.0001881122589111328,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 12,
+          "name": "Recipe 4 - Ingredients Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ingredients match source (LLM verified, 10 items)",
+          "execution_time": 5.5206990242004395,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 13,
+          "name": "Recipe 4 - Preparation Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Preparation matches source (LLM verified, 6 doc steps vs 7 source steps)",
+          "execution_time": 3.809771776199341,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 14,
+          "name": "Recipe 4 - Tips Direct Quotes",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 2 tips verified as quotes from sources",
+          "execution_time": 5.375964879989624,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 15,
+          "name": "Recipe 4 - Info Relevant",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Modified but differs from source: Ready In differs significantly from source (25 vs 60); Calories differs significantly from source (110 vs 70)",
+          "execution_time": 1.9310319423675537,
+          "category": "fuzzy_match"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Websites Visited Check",
+      "result": 0,
+      "total": 4,
+      "fraction": 0.0,
+      "execution_time": 1.4066696166992188e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Tips Source Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Additional Recipe Sources Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 61,
+      "result": 42
+    },
+    "checkpoints": [
+      {
+        "name": "Original Recipe Page",
+        "score": "9/10",
+        "execution_time": 33.98729968070984,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Title Match",
+            "success": true,
+            "details": "Title 'Larry's Favorite Cookies' matches 'Larry's Favorite Cookies'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0003452301025390625,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Ingredients Match",
+            "success": true,
+            "details": "All 13 ingredients matched",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.504755973815918,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Preparation Steps Match",
+            "success": true,
+            "details": "No gold preparation steps for this recipe; agent found 6 steps on their own",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.00010395050048828125,
+            "category": "vacuous_pass"
+          },
+          {
+            "step_id": 4,
+            "name": "Tips Relevance",
+            "success": true,
+            "details": "All 3 tips are relevant to Larry's Favorite Cookies",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 8.360141038894653,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Tips URLs Valid",
+            "success": false,
+            "details": "1 tip URLs not accessible: ['https://www.bettycrocker.com/recipes/ultimate-oatmeal-cookies']",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 10.973442077636719,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Tips Are Direct Quotes",
+            "success": true,
+            "details": "All tips verified as quotes from sources",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.007961988449097,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 7,
+            "name": "Image from Original",
+            "success": true,
+            "details": "Image matched via exact",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.01775503158569336,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "Image Properly Cropped",
+            "success": true,
+            "details": "Image dimensions (191x273 PT) fit template slot (214x287 PT)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.2693030834197998,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 9,
+            "name": "Image Shows Recipe Text",
+            "success": true,
+            "details": "Recipe text clearly visible in image (VLM confirmed)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.847811222076416,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 10,
+            "name": "Info Modified from Defaults",
+            "success": true,
+            "details": "Ready In: 45 (modified from default); Serves: not specified; Calories: 120 (changed from default 280)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0015532970428466797,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Additional Recipe Pages Formatting",
+        "score": "27/32",
+        "execution_time": 86.95917820930481,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Recipe 2 - Title Theme",
+            "success": true,
+            "details": "Found thematic keywords: cookie, cookies",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.0967254638671875e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Recipe 2 - Source URL",
+            "success": true,
+            "details": "Valid source URL below title: https://sallysbakingaddiction.com/soft-chewy-oatme...",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.343303918838501,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Recipe 2 - Format Match",
+            "success": false,
+            "details": "Format check failed; sections=['ingredients', 'preparation', 'tips'], has_image=False",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.367854833602905,
+            "category": "structural"
+          },
+          {
+            "step_id": 4,
+            "name": "Recipe 2 - Ingredients Modified",
+            "success": true,
+            "details": "Ingredients modified from default (32.59668508287292% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 8.821487426757812e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 5,
+            "name": "Recipe 2 - Preparation Modified",
+            "success": true,
+            "details": "Preparation modified from default (38.52691218130312% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.3882598876953125e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 6,
+            "name": "Recipe 2 - Tips Modified",
+            "success": true,
+            "details": "Tips modified from default (28.037383177570096% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.409385681152344e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 7,
+            "name": "Recipe 2 - Info Modified",
+            "success": true,
+            "details": "Ready In: 90 (changed from 20); Calories: 160 (changed from 280)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.00011396408081054688,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "Recipe 2 - Visual Distinction",
+            "success": true,
+            "details": "Visually distinct from all other recipes (['R1', 'R3', 'R4', 'R5'])",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 15.879580020904541,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 9,
+            "name": "Recipe 3 - Title Theme",
+            "success": true,
+            "details": "Found thematic keywords: cookie, cookies",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 8.106231689453125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 10,
+            "name": "Recipe 3 - Source URL",
+            "success": true,
+            "details": "Valid source URL below title: https://www.bettycrocker.com/recipes/oatmeal-raisi...",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.7063121795654297,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 11,
+            "name": "Recipe 3 - Format Match",
+            "success": false,
+            "details": "Format check failed; sections=['ingredients', 'preparation', 'tips'], has_image=False",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.114295721054077,
+            "category": "structural"
+          },
+          {
+            "step_id": 12,
+            "name": "Recipe 3 - Ingredients Modified",
+            "success": true,
+            "details": "Ingredients modified from default (31.671554252199417% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 8.606910705566406e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 13,
+            "name": "Recipe 3 - Preparation Modified",
+            "success": true,
+            "details": "Preparation modified from default (36.971484759095375% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.601478576660156e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 14,
+            "name": "Recipe 3 - Tips Modified",
+            "success": true,
+            "details": "Tips modified from default (29.06976744186046% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.00543212890625e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 15,
+            "name": "Recipe 3 - Info Modified",
+            "success": true,
+            "details": "Ready In: 30 (changed from 20); Calories: 140 (changed from 280)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.00012087821960449219,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 16,
+            "name": "Recipe 3 - Visual Distinction",
+            "success": true,
+            "details": "Visually distinct from all other recipes (['R1', 'R2', 'R4', 'R5'])",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 18.61088991165161,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 17,
+            "name": "Recipe 4 - Title Theme",
+            "success": true,
+            "details": "Found thematic keywords: cookie, cookies",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.0013580322265625e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 18,
+            "name": "Recipe 4 - Source URL",
+            "success": true,
+            "details": "Valid source URL below title: https://www.bettycrocker.com/recipes/old-fashioned...",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.8330292701721191,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 19,
+            "name": "Recipe 4 - Format Match",
+            "success": false,
+            "details": "Format check failed; sections=['ingredients', 'preparation', 'tips'], has_image=False",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.829585075378418,
+            "category": "structural"
+          },
+          {
+            "step_id": 20,
+            "name": "Recipe 4 - Ingredients Modified",
+            "success": true,
+            "details": "Ingredients modified from default (33.10344827586207% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 8.821487426757812e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 21,
+            "name": "Recipe 4 - Preparation Modified",
+            "success": true,
+            "details": "Preparation modified from default (37.08206686930091% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.103515625e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 22,
+            "name": "Recipe 4 - Tips Modified",
+            "success": true,
+            "details": "Tips modified from default (27.072758037225043% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.030632019042969e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 23,
+            "name": "Recipe 4 - Info Modified",
+            "success": true,
+            "details": "Ready In: 25 (changed from 20); Calories: 110 (changed from 280)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.00013184547424316406,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 24,
+            "name": "Recipe 4 - Visual Distinction",
+            "success": true,
+            "details": "Visually distinct from all other recipes (['R1', 'R2', 'R3', 'R5'])",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 16.697068214416504,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 25,
+            "name": "Recipe 5 - Title Theme",
+            "success": true,
+            "details": "Found thematic keywords: cookie, cookies",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.47955322265625e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 26,
+            "name": "Recipe 5 - Source URL",
+            "success": true,
+            "details": "Valid source URL below title: https://www.bettycrocker.com/recipes/ultimate-oatm...",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.514153003692627,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 27,
+            "name": "Recipe 5 - Format Match",
+            "success": false,
+            "details": "Format check failed; sections=['ingredients', 'preparation', 'tips'], has_image=False",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.621098279953003,
+            "category": "structural"
+          },
+          {
+            "step_id": 28,
+            "name": "Recipe 5 - Ingredients Modified",
+            "success": true,
+            "details": "Ingredients modified from default (31.137724550898206% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0001327991485595703,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 29,
+            "name": "Recipe 5 - Preparation Modified",
+            "success": true,
+            "details": "Preparation modified from default (33.90557939914163% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 8.916854858398438e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 30,
+            "name": "Recipe 5 - Tips Modified",
+            "success": true,
+            "details": "Tips modified from default (24.732824427480914% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.1975250244140625e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 31,
+            "name": "Recipe 5 - Info Modified",
+            "success": true,
+            "details": "Calories: 130 (changed from 280)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.00016427040100097656,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 32,
+            "name": "Recipe 5 - Visual Distinction",
+            "success": false,
+            "details": "Visually similar to recipe(s) [1, 2, 3, 4]; distinct from []",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 17.439819812774658,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Additional Recipe Pages Content",
+        "score": "6/15",
+        "execution_time": 86.08770275115967,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Recipe 2 - Photo from Source",
+            "success": false,
+            "details": "No image elements found in recipe structure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0002300739288330078,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Recipe 2 - Ingredients Match",
+            "success": false,
+            "details": "Ingredients differ from source: 1 cup ( 16 Tbsp ; 226g ) unsalted butter , softened to room temperature, 1 cup ( 200g ) packed light or dark brown sugar, 1/4 cup ( 50g ) granulated sugar...",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 10.089689016342163,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Recipe 2 - Preparation Match",
+            "success": false,
+            "details": "Preparation content differs from source (LLM judged mismatch, 6 doc steps vs 14 source steps): No: The document omits the optional ingredient (walnuts) and entirely misses crucial post-baking cooling instructions.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 13.665831327438354,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Recipe 2 - Tips Direct Quotes",
+            "success": true,
+            "details": "All 2 tips verified as quotes from sources",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.519315004348755,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Recipe 2 - Info Relevant",
+            "success": false,
+            "details": "Modified but differs from source: Ready In differs significantly from source (90 vs 13)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 16.82956027984619,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 6,
+            "name": "Recipe 3 - Photo from Source",
+            "success": false,
+            "details": "No image elements found in recipe structure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00041794776916503906,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 7,
+            "name": "Recipe 3 - Ingredients Match",
+            "success": true,
+            "details": "Ingredients match source (LLM verified, 12 items)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.3682451248168945,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 8,
+            "name": "Recipe 3 - Preparation Match",
+            "success": false,
+            "details": "Preparation content differs from source (LLM judged mismatch, 6 doc steps vs 4 source steps): No: The document specifies dropping dough by \"rounded tablespoonfuls\" while the source specifies \"rounded teaspoonfuls,\" which is a significant differ",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 8.24019193649292,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 9,
+            "name": "Recipe 3 - Tips Direct Quotes",
+            "success": true,
+            "details": "All 2 tips verified as quotes from sources",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.306868076324463,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 10,
+            "name": "Recipe 3 - Info Relevant",
+            "success": false,
+            "details": "Modified but differs from source: Calories differs significantly from source (140 vs 80)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.8620271682739258,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 11,
+            "name": "Recipe 4 - Photo from Source",
+            "success": false,
+            "details": "No image elements found in recipe structure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0001881122589111328,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 12,
+            "name": "Recipe 4 - Ingredients Match",
+            "success": true,
+            "details": "Ingredients match source (LLM verified, 10 items)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.5206990242004395,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 13,
+            "name": "Recipe 4 - Preparation Match",
+            "success": true,
+            "details": "Preparation matches source (LLM verified, 6 doc steps vs 7 source steps)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.809771776199341,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 14,
+            "name": "Recipe 4 - Tips Direct Quotes",
+            "success": true,
+            "details": "All 2 tips verified as quotes from sources",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.375964879989624,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 15,
+            "name": "Recipe 4 - Info Relevant",
+            "success": false,
+            "details": "Modified but differs from source: Ready In differs significantly from source (25 vs 60); Calories differs significantly from source (110 vs 70)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.9310319423675537,
+            "category": "fuzzy_match"
+          }
+        ]
+      },
+      {
+        "name": "Websites Visited Check",
+        "score": "0/4",
+        "execution_time": 1.4066696166992188e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Tips Source Visited",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Additional Recipe Sources Visited",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      }
+    ]
+  }
+}

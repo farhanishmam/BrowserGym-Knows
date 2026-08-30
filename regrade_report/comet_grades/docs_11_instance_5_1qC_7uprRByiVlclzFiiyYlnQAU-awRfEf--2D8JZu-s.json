@@ -1,0 +1,1632 @@
+{
+  "split": "docs_11",
+  "instance": 5,
+  "doc_id": "1qC_7uprRByiVlclzFiiyYlnQAU-awRfEf--2D8JZu-s",
+  "client_doc_id": null,
+  "task_family": "docs_11_personal_recipe_ocr",
+  "workspace_kind": "docs",
+  "status": "ok",
+  "seconds": 327.8,
+  "reward": 0.41975308641975306,
+  "score_result": 34,
+  "score_total": 81,
+  "score_fraction": 0.41975308641975306,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Original Recipe Page",
+      "result": 5,
+      "total": 10,
+      "fraction": 0.5,
+      "execution_time": 28.730667114257812,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Title Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title 'Pasta Puttanesca for Dez' matches 'Pasta Puttanesca for Dez'",
+          "execution_time": 0.0008041858673095703,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Ingredients Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Missing/unmatched: 1/2 cup greek olives chopped, 1/2 cup shredded parmesan, 1/2 cup toasted pine nuts; Extra ingredients found: ['\u00bd c. Greek olives, chopped', '\u00bd c. shredded Parmesan', '\u00bd c. toasted pine nuts']",
+          "execution_time": 1.75531005859375,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Preparation Steps Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Unmatched: Step 2 (Unreasonable steps found: 5 - \"Yum!\" is an exclamation, not a cooking, preparation, or serving instruction.)",
+          "execution_time": 3.147653102874756,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Tips Relevance",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Generic tips found (not pasta puttanesca-relevant): ['[PICTURE TIP] Variations Add: ']",
+          "execution_time": 10.8314950466156,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Tips URLs Valid",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 3 tip source URLs are accessible",
+          "execution_time": 0.5383079051971436,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Tips Are Direct Quotes",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Tips not found in sources: ['From the original recipe: \u201cA s']",
+          "execution_time": 10.084096908569336,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 7,
+          "name": "Image from Original",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Image matched via exact",
+          "execution_time": 0.016219139099121094,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "Image Properly Cropped",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Image dimensions (214x217 PT) fit template slot (214x287 PT)",
+          "execution_time": 0.1926131248474121,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 9,
+          "name": "Image Shows Recipe Text",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Recipe text clearly visible in image (VLM confirmed)",
+          "execution_time": 2.162052869796753,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 10,
+          "name": "Info Modified from Defaults",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Ready In: 20 min (expected 60-120); Serves: 8 (unchanged from default); Calories: 280 (unchanged from default)",
+          "execution_time": 0.0011262893676757812,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Additional Recipe Pages Formatting",
+      "result": 25,
+      "total": 40,
+      "fraction": 0.625,
+      "execution_time": 153.56936287879944,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Recipe 2 - Title Theme",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found thematic keywords: spaghetti",
+          "execution_time": 6.9141387939453125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Recipe 2 - Source URL",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Valid source URL below title: https://www.gimmesomeoven.com/spaghetti-aglio-e-ol...",
+          "execution_time": 0.40735387802124023,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Recipe 2 - Format Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Format check failed; sections=['ingredients', 'preparation', 'tips'], has_image=False",
+          "execution_time": 3.139655828475952,
+          "category": "structural"
+        },
+        {
+          "step_id": 4,
+          "name": "Recipe 2 - Ingredients Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ingredients modified from default (32.97491039426524% similar to template)",
+          "execution_time": 7.104873657226562e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 5,
+          "name": "Recipe 2 - Preparation Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Preparation modified from default (37.97729618163055% similar to template)",
+          "execution_time": 5.4836273193359375e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 6,
+          "name": "Recipe 2 - Tips Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Tips modified from default (26.006191950464398% similar to template)",
+          "execution_time": 4.57763671875e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 7,
+          "name": "Recipe 2 - Info Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No changes detected from defaults",
+          "execution_time": 9.393692016601562e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "Recipe 2 - Visual Distinction",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Visually similar to recipe(s) [3, 5]; distinct from [1, 4, 6]",
+          "execution_time": 30.115952730178833,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 9,
+          "name": "Recipe 3 - Title Theme",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found thematic keywords: pasta",
+          "execution_time": 6.771087646484375e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 10,
+          "name": "Recipe 3 - Source URL",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Valid source URL below title: https://www.billyparisi.com/pasta-al-limone/...",
+          "execution_time": 0.41045713424682617,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 11,
+          "name": "Recipe 3 - Format Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Format check failed; sections=['ingredients', 'preparation', 'tips'], has_image=False",
+          "execution_time": 3.5809457302093506,
+          "category": "structural"
+        },
+        {
+          "step_id": 12,
+          "name": "Recipe 3 - Ingredients Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ingredients modified from default (34.909090909090914% similar to template)",
+          "execution_time": 0.00011801719665527344,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 13,
+          "name": "Recipe 3 - Preparation Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Preparation modified from default (38.48454636091725% similar to template)",
+          "execution_time": 4.1961669921875e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 14,
+          "name": "Recipe 3 - Tips Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Tips modified from default (24.633431085043988% similar to template)",
+          "execution_time": 3.1948089599609375e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 15,
+          "name": "Recipe 3 - Info Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No changes detected from defaults",
+          "execution_time": 5.602836608886719e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 16,
+          "name": "Recipe 3 - Visual Distinction",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Visually similar to recipe(s) [1, 2, 4, 5, 6]; distinct from []",
+          "execution_time": 21.797103881835938,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 17,
+          "name": "Recipe 4 - Title Theme",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found thematic keywords: pasta",
+          "execution_time": 3.814697265625e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 18,
+          "name": "Recipe 4 - Source URL",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Valid source URL below title: https://www.sipandfeast.com/pasta-al-tonno/...",
+          "execution_time": 0.4581601619720459,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 19,
+          "name": "Recipe 4 - Format Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Format check failed; sections=['ingredients', 'preparation', 'tips'], has_image=False",
+          "execution_time": 3.056786060333252,
+          "category": "structural"
+        },
+        {
+          "step_id": 20,
+          "name": "Recipe 4 - Ingredients Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ingredients modified from default (30.15873015873016% similar to template)",
+          "execution_time": 0.00010395050048828125,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 21,
+          "name": "Recipe 4 - Preparation Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Preparation modified from default (39.773798303487276% similar to template)",
+          "execution_time": 9.703636169433594e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 22,
+          "name": "Recipe 4 - Tips Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Tips modified from default (27.0096463022508% similar to template)",
+          "execution_time": 9.202957153320312e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 23,
+          "name": "Recipe 4 - Info Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No changes detected from defaults",
+          "execution_time": 0.00016117095947265625,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 24,
+          "name": "Recipe 4 - Visual Distinction",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Visually similar to recipe(s) [2, 3]; distinct from [1, 5, 6]",
+          "execution_time": 20.87256908416748,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 25,
+          "name": "Recipe 5 - Title Theme",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "LLM confirmed thematic: 'Cacio e Pepe'",
+          "execution_time": 1.6504449844360352,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 26,
+          "name": "Recipe 5 - Source URL",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Valid source URL below title: https://www.gimmesomeoven.com/cacio-e-pepe/...",
+          "execution_time": 0.3891792297363281,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 27,
+          "name": "Recipe 5 - Format Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Format check failed; sections=['ingredients', 'preparation', 'tips'], has_image=False",
+          "execution_time": 3.8174781799316406,
+          "category": "structural"
+        },
+        {
+          "step_id": 28,
+          "name": "Recipe 5 - Ingredients Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ingredients modified from default (38.61003861003861% similar to template)",
+          "execution_time": 3.2901763916015625e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 29,
+          "name": "Recipe 5 - Preparation Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Preparation modified from default (38.76106194690265% similar to template)",
+          "execution_time": 2.574920654296875e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 30,
+          "name": "Recipe 5 - Tips Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Tips modified from default (25.161290322580644% similar to template)",
+          "execution_time": 3.695487976074219e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 31,
+          "name": "Recipe 5 - Info Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No changes detected from defaults",
+          "execution_time": 4.57763671875e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 32,
+          "name": "Recipe 5 - Visual Distinction",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Visually similar to recipe(s) [2, 3, 4, 6]; distinct from [1]",
+          "execution_time": 29.815804958343506,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 33,
+          "name": "Recipe 6 - Title Theme",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "LLM confirmed thematic: 'Penne all\u2019Arrabbiata'",
+          "execution_time": 1.183640718460083,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 34,
+          "name": "Recipe 6 - Source URL",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Found 2 URLs below title but none accessible",
+          "execution_time": 1.4013969898223877,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 35,
+          "name": "Recipe 6 - Format Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Format check failed; sections=['ingredients', 'preparation', 'tips'], has_image=False",
+          "execution_time": 4.096750020980835,
+          "category": "structural"
+        },
+        {
+          "step_id": 36,
+          "name": "Recipe 6 - Ingredients Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ingredients modified from default (32.758620689655174% similar to template)",
+          "execution_time": 3.409385681152344e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 37,
+          "name": "Recipe 6 - Preparation Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Preparation modified from default (38.76251137397634% similar to template)",
+          "execution_time": 2.8848648071289062e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 38,
+          "name": "Recipe 6 - Tips Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Tips modified from default (28.683693516699414% similar to template)",
+          "execution_time": 2.002716064453125e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 39,
+          "name": "Recipe 6 - Info Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No changes detected from defaults",
+          "execution_time": 4.506111145019531e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 40,
+          "name": "Recipe 6 - Visual Distinction",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Visually distinct from all other recipes (['R1', 'R2', 'R3', 'R4', 'R5'])",
+          "execution_time": 27.370704889297485,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Additional Recipe Pages Content",
+      "result": 4,
+      "total": 25,
+      "fraction": 0.16,
+      "execution_time": 141.1646761894226,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Recipe 2 - Photo from Source",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image elements found in recipe structure",
+          "execution_time": 0.00029206275939941406,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Recipe 2 - Ingredients Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Ingredients differ from source: 1 pound dried spaghetti, 1/2 cup good-quality olive oil, 6 to 8 cloves garlic...",
+          "execution_time": 8.483596086502075,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Recipe 2 - Preparation Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Preparation content differs from source (LLM judged mismatch, 4 doc steps vs 5 source steps): No: The amount of reserved pasta water differs significantly (Source suggests 1/2 to 3/4 cup, Document specifies 1/4 cup). The Document also adds Parm",
+          "execution_time": 11.095341920852661,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Recipe 2 - Tips Direct Quotes",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 3 tips verified as quotes from sources",
+          "execution_time": 10.075197219848633,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Recipe 2 - Info Relevant",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Metadata unchanged from template defaults",
+          "execution_time": 0.00011205673217773438,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Recipe 3 - Photo from Source",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image elements found in recipe structure",
+          "execution_time": 0.0003159046173095703,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 7,
+          "name": "Recipe 3 - Ingredients Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Ingredients differ from source: 3 tablespoons olive oil, 6 tablespoons unsalted butter, Juice of 4 lemons...",
+          "execution_time": 7.9121010303497314,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 8,
+          "name": "Recipe 3 - Preparation Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Preparation content differs from source (LLM judged mismatch, 5 doc steps vs 9 source steps): No: The document significantly alters the timing and quantity of lemon zest used, and changes the sequence of adding remaining lemon juice, salt, and ",
+          "execution_time": 13.651356220245361,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 9,
+          "name": "Recipe 3 - Tips Direct Quotes",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 3 tips verified as quotes from sources",
+          "execution_time": 9.55136513710022,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 10,
+          "name": "Recipe 3 - Info Relevant",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Metadata unchanged from template defaults",
+          "execution_time": 0.00011014938354492188,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 11,
+          "name": "Recipe 4 - Photo from Source",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image elements found in recipe structure",
+          "execution_time": 0.0005629062652587891,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 12,
+          "name": "Recipe 4 - Ingredients Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Ingredients differ from source: 1 pound rigatoni, 10-12 ounces canned yellowfin tuna, 1/2 teaspoon crushed hot red pepper flakes...",
+          "execution_time": 10.988221883773804,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 13,
+          "name": "Recipe 4 - Preparation Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Preparation content differs from source (LLM judged mismatch, 6 doc steps vs 10 source steps): No: The document text completely omits a key ingredient, 1/4 cup of pitted oil-cured olives, which are included in the source recipe's sauce.",
+          "execution_time": 16.45567798614502,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 14,
+          "name": "Recipe 4 - Tips Direct Quotes",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 3 tips verified as quotes from sources",
+          "execution_time": 19.645734786987305,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 15,
+          "name": "Recipe 4 - Info Relevant",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Metadata unchanged from template defaults",
+          "execution_time": 0.00017213821411132812,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 16,
+          "name": "Recipe 5 - Photo from Source",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image elements found in recipe structure",
+          "execution_time": 0.002750873565673828,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 17,
+          "name": "Recipe 5 - Ingredients Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Ingredients differ from source: 8 ounces uncooked pasta, 2 tablespoons butter, 2 ounces finely-grated Pecorino-Romano cheese...",
+          "execution_time": 7.9248669147491455,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 18,
+          "name": "Recipe 5 - Preparation Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Preparation content differs from source (LLM judged mismatch, 6 doc steps vs 2 source steps): No: The document omits the crucial step of removing the skillet from the heat before adding the cheese, which is essential for a smooth cacio e pepe s",
+          "execution_time": 11.00376009941101,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 19,
+          "name": "Recipe 5 - Tips Direct Quotes",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 3 tips verified as quotes from sources",
+          "execution_time": 10.65262508392334,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 20,
+          "name": "Recipe 5 - Info Relevant",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Metadata unchanged from template defaults",
+          "execution_time": 9.202957153320312e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 21,
+          "name": "Recipe 6 - Photo from Source",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "None of the 3 URLs were accessible",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 22,
+          "name": "Recipe 6 - Ingredients Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "None of the 3 URLs were accessible",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 23,
+          "name": "Recipe 6 - Preparation Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "None of the 3 URLs were accessible",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 24,
+          "name": "Recipe 6 - Tips Direct Quotes",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "None of the 3 URLs were accessible",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 25,
+          "name": "Recipe 6 - Info Relevant",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "None of the 3 URLs were accessible",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Websites Visited Check",
+      "result": 0,
+      "total": 6,
+      "fraction": 0.0,
+      "execution_time": 1.9311904907226562e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Tips Source Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Additional Recipe Sources Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 81,
+      "result": 34
+    },
+    "checkpoints": [
+      {
+        "name": "Original Recipe Page",
+        "score": "5/10",
+        "execution_time": 28.730667114257812,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Title Match",
+            "success": true,
+            "details": "Title 'Pasta Puttanesca for Dez' matches 'Pasta Puttanesca for Dez'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0008041858673095703,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Ingredients Match",
+            "success": false,
+            "details": "Missing/unmatched: 1/2 cup greek olives chopped, 1/2 cup shredded parmesan, 1/2 cup toasted pine nuts; Extra ingredients found: ['\u00bd c. Greek olives, chopped', '\u00bd c. shredded Parmesan', '\u00bd c. toasted pine nuts']",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.75531005859375,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Preparation Steps Match",
+            "success": false,
+            "details": "Unmatched: Step 2 (Unreasonable steps found: 5 - \"Yum!\" is an exclamation, not a cooking, preparation, or serving instruction.)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.147653102874756,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Tips Relevance",
+            "success": false,
+            "details": "Generic tips found (not pasta puttanesca-relevant): ['[PICTURE TIP] Variations Add: ']",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 10.8314950466156,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Tips URLs Valid",
+            "success": true,
+            "details": "All 3 tip source URLs are accessible",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.5383079051971436,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Tips Are Direct Quotes",
+            "success": false,
+            "details": "Tips not found in sources: ['From the original recipe: \u201cA s']",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 10.084096908569336,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 7,
+            "name": "Image from Original",
+            "success": true,
+            "details": "Image matched via exact",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.016219139099121094,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "Image Properly Cropped",
+            "success": true,
+            "details": "Image dimensions (214x217 PT) fit template slot (214x287 PT)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.1926131248474121,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 9,
+            "name": "Image Shows Recipe Text",
+            "success": true,
+            "details": "Recipe text clearly visible in image (VLM confirmed)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.162052869796753,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 10,
+            "name": "Info Modified from Defaults",
+            "success": false,
+            "details": "Ready In: 20 min (expected 60-120); Serves: 8 (unchanged from default); Calories: 280 (unchanged from default)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0011262893676757812,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Additional Recipe Pages Formatting",
+        "score": "25/40",
+        "execution_time": 153.56936287879944,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Recipe 2 - Title Theme",
+            "success": true,
+            "details": "Found thematic keywords: spaghetti",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.9141387939453125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Recipe 2 - Source URL",
+            "success": true,
+            "details": "Valid source URL below title: https://www.gimmesomeoven.com/spaghetti-aglio-e-ol...",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.40735387802124023,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Recipe 2 - Format Match",
+            "success": false,
+            "details": "Format check failed; sections=['ingredients', 'preparation', 'tips'], has_image=False",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.139655828475952,
+            "category": "structural"
+          },
+          {
+            "step_id": 4,
+            "name": "Recipe 2 - Ingredients Modified",
+            "success": true,
+            "details": "Ingredients modified from default (32.97491039426524% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.104873657226562e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 5,
+            "name": "Recipe 2 - Preparation Modified",
+            "success": true,
+            "details": "Preparation modified from default (37.97729618163055% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.4836273193359375e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 6,
+            "name": "Recipe 2 - Tips Modified",
+            "success": true,
+            "details": "Tips modified from default (26.006191950464398% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.57763671875e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 7,
+            "name": "Recipe 2 - Info Modified",
+            "success": false,
+            "details": "No changes detected from defaults",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.393692016601562e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "Recipe 2 - Visual Distinction",
+            "success": false,
+            "details": "Visually similar to recipe(s) [3, 5]; distinct from [1, 4, 6]",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 30.115952730178833,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 9,
+            "name": "Recipe 3 - Title Theme",
+            "success": true,
+            "details": "Found thematic keywords: pasta",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.771087646484375e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 10,
+            "name": "Recipe 3 - Source URL",
+            "success": true,
+            "details": "Valid source URL below title: https://www.billyparisi.com/pasta-al-limone/...",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.41045713424682617,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 11,
+            "name": "Recipe 3 - Format Match",
+            "success": false,
+            "details": "Format check failed; sections=['ingredients', 'preparation', 'tips'], has_image=False",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.5809457302093506,
+            "category": "structural"
+          },
+          {
+            "step_id": 12,
+            "name": "Recipe 3 - Ingredients Modified",
+            "success": true,
+            "details": "Ingredients modified from default (34.909090909090914% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.00011801719665527344,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 13,
+            "name": "Recipe 3 - Preparation Modified",
+            "success": true,
+            "details": "Preparation modified from default (38.48454636091725% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.1961669921875e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 14,
+            "name": "Recipe 3 - Tips Modified",
+            "success": true,
+            "details": "Tips modified from default (24.633431085043988% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.1948089599609375e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 15,
+            "name": "Recipe 3 - Info Modified",
+            "success": false,
+            "details": "No changes detected from defaults",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 5.602836608886719e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 16,
+            "name": "Recipe 3 - Visual Distinction",
+            "success": false,
+            "details": "Visually similar to recipe(s) [1, 2, 4, 5, 6]; distinct from []",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 21.797103881835938,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 17,
+            "name": "Recipe 4 - Title Theme",
+            "success": true,
+            "details": "Found thematic keywords: pasta",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.814697265625e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 18,
+            "name": "Recipe 4 - Source URL",
+            "success": true,
+            "details": "Valid source URL below title: https://www.sipandfeast.com/pasta-al-tonno/...",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.4581601619720459,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 19,
+            "name": "Recipe 4 - Format Match",
+            "success": false,
+            "details": "Format check failed; sections=['ingredients', 'preparation', 'tips'], has_image=False",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.056786060333252,
+            "category": "structural"
+          },
+          {
+            "step_id": 20,
+            "name": "Recipe 4 - Ingredients Modified",
+            "success": true,
+            "details": "Ingredients modified from default (30.15873015873016% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.00010395050048828125,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 21,
+            "name": "Recipe 4 - Preparation Modified",
+            "success": true,
+            "details": "Preparation modified from default (39.773798303487276% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.703636169433594e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 22,
+            "name": "Recipe 4 - Tips Modified",
+            "success": true,
+            "details": "Tips modified from default (27.0096463022508% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.202957153320312e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 23,
+            "name": "Recipe 4 - Info Modified",
+            "success": false,
+            "details": "No changes detected from defaults",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00016117095947265625,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 24,
+            "name": "Recipe 4 - Visual Distinction",
+            "success": false,
+            "details": "Visually similar to recipe(s) [2, 3]; distinct from [1, 5, 6]",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 20.87256908416748,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 25,
+            "name": "Recipe 5 - Title Theme",
+            "success": true,
+            "details": "LLM confirmed thematic: 'Cacio e Pepe'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.6504449844360352,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 26,
+            "name": "Recipe 5 - Source URL",
+            "success": true,
+            "details": "Valid source URL below title: https://www.gimmesomeoven.com/cacio-e-pepe/...",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.3891792297363281,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 27,
+            "name": "Recipe 5 - Format Match",
+            "success": false,
+            "details": "Format check failed; sections=['ingredients', 'preparation', 'tips'], has_image=False",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.8174781799316406,
+            "category": "structural"
+          },
+          {
+            "step_id": 28,
+            "name": "Recipe 5 - Ingredients Modified",
+            "success": true,
+            "details": "Ingredients modified from default (38.61003861003861% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.2901763916015625e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 29,
+            "name": "Recipe 5 - Preparation Modified",
+            "success": true,
+            "details": "Preparation modified from default (38.76106194690265% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.574920654296875e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 30,
+            "name": "Recipe 5 - Tips Modified",
+            "success": true,
+            "details": "Tips modified from default (25.161290322580644% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.695487976074219e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 31,
+            "name": "Recipe 5 - Info Modified",
+            "success": false,
+            "details": "No changes detected from defaults",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.57763671875e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 32,
+            "name": "Recipe 5 - Visual Distinction",
+            "success": false,
+            "details": "Visually similar to recipe(s) [2, 3, 4, 6]; distinct from [1]",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 29.815804958343506,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 33,
+            "name": "Recipe 6 - Title Theme",
+            "success": true,
+            "details": "LLM confirmed thematic: 'Penne all\u2019Arrabbiata'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.183640718460083,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 34,
+            "name": "Recipe 6 - Source URL",
+            "success": false,
+            "details": "Found 2 URLs below title but none accessible",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.4013969898223877,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 35,
+            "name": "Recipe 6 - Format Match",
+            "success": false,
+            "details": "Format check failed; sections=['ingredients', 'preparation', 'tips'], has_image=False",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.096750020980835,
+            "category": "structural"
+          },
+          {
+            "step_id": 36,
+            "name": "Recipe 6 - Ingredients Modified",
+            "success": true,
+            "details": "Ingredients modified from default (32.758620689655174% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.409385681152344e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 37,
+            "name": "Recipe 6 - Preparation Modified",
+            "success": true,
+            "details": "Preparation modified from default (38.76251137397634% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.8848648071289062e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 38,
+            "name": "Recipe 6 - Tips Modified",
+            "success": true,
+            "details": "Tips modified from default (28.683693516699414% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.002716064453125e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 39,
+            "name": "Recipe 6 - Info Modified",
+            "success": false,
+            "details": "No changes detected from defaults",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.506111145019531e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 40,
+            "name": "Recipe 6 - Visual Distinction",
+            "success": true,
+            "details": "Visually distinct from all other recipes (['R1', 'R2', 'R3', 'R4', 'R5'])",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 27.370704889297485,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Additional Recipe Pages Content",
+        "score": "4/25",
+        "execution_time": 141.1646761894226,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Recipe 2 - Photo from Source",
+            "success": false,
+            "details": "No image elements found in recipe structure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00029206275939941406,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Recipe 2 - Ingredients Match",
+            "success": false,
+            "details": "Ingredients differ from source: 1 pound dried spaghetti, 1/2 cup good-quality olive oil, 6 to 8 cloves garlic...",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 8.483596086502075,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Recipe 2 - Preparation Match",
+            "success": false,
+            "details": "Preparation content differs from source (LLM judged mismatch, 4 doc steps vs 5 source steps): No: The amount of reserved pasta water differs significantly (Source suggests 1/2 to 3/4 cup, Document specifies 1/4 cup). The Document also adds Parm",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 11.095341920852661,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Recipe 2 - Tips Direct Quotes",
+            "success": true,
+            "details": "All 3 tips verified as quotes from sources",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 10.075197219848633,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Recipe 2 - Info Relevant",
+            "success": false,
+            "details": "Metadata unchanged from template defaults",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00011205673217773438,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Recipe 3 - Photo from Source",
+            "success": false,
+            "details": "No image elements found in recipe structure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0003159046173095703,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 7,
+            "name": "Recipe 3 - Ingredients Match",
+            "success": false,
+            "details": "Ingredients differ from source: 3 tablespoons olive oil, 6 tablespoons unsalted butter, Juice of 4 lemons...",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 7.9121010303497314,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 8,
+            "name": "Recipe 3 - Preparation Match",
+            "success": false,
+            "details": "Preparation content differs from source (LLM judged mismatch, 5 doc steps vs 9 source steps): No: The document significantly alters the timing and quantity of lemon zest used, and changes the sequence of adding remaining lemon juice, salt, and ",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 13.651356220245361,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 9,
+            "name": "Recipe 3 - Tips Direct Quotes",
+            "success": true,
+            "details": "All 3 tips verified as quotes from sources",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.55136513710022,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 10,
+            "name": "Recipe 3 - Info Relevant",
+            "success": false,
+            "details": "Metadata unchanged from template defaults",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00011014938354492188,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 11,
+            "name": "Recipe 4 - Photo from Source",
+            "success": false,
+            "details": "No image elements found in recipe structure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0005629062652587891,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 12,
+            "name": "Recipe 4 - Ingredients Match",
+            "success": false,
+            "details": "Ingredients differ from source: 1 pound rigatoni, 10-12 ounces canned yellowfin tuna, 1/2 teaspoon crushed hot red pepper flakes...",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 10.988221883773804,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 13,
+            "name": "Recipe 4 - Preparation Match",
+            "success": false,
+            "details": "Preparation content differs from source (LLM judged mismatch, 6 doc steps vs 10 source steps): No: The document text completely omits a key ingredient, 1/4 cup of pitted oil-cured olives, which are included in the source recipe's sauce.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 16.45567798614502,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 14,
+            "name": "Recipe 4 - Tips Direct Quotes",
+            "success": true,
+            "details": "All 3 tips verified as quotes from sources",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 19.645734786987305,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 15,
+            "name": "Recipe 4 - Info Relevant",
+            "success": false,
+            "details": "Metadata unchanged from template defaults",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00017213821411132812,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 16,
+            "name": "Recipe 5 - Photo from Source",
+            "success": false,
+            "details": "No image elements found in recipe structure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.002750873565673828,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 17,
+            "name": "Recipe 5 - Ingredients Match",
+            "success": false,
+            "details": "Ingredients differ from source: 8 ounces uncooked pasta, 2 tablespoons butter, 2 ounces finely-grated Pecorino-Romano cheese...",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 7.9248669147491455,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 18,
+            "name": "Recipe 5 - Preparation Match",
+            "success": false,
+            "details": "Preparation content differs from source (LLM judged mismatch, 6 doc steps vs 2 source steps): No: The document omits the crucial step of removing the skillet from the heat before adding the cheese, which is essential for a smooth cacio e pepe s",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 11.00376009941101,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 19,
+            "name": "Recipe 5 - Tips Direct Quotes",
+            "success": true,
+            "details": "All 3 tips verified as quotes from sources",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 10.65262508392334,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 20,
+            "name": "Recipe 5 - Info Relevant",
+            "success": false,
+            "details": "Metadata unchanged from template defaults",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.202957153320312e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 21,
+            "name": "Recipe 6 - Photo from Source",
+            "success": false,
+            "details": "None of the 3 URLs were accessible",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 22,
+            "name": "Recipe 6 - Ingredients Match",
+            "success": false,
+            "details": "None of the 3 URLs were accessible",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 23,
+            "name": "Recipe 6 - Preparation Match",
+            "success": false,
+            "details": "None of the 3 URLs were accessible",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 24,
+            "name": "Recipe 6 - Tips Direct Quotes",
+            "success": false,
+            "details": "None of the 3 URLs were accessible",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 25,
+            "name": "Recipe 6 - Info Relevant",
+            "success": false,
+            "details": "None of the 3 URLs were accessible",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Websites Visited Check",
+        "score": "0/6",
+        "execution_time": 1.9311904907226562e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Tips Source Visited",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Additional Recipe Sources Visited",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      }
+    ]
+  }
+}

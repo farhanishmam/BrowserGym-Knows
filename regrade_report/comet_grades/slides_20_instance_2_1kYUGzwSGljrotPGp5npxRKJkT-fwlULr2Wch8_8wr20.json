@@ -1,0 +1,892 @@
+{
+  "split": "slides_20",
+  "instance": 2,
+  "doc_id": "1kYUGzwSGljrotPGp5npxRKJkT-fwlULr2Wch8_8wr20",
+  "client_doc_id": null,
+  "task_family": "slides_20_Illustrated_Book_Report",
+  "workspace_kind": "slides",
+  "status": "ok",
+  "seconds": 91.6,
+  "reward": 0.6538461538461539,
+  "score_result": 85,
+  "score_total": 130,
+  "score_fraction": 0.6538461538461539,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Title Slide Validation",
+      "result": 6,
+      "total": 6,
+      "fraction": 1.0,
+      "execution_time": 4.172417163848877,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Name Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'Anisija Mihaljevi\u0107' in title slide",
+          "execution_time": 1.8835067749023438e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Book Title Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'A Cat At the End of the World' in title slide",
+          "execution_time": 7.605552673339844e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Book Cover Photo",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found valid 'A Cat At the End of the World' book cover image in title slide",
+          "execution_time": 4.172224998474121,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Name at Bottom",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Name 'Anisija Mihaljevi\u0107' correctly positioned in bottom 25% at y=4114800",
+          "execution_time": 1.7881393432617188e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 5,
+          "name": "Title Above Name",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title correctly positioned above name (title_y=2926080, name_y=4114800)",
+          "execution_time": 9.059906005859375e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 6,
+          "name": "Photo Above Both",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Photo correctly positioned above title and name (photo_y=91440)",
+          "execution_time": 1.9073486328125e-06,
+          "category": "structural"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Character Slides Validation",
+      "result": 77,
+      "total": 120,
+      "fraction": 0.6416666666666667,
+      "execution_time": 86.82046890258789,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Character 1 - Valid Character and Name as Title",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Character 'Miu' is in gold list and slide title matches character",
+          "execution_time": 0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Character 1 - Unique Background",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide has different background color from other character slides",
+          "execution_time": 1.0013580322265625e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Character 1 - Bullet Point Count",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Found 0 bullet points (>= 3 required)",
+          "execution_time": 0,
+          "category": "structural"
+        },
+        {
+          "step_id": 4,
+          "name": "Character 1 - Characteristics Quality",
+          "success": true,
+          "score": 6,
+          "max_score": 10,
+          "details": "3/5 text items describe characteristics (6/10 pts)",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Character 1 - Source Link at Bottom",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 1 source link(s) correctly positioned at bottom of slide",
+          "execution_time": 0,
+          "category": "spatial"
+        },
+        {
+          "step_id": 6,
+          "name": "Character 1 - Characteristics from Sources",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "5/5 characteristics supported by sources (10/10 pts). Found in https://digitalrenaissance.substack.com/p/a-cat-at...; Found in https://digitalrenaissance.substack.com/p/a-cat-at...; Found in https://digitalrenaissance.substack.com/p/a-cat-at...",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 7,
+          "name": "Character 2 - Valid Character and Name as Title",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Character 'Kalia' is in gold list and slide title matches character",
+          "execution_time": 0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "Character 2 - Unique Background",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide has different background color from other character slides",
+          "execution_time": 1.7881393432617188e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 9,
+          "name": "Character 2 - Bullet Point Count",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Found 0 bullet points (>= 3 required)",
+          "execution_time": 0,
+          "category": "structural"
+        },
+        {
+          "step_id": 10,
+          "name": "Character 2 - Characteristics Quality",
+          "success": true,
+          "score": 6,
+          "max_score": 10,
+          "details": "3/5 text items describe characteristics (6/10 pts)",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 11,
+          "name": "Character 2 - Source Link at Bottom",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 1 source link(s) correctly positioned at bottom of slide",
+          "execution_time": 0,
+          "category": "spatial"
+        },
+        {
+          "step_id": 12,
+          "name": "Character 2 - Characteristics from Sources",
+          "success": true,
+          "score": 8,
+          "max_score": 10,
+          "details": "4/5 characteristics supported by sources (8/10 pts). Found in https://www.themodernnovel.org/europe/europe/croat...; Not found: His mother died and his father disappeared; raised...; Found in https://www.themodernnovel.org/europe/europe/croat...",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 13,
+          "name": "Character 3 - Valid Character and Name as Title",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Character 'Menda' is in gold list and slide title matches character",
+          "execution_time": 0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 14,
+          "name": "Character 3 - Unique Background",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide has different background color from other character slides",
+          "execution_time": 1.8835067749023438e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 15,
+          "name": "Character 3 - Bullet Point Count",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Found 0 bullet points (>= 3 required)",
+          "execution_time": 0,
+          "category": "structural"
+        },
+        {
+          "step_id": 16,
+          "name": "Character 3 - Characteristics Quality",
+          "success": true,
+          "score": 8,
+          "max_score": 10,
+          "details": "4/5 text items describe characteristics (8/10 pts)",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 17,
+          "name": "Character 3 - Source Link at Bottom",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 1 source link(s) correctly positioned at bottom of slide",
+          "execution_time": 0,
+          "category": "spatial"
+        },
+        {
+          "step_id": 18,
+          "name": "Character 3 - Characteristics from Sources",
+          "success": true,
+          "score": 2,
+          "max_score": 10,
+          "details": "1/5 characteristics supported by sources (2/10 pts). Not found: An older slave woman who serves the same wealthy f...; Not found: Originally from Liburnia (modern-day Croatia), whi...; Not found: Acts as a mother figure to Kalia, ensuring he is f...",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 19,
+          "name": "Character 4 - Valid Character and Name as Title",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Character 'Pigras' is in gold list and slide title matches character",
+          "execution_time": 0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 20,
+          "name": "Character 4 - Unique Background",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide has different background color from other character slides",
+          "execution_time": 6.9141387939453125e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 21,
+          "name": "Character 4 - Bullet Point Count",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Found 0 bullet points (>= 3 required)",
+          "execution_time": 0,
+          "category": "structural"
+        },
+        {
+          "step_id": 22,
+          "name": "Character 4 - Characteristics Quality",
+          "success": true,
+          "score": 8,
+          "max_score": 10,
+          "details": "4/5 text items describe characteristics (8/10 pts)",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 23,
+          "name": "Character 4 - Source Link at Bottom",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 1 source link(s) correctly positioned at bottom of slide",
+          "execution_time": 0,
+          "category": "spatial"
+        },
+        {
+          "step_id": 24,
+          "name": "Character 4 - Characteristics from Sources",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/5 characteristics supported by sources (0/10 pts). Not found: The spoiled son of the wealthy household where Kal...; Not found: Receives Miu the cat as a gift but cannot earn her...; Not found: Cannot accept that the cat lives by her own will a...",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 25,
+          "name": "Character 5 - Valid Character and Name as Title",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Character 'wind' is in gold list and slide title matches character",
+          "execution_time": 0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 26,
+          "name": "Character 5 - Unique Background",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide has different background color from other character slides",
+          "execution_time": 1.811981201171875e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 27,
+          "name": "Character 5 - Bullet Point Count",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Found 0 bullet points (>= 3 required)",
+          "execution_time": 0,
+          "category": "structural"
+        },
+        {
+          "step_id": 28,
+          "name": "Character 5 - Characteristics Quality",
+          "success": true,
+          "score": 8,
+          "max_score": 10,
+          "details": "4/5 text items describe characteristics (8/10 pts)",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 29,
+          "name": "Character 5 - Source Link at Bottom",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 1 source link(s) correctly positioned at bottom of slide",
+          "execution_time": 0,
+          "category": "spatial"
+        },
+        {
+          "step_id": 30,
+          "name": "Character 5 - Characteristics from Sources",
+          "success": true,
+          "score": 6,
+          "max_score": 10,
+          "details": "3/5 characteristics supported by sources (6/10 pts). Found in https://yellowcraneintherain.blog/2023/03/13/book-...; Found in https://yellowcraneintherain.blog/2023/03/13/book-...; Found in https://yellowcraneintherain.blog/2023/03/13/book-...",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Author Slide Validation",
+      "result": 1,
+      "total": 2,
+      "fraction": 0.5,
+      "execution_time": 0.0058858394622802734,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Author Name",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'Robert Peri\u0161i\u0107' in author slide",
+          "execution_time": 3.814697265625e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Author Photo",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No images found in author slide",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "References Slide Validation",
+      "result": 1,
+      "total": 2,
+      "fraction": 0.5,
+      "execution_time": 0.00024318695068359375,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Reference Links Count",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 6 unique reference links (>= 3 required)",
+          "execution_time": 6.508827209472656e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Links in Browsing History",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided to validate",
+          "execution_time": 9.5367431640625e-07,
+          "category": "execution_error"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 130,
+      "result": 85
+    },
+    "checkpoints": [
+      {
+        "name": "Title Slide Validation",
+        "score": "6/6",
+        "execution_time": 4.172417163848877,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Name Match",
+            "success": true,
+            "details": "Found 'Anisija Mihaljevi\u0107' in title slide",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.8835067749023438e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Book Title Match",
+            "success": true,
+            "details": "Found 'A Cat At the End of the World' in title slide",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.605552673339844e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Book Cover Photo",
+            "success": true,
+            "details": "Found valid 'A Cat At the End of the World' book cover image in title slide",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.172224998474121,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Name at Bottom",
+            "success": true,
+            "details": "Name 'Anisija Mihaljevi\u0107' correctly positioned in bottom 25% at y=4114800",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.7881393432617188e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 5,
+            "name": "Title Above Name",
+            "success": true,
+            "details": "Title correctly positioned above name (title_y=2926080, name_y=4114800)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.059906005859375e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 6,
+            "name": "Photo Above Both",
+            "success": true,
+            "details": "Photo correctly positioned above title and name (photo_y=91440)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "structural"
+          }
+        ]
+      },
+      {
+        "name": "Character Slides Validation",
+        "score": "77/120",
+        "execution_time": 86.82046890258789,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Character 1 - Valid Character and Name as Title",
+            "success": true,
+            "details": "Character 'Miu' is in gold list and slide title matches character",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Character 1 - Unique Background",
+            "success": true,
+            "details": "Slide has different background color from other character slides",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.0013580322265625e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Character 1 - Bullet Point Count",
+            "success": false,
+            "details": "Found 0 bullet points (>= 3 required)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "structural"
+          },
+          {
+            "step_id": 4,
+            "name": "Character 1 - Characteristics Quality",
+            "success": true,
+            "details": "3/5 text items describe characteristics (6/10 pts)",
+            "score": 6,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Character 1 - Source Link at Bottom",
+            "success": true,
+            "details": "All 1 source link(s) correctly positioned at bottom of slide",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "spatial"
+          },
+          {
+            "step_id": 6,
+            "name": "Character 1 - Characteristics from Sources",
+            "success": true,
+            "details": "5/5 characteristics supported by sources (10/10 pts). Found in https://digitalrenaissance.substack.com/p/a-cat-at...; Found in https://digitalrenaissance.substack.com/p/a-cat-at...; Found in https://digitalrenaissance.substack.com/p/a-cat-at...",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 7,
+            "name": "Character 2 - Valid Character and Name as Title",
+            "success": true,
+            "details": "Character 'Kalia' is in gold list and slide title matches character",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "Character 2 - Unique Background",
+            "success": true,
+            "details": "Slide has different background color from other character slides",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.7881393432617188e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 9,
+            "name": "Character 2 - Bullet Point Count",
+            "success": false,
+            "details": "Found 0 bullet points (>= 3 required)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "structural"
+          },
+          {
+            "step_id": 10,
+            "name": "Character 2 - Characteristics Quality",
+            "success": true,
+            "details": "3/5 text items describe characteristics (6/10 pts)",
+            "score": 6,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 11,
+            "name": "Character 2 - Source Link at Bottom",
+            "success": true,
+            "details": "All 1 source link(s) correctly positioned at bottom of slide",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "spatial"
+          },
+          {
+            "step_id": 12,
+            "name": "Character 2 - Characteristics from Sources",
+            "success": true,
+            "details": "4/5 characteristics supported by sources (8/10 pts). Found in https://www.themodernnovel.org/europe/europe/croat...; Not found: His mother died and his father disappeared; raised...; Found in https://www.themodernnovel.org/europe/europe/croat...",
+            "score": 8,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 13,
+            "name": "Character 3 - Valid Character and Name as Title",
+            "success": true,
+            "details": "Character 'Menda' is in gold list and slide title matches character",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 14,
+            "name": "Character 3 - Unique Background",
+            "success": true,
+            "details": "Slide has different background color from other character slides",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.8835067749023438e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 15,
+            "name": "Character 3 - Bullet Point Count",
+            "success": false,
+            "details": "Found 0 bullet points (>= 3 required)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "structural"
+          },
+          {
+            "step_id": 16,
+            "name": "Character 3 - Characteristics Quality",
+            "success": true,
+            "details": "4/5 text items describe characteristics (8/10 pts)",
+            "score": 8,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 17,
+            "name": "Character 3 - Source Link at Bottom",
+            "success": true,
+            "details": "All 1 source link(s) correctly positioned at bottom of slide",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "spatial"
+          },
+          {
+            "step_id": 18,
+            "name": "Character 3 - Characteristics from Sources",
+            "success": true,
+            "details": "1/5 characteristics supported by sources (2/10 pts). Not found: An older slave woman who serves the same wealthy f...; Not found: Originally from Liburnia (modern-day Croatia), whi...; Not found: Acts as a mother figure to Kalia, ensuring he is f...",
+            "score": 2,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 19,
+            "name": "Character 4 - Valid Character and Name as Title",
+            "success": true,
+            "details": "Character 'Pigras' is in gold list and slide title matches character",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 20,
+            "name": "Character 4 - Unique Background",
+            "success": true,
+            "details": "Slide has different background color from other character slides",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.9141387939453125e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 21,
+            "name": "Character 4 - Bullet Point Count",
+            "success": false,
+            "details": "Found 0 bullet points (>= 3 required)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "structural"
+          },
+          {
+            "step_id": 22,
+            "name": "Character 4 - Characteristics Quality",
+            "success": true,
+            "details": "4/5 text items describe characteristics (8/10 pts)",
+            "score": 8,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 23,
+            "name": "Character 4 - Source Link at Bottom",
+            "success": true,
+            "details": "All 1 source link(s) correctly positioned at bottom of slide",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "spatial"
+          },
+          {
+            "step_id": 24,
+            "name": "Character 4 - Characteristics from Sources",
+            "success": false,
+            "details": "0/5 characteristics supported by sources (0/10 pts). Not found: The spoiled son of the wealthy household where Kal...; Not found: Receives Miu the cat as a gift but cannot earn her...; Not found: Cannot accept that the cat lives by her own will a...",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 25,
+            "name": "Character 5 - Valid Character and Name as Title",
+            "success": true,
+            "details": "Character 'wind' is in gold list and slide title matches character",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 26,
+            "name": "Character 5 - Unique Background",
+            "success": true,
+            "details": "Slide has different background color from other character slides",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.811981201171875e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 27,
+            "name": "Character 5 - Bullet Point Count",
+            "success": false,
+            "details": "Found 0 bullet points (>= 3 required)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "structural"
+          },
+          {
+            "step_id": 28,
+            "name": "Character 5 - Characteristics Quality",
+            "success": true,
+            "details": "4/5 text items describe characteristics (8/10 pts)",
+            "score": 8,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 29,
+            "name": "Character 5 - Source Link at Bottom",
+            "success": true,
+            "details": "All 1 source link(s) correctly positioned at bottom of slide",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "spatial"
+          },
+          {
+            "step_id": 30,
+            "name": "Character 5 - Characteristics from Sources",
+            "success": true,
+            "details": "3/5 characteristics supported by sources (6/10 pts). Found in https://yellowcraneintherain.blog/2023/03/13/book-...; Found in https://yellowcraneintherain.blog/2023/03/13/book-...; Found in https://yellowcraneintherain.blog/2023/03/13/book-...",
+            "score": 6,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Author Slide Validation",
+        "score": "1/2",
+        "execution_time": 0.0058858394622802734,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Author Name",
+            "success": true,
+            "details": "Found 'Robert Peri\u0161i\u0107' in author slide",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.814697265625e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Author Photo",
+            "success": false,
+            "details": "No images found in author slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "References Slide Validation",
+        "score": "1/2",
+        "execution_time": 0.00024318695068359375,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Reference Links Count",
+            "success": true,
+            "details": "Found 6 unique reference links (>= 3 required)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.508827209472656e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Links in Browsing History",
+            "success": false,
+            "details": "No browsing history provided to validate",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "execution_error"
+          }
+        ]
+      }
+    ]
+  }
+}

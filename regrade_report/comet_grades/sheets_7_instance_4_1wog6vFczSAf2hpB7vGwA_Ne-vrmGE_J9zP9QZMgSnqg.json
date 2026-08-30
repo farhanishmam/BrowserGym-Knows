@@ -1,0 +1,906 @@
+{
+  "split": "sheets_7",
+  "instance": 4,
+  "doc_id": "1wog6vFczSAf2hpB7vGwA_Ne-vrmGE_J9zP9QZMgSnqg",
+  "client_doc_id": null,
+  "task_family": "sheets_7_running_analysis",
+  "workspace_kind": "sheets",
+  "status": "ok",
+  "seconds": 27.3,
+  "reward": 0.5151515151515151,
+  "score_result": 34,
+  "score_total": 66,
+  "score_fraction": 0.5151515151515151,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Data Table Structure",
+      "result": 3,
+      "total": 4,
+      "fraction": 0.75,
+      "execution_time": 5.333055019378662,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Activity Date Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column: 'Date'",
+          "execution_time": 1.7760156790415447,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Distance Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column: 'Distance (mi)'",
+          "execution_time": 1.7760156790415447,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Average Running Speed Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column: 'Daily Avg Run Pace (min/mi)'",
+          "execution_time": 1.7760156790415447,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Content Visibility",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Truncated cells: Row 2, Col 12: 'Avg Female 25 Daily Miles (bas...'; Row 2, Col 13: 'Avg Female 5k Pace (min/mi)...'; Row 2, Col 14: 'Beatrice Chebet 5k Pace (min/m...'; Row 3, Col 1: 'Oct 29, 2020, 1:18:11 PM...'; Row 4, Col 1: 'Nov 3, 2020, 1:53:58 PM...' (+450 more)",
+          "execution_time": 0.0049610137939453125,
+          "category": "spatial"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Data Table Content Accuracy",
+      "result": 10,
+      "total": 30,
+      "fraction": 0.3333333333333333,
+      "execution_time": 0.09514999389648438,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Date Match",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "452/452 dates match (100%), 10/10 pts",
+          "execution_time": 0.020373980204264324,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Distance Match",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "2/452 distances match (0%) (miles), 0/10 pts",
+          "execution_time": 0.020373980204264324,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Speed Match",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/452 speeds match (0%), 0/10 pts",
+          "execution_time": 0.020373980204264324,
+          "category": "fuzzy_match"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Daily Total Miles Bar Plot",
+      "result": 9,
+      "total": 9,
+      "fraction": 1.0,
+      "execution_time": 4.5760698318481445,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "X-Axis Date Label",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "X-axis label: 'Date'",
+          "execution_time": 0.6587233543395996,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Y-Axis Miles Label",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Y-axis label: 'Daily Total Miles'",
+          "execution_time": 0.6587233543395996,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Chart Title",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Chart title: 'Daily Total Miles (Walk + Run)'",
+          "execution_time": 0.6587233543395996,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "No Chart Overlap",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Chart does not overlap with table or other charts",
+          "execution_time": 3.409385681152344e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 5,
+          "name": "Bar Chart Type",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Chart type is COMBO",
+          "execution_time": 6.9141387939453125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Daily Mileage Data Series",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Data series at index 0, label: 'Daily Total Miles', 419 data points",
+          "execution_time": 0.0021457672119140625,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Walk and Run Data Included",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Data series has 419 points (>= 344 runs, includes walk data)",
+          "execution_time": 0.0003218650817871094,
+          "category": "structural"
+        },
+        {
+          "step_id": 8,
+          "name": "Female Daily Miles Display",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Label: 'Avg Female 25 Daily Miles (baseline)', Style: MEDIUM_DASHED (series index 1)",
+          "execution_time": 3.981590270996094e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 9,
+          "name": "Female Daily Miles Data",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Constant baseline at 4.00 (within range [1.5, 6.0])",
+          "execution_time": 0.00028586387634277344,
+          "category": "fuzzy_match"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Speed Over Time Plot",
+      "result": 8,
+      "total": 11,
+      "fraction": 0.7272727272727273,
+      "execution_time": 7.613206624984741,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "X-Axis Date Label",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "X-axis label 'None' does not match date keywords",
+          "execution_time": 0.9831130504608154,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Y-Axis Speed Label",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Y-axis label 'None' does not match speed keywords",
+          "execution_time": 0.9831130504608154,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Chart Title",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Chart title: 'Average Running Pace Over Time'",
+          "execution_time": 0.9831130504608154,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "No Chart Overlap",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Chart does not overlap with table or other charts",
+          "execution_time": 1.1205673217773438e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 5,
+          "name": "Speed Data Series",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Main series (index 0) uses column 15 ('Pace (min/mi)'), not CP2 column 4 ('Pace (min/mi)')",
+          "execution_time": 7.987022399902344e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Female 5K Display",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Label: 'Avg Female 5k Pace', Style: LONG_DASHED (series index 1)",
+          "execution_time": 8.821487426757812e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "Female 5K Data",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Value 12.87 outside expected range [7.5, 11.5]",
+          "execution_time": 0.0003361701965332031,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 9,
+          "name": "Chebet Display",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Label: 'Chebet 5k Pace', Style: MEDIUM_DASHED (series index 2)",
+          "execution_time": 8.344650268554688e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 10,
+          "name": "Chebet Data",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Constant baseline at 4.50 (within range [4.0, 5.0])",
+          "execution_time": 0.0002231597900390625,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 11,
+          "name": "Baselines Distinguishable",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Female 5K: LONG_DASHED, Chebet: MEDIUM_DASHED, Main: SOLID",
+          "execution_time": 5.9604644775390625e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 12,
+          "name": "Source URLs Valid",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 3 accessible source URL(s)",
+          "execution_time": 1.1101648807525635,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Cumulative Distance Plot",
+      "result": 4,
+      "total": 6,
+      "fraction": 0.6666666666666666,
+      "execution_time": 5.220247030258179,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "X-Axis Date Label",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "X-axis label 'None' does not match date keywords",
+          "execution_time": 1.9443050622940063,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Y-Axis Distance Label",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Y-axis label 'None' does not match cumulative distance keywords",
+          "execution_time": 1.9443050622940063,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Chart Title",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Chart title: 'Cumulative Distance Ran Over Time'",
+          "execution_time": 1.9443050622940063,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "No Chart Overlap",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Chart does not overlap with table or other charts",
+          "execution_time": 9.298324584960938e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 5,
+          "name": "Cumulative Data",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Monotonically increasing data (419 points), final value 2389.2 miles",
+          "execution_time": 0.0003681182861328125,
+          "category": "structural"
+        },
+        {
+          "step_id": 6,
+          "name": "Line Plot",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Chart is a LINE chart (line plot)",
+          "execution_time": 0.0,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Website Visit Validation",
+      "result": 0,
+      "total": 6,
+      "fraction": 0.0,
+      "execution_time": 9.059906005859375e-06,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Female Daily Miles URL Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Female 5K URL Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "Chebet URL Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "Female Daily Miles Content Valid",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 5,
+          "name": "Female 5K Content Valid",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 6,
+          "name": "Chebet Content Valid",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 66,
+      "result": 34
+    },
+    "checkpoints": [
+      {
+        "name": "Data Table Structure",
+        "score": "3/4",
+        "execution_time": 5.333055019378662,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Activity Date Column",
+            "success": true,
+            "details": "Found column: 'Date'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.7760156790415447,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Distance Column",
+            "success": true,
+            "details": "Found column: 'Distance (mi)'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.7760156790415447,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Average Running Speed Column",
+            "success": true,
+            "details": "Found column: 'Daily Avg Run Pace (min/mi)'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.7760156790415447,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Content Visibility",
+            "success": false,
+            "details": "Truncated cells: Row 2, Col 12: 'Avg Female 25 Daily Miles (bas...'; Row 2, Col 13: 'Avg Female 5k Pace (min/mi)...'; Row 2, Col 14: 'Beatrice Chebet 5k Pace (min/m...'; Row 3, Col 1: 'Oct 29, 2020, 1:18:11 PM...'; Row 4, Col 1: 'Nov 3, 2020, 1:53:58 PM...' (+450 more)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0049610137939453125,
+            "category": "spatial"
+          }
+        ]
+      },
+      {
+        "name": "Data Table Content Accuracy",
+        "score": "10/30",
+        "execution_time": 0.09514999389648438,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Date Match",
+            "success": true,
+            "details": "452/452 dates match (100%), 10/10 pts",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0.020373980204264324,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Distance Match",
+            "success": false,
+            "details": "2/452 distances match (0%) (miles), 0/10 pts",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.020373980204264324,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Speed Match",
+            "success": false,
+            "details": "0/452 speeds match (0%), 0/10 pts",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.020373980204264324,
+            "category": "fuzzy_match"
+          }
+        ]
+      },
+      {
+        "name": "Daily Total Miles Bar Plot",
+        "score": "9/9",
+        "execution_time": 4.5760698318481445,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "X-Axis Date Label",
+            "success": true,
+            "details": "X-axis label: 'Date'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.6587233543395996,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Y-Axis Miles Label",
+            "success": true,
+            "details": "Y-axis label: 'Daily Total Miles'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.6587233543395996,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Chart Title",
+            "success": true,
+            "details": "Chart title: 'Daily Total Miles (Walk + Run)'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.6587233543395996,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "No Chart Overlap",
+            "success": true,
+            "details": "Chart does not overlap with table or other charts",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.409385681152344e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 5,
+            "name": "Bar Chart Type",
+            "success": true,
+            "details": "Chart type is COMBO",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.9141387939453125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Daily Mileage Data Series",
+            "success": true,
+            "details": "Data series at index 0, label: 'Daily Total Miles', 419 data points",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0021457672119140625,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Walk and Run Data Included",
+            "success": true,
+            "details": "Data series has 419 points (>= 344 runs, includes walk data)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0003218650817871094,
+            "category": "structural"
+          },
+          {
+            "step_id": 8,
+            "name": "Female Daily Miles Display",
+            "success": true,
+            "details": "Label: 'Avg Female 25 Daily Miles (baseline)', Style: MEDIUM_DASHED (series index 1)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.981590270996094e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 9,
+            "name": "Female Daily Miles Data",
+            "success": true,
+            "details": "Constant baseline at 4.00 (within range [1.5, 6.0])",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.00028586387634277344,
+            "category": "fuzzy_match"
+          }
+        ]
+      },
+      {
+        "name": "Speed Over Time Plot",
+        "score": "8/11",
+        "execution_time": 7.613206624984741,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "X-Axis Date Label",
+            "success": false,
+            "details": "X-axis label 'None' does not match date keywords",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.9831130504608154,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Y-Axis Speed Label",
+            "success": false,
+            "details": "Y-axis label 'None' does not match speed keywords",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.9831130504608154,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Chart Title",
+            "success": true,
+            "details": "Chart title: 'Average Running Pace Over Time'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.9831130504608154,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "No Chart Overlap",
+            "success": true,
+            "details": "Chart does not overlap with table or other charts",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1205673217773438e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 5,
+            "name": "Speed Data Series",
+            "success": true,
+            "details": "Main series (index 0) uses column 15 ('Pace (min/mi)'), not CP2 column 4 ('Pace (min/mi)')",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.987022399902344e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Female 5K Display",
+            "success": true,
+            "details": "Label: 'Avg Female 5k Pace', Style: LONG_DASHED (series index 1)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 8.821487426757812e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "Female 5K Data",
+            "success": false,
+            "details": "Value 12.87 outside expected range [7.5, 11.5]",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0003361701965332031,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 9,
+            "name": "Chebet Display",
+            "success": true,
+            "details": "Label: 'Chebet 5k Pace', Style: MEDIUM_DASHED (series index 2)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 8.344650268554688e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 10,
+            "name": "Chebet Data",
+            "success": true,
+            "details": "Constant baseline at 4.50 (within range [4.0, 5.0])",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0002231597900390625,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 11,
+            "name": "Baselines Distinguishable",
+            "success": true,
+            "details": "Female 5K: LONG_DASHED, Chebet: MEDIUM_DASHED, Main: SOLID",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.9604644775390625e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 12,
+            "name": "Source URLs Valid",
+            "success": true,
+            "details": "Found 3 accessible source URL(s)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1101648807525635,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Cumulative Distance Plot",
+        "score": "4/6",
+        "execution_time": 5.220247030258179,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "X-Axis Date Label",
+            "success": false,
+            "details": "X-axis label 'None' does not match date keywords",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.9443050622940063,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Y-Axis Distance Label",
+            "success": false,
+            "details": "Y-axis label 'None' does not match cumulative distance keywords",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.9443050622940063,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Chart Title",
+            "success": true,
+            "details": "Chart title: 'Cumulative Distance Ran Over Time'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9443050622940063,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "No Chart Overlap",
+            "success": true,
+            "details": "Chart does not overlap with table or other charts",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.298324584960938e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 5,
+            "name": "Cumulative Data",
+            "success": true,
+            "details": "Monotonically increasing data (419 points), final value 2389.2 miles",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0003681182861328125,
+            "category": "structural"
+          },
+          {
+            "step_id": 6,
+            "name": "Line Plot",
+            "success": true,
+            "details": "Chart is a LINE chart (line plot)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Website Visit Validation",
+        "score": "0/6",
+        "execution_time": 9.059906005859375e-06,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Female Daily Miles URL Visited",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Female 5K URL Visited",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "Chebet URL Visited",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "Female Daily Miles Content Valid",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 5,
+            "name": "Female 5K Content Valid",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 6,
+            "name": "Chebet Content Valid",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      }
+    ]
+  }
+}

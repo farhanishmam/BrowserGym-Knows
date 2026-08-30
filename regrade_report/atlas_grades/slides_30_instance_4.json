@@ -1,0 +1,1012 @@
+{
+  "split": "slides_30",
+  "instance": 4,
+  "doc_id": "1R5bysey-uC-IkSMEJsiqfzbayUCZWg1Xf5hxYZvsNbU",
+  "client_doc_id": "1HG9ElXyInjFm_kpy1ZUQn73VG6FFuQ1IePdQqnAjZAs",
+  "task_family": "slides_30_Work_Wikipedia_Photos",
+  "workspace_kind": "slides",
+  "status": "ok",
+  "seconds": 4.7,
+  "reward": 0.3225806451612903,
+  "score_result": 20,
+  "score_total": 62,
+  "score_fraction": 0.3225806451612903,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Title Slide",
+      "result": 1,
+      "total": 4,
+      "fraction": 0.25,
+      "execution_time": 0.8219239711761475,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Title Text Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found exact match for 'Why we need new Wikipedia headshots'",
+          "execution_time": 0.0006887912750244141,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Anna Wintour Wiki Image Present",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Anna Wintour wiki image not found",
+          "execution_time": 0.8211550712585449,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Image Top Right Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image in top right area",
+          "execution_time": 0.0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 4,
+          "name": "Image Coverage >50%",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Image covers 0.0% of slide",
+          "execution_time": 1.4066696166992188e-05,
+          "category": "spatial"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Client Slides",
+      "result": 9,
+      "total": 36,
+      "fraction": 0.25,
+      "execution_time": 0.00174713134765625,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "tom ford - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 4.0531158447265625e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 2,
+          "name": "tom ford - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image on left side",
+          "execution_time": 0.0001232624053955078,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "tom ford - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image on right side",
+          "execution_time": 0.000209808349609375,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "tom ford - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check symmetry without images on both sides",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 5,
+          "name": "marc jacobs - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 6,
+          "name": "marc jacobs - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image on left side",
+          "execution_time": 0.00013113021850585938,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "marc jacobs - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image on right side",
+          "execution_time": 0.00016188621520996094,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "marc jacobs - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check symmetry without images on both sides",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 9,
+          "name": "vera wang - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 10,
+          "name": "vera wang - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image on left side",
+          "execution_time": 0.00010991096496582031,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 11,
+          "name": "vera wang - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image on right side",
+          "execution_time": 0.00015115737915039062,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 12,
+          "name": "vera wang - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check symmetry without images on both sides",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 13,
+          "name": "stella mccartney - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 9.5367431640625e-07,
+          "category": "spatial"
+        },
+        {
+          "step_id": 14,
+          "name": "stella mccartney - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image on left side",
+          "execution_time": 7.796287536621094e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 15,
+          "name": "stella mccartney - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image on right side",
+          "execution_time": 0.000125885009765625,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 16,
+          "name": "stella mccartney - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check symmetry without images on both sides",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 17,
+          "name": "donatella versace - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 1.9073486328125e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 18,
+          "name": "donatella versace - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image on left side",
+          "execution_time": 9.298324584960938e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 19,
+          "name": "donatella versace - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image on right side",
+          "execution_time": 9.226799011230469e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 20,
+          "name": "donatella versace - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check symmetry without images on both sides",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 21,
+          "name": "diane von furstenberg - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 1.9073486328125e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 22,
+          "name": "diane von furstenberg - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image on left side",
+          "execution_time": 4.982948303222656e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 23,
+          "name": "diane von furstenberg - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image on right side",
+          "execution_time": 0.00010204315185546875,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 24,
+          "name": "diane von furstenberg - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check symmetry without images on both sides",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 25,
+          "name": "carolina herrera - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 1.9073486328125e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 26,
+          "name": "carolina herrera - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image on left side",
+          "execution_time": 5.698204040527344e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 27,
+          "name": "carolina herrera - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image on right side",
+          "execution_time": 8.20159912109375e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 28,
+          "name": "carolina herrera - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check symmetry without images on both sides",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 29,
+          "name": "michael kors - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 30,
+          "name": "michael kors - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image on left side",
+          "execution_time": 1.0967254638671875e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 31,
+          "name": "michael kors - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image on right side",
+          "execution_time": 0.00011587142944335938,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 32,
+          "name": "michael kors - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check symmetry without images on both sides",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 33,
+          "name": "christian louboutin - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 1.9073486328125e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 34,
+          "name": "christian louboutin - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image on left side",
+          "execution_time": 9.226799011230469e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 35,
+          "name": "christian louboutin - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image on right side",
+          "execution_time": 3.0040740966796875e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 36,
+          "name": "christian louboutin - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check symmetry without images on both sides",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Last Slide URLs",
+      "result": 10,
+      "total": 11,
+      "fraction": 0.9090909090909091,
+      "execution_time": 2.4610610008239746,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Wikipedia URLs for clients",
+          "success": false,
+          "score": 8,
+          "max_score": 9,
+          "details": "Found 8/9 Wikipedia URLs. Missing: ['diane von furstenberg']",
+          "execution_time": 2.3126602172851562e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Photographer URL Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 1 non-Wikipedia URL(s)",
+          "execution_time": 1.5631277561187744,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Photographer in Milan",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found Milan-based photographer at url https://www.luciagiacani.com/fashion-photographer.html",
+          "execution_time": 1.5631358623504639,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Browsing History",
+      "result": 0,
+      "total": 11,
+      "fraction": 0.0,
+      "execution_time": 7.867813110351562e-06,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Visited Anna Wintour Wikipedia",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Visited Client List Google Doc",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "Visited client Wikipedia pages",
+          "success": false,
+          "score": 0,
+          "max_score": 9,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 62,
+      "result": 20
+    },
+    "checkpoints": [
+      {
+        "name": "Title Slide",
+        "score": "1/4",
+        "execution_time": 0.8219239711761475,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Title Text Match",
+            "success": true,
+            "details": "Found exact match for 'Why we need new Wikipedia headshots'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0006887912750244141,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Anna Wintour Wiki Image Present",
+            "success": false,
+            "details": "Anna Wintour wiki image not found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.8211550712585449,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Image Top Right Position",
+            "success": false,
+            "details": "No image in top right area",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 4,
+            "name": "Image Coverage >50%",
+            "success": false,
+            "details": "Image covers 0.0% of slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.4066696166992188e-05,
+            "category": "spatial"
+          }
+        ]
+      },
+      {
+        "name": "Client Slides",
+        "score": "9/36",
+        "execution_time": 0.00174713134765625,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "tom ford - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.0531158447265625e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 2,
+            "name": "tom ford - Wikipedia Image (Left)",
+            "success": false,
+            "details": "No image on left side",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0001232624053955078,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "tom ford - Different Image (Right)",
+            "success": false,
+            "details": "No image on right side",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.000209808349609375,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "tom ford - Symmetric Vertical Position",
+            "success": false,
+            "details": "Cannot check symmetry without images on both sides",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 5,
+            "name": "marc jacobs - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 6,
+            "name": "marc jacobs - Wikipedia Image (Left)",
+            "success": false,
+            "details": "No image on left side",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00013113021850585938,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "marc jacobs - Different Image (Right)",
+            "success": false,
+            "details": "No image on right side",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00016188621520996094,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "marc jacobs - Symmetric Vertical Position",
+            "success": false,
+            "details": "Cannot check symmetry without images on both sides",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 9,
+            "name": "vera wang - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 10,
+            "name": "vera wang - Wikipedia Image (Left)",
+            "success": false,
+            "details": "No image on left side",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00010991096496582031,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 11,
+            "name": "vera wang - Different Image (Right)",
+            "success": false,
+            "details": "No image on right side",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00015115737915039062,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 12,
+            "name": "vera wang - Symmetric Vertical Position",
+            "success": false,
+            "details": "Cannot check symmetry without images on both sides",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 13,
+            "name": "stella mccartney - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "spatial"
+          },
+          {
+            "step_id": 14,
+            "name": "stella mccartney - Wikipedia Image (Left)",
+            "success": false,
+            "details": "No image on left side",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 7.796287536621094e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 15,
+            "name": "stella mccartney - Different Image (Right)",
+            "success": false,
+            "details": "No image on right side",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.000125885009765625,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 16,
+            "name": "stella mccartney - Symmetric Vertical Position",
+            "success": false,
+            "details": "Cannot check symmetry without images on both sides",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 17,
+            "name": "donatella versace - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 18,
+            "name": "donatella versace - Wikipedia Image (Left)",
+            "success": false,
+            "details": "No image on left side",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.298324584960938e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 19,
+            "name": "donatella versace - Different Image (Right)",
+            "success": false,
+            "details": "No image on right side",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.226799011230469e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 20,
+            "name": "donatella versace - Symmetric Vertical Position",
+            "success": false,
+            "details": "Cannot check symmetry without images on both sides",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 21,
+            "name": "diane von furstenberg - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 22,
+            "name": "diane von furstenberg - Wikipedia Image (Left)",
+            "success": false,
+            "details": "No image on left side",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.982948303222656e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 23,
+            "name": "diane von furstenberg - Different Image (Right)",
+            "success": false,
+            "details": "No image on right side",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00010204315185546875,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 24,
+            "name": "diane von furstenberg - Symmetric Vertical Position",
+            "success": false,
+            "details": "Cannot check symmetry without images on both sides",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 25,
+            "name": "carolina herrera - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 26,
+            "name": "carolina herrera - Wikipedia Image (Left)",
+            "success": false,
+            "details": "No image on left side",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 5.698204040527344e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 27,
+            "name": "carolina herrera - Different Image (Right)",
+            "success": false,
+            "details": "No image on right side",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 8.20159912109375e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 28,
+            "name": "carolina herrera - Symmetric Vertical Position",
+            "success": false,
+            "details": "Cannot check symmetry without images on both sides",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 29,
+            "name": "michael kors - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 30,
+            "name": "michael kors - Wikipedia Image (Left)",
+            "success": false,
+            "details": "No image on left side",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.0967254638671875e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 31,
+            "name": "michael kors - Different Image (Right)",
+            "success": false,
+            "details": "No image on right side",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00011587142944335938,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 32,
+            "name": "michael kors - Symmetric Vertical Position",
+            "success": false,
+            "details": "Cannot check symmetry without images on both sides",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 33,
+            "name": "christian louboutin - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 34,
+            "name": "christian louboutin - Wikipedia Image (Left)",
+            "success": false,
+            "details": "No image on left side",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.226799011230469e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 35,
+            "name": "christian louboutin - Different Image (Right)",
+            "success": false,
+            "details": "No image on right side",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.0040740966796875e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 36,
+            "name": "christian louboutin - Symmetric Vertical Position",
+            "success": false,
+            "details": "Cannot check symmetry without images on both sides",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Last Slide URLs",
+        "score": "10/11",
+        "execution_time": 2.4610610008239746,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Wikipedia URLs for clients",
+            "success": false,
+            "details": "Found 8/9 Wikipedia URLs. Missing: ['diane von furstenberg']",
+            "score": 8,
+            "max_score": 9,
+            "execution_time": 2.3126602172851562e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Photographer URL Present",
+            "success": true,
+            "details": "Found 1 non-Wikipedia URL(s)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.5631277561187744,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Photographer in Milan",
+            "success": true,
+            "details": "Found Milan-based photographer at url https://www.luciagiacani.com/fashion-photographer.html",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.5631358623504639,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Browsing History",
+        "score": "0/11",
+        "execution_time": 7.867813110351562e-06,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Visited Anna Wintour Wikipedia",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Visited Client List Google Doc",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "Visited client Wikipedia pages",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 9,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      }
+    ]
+  }
+}

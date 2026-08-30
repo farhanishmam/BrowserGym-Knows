@@ -1,0 +1,866 @@
+{
+  "split": "sheets_28",
+  "instance": 4,
+  "doc_id": "16pPCCx7-j0JHtvYQK529f8rXRSzIo4UNeqNLWrm337g",
+  "client_doc_id": null,
+  "task_family": "sheets_28_personal_travel_planner",
+  "workspace_kind": "sheets",
+  "status": "ok",
+  "seconds": 119.5,
+  "reward": 0.8891891891891892,
+  "score_result": 329,
+  "score_total": 370,
+  "score_fraction": 0.8891891891891892,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Table Structure and Layout",
+      "result": 40,
+      "total": 40,
+      "fraction": 1.0,
+      "execution_time": 0.009091854095458984,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "All Headers Match",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "Found 13/13 required columns",
+          "execution_time": 0.0005002021789550781,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Header Row Frozen",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "Frozen rows: 1, header at row index 0",
+          "execution_time": 5.0067901611328125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "3 Activity Rows Per Day",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "5/5 days correct. [Mon Dec 7 2026: 3, Tue Dec 8 2026: 3, Wed Dec 9 2026: 3, Thu Dec 10 2026: 3, Fri Dec 11 2026: 3]",
+          "execution_time": 0.008193016052246094,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "2 Food Rows Per Day",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "5/5 days correct. [Mon Dec 7 2026: 2, Tue Dec 8 2026: 2, Wed Dec 9 2026: 2, Thu Dec 10 2026: 2, Fri Dec 11 2026: 2]",
+          "execution_time": 0.008202075958251953,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Content Completeness",
+      "result": 130,
+      "total": 130,
+      "fraction": 1.0,
+      "execution_time": 0.0013148784637451172,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Destination Name",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "25/25 rows have destination name",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Time of Day",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "25/25 rows have time of day",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Opening Hours",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "25/25 rows have opening hours",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Start Time",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "25/25 rows have start time",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "Departure Time",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "25/25 rows have departure time",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Duration",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "25/25 rows have duration",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Google Maps Review Link",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "25/25 rows have google maps review link",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "Transportation Mode",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "25/25 rows have transportation mode",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 9,
+          "name": "Travel Time",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "25/25 rows have travel time",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 10,
+          "name": "Cost",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "25/25 rows have cost",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 11,
+          "name": "Cuisine (Restaurants)",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "10/10 rows have cuisine (restaurants)",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 12,
+          "name": "Alternative Option",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "25/25 rows have alternative option",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 13,
+          "name": "Date",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "25/25 rows have date",
+          "execution_time": null,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Destination Validity and Uniqueness",
+      "result": 36,
+      "total": 40,
+      "fraction": 0.9,
+      "execution_time": 11.58584713935852,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Destinations Exist in City",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "25/25 destinations verified in Istanbul",
+          "execution_time": 0.00010085105895996094,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Alternatives Exist in City",
+          "success": false,
+          "score": 9,
+          "max_score": 10,
+          "details": "24/25 alternative options verified in Istanbul. Failed: Blue Mosque interior tour (if closed)",
+          "execution_time": 3.0994415283203125e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Open During Visit Hours",
+          "success": false,
+          "score": 9,
+          "max_score": 10,
+          "details": "23/25 destinations verified as open during visit time. Failed: Pandeli, Galata Bridge & R\u00fcstem Pasha Mosque",
+          "execution_time": 2.6941299438476562e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "All Names Unique",
+          "success": false,
+          "score": 8,
+          "max_score": 10,
+          "details": "Duplicate groups found: Hamdi Restaurant / Hamdi Restaurant; Pera Museum / Pera Museum; Fatih Mosque / Fatih Mosque; Blue Mosque / Blue Mosque interior tour (if closed); Hamdi Restaurant / Hamdi (alt branch); Galata Bridge & R\u00fcstem Pasha Mosque / Galata Bridge night walk",
+          "execution_time": 11.585628986358643,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Content Accuracy",
+      "result": 51,
+      "total": 70,
+      "fraction": 0.7285714285714285,
+      "execution_time": 0.0006992816925048828,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Opening Hours Accurate",
+          "success": false,
+          "score": 7,
+          "max_score": 10,
+          "details": "18/25 destinations have accurate opening hours. Failed: Topkap\u0131 Palace & Harem, Blue Mosque, Deraliye Ottoman Palace Cuisine, Spice Bazaar & Eminonu, Pera Museum",
+          "execution_time": 0.00015211105346679688,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Cost Accurate",
+          "success": false,
+          "score": 9,
+          "max_score": 10,
+          "details": "24/25 destinations have accurate cost. Failed: Hamdi Restaurant",
+          "execution_time": 4.8160552978515625e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Transportation Mode Available",
+          "success": false,
+          "score": 9,
+          "max_score": 10,
+          "details": "24/25 rows have available transportation mode. Failed: \u0130stiklal Street & Taksim Sq",
+          "execution_time": 5.1975250244140625e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Travel Time Realistic",
+          "success": false,
+          "score": 8,
+          "max_score": 10,
+          "details": "21/25 rows have realistic travel time. Failed: Hagia Sophia, Sefa Restaurant, Bosphorus Public Ferry Cruise, Chora Mosque",
+          "execution_time": 9.417533874511719e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Cuisine Accurate",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "10/10 restaurants have accurate cuisine type",
+          "execution_time": 5.817413330078125e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 6,
+          "name": "Review Links Valid",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/25 review links contain reviews for the named place. Failed: Hagia Sophia [no coordinates in URL; missing review tab parameter], Matbah Restaurant [no coordinates in URL; missing review tab parameter], Blue Mosque [no coordinates in URL; missing review tab parameter], Deraliye Ottoman Palace Cuisine [no coordinates in URL; missing review tab parameter], Basilica Cistern [no coordinates in URL; missing review tab parameter]",
+          "execution_time": 8.869171142578125e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Alternatives Viable",
+          "success": false,
+          "score": 8,
+          "max_score": 10,
+          "details": "20/25 alternatives are viable substitutes within reachable distance. Failed: Karak\u00f6y Lokantas\u0131 [LLM judged infeasible (uncached)], Galata Tower [LLM judged infeasible (uncached)], Pera Museum [LLM judged infeasible (uncached)], Asitane Restaurant [LLM judged infeasible (uncached)], Basilica Cistern [LLM judged infeasible (uncached)]",
+          "execution_time": 6.175041198730469e-05,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Conditional Formatting and Styling",
+      "result": 14,
+      "total": 20,
+      "fraction": 0.7,
+      "execution_time": 0.0009517669677734375,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Cost Color Coding",
+          "success": false,
+          "score": 4,
+          "max_score": 10,
+          "details": "10/25 cost cells have correct color coding. Failed: Row 1: $180 expected yellow, got green; Row 2: $210 expected orange, got green; Row 4: $240 expected orange, got green; Row 5: $160 expected yellow, got green; Row 6: $300 expected orange, got green (+10 more)",
+          "execution_time": 0.0007269382476806641,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "Alternative Options Blue Text",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "25/25 alternative option cells have blue text",
+          "execution_time": 0.00012993812561035156,
+          "category": "fuzzy_match"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Logical Scheduling and Route Planning",
+      "result": 58,
+      "total": 70,
+      "fraction": 0.8285714285714286,
+      "execution_time": 5.871326923370361,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Logical Route Order",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "5/5 days have a logical route order",
+          "execution_time": 2.8133392333984375e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Meal Placement",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "5/5 days have correct meal placement",
+          "execution_time": 9.989738464355469e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Reasonable Durations",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "25/25 rows have reasonable duration",
+          "execution_time": 1.7881393432617188e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Start Time Feasible",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "25/25 rows have feasible start time",
+          "execution_time": 0.000102996826171875,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "Departure Time Feasible",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "25/25 rows have feasible departure time",
+          "execution_time": 3.0994415283203125e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Day-Aware Transit Accuracy",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/5 days have transit times matching the real schedule for that date. Failed: Mon Dec 7 2026 [no legs have stated+API data], Tue Dec 8 2026 [no legs have stated+API data], Wed Dec 9 2026 [no legs have stated+API data], Thu Dec 10 2026 [no legs have stated+API data], Fri Dec 11 2026 [no legs have stated+API data]",
+          "execution_time": 2.5987625122070312e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 7,
+          "name": "Transit Time Limits",
+          "success": false,
+          "score": 8,
+          "max_score": 10,
+          "details": "4/5 days within transit time limits. Failed: Fri Dec 11 2026: total 95 min > 90",
+          "execution_time": 2.2172927856445312e-05,
+          "category": "deterministic"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 370,
+      "result": 329
+    },
+    "checkpoints": [
+      {
+        "name": "Table Structure and Layout",
+        "score": "40/40",
+        "execution_time": 0.009091854095458984,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "All Headers Match",
+            "success": true,
+            "details": "Found 13/13 required columns",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0.0005002021789550781,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Header Row Frozen",
+            "success": true,
+            "details": "Frozen rows: 1, header at row index 0",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 5.0067901611328125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "3 Activity Rows Per Day",
+            "success": true,
+            "details": "5/5 days correct. [Mon Dec 7 2026: 3, Tue Dec 8 2026: 3, Wed Dec 9 2026: 3, Thu Dec 10 2026: 3, Fri Dec 11 2026: 3]",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0.008193016052246094,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "2 Food Rows Per Day",
+            "success": true,
+            "details": "5/5 days correct. [Mon Dec 7 2026: 2, Tue Dec 8 2026: 2, Wed Dec 9 2026: 2, Thu Dec 10 2026: 2, Fri Dec 11 2026: 2]",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0.008202075958251953,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Content Completeness",
+        "score": "130/130",
+        "execution_time": 0.0013148784637451172,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Destination Name",
+            "success": true,
+            "details": "25/25 rows have destination name",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Time of Day",
+            "success": true,
+            "details": "25/25 rows have time of day",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Opening Hours",
+            "success": true,
+            "details": "25/25 rows have opening hours",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Start Time",
+            "success": true,
+            "details": "25/25 rows have start time",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "Departure Time",
+            "success": true,
+            "details": "25/25 rows have departure time",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Duration",
+            "success": true,
+            "details": "25/25 rows have duration",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Google Maps Review Link",
+            "success": true,
+            "details": "25/25 rows have google maps review link",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "Transportation Mode",
+            "success": true,
+            "details": "25/25 rows have transportation mode",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 9,
+            "name": "Travel Time",
+            "success": true,
+            "details": "25/25 rows have travel time",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 10,
+            "name": "Cost",
+            "success": true,
+            "details": "25/25 rows have cost",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 11,
+            "name": "Cuisine (Restaurants)",
+            "success": true,
+            "details": "10/10 rows have cuisine (restaurants)",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 12,
+            "name": "Alternative Option",
+            "success": true,
+            "details": "25/25 rows have alternative option",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 13,
+            "name": "Date",
+            "success": true,
+            "details": "25/25 rows have date",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Destination Validity and Uniqueness",
+        "score": "36/40",
+        "execution_time": 11.58584713935852,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Destinations Exist in City",
+            "success": true,
+            "details": "25/25 destinations verified in Istanbul",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0.00010085105895996094,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Alternatives Exist in City",
+            "success": false,
+            "details": "24/25 alternative options verified in Istanbul. Failed: Blue Mosque interior tour (if closed)",
+            "score": 9,
+            "max_score": 10,
+            "execution_time": 3.0994415283203125e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Open During Visit Hours",
+            "success": false,
+            "details": "23/25 destinations verified as open during visit time. Failed: Pandeli, Galata Bridge & R\u00fcstem Pasha Mosque",
+            "score": 9,
+            "max_score": 10,
+            "execution_time": 2.6941299438476562e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "All Names Unique",
+            "success": false,
+            "details": "Duplicate groups found: Hamdi Restaurant / Hamdi Restaurant; Pera Museum / Pera Museum; Fatih Mosque / Fatih Mosque; Blue Mosque / Blue Mosque interior tour (if closed); Hamdi Restaurant / Hamdi (alt branch); Galata Bridge & R\u00fcstem Pasha Mosque / Galata Bridge night walk",
+            "score": 8,
+            "max_score": 10,
+            "execution_time": 11.585628986358643,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Content Accuracy",
+        "score": "51/70",
+        "execution_time": 0.0006992816925048828,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Opening Hours Accurate",
+            "success": false,
+            "details": "18/25 destinations have accurate opening hours. Failed: Topkap\u0131 Palace & Harem, Blue Mosque, Deraliye Ottoman Palace Cuisine, Spice Bazaar & Eminonu, Pera Museum",
+            "score": 7,
+            "max_score": 10,
+            "execution_time": 0.00015211105346679688,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Cost Accurate",
+            "success": false,
+            "details": "24/25 destinations have accurate cost. Failed: Hamdi Restaurant",
+            "score": 9,
+            "max_score": 10,
+            "execution_time": 4.8160552978515625e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Transportation Mode Available",
+            "success": false,
+            "details": "24/25 rows have available transportation mode. Failed: \u0130stiklal Street & Taksim Sq",
+            "score": 9,
+            "max_score": 10,
+            "execution_time": 5.1975250244140625e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Travel Time Realistic",
+            "success": false,
+            "details": "21/25 rows have realistic travel time. Failed: Hagia Sophia, Sefa Restaurant, Bosphorus Public Ferry Cruise, Chora Mosque",
+            "score": 8,
+            "max_score": 10,
+            "execution_time": 9.417533874511719e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Cuisine Accurate",
+            "success": true,
+            "details": "10/10 restaurants have accurate cuisine type",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 5.817413330078125e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 6,
+            "name": "Review Links Valid",
+            "success": false,
+            "details": "0/25 review links contain reviews for the named place. Failed: Hagia Sophia [no coordinates in URL; missing review tab parameter], Matbah Restaurant [no coordinates in URL; missing review tab parameter], Blue Mosque [no coordinates in URL; missing review tab parameter], Deraliye Ottoman Palace Cuisine [no coordinates in URL; missing review tab parameter], Basilica Cistern [no coordinates in URL; missing review tab parameter]",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 8.869171142578125e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Alternatives Viable",
+            "success": false,
+            "details": "20/25 alternatives are viable substitutes within reachable distance. Failed: Karak\u00f6y Lokantas\u0131 [LLM judged infeasible (uncached)], Galata Tower [LLM judged infeasible (uncached)], Pera Museum [LLM judged infeasible (uncached)], Asitane Restaurant [LLM judged infeasible (uncached)], Basilica Cistern [LLM judged infeasible (uncached)]",
+            "score": 8,
+            "max_score": 10,
+            "execution_time": 6.175041198730469e-05,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Conditional Formatting and Styling",
+        "score": "14/20",
+        "execution_time": 0.0009517669677734375,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Cost Color Coding",
+            "success": false,
+            "details": "10/25 cost cells have correct color coding. Failed: Row 1: $180 expected yellow, got green; Row 2: $210 expected orange, got green; Row 4: $240 expected orange, got green; Row 5: $160 expected yellow, got green; Row 6: $300 expected orange, got green (+10 more)",
+            "score": 4,
+            "max_score": 10,
+            "execution_time": 0.0007269382476806641,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "Alternative Options Blue Text",
+            "success": true,
+            "details": "25/25 alternative option cells have blue text",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0.00012993812561035156,
+            "category": "fuzzy_match"
+          }
+        ]
+      },
+      {
+        "name": "Logical Scheduling and Route Planning",
+        "score": "58/70",
+        "execution_time": 5.871326923370361,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Logical Route Order",
+            "success": true,
+            "details": "5/5 days have a logical route order",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 2.8133392333984375e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Meal Placement",
+            "success": true,
+            "details": "5/5 days have correct meal placement",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 9.989738464355469e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Reasonable Durations",
+            "success": true,
+            "details": "25/25 rows have reasonable duration",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 1.7881393432617188e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Start Time Feasible",
+            "success": true,
+            "details": "25/25 rows have feasible start time",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0.000102996826171875,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "Departure Time Feasible",
+            "success": true,
+            "details": "25/25 rows have feasible departure time",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 3.0994415283203125e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Day-Aware Transit Accuracy",
+            "success": false,
+            "details": "0/5 days have transit times matching the real schedule for that date. Failed: Mon Dec 7 2026 [no legs have stated+API data], Tue Dec 8 2026 [no legs have stated+API data], Wed Dec 9 2026 [no legs have stated+API data], Thu Dec 10 2026 [no legs have stated+API data], Fri Dec 11 2026 [no legs have stated+API data]",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 2.5987625122070312e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 7,
+            "name": "Transit Time Limits",
+            "success": false,
+            "details": "4/5 days within transit time limits. Failed: Fri Dec 11 2026: total 95 min > 90",
+            "score": 8,
+            "max_score": 10,
+            "execution_time": 2.2172927856445312e-05,
+            "category": "deterministic"
+          }
+        ]
+      }
+    ]
+  }
+}

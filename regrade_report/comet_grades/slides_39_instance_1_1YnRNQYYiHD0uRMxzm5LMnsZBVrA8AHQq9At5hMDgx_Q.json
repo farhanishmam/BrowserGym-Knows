@@ -1,0 +1,472 @@
+{
+  "split": "slides_39",
+  "instance": 1,
+  "doc_id": "1YnRNQYYiHD0uRMxzm5LMnsZBVrA8AHQq9At5hMDgx_Q",
+  "client_doc_id": null,
+  "task_family": "slides_39_Personal_Lookbook_PaintColors",
+  "workspace_kind": "slides",
+  "status": "ok",
+  "seconds": 69.0,
+  "reward": 0.7377049180327869,
+  "score_result": 90,
+  "score_total": 122,
+  "score_fraction": 0.7377049180327869,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Title Slide Image",
+      "result": 10,
+      "total": 12,
+      "fraction": 0.8333333333333334,
+      "execution_time": 6.131103992462158,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Title is Room/Project",
+          "success": true,
+          "score": 2,
+          "max_score": 2,
+          "details": "Title: 'Garage', Expected room type: 'garage' (match)",
+          "execution_time": 7.295608520507812e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "One Image on Title Slide",
+          "success": true,
+          "score": 2,
+          "max_score": 2,
+          "details": "Found 1 image(s)",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Image Coverage >= 70%",
+          "success": true,
+          "score": 4,
+          "max_score": 4,
+          "details": "Image covers 75.0% of slide area",
+          "execution_time": 2.002716064453125e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 4,
+          "name": "Browsing History Check",
+          "success": false,
+          "score": 0,
+          "max_score": 2,
+          "details": "No evidence of image search for 'garage'",
+          "execution_time": 2.86102294921875e-06,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 5,
+          "name": "Image Relevance (VLM)",
+          "success": true,
+          "score": 2,
+          "max_score": 2,
+          "details": "1/1 image(s) relevant to 'garage'",
+          "execution_time": 2.800711154937744,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Color Selection Slides",
+      "result": 30,
+      "total": 30,
+      "fraction": 1.0,
+      "execution_time": 1.7450387477874756,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Color Slide Count (5-10)",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "Found 5 color slide(s)",
+          "execution_time": 1.9073486328125e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Color Name Titles",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "5/5 content slides have titles: Red, Blue, Green, Yellow, White",
+          "execution_time": 9.298324584960938e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Colors Distinct & Appropriate (LLM)",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "5/5 valid: Red (pass); Blue (pass); Green (pass); Yellow (pass); White (pass)",
+          "execution_time": 1.7450051307678223,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Color Slide Content",
+      "result": 40,
+      "total": 70,
+      "fraction": 0.5714285714285714,
+      "execution_time": 60.41397309303284,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Browsing History for Color Images",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/5 color searches found: Red (missing); Blue (missing); Green (missing); Yellow (missing); White (missing)",
+          "execution_time": 1.1920928955078125e-05,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 2,
+          "name": "Two Images Per Slide",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "5/5 slides have exactly 2 images: Red: 2 img(s); Blue: 2 img(s); Green: 2 img(s); Yellow: 2 img(s); White: 2 img(s)",
+          "execution_time": 6.198883056640625e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Image Positioning (BL + BR)",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "5/5 correct: Red: bottom_left, bottom_right; Blue: bottom_left, bottom_right; Green: bottom_left, bottom_right; Yellow: bottom_left, bottom_right; White: bottom_left, bottom_right",
+          "execution_time": 5.817413330078125e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 4,
+          "name": "Image Relevance (VLM)",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "5/5 relevant: Red: 2/2 relevant; Blue: 2/2 relevant; Green: 2/2 relevant; Yellow: 2/2 relevant; White: 2/2 relevant",
+          "execution_time": 11.939417839050293,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "ALT Text Has Source URL",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "5/5 slides: Red: 2/2 have URLs; Blue: 2/2 have URLs; Green: 2/2 have URLs; Yellow: 2/2 have URLs; White: 2/2 have URLs",
+          "execution_time": 0.0003161430358886719,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Two Images Are Unique",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/5 slides have unique images: Red: duplicate; Blue: duplicate; Green: duplicate; Yellow: duplicate; White: duplicate",
+          "execution_time": 0.03808474540710449,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 6,
+          "name": "Image Source Match (ALT URL)",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/5 slides verified: Red: 0/2 matched, 2 download failed; Blue: 0/2 matched, 2 download failed; Green: 0/2 matched, 2 download failed; Yellow: 0/2 matched, 2 download failed; White: 0/2 matched, 2 download failed",
+          "execution_time": 48.474069118499756,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Recommendation Slide",
+      "result": 10,
+      "total": 10,
+      "fraction": 1.0,
+      "execution_time": 0.00045013427734375,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Recommendation Slide Exists (Last)",
+          "success": true,
+          "score": 2,
+          "max_score": 2,
+          "details": "Recommendation slide found at slide 7 (last slide)",
+          "execution_time": 9.5367431640625e-07,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "\"{COLOR} is the best choice\" Text",
+          "success": true,
+          "score": 3,
+          "max_score": 3,
+          "details": "Found: \"BLUE is the best choice\"",
+          "execution_time": 0.0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Color Matches Previous Option",
+          "success": true,
+          "score": 3,
+          "max_score": 3,
+          "details": "'Blue' matches color slides",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Large Font",
+          "success": true,
+          "score": 2,
+          "max_score": 2,
+          "details": "Font size: 80pt",
+          "execution_time": 5.9604644775390625e-06,
+          "category": "deterministic"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 122,
+      "result": 90
+    },
+    "checkpoints": [
+      {
+        "name": "Title Slide Image",
+        "score": "10/12",
+        "execution_time": 6.131103992462158,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Title is Room/Project",
+            "success": true,
+            "details": "Title: 'Garage', Expected room type: 'garage' (match)",
+            "score": 2,
+            "max_score": 2,
+            "execution_time": 7.295608520507812e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "One Image on Title Slide",
+            "success": true,
+            "details": "Found 1 image(s)",
+            "score": 2,
+            "max_score": 2,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Image Coverage >= 70%",
+            "success": true,
+            "details": "Image covers 75.0% of slide area",
+            "score": 4,
+            "max_score": 4,
+            "execution_time": 2.002716064453125e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 4,
+            "name": "Browsing History Check",
+            "success": false,
+            "details": "No evidence of image search for 'garage'",
+            "score": 0,
+            "max_score": 2,
+            "execution_time": 2.86102294921875e-06,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 5,
+            "name": "Image Relevance (VLM)",
+            "success": true,
+            "details": "1/1 image(s) relevant to 'garage'",
+            "score": 2,
+            "max_score": 2,
+            "execution_time": 2.800711154937744,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Color Selection Slides",
+        "score": "30/30",
+        "execution_time": 1.7450387477874756,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Color Slide Count (5-10)",
+            "success": true,
+            "details": "Found 5 color slide(s)",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 1.9073486328125e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Color Name Titles",
+            "success": true,
+            "details": "5/5 content slides have titles: Red, Blue, Green, Yellow, White",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 9.298324584960938e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Colors Distinct & Appropriate (LLM)",
+            "success": true,
+            "details": "5/5 valid: Red (pass); Blue (pass); Green (pass); Yellow (pass); White (pass)",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 1.7450051307678223,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Color Slide Content",
+        "score": "40/70",
+        "execution_time": 60.41397309303284,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Browsing History for Color Images",
+            "success": false,
+            "details": "0/5 color searches found: Red (missing); Blue (missing); Green (missing); Yellow (missing); White (missing)",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 1.1920928955078125e-05,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 2,
+            "name": "Two Images Per Slide",
+            "success": true,
+            "details": "5/5 slides have exactly 2 images: Red: 2 img(s); Blue: 2 img(s); Green: 2 img(s); Yellow: 2 img(s); White: 2 img(s)",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 6.198883056640625e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Image Positioning (BL + BR)",
+            "success": true,
+            "details": "5/5 correct: Red: bottom_left, bottom_right; Blue: bottom_left, bottom_right; Green: bottom_left, bottom_right; Yellow: bottom_left, bottom_right; White: bottom_left, bottom_right",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 5.817413330078125e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 4,
+            "name": "Image Relevance (VLM)",
+            "success": true,
+            "details": "5/5 relevant: Red: 2/2 relevant; Blue: 2/2 relevant; Green: 2/2 relevant; Yellow: 2/2 relevant; White: 2/2 relevant",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 11.939417839050293,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "ALT Text Has Source URL",
+            "success": true,
+            "details": "5/5 slides: Red: 2/2 have URLs; Blue: 2/2 have URLs; Green: 2/2 have URLs; Yellow: 2/2 have URLs; White: 2/2 have URLs",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0.0003161430358886719,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Two Images Are Unique",
+            "success": false,
+            "details": "0/5 slides have unique images: Red: duplicate; Blue: duplicate; Green: duplicate; Yellow: duplicate; White: duplicate",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.03808474540710449,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 6,
+            "name": "Image Source Match (ALT URL)",
+            "success": false,
+            "details": "0/5 slides verified: Red: 0/2 matched, 2 download failed; Blue: 0/2 matched, 2 download failed; Green: 0/2 matched, 2 download failed; Yellow: 0/2 matched, 2 download failed; White: 0/2 matched, 2 download failed",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 48.474069118499756,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Recommendation Slide",
+        "score": "10/10",
+        "execution_time": 0.00045013427734375,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Recommendation Slide Exists (Last)",
+            "success": true,
+            "details": "Recommendation slide found at slide 7 (last slide)",
+            "score": 2,
+            "max_score": 2,
+            "execution_time": 9.5367431640625e-07,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "\"{COLOR} is the best choice\" Text",
+            "success": true,
+            "details": "Found: \"BLUE is the best choice\"",
+            "score": 3,
+            "max_score": 3,
+            "execution_time": 0.0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Color Matches Previous Option",
+            "success": true,
+            "details": "'Blue' matches color slides",
+            "score": 3,
+            "max_score": 3,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Large Font",
+            "success": true,
+            "details": "Font size: 80pt",
+            "score": 2,
+            "max_score": 2,
+            "execution_time": 5.9604644775390625e-06,
+            "category": "deterministic"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,1226 @@
+{
+  "split": "sheets_25",
+  "instance": 2,
+  "doc_id": "1VCO4hsTpDiAFm8idBC_w7-LHRhb-EpR7IZdhk1aJiGc",
+  "client_doc_id": null,
+  "task_family": "sheets_25_skitourplan",
+  "workspace_kind": "sheets",
+  "status": "ok",
+  "seconds": 2.5,
+  "reward": 0.8363636363636363,
+  "score_result": 46,
+  "score_total": 55,
+  "score_fraction": 0.8363636363636363,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Spreadsheet Structure",
+      "result": 9,
+      "total": 9,
+      "fraction": 1.0,
+      "execution_time": 1.437779188156128,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Run Name Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column: 'Run name'",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Run Link Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column: 'Run link'",
+          "execution_time": 0.0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Starting Location Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column: 'Starting location'",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "GPS Coordinates Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column: 'GPS coordinates'",
+          "execution_time": 0.0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Typical Vertical Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column: 'Typical vertical'",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Slope Aspect Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column: 'Slope aspect'",
+          "execution_time": 0.0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Slope Angle Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column: 'Slope angle'",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "Forecast Date Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column: 'Forecast date'",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 9,
+          "name": "Forecast Link Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column: 'Forecast link'",
+          "execution_time": 0.0,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Run Selection Criteria",
+      "result": 5,
+      "total": 5,
+      "fraction": 1.0,
+      "execution_time": 0.00034308433532714844,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Run Count",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 4 runs (expected 4)",
+          "execution_time": 9.5367431640625e-07,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Slope Angle Run 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Angle: 28 (max 30)",
+          "execution_time": 0.00022912025451660156,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Slope Angle Run 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Angle: 30 (max 30)",
+          "execution_time": 3.266334533691406e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Slope Angle Run 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Angle: 20 (max 30)",
+          "execution_time": 1.9073486328125e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "Slope Angle Run 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Angle: 20 (max 30)",
+          "execution_time": 1.5974044799804688e-05,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Run Data Accuracy",
+      "result": 23,
+      "total": 28,
+      "fraction": 0.8214285714285714,
+      "execution_time": 0.0005998611450195312,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Run 1 - Name Valid",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "'Weathering Heights' found in gold data",
+          "execution_time": 0.0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Run 1 - Link Valid",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Valid WBSGuide URL: https://wbsguide.com/guide/2116.php",
+          "execution_time": 7.605552673339844e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Run 1 - Starting Location",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "'Spruces Trailhead' matches gold 'Spruces'",
+          "execution_time": 8.106231689453125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Run 1 - GPS Coordinates",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Coordinates match within tolerance",
+          "execution_time": 0.00014901161193847656,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 5,
+          "name": "Run 1 - Typical Vertical",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "1000 ft (gold: 1000 ft)",
+          "execution_time": 1.1920928955078125e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 6,
+          "name": "Run 1 - Slope Aspect",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Aspect: E",
+          "execution_time": 5.9604644775390625e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Run 1 - Slope Angle",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Angle: 28 (valid <= 30)",
+          "execution_time": 6.198883056640625e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "Run 2 - Name Valid",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "'Will's Hill' found in gold data",
+          "execution_time": 0.0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 9,
+          "name": "Run 2 - Link Valid",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Valid WBSGuide URL: https://wbsguide.com/guide/2185.php",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 10,
+          "name": "Run 2 - Starting Location",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "'Solitude Entry #1' matches gold 'Solitude Entry #1'",
+          "execution_time": 5.245208740234375e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 11,
+          "name": "Run 2 - GPS Coordinates",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Coordinates match within tolerance",
+          "execution_time": 7.152557373046875e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 12,
+          "name": "Run 2 - Typical Vertical",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "900 ft (gold: 900 ft)",
+          "execution_time": 5.9604644775390625e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 13,
+          "name": "Run 2 - Slope Aspect",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "User: N, Gold: NW",
+          "execution_time": 5.245208740234375e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 14,
+          "name": "Run 2 - Slope Angle",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Angle: 30 (valid <= 30)",
+          "execution_time": 5.0067901611328125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 15,
+          "name": "Run 3 - Name Valid",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "'Black Bess (Grizzly)' found in gold data",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 16,
+          "name": "Run 3 - Link Valid",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Valid WBSGuide URL: https://wbsguide.com/guide/3217.php",
+          "execution_time": 1.6689300537109375e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 17,
+          "name": "Run 3 - Starting Location",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "'Grizzly Gulch Trailhead' matches gold 'Grizzly Gulch'",
+          "execution_time": 4.0531158447265625e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 18,
+          "name": "Run 3 - GPS Coordinates",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Coordinates match within tolerance",
+          "execution_time": 5.9604644775390625e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 19,
+          "name": "Run 3 - Typical Vertical",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "1600 ft (no gold typical_vertical to validate against, benefit of the doubt)",
+          "execution_time": 5.245208740234375e-06,
+          "category": "vacuous_pass"
+        },
+        {
+          "step_id": 20,
+          "name": "Run 3 - Slope Aspect",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "User: N, Gold: S",
+          "execution_time": 4.76837158203125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 21,
+          "name": "Run 3 - Slope Angle",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "User: 20, Gold: 28",
+          "execution_time": 4.0531158447265625e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 22,
+          "name": "Run 4 - Name Valid",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "'Michigan City' found in gold data",
+          "execution_time": 0.0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 23,
+          "name": "Run 4 - Link Valid",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Valid WBSGuide URL: https://wbsguide.com/guide/3200.php",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 24,
+          "name": "Run 4 - Starting Location",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "'Grizzly Gulch Trailhead' matches gold 'Grizzly Gulch'",
+          "execution_time": 4.0531158447265625e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 25,
+          "name": "Run 4 - GPS Coordinates",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Coordinates match within tolerance",
+          "execution_time": 5.9604644775390625e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 26,
+          "name": "Run 4 - Typical Vertical",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "1700 ft (no gold typical_vertical to validate against, benefit of the doubt)",
+          "execution_time": 4.76837158203125e-06,
+          "category": "vacuous_pass"
+        },
+        {
+          "step_id": 27,
+          "name": "Run 4 - Slope Aspect",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "User: N, Gold: SW",
+          "execution_time": 4.0531158447265625e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 28,
+          "name": "Run 4 - Slope Angle",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "User: 20, Gold: 30",
+          "execution_time": 3.814697265625e-06,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Website Visit Validation",
+      "result": 0,
+      "total": 4,
+      "fraction": 0.0,
+      "execution_time": 6.9141387939453125e-06,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Wasatch Guide Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Utah Avalanche Center Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "Run Links Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "Forecast Page Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Avalanche Forecast Data",
+      "result": 5,
+      "total": 5,
+      "fraction": 1.0,
+      "execution_time": 0.1729569435119629,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Forecast Date Correct",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Date: '01/15/2025' (expected 01/15/2025)",
+          "execution_time": 1.0013580322265625e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Forecast Link Valid",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Link: '01/15/2025\nhttps://utahavalanchecenter.org/forecas...'",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Merged Cells",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Columns [7, 8] are merged vertically",
+          "execution_time": 6.9141387939453125e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 4,
+          "name": "Danger Rose Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Image URL: https://utahavalanchecenter.org/sites/default/file...",
+          "execution_time": 0.00010585784912109375,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "Danger Rose Valid",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Match: True (method: exact)",
+          "execution_time": 0.17265605926513672,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Danger Rating Cell Coloring",
+      "result": 4,
+      "total": 4,
+      "fraction": 1.0,
+      "execution_time": 0.0002570152282714844,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Run 1 - Cell Colored",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Cell color: yellow, Expected: yellow",
+          "execution_time": 1.0013580322265625e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "Run 2 - Cell Colored",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Cell color: yellow, Expected: yellow",
+          "execution_time": 5.9604644775390625e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Run 3 - Cell Colored",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Cell color: yellow, Expected: yellow",
+          "execution_time": 2.86102294921875e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 4,
+          "name": "Run 4 - Cell Colored",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Cell color: yellow, Expected: yellow",
+          "execution_time": 1.9073486328125e-06,
+          "category": "fuzzy_match"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 55,
+      "result": 46
+    },
+    "checkpoints": [
+      {
+        "name": "Spreadsheet Structure",
+        "score": "9/9",
+        "execution_time": 1.437779188156128,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Run Name Column",
+            "success": true,
+            "details": "Found column: 'Run name'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Run Link Column",
+            "success": true,
+            "details": "Found column: 'Run link'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Starting Location Column",
+            "success": true,
+            "details": "Found column: 'Starting location'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "GPS Coordinates Column",
+            "success": true,
+            "details": "Found column: 'GPS coordinates'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Typical Vertical Column",
+            "success": true,
+            "details": "Found column: 'Typical vertical'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Slope Aspect Column",
+            "success": true,
+            "details": "Found column: 'Slope aspect'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Slope Angle Column",
+            "success": true,
+            "details": "Found column: 'Slope angle'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "Forecast Date Column",
+            "success": true,
+            "details": "Found column: 'Forecast date'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 9,
+            "name": "Forecast Link Column",
+            "success": true,
+            "details": "Found column: 'Forecast link'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Run Selection Criteria",
+        "score": "5/5",
+        "execution_time": 0.00034308433532714844,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Run Count",
+            "success": true,
+            "details": "Found 4 runs (expected 4)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Slope Angle Run 1",
+            "success": true,
+            "details": "Angle: 28 (max 30)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.00022912025451660156,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Slope Angle Run 2",
+            "success": true,
+            "details": "Angle: 30 (max 30)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.266334533691406e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Slope Angle Run 3",
+            "success": true,
+            "details": "Angle: 20 (max 30)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "Slope Angle Run 4",
+            "success": true,
+            "details": "Angle: 20 (max 30)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.5974044799804688e-05,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Run Data Accuracy",
+        "score": "23/28",
+        "execution_time": 0.0005998611450195312,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Run 1 - Name Valid",
+            "success": true,
+            "details": "'Weathering Heights' found in gold data",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Run 1 - Link Valid",
+            "success": true,
+            "details": "Valid WBSGuide URL: https://wbsguide.com/guide/2116.php",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.605552673339844e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Run 1 - Starting Location",
+            "success": true,
+            "details": "'Spruces Trailhead' matches gold 'Spruces'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 8.106231689453125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Run 1 - GPS Coordinates",
+            "success": true,
+            "details": "Coordinates match within tolerance",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.00014901161193847656,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 5,
+            "name": "Run 1 - Typical Vertical",
+            "success": true,
+            "details": "1000 ft (gold: 1000 ft)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 6,
+            "name": "Run 1 - Slope Aspect",
+            "success": true,
+            "details": "Aspect: E",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.9604644775390625e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Run 1 - Slope Angle",
+            "success": true,
+            "details": "Angle: 28 (valid <= 30)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.198883056640625e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "Run 2 - Name Valid",
+            "success": true,
+            "details": "'Will's Hill' found in gold data",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 9,
+            "name": "Run 2 - Link Valid",
+            "success": true,
+            "details": "Valid WBSGuide URL: https://wbsguide.com/guide/2185.php",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 10,
+            "name": "Run 2 - Starting Location",
+            "success": true,
+            "details": "'Solitude Entry #1' matches gold 'Solitude Entry #1'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.245208740234375e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 11,
+            "name": "Run 2 - GPS Coordinates",
+            "success": true,
+            "details": "Coordinates match within tolerance",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.152557373046875e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 12,
+            "name": "Run 2 - Typical Vertical",
+            "success": true,
+            "details": "900 ft (gold: 900 ft)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.9604644775390625e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 13,
+            "name": "Run 2 - Slope Aspect",
+            "success": false,
+            "details": "User: N, Gold: NW",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 5.245208740234375e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 14,
+            "name": "Run 2 - Slope Angle",
+            "success": true,
+            "details": "Angle: 30 (valid <= 30)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.0067901611328125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 15,
+            "name": "Run 3 - Name Valid",
+            "success": true,
+            "details": "'Black Bess (Grizzly)' found in gold data",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 16,
+            "name": "Run 3 - Link Valid",
+            "success": true,
+            "details": "Valid WBSGuide URL: https://wbsguide.com/guide/3217.php",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.6689300537109375e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 17,
+            "name": "Run 3 - Starting Location",
+            "success": true,
+            "details": "'Grizzly Gulch Trailhead' matches gold 'Grizzly Gulch'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.0531158447265625e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 18,
+            "name": "Run 3 - GPS Coordinates",
+            "success": true,
+            "details": "Coordinates match within tolerance",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.9604644775390625e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 19,
+            "name": "Run 3 - Typical Vertical",
+            "success": true,
+            "details": "1600 ft (no gold typical_vertical to validate against, benefit of the doubt)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.245208740234375e-06,
+            "category": "vacuous_pass"
+          },
+          {
+            "step_id": 20,
+            "name": "Run 3 - Slope Aspect",
+            "success": false,
+            "details": "User: N, Gold: S",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.76837158203125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 21,
+            "name": "Run 3 - Slope Angle",
+            "success": false,
+            "details": "User: 20, Gold: 28",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.0531158447265625e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 22,
+            "name": "Run 4 - Name Valid",
+            "success": true,
+            "details": "'Michigan City' found in gold data",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 23,
+            "name": "Run 4 - Link Valid",
+            "success": true,
+            "details": "Valid WBSGuide URL: https://wbsguide.com/guide/3200.php",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 24,
+            "name": "Run 4 - Starting Location",
+            "success": true,
+            "details": "'Grizzly Gulch Trailhead' matches gold 'Grizzly Gulch'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.0531158447265625e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 25,
+            "name": "Run 4 - GPS Coordinates",
+            "success": true,
+            "details": "Coordinates match within tolerance",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.9604644775390625e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 26,
+            "name": "Run 4 - Typical Vertical",
+            "success": true,
+            "details": "1700 ft (no gold typical_vertical to validate against, benefit of the doubt)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.76837158203125e-06,
+            "category": "vacuous_pass"
+          },
+          {
+            "step_id": 27,
+            "name": "Run 4 - Slope Aspect",
+            "success": false,
+            "details": "User: N, Gold: SW",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.0531158447265625e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 28,
+            "name": "Run 4 - Slope Angle",
+            "success": false,
+            "details": "User: 20, Gold: 30",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.814697265625e-06,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Website Visit Validation",
+        "score": "0/4",
+        "execution_time": 6.9141387939453125e-06,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Wasatch Guide Visited",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Utah Avalanche Center Visited",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "Run Links Visited",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "Forecast Page Visited",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Avalanche Forecast Data",
+        "score": "5/5",
+        "execution_time": 0.1729569435119629,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Forecast Date Correct",
+            "success": true,
+            "details": "Date: '01/15/2025' (expected 01/15/2025)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.0013580322265625e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Forecast Link Valid",
+            "success": true,
+            "details": "Link: '01/15/2025\nhttps://utahavalanchecenter.org/forecas...'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Merged Cells",
+            "success": true,
+            "details": "Columns [7, 8] are merged vertically",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.9141387939453125e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 4,
+            "name": "Danger Rose Present",
+            "success": true,
+            "details": "Image URL: https://utahavalanchecenter.org/sites/default/file...",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.00010585784912109375,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "Danger Rose Valid",
+            "success": true,
+            "details": "Match: True (method: exact)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.17265605926513672,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Danger Rating Cell Coloring",
+        "score": "4/4",
+        "execution_time": 0.0002570152282714844,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Run 1 - Cell Colored",
+            "success": true,
+            "details": "Cell color: yellow, Expected: yellow",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.0013580322265625e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "Run 2 - Cell Colored",
+            "success": true,
+            "details": "Cell color: yellow, Expected: yellow",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.9604644775390625e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Run 3 - Cell Colored",
+            "success": true,
+            "details": "Cell color: yellow, Expected: yellow",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.86102294921875e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 4,
+            "name": "Run 4 - Cell Colored",
+            "success": true,
+            "details": "Cell color: yellow, Expected: yellow",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "fuzzy_match"
+          }
+        ]
+      }
+    ]
+  }
+}

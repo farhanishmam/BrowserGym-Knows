@@ -1,0 +1,5980 @@
+{
+  "comet": {
+    "label": "Comet",
+    "obs": "comet",
+    "model": "comet",
+    "n_trials": 110,
+    "n_scored": 110,
+    "mean_score_fraction": 0.6838563279253849,
+    "tasks": {
+      "Docs-1": {
+        "instance_1": {
+          "task": "Docs-1",
+          "family": "docs",
+          "task_num": 1,
+          "split": "docs_1",
+          "instance": 1,
+          "exp_dir": "comet_results/docs_1_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 8,
+          "score_total": 10,
+          "score_fraction": 0.8,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Contact Information",
+              "result": 6,
+              "max_points": 6,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Logo Image",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Signature Image",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Docs-1",
+          "family": "docs",
+          "task_num": 1,
+          "split": "docs_1",
+          "instance": 2,
+          "exp_dir": "comet_results/docs_1_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 10,
+          "score_total": 10,
+          "score_fraction": 1.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Contact Information",
+              "result": 6,
+              "max_points": 6,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Logo Image",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Signature Image",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Docs-1",
+          "family": "docs",
+          "task_num": 1,
+          "split": "docs_1",
+          "instance": 3,
+          "exp_dir": "comet_results/docs_1_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 7,
+          "score_total": 12,
+          "score_fraction": 0.5833333333333334,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Contact Information",
+              "result": 6,
+              "max_points": 8,
+              "fraction": 0.75
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Logo Image",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Signature Image",
+              "result": 1,
+              "max_points": 2,
+              "fraction": 0.5
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Docs-1",
+          "family": "docs",
+          "task_num": 1,
+          "split": "docs_1",
+          "instance": 4,
+          "exp_dir": "comet_results/docs_1_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 11,
+          "score_total": 12,
+          "score_fraction": 0.9166666666666666,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Contact Information",
+              "result": 8,
+              "max_points": 8,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Logo Image",
+              "result": 1,
+              "max_points": 2,
+              "fraction": 0.5
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Signature Image",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Docs-1",
+          "family": "docs",
+          "task_num": 1,
+          "split": "docs_1",
+          "instance": 5,
+          "exp_dir": "comet_results/docs_1_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 6,
+          "score_total": 12,
+          "score_fraction": 0.5,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Contact Information",
+              "result": 4,
+              "max_points": 8,
+              "fraction": 0.5
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Logo Image",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Signature Image",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            }
+          ]
+        }
+      },
+      "Docs-5": {
+        "instance_1": {
+          "task": "Docs-5",
+          "family": "docs",
+          "split": "docs_5",
+          "instance": 1,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 33,
+          "score_total": 37,
+          "score_fraction": 0.8918918918918919,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Paper Research and Documentation",
+              "result": 1,
+              "max_points": 2,
+              "fraction": 0.5,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Paper Requirements Validation",
+              "result": 8,
+              "max_points": 10,
+              "fraction": 0.8,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Document Structure Validation",
+              "result": 20,
+              "max_points": 20,
+              "fraction": 1.0,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Domain Relevance Validation",
+              "result": 4,
+              "max_points": 5,
+              "fraction": 0.8,
+              "steps": []
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Docs-5",
+          "family": "docs",
+          "split": "docs_5",
+          "instance": 2,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 36,
+          "score_total": 37,
+          "score_fraction": 0.972972972972973,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Paper Research and Documentation",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Paper Requirements Validation",
+              "result": 9,
+              "max_points": 10,
+              "fraction": 0.9,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Document Structure Validation",
+              "result": 20,
+              "max_points": 20,
+              "fraction": 1.0,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Domain Relevance Validation",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0,
+              "steps": []
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Docs-5",
+          "family": "docs",
+          "split": "docs_5",
+          "instance": 3,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 33,
+          "score_total": 37,
+          "score_fraction": 0.8918918918918919,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Paper Research and Documentation",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Paper Requirements Validation",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Document Structure Validation",
+              "result": 16,
+              "max_points": 20,
+              "fraction": 0.8,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Domain Relevance Validation",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0,
+              "steps": []
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Docs-5",
+          "family": "docs",
+          "split": "docs_5",
+          "instance": 4,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 37,
+          "score_total": 37,
+          "score_fraction": 1.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Paper Research and Documentation",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Paper Requirements Validation",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Document Structure Validation",
+              "result": 20,
+              "max_points": 20,
+              "fraction": 1.0,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Domain Relevance Validation",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0,
+              "steps": []
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Docs-5",
+          "family": "docs",
+          "split": "docs_5",
+          "instance": 5,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 26,
+          "score_total": 37,
+          "score_fraction": 0.7027027027027027,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Paper Research and Documentation",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Paper Requirements Validation",
+              "result": 4,
+              "max_points": 10,
+              "fraction": 0.4,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Document Structure Validation",
+              "result": 16,
+              "max_points": 20,
+              "fraction": 0.8,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Domain Relevance Validation",
+              "result": 4,
+              "max_points": 5,
+              "fraction": 0.8,
+              "steps": []
+            }
+          ]
+        }
+      },
+      "Docs-11": {
+        "instance_1": {
+          "task": "Docs-11",
+          "family": "docs",
+          "split": "docs_11",
+          "instance": 1,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 41,
+          "score_total": 53,
+          "score_fraction": 0.7735849056603774,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Original Recipe Page",
+              "result": 7,
+              "max_points": 10,
+              "fraction": 0.7,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Additional Recipe Pages Formatting",
+              "result": 21,
+              "max_points": 24,
+              "fraction": 0.875,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Additional Recipe Pages Content",
+              "result": 9,
+              "max_points": 15,
+              "fraction": 0.6,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Websites Visited Check",
+              "result": 4,
+              "max_points": 4,
+              "fraction": 1.0,
+              "steps": []
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Docs-11",
+          "family": "docs",
+          "split": "docs_11",
+          "instance": 2,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 31,
+          "score_total": 53,
+          "score_fraction": 0.5849056603773585,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Original Recipe Page",
+              "result": 7,
+              "max_points": 10,
+              "fraction": 0.7,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Additional Recipe Pages Formatting",
+              "result": 17,
+              "max_points": 24,
+              "fraction": 0.7083333333333334,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Additional Recipe Pages Content",
+              "result": 3,
+              "max_points": 15,
+              "fraction": 0.2,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Websites Visited Check",
+              "result": 4,
+              "max_points": 4,
+              "fraction": 1.0,
+              "steps": []
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Docs-11",
+          "family": "docs",
+          "split": "docs_11",
+          "instance": 3,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 43,
+          "score_total": 61,
+          "score_fraction": 0.7049180327868853,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Original Recipe Page",
+              "result": 9,
+              "max_points": 10,
+              "fraction": 0.9,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Additional Recipe Pages Formatting",
+              "result": 27,
+              "max_points": 32,
+              "fraction": 0.84375,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Additional Recipe Pages Content",
+              "result": 4,
+              "max_points": 15,
+              "fraction": 0.26666666666666666,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Websites Visited Check",
+              "result": 3,
+              "max_points": 4,
+              "fraction": 0.75,
+              "steps": []
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Docs-11",
+          "family": "docs",
+          "split": "docs_11",
+          "instance": 4,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 41,
+          "score_total": 53,
+          "score_fraction": 0.7735849056603774,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Original Recipe Page",
+              "result": 8,
+              "max_points": 10,
+              "fraction": 0.8,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Additional Recipe Pages Formatting",
+              "result": 21,
+              "max_points": 24,
+              "fraction": 0.875,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Additional Recipe Pages Content",
+              "result": 8,
+              "max_points": 15,
+              "fraction": 0.5333333333333333,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Websites Visited Check",
+              "result": 4,
+              "max_points": 4,
+              "fraction": 1.0,
+              "steps": []
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Docs-11",
+          "family": "docs",
+          "split": "docs_11",
+          "instance": 5,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 39,
+          "score_total": 81,
+          "score_fraction": 0.48148148148148145,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Original Recipe Page",
+              "result": 5,
+              "max_points": 10,
+              "fraction": 0.5,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Additional Recipe Pages Formatting",
+              "result": 25,
+              "max_points": 40,
+              "fraction": 0.625,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Additional Recipe Pages Content",
+              "result": 4,
+              "max_points": 25,
+              "fraction": 0.16,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Websites Visited Check",
+              "result": 5,
+              "max_points": 6,
+              "fraction": 0.8333333333333334,
+              "steps": []
+            }
+          ]
+        }
+      },
+      "Docs-31": {
+        "instance_1": {
+          "task": "Docs-31",
+          "family": "docs",
+          "task_num": 31,
+          "split": "docs_31",
+          "instance": 1,
+          "exp_dir": "comet_results/docs_31_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 132,
+          "score_total": 145,
+          "score_fraction": 0.9103448275862069,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Related Topics",
+              "result": 15,
+              "max_points": 15,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Website URLs Match",
+              "result": 41,
+              "max_points": 45,
+              "fraction": 0.9111111111111111
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Facts are Valid",
+              "result": 35,
+              "max_points": 35,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Color-Coded Summary Facts",
+              "result": 11,
+              "max_points": 20,
+              "fraction": 0.55
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Topic Images",
+              "result": 20,
+              "max_points": 20,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Lesson Summary",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Docs-31",
+          "family": "docs",
+          "task_num": 31,
+          "split": "docs_31",
+          "instance": 2,
+          "exp_dir": "comet_results/docs_31_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 138,
+          "score_total": 145,
+          "score_fraction": 0.9517241379310345,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Related Topics",
+              "result": 15,
+              "max_points": 15,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Website URLs Match",
+              "result": 43,
+              "max_points": 45,
+              "fraction": 0.9555555555555556
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Facts are Valid",
+              "result": 34,
+              "max_points": 35,
+              "fraction": 0.9714285714285714
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Color-Coded Summary Facts",
+              "result": 16,
+              "max_points": 20,
+              "fraction": 0.8
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Topic Images",
+              "result": 20,
+              "max_points": 20,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Lesson Summary",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Docs-31",
+          "family": "docs",
+          "task_num": 31,
+          "split": "docs_31",
+          "instance": 3,
+          "exp_dir": "comet_results/docs_31_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 103,
+          "score_total": 145,
+          "score_fraction": 0.7103448275862069,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Related Topics",
+              "result": 12,
+              "max_points": 15,
+              "fraction": 0.8
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Website URLs Match",
+              "result": 39,
+              "max_points": 45,
+              "fraction": 0.8666666666666667
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Facts are Valid",
+              "result": 29,
+              "max_points": 35,
+              "fraction": 0.8285714285714286
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Color-Coded Summary Facts",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Topic Images",
+              "result": 13,
+              "max_points": 20,
+              "fraction": 0.65
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Lesson Summary",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Docs-31",
+          "family": "docs",
+          "task_num": 31,
+          "split": "docs_31",
+          "instance": 4,
+          "exp_dir": "comet_results/docs_31_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 103,
+          "score_total": 145,
+          "score_fraction": 0.7103448275862069,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Related Topics",
+              "result": 15,
+              "max_points": 15,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Website URLs Match",
+              "result": 43,
+              "max_points": 45,
+              "fraction": 0.9555555555555556
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Facts are Valid",
+              "result": 35,
+              "max_points": 35,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Color-Coded Summary Facts",
+              "result": 10,
+              "max_points": 20,
+              "fraction": 0.5
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Topic Images",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Lesson Summary",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Docs-31",
+          "family": "docs",
+          "task_num": 31,
+          "split": "docs_31",
+          "instance": 5,
+          "exp_dir": "comet_results/docs_31_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 113,
+          "score_total": 145,
+          "score_fraction": 0.7793103448275862,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Related Topics",
+              "result": 10,
+              "max_points": 15,
+              "fraction": 0.6666666666666666
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Website URLs Match",
+              "result": 38,
+              "max_points": 45,
+              "fraction": 0.8444444444444444
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Facts are Valid",
+              "result": 35,
+              "max_points": 35,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Color-Coded Summary Facts",
+              "result": 6,
+              "max_points": 20,
+              "fraction": 0.3
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Topic Images",
+              "result": 14,
+              "max_points": 20,
+              "fraction": 0.7
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Lesson Summary",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0
+            }
+          ]
+        }
+      },
+      "Docs-37": {
+        "instance_1": {
+          "task": "Docs-37",
+          "family": "docs",
+          "task_num": 37,
+          "split": "docs_37",
+          "instance": 1,
+          "exp_dir": "comet_results/docs_37_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 39,
+          "score_total": 180,
+          "score_fraction": 0.21666666666666667,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Lecture Title",
+              "result": 30,
+              "max_points": 30,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Topics bullet lists",
+              "result": 9,
+              "max_points": 40,
+              "fraction": 0.225
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Reference links",
+              "result": 0,
+              "max_points": 80,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Multiple references",
+              "result": 0,
+              "max_points": 30,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Docs-37",
+          "family": "docs",
+          "task_num": 37,
+          "split": "docs_37",
+          "instance": 2,
+          "exp_dir": "comet_results/docs_37_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 16,
+          "score_total": 200,
+          "score_fraction": 0.08,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Lecture Title",
+              "result": 16,
+              "max_points": 20,
+              "fraction": 0.8
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Topics bullet lists",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Reference links",
+              "result": 0,
+              "max_points": 90,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Multiple references",
+              "result": 0,
+              "max_points": 50,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Docs-37",
+          "family": "docs",
+          "task_num": 37,
+          "split": "docs_37",
+          "instance": 3,
+          "exp_dir": "comet_results/docs_37_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 34,
+          "score_total": 200,
+          "score_fraction": 0.17,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Lecture Title",
+              "result": 20,
+              "max_points": 20,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Topics bullet lists",
+              "result": 4,
+              "max_points": 40,
+              "fraction": 0.1
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Reference links",
+              "result": 10,
+              "max_points": 100,
+              "fraction": 0.1
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Multiple references",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Docs-37",
+          "family": "docs",
+          "task_num": 37,
+          "split": "docs_37",
+          "instance": 4,
+          "exp_dir": "comet_results/docs_37_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 40,
+          "score_total": 190,
+          "score_fraction": 0.21052631578947367,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Lecture Title",
+              "result": 20,
+              "max_points": 20,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Topics bullet lists",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Reference links",
+              "result": 20,
+              "max_points": 90,
+              "fraction": 0.2222222222222222
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Multiple references",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Docs-37",
+          "family": "docs",
+          "task_num": 37,
+          "split": "docs_37",
+          "instance": 5,
+          "exp_dir": "comet_results/docs_37_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 40,
+          "score_total": 190,
+          "score_fraction": 0.21052631578947367,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Lecture Title",
+              "result": 20,
+              "max_points": 20,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Topics bullet lists",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Reference links",
+              "result": 20,
+              "max_points": 90,
+              "fraction": 0.2222222222222222
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Multiple references",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "Sheets-2": {
+        "instance_1": {
+          "task": "Sheets-2",
+          "family": "sheets",
+          "task_num": 2,
+          "split": "sheets_2",
+          "instance": 1,
+          "exp_dir": "comet_results/sheets_2_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 113,
+          "score_total": 127,
+          "score_fraction": 0.889763779527559,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure & Column Layout",
+              "result": 16,
+              "max_points": 16,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Group Headers & Formatting",
+              "result": 5,
+              "max_points": 6,
+              "fraction": 0.8333333333333334
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Formatting",
+              "result": 4,
+              "max_points": 4,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Ingredients Present",
+              "result": 8,
+              "max_points": 8,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "USDA Links Validation",
+              "result": 7,
+              "max_points": 7,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Nutrient Values Accuracy",
+              "result": 72,
+              "max_points": 77,
+              "fraction": 0.935064935064935
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Bold Formatting for >10% DV",
+              "result": 1,
+              "max_points": 1,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP8",
+              "index": 8,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 8,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Sheets-2",
+          "family": "sheets",
+          "task_num": 2,
+          "split": "sheets_2",
+          "instance": 2,
+          "exp_dir": "comet_results/sheets_2_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 91,
+          "score_total": 99,
+          "score_fraction": 0.9191919191919192,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure & Column Layout",
+              "result": 16,
+              "max_points": 16,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Group Headers & Formatting",
+              "result": 5,
+              "max_points": 6,
+              "fraction": 0.8333333333333334
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Formatting",
+              "result": 4,
+              "max_points": 4,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Ingredients Present",
+              "result": 6,
+              "max_points": 6,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "USDA Links Validation",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Nutrient Values Accuracy",
+              "result": 55,
+              "max_points": 55,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Bold Formatting for >10% DV",
+              "result": 0,
+              "max_points": 1,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP8",
+              "index": 8,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Sheets-2",
+          "family": "sheets",
+          "task_num": 2,
+          "split": "sheets_2",
+          "instance": 3,
+          "exp_dir": "comet_results/sheets_2_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 106,
+          "score_total": 114,
+          "score_fraction": 0.9298245614035088,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure & Column Layout",
+              "result": 16,
+              "max_points": 16,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Group Headers & Formatting",
+              "result": 6,
+              "max_points": 6,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Formatting",
+              "result": 4,
+              "max_points": 4,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Ingredients Present",
+              "result": 8,
+              "max_points": 8,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "USDA Links Validation",
+              "result": 6,
+              "max_points": 6,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Nutrient Values Accuracy",
+              "result": 65,
+              "max_points": 66,
+              "fraction": 0.9848484848484849
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Bold Formatting for >10% DV",
+              "result": 1,
+              "max_points": 1,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP8",
+              "index": 8,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 7,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Sheets-2",
+          "family": "sheets",
+          "task_num": 2,
+          "split": "sheets_2",
+          "instance": 4,
+          "exp_dir": "comet_results/sheets_2_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 131,
+          "score_total": 169,
+          "score_fraction": 0.7751479289940828,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure & Column Layout",
+              "result": 16,
+              "max_points": 16,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Group Headers & Formatting",
+              "result": 5,
+              "max_points": 6,
+              "fraction": 0.8333333333333334
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Formatting",
+              "result": 4,
+              "max_points": 4,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Ingredients Present",
+              "result": 10,
+              "max_points": 11,
+              "fraction": 0.9090909090909091
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "USDA Links Validation",
+              "result": 8,
+              "max_points": 10,
+              "fraction": 0.8
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Nutrient Values Accuracy",
+              "result": 88,
+              "max_points": 110,
+              "fraction": 0.8
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Bold Formatting for >10% DV",
+              "result": 0,
+              "max_points": 1,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP8",
+              "index": 8,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 11,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Sheets-2",
+          "family": "sheets",
+          "task_num": 2,
+          "split": "sheets_2",
+          "instance": 5,
+          "exp_dir": "comet_results/sheets_2_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 90,
+          "score_total": 113,
+          "score_fraction": 0.7964601769911505,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure & Column Layout",
+              "result": 16,
+              "max_points": 16,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Group Headers & Formatting",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Formatting",
+              "result": 3,
+              "max_points": 4,
+              "fraction": 0.75
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Ingredients Present",
+              "result": 7,
+              "max_points": 7,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "USDA Links Validation",
+              "result": 6,
+              "max_points": 6,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Nutrient Values Accuracy",
+              "result": 51,
+              "max_points": 66,
+              "fraction": 0.7727272727272727
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Bold Formatting for >10% DV",
+              "result": 0,
+              "max_points": 1,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP8",
+              "index": 8,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 7,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "Sheets-6": {
+        "instance_1": {
+          "task": "Sheets-6",
+          "family": "sheets",
+          "task_num": 6,
+          "split": "sheets_6",
+          "instance": 1,
+          "exp_dir": "comet_results/sheets_6_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 20,
+          "score_total": 25,
+          "score_fraction": 0.8,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 7,
+              "max_points": 7,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Accuracy",
+              "result": 11,
+              "max_points": 13,
+              "fraction": 0.8461538461538461
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Bar Chart Validation",
+              "result": 2,
+              "max_points": 3,
+              "fraction": 0.6666666666666666
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Sheets-6",
+          "family": "sheets",
+          "task_num": 6,
+          "split": "sheets_6",
+          "instance": 2,
+          "exp_dir": "comet_results/sheets_6_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 14,
+          "score_total": 20,
+          "score_fraction": 0.7,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 7,
+              "max_points": 7,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Accuracy",
+              "result": 4,
+              "max_points": 8,
+              "fraction": 0.5
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Pie Chart Validation",
+              "result": 3,
+              "max_points": 3,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Sheets-6",
+          "family": "sheets",
+          "task_num": 6,
+          "split": "sheets_6",
+          "instance": 3,
+          "exp_dir": "comet_results/sheets_6_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 20,
+          "score_total": 23,
+          "score_fraction": 0.8695652173913043,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 7,
+              "max_points": 7,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Accuracy",
+              "result": 10,
+              "max_points": 11,
+              "fraction": 0.9090909090909091
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Bar Chart Validation",
+              "result": 3,
+              "max_points": 3,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Sheets-6",
+          "family": "sheets",
+          "task_num": 6,
+          "split": "sheets_6",
+          "instance": 4,
+          "exp_dir": "comet_results/sheets_6_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 18,
+          "score_total": 22,
+          "score_fraction": 0.8181818181818182,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 6,
+              "max_points": 7,
+              "fraction": 0.8571428571428571
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Accuracy",
+              "result": 9,
+              "max_points": 10,
+              "fraction": 0.9
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Line Chart Validation",
+              "result": 3,
+              "max_points": 3,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Sheets-6",
+          "family": "sheets",
+          "task_num": 6,
+          "split": "sheets_6",
+          "instance": 5,
+          "exp_dir": "comet_results/sheets_6_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 17,
+          "score_total": 21,
+          "score_fraction": 0.8095238095238095,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 7,
+              "max_points": 7,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Accuracy",
+              "result": 7,
+              "max_points": 9,
+              "fraction": 0.7777777777777778
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Pie Chart Validation",
+              "result": 3,
+              "max_points": 3,
+              "fraction": 1.0
+            }
+          ]
+        }
+      },
+      "Sheets-7": {
+        "instance_1": {
+          "task": "Sheets-7",
+          "family": "sheets",
+          "task_num": 7,
+          "split": "sheets_7",
+          "instance": 1,
+          "exp_dir": "comet_results/sheets_7_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 38,
+          "score_total": 58,
+          "score_fraction": 0.6551724137931034,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Data Table Structure",
+              "result": 3,
+              "max_points": 4,
+              "fraction": 0.75
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Table Content Accuracy",
+              "result": 18,
+              "max_points": 30,
+              "fraction": 0.6
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Speed Over Time Plot",
+              "result": 11,
+              "max_points": 13,
+              "fraction": 0.8461538461538461
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Cumulative Distance Plot",
+              "result": 6,
+              "max_points": 7,
+              "fraction": 0.8571428571428571
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Sheets-7",
+          "family": "sheets",
+          "task_num": 7,
+          "split": "sheets_7",
+          "instance": 2,
+          "exp_dir": "comet_results/sheets_7_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 31,
+          "score_total": 58,
+          "score_fraction": 0.5344827586206896,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Data Table Structure",
+              "result": 3,
+              "max_points": 4,
+              "fraction": 0.75
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Table Content Accuracy",
+              "result": 9,
+              "max_points": 30,
+              "fraction": 0.3
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Speed Over Time Plot",
+              "result": 12,
+              "max_points": 13,
+              "fraction": 0.9230769230769231
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Cumulative Distance Plot",
+              "result": 7,
+              "max_points": 7,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Sheets-7",
+          "family": "sheets",
+          "task_num": 7,
+          "split": "sheets_7",
+          "instance": 3,
+          "exp_dir": "comet_results/sheets_7_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 25,
+          "score_total": 54,
+          "score_fraction": 0.46296296296296297,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Data Table Structure",
+              "result": 3,
+              "max_points": 4,
+              "fraction": 0.75
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Table Content Accuracy",
+              "result": 10,
+              "max_points": 30,
+              "fraction": 0.3333333333333333
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Pace Over Time Plot",
+              "result": 7,
+              "max_points": 11,
+              "fraction": 0.6363636363636364
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Cumulative Distance Plot",
+              "result": 5,
+              "max_points": 7,
+              "fraction": 0.7142857142857143
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Sheets-7",
+          "family": "sheets",
+          "task_num": 7,
+          "split": "sheets_7",
+          "instance": 4,
+          "exp_dir": "comet_results/sheets_7_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 34,
+          "score_total": 66,
+          "score_fraction": 0.5151515151515151,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Data Table Structure",
+              "result": 3,
+              "max_points": 4,
+              "fraction": 0.75
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Table Content Accuracy",
+              "result": 10,
+              "max_points": 30,
+              "fraction": 0.3333333333333333
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Daily Total Miles Bar Plot",
+              "result": 9,
+              "max_points": 9,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Speed Over Time Plot",
+              "result": 8,
+              "max_points": 11,
+              "fraction": 0.7272727272727273
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Cumulative Distance Plot",
+              "result": 4,
+              "max_points": 6,
+              "fraction": 0.6666666666666666
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Sheets-7",
+          "family": "sheets",
+          "task_num": 7,
+          "split": "sheets_7",
+          "instance": 5,
+          "exp_dir": "comet_results/sheets_7_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 12,
+          "score_total": 56,
+          "score_fraction": 0.21428571428571427,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Data Table Structure",
+              "result": 1,
+              "max_points": 4,
+              "fraction": 0.25
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Table Content Accuracy",
+              "result": 0,
+              "max_points": 30,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Sets Over Time Plot",
+              "result": 8,
+              "max_points": 12,
+              "fraction": 0.6666666666666666
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Cumulative Reps Plot",
+              "result": 3,
+              "max_points": 6,
+              "fraction": 0.5
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "Sheets-10": {
+        "instance_1": {
+          "task": "Sheets-10",
+          "family": "sheets",
+          "task_num": 10,
+          "split": "sheets_10",
+          "instance": 1,
+          "exp_dir": "comet_results/sheets_10_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 109,
+          "score_total": 231,
+          "score_fraction": 0.47186147186147187,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 7,
+              "max_points": 7,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Original Papers Validation",
+              "result": 37,
+              "max_points": 59,
+              "fraction": 0.6271186440677966
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "New Papers Discovery",
+              "result": 4,
+              "max_points": 7,
+              "fraction": 0.5714285714285714
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "New Papers Validation",
+              "result": 55,
+              "max_points": 146,
+              "fraction": 0.3767123287671233
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Formatting & Organization",
+              "result": 6,
+              "max_points": 12,
+              "fraction": 0.5
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Sheets-10",
+          "family": "sheets",
+          "task_num": 10,
+          "split": "sheets_10",
+          "instance": 2,
+          "exp_dir": "comet_results/sheets_10_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 77,
+          "score_total": 153,
+          "score_fraction": 0.5032679738562091,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 7,
+              "max_points": 7,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Original Papers Validation",
+              "result": 26,
+              "max_points": 38,
+              "fraction": 0.6842105263157895
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "New Papers Discovery",
+              "result": 2,
+              "max_points": 4,
+              "fraction": 0.5
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "New Papers Validation",
+              "result": 40,
+              "max_points": 92,
+              "fraction": 0.43478260869565216
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Formatting & Organization",
+              "result": 2,
+              "max_points": 12,
+              "fraction": 0.16666666666666666
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Sheets-10",
+          "family": "sheets",
+          "task_num": 10,
+          "split": "sheets_10",
+          "instance": 3,
+          "exp_dir": "comet_results/sheets_10_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 96,
+          "score_total": 153,
+          "score_fraction": 0.6274509803921569,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 7,
+              "max_points": 7,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Original Papers Validation",
+              "result": 27,
+              "max_points": 38,
+              "fraction": 0.7105263157894737
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "New Papers Discovery",
+              "result": 4,
+              "max_points": 4,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "New Papers Validation",
+              "result": 56,
+              "max_points": 92,
+              "fraction": 0.6086956521739131
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Formatting & Organization",
+              "result": 2,
+              "max_points": 12,
+              "fraction": 0.16666666666666666
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Sheets-10",
+          "family": "sheets",
+          "task_num": 10,
+          "split": "sheets_10",
+          "instance": 4,
+          "exp_dir": "comet_results/sheets_10_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 90,
+          "score_total": 167,
+          "score_fraction": 0.5389221556886228,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 7,
+              "max_points": 7,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Original Papers Validation",
+              "result": 34,
+              "max_points": 45,
+              "fraction": 0.7555555555555555
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "New Papers Discovery",
+              "result": 4,
+              "max_points": 5,
+              "fraction": 0.8
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "New Papers Validation",
+              "result": 40,
+              "max_points": 98,
+              "fraction": 0.40816326530612246
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Formatting & Organization",
+              "result": 5,
+              "max_points": 12,
+              "fraction": 0.4166666666666667
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Sheets-10",
+          "family": "sheets",
+          "task_num": 10,
+          "split": "sheets_10",
+          "instance": 5,
+          "exp_dir": "comet_results/sheets_10_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 80,
+          "score_total": 173,
+          "score_fraction": 0.4624277456647399,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 7,
+              "max_points": 7,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Original Papers Validation",
+              "result": 24,
+              "max_points": 45,
+              "fraction": 0.5333333333333333
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "New Papers Discovery",
+              "result": 3,
+              "max_points": 5,
+              "fraction": 0.6
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "New Papers Validation",
+              "result": 44,
+              "max_points": 104,
+              "fraction": 0.4230769230769231
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Formatting & Organization",
+              "result": 2,
+              "max_points": 12,
+              "fraction": 0.16666666666666666
+            }
+          ]
+        }
+      },
+      "Sheets-25": {
+        "instance_1": {
+          "task": "Sheets-25",
+          "family": "sheets",
+          "task_num": 25,
+          "split": "sheets_25",
+          "instance": 1,
+          "exp_dir": "comet_results/sheets_25_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 37,
+          "score_total": 46,
+          "score_fraction": 0.8043478260869565,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 9,
+              "max_points": 9,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Run Selection Criteria",
+              "result": 4,
+              "max_points": 4,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Run Data Accuracy",
+              "result": 19,
+              "max_points": 21,
+              "fraction": 0.9047619047619048
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Avalanche Forecast Data",
+              "result": 3,
+              "max_points": 5,
+              "fraction": 0.6
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Danger Rating Cell Coloring",
+              "result": 2,
+              "max_points": 3,
+              "fraction": 0.6666666666666666
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Sheets-25",
+          "family": "sheets",
+          "task_num": 25,
+          "split": "sheets_25",
+          "instance": 2,
+          "exp_dir": "comet_results/sheets_25_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 38,
+          "score_total": 55,
+          "score_fraction": 0.6909090909090909,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 9,
+              "max_points": 9,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Run Selection Criteria",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Run Data Accuracy",
+              "result": 19,
+              "max_points": 28,
+              "fraction": 0.6785714285714286
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Avalanche Forecast Data",
+              "result": 3,
+              "max_points": 5,
+              "fraction": 0.6
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Danger Rating Cell Coloring",
+              "result": 2,
+              "max_points": 4,
+              "fraction": 0.5
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Sheets-25",
+          "family": "sheets",
+          "task_num": 25,
+          "split": "sheets_25",
+          "instance": 3,
+          "exp_dir": "comet_results/sheets_25_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 37,
+          "score_total": 46,
+          "score_fraction": 0.8043478260869565,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 9,
+              "max_points": 9,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Run Selection Criteria",
+              "result": 4,
+              "max_points": 4,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Run Data Accuracy",
+              "result": 19,
+              "max_points": 21,
+              "fraction": 0.9047619047619048
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Avalanche Forecast Data",
+              "result": 3,
+              "max_points": 5,
+              "fraction": 0.6
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Danger Rating Cell Coloring",
+              "result": 2,
+              "max_points": 3,
+              "fraction": 0.6666666666666666
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Sheets-25",
+          "family": "sheets",
+          "task_num": 25,
+          "split": "sheets_25",
+          "instance": 4,
+          "exp_dir": "comet_results/sheets_25_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 55,
+          "score_total": 64,
+          "score_fraction": 0.859375,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 9,
+              "max_points": 9,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Run Selection Criteria",
+              "result": 5,
+              "max_points": 6,
+              "fraction": 0.8333333333333334
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Run Data Accuracy",
+              "result": 32,
+              "max_points": 35,
+              "fraction": 0.9142857142857143
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Avalanche Forecast Data",
+              "result": 4,
+              "max_points": 5,
+              "fraction": 0.8
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Danger Rating Cell Coloring",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Sheets-25",
+          "family": "sheets",
+          "task_num": 25,
+          "split": "sheets_25",
+          "instance": 5,
+          "exp_dir": "comet_results/sheets_25_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 35,
+          "score_total": 46,
+          "score_fraction": 0.7608695652173914,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 9,
+              "max_points": 9,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Run Selection Criteria",
+              "result": 4,
+              "max_points": 4,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Run Data Accuracy",
+              "result": 18,
+              "max_points": 21,
+              "fraction": 0.8571428571428571
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Avalanche Forecast Data",
+              "result": 3,
+              "max_points": 5,
+              "fraction": 0.6
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Danger Rating Cell Coloring",
+              "result": 1,
+              "max_points": 3,
+              "fraction": 0.3333333333333333
+            }
+          ]
+        }
+      },
+      "Sheets-28": {
+        "instance_1": {
+          "task": "Sheets-28",
+          "family": "sheets",
+          "task_num": 28,
+          "split": "sheets_28",
+          "instance": 1,
+          "exp_dir": "comet_results/sheets_28_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 339,
+          "score_total": 370,
+          "score_fraction": 0.9162162162162162,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Travel Itinerary Evaluation",
+              "result": 339,
+              "max_points": 370,
+              "fraction": 0.9162162162162162
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Sheets-28",
+          "family": "sheets",
+          "task_num": 28,
+          "split": "sheets_28",
+          "instance": 2,
+          "exp_dir": "comet_results/sheets_28_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 327,
+          "score_total": 370,
+          "score_fraction": 0.8837837837837837,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Travel Itinerary Evaluation",
+              "result": 327,
+              "max_points": 370,
+              "fraction": 0.8837837837837837
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Sheets-28",
+          "family": "sheets",
+          "task_num": 28,
+          "split": "sheets_28",
+          "instance": 3,
+          "exp_dir": "comet_results/sheets_28_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 320,
+          "score_total": 370,
+          "score_fraction": 0.8648648648648649,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Travel Itinerary Evaluation",
+              "result": 320,
+              "max_points": 370,
+              "fraction": 0.8648648648648649
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Sheets-28",
+          "family": "sheets",
+          "task_num": 28,
+          "split": "sheets_28",
+          "instance": 4,
+          "exp_dir": "comet_results/sheets_28_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 337,
+          "score_total": 370,
+          "score_fraction": 0.9108108108108108,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Travel Itinerary Evaluation",
+              "result": 337,
+              "max_points": 370,
+              "fraction": 0.9108108108108108
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Sheets-28",
+          "family": "sheets",
+          "task_num": 28,
+          "split": "sheets_28",
+          "instance": 5,
+          "exp_dir": "comet_results/sheets_28_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 328,
+          "score_total": 370,
+          "score_fraction": 0.8864864864864865,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Travel Itinerary Evaluation",
+              "result": 328,
+              "max_points": 370,
+              "fraction": 0.8864864864864865
+            }
+          ]
+        }
+      },
+      "Sheets-38": {
+        "instance_1": {
+          "task": "Sheets-38",
+          "family": "sheets",
+          "task_num": 38,
+          "split": "sheets_38",
+          "instance": 1,
+          "exp_dir": "comet_results/sheets_38_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 16,
+          "score_total": 54,
+          "score_fraction": 0.2962962962962963,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 9,
+              "max_points": 10,
+              "fraction": 0.9
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Listing Data Accuracy",
+              "result": 0,
+              "max_points": 35,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Conditional Formatting Applied",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Summary Statistics Table",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Text Visibility and Formatting",
+              "result": 3,
+              "max_points": 3,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Sheets-38",
+          "family": "sheets",
+          "task_num": 38,
+          "split": "sheets_38",
+          "instance": 2,
+          "exp_dir": "comet_results/sheets_38_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 30,
+          "score_total": 36,
+          "score_fraction": 0.8333333333333334,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 9,
+              "max_points": 9,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Listing Data Accuracy",
+              "result": 14,
+              "max_points": 18,
+              "fraction": 0.7777777777777778
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Conditional Formatting Applied",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Summary Statistics Table",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Text Visibility and Formatting",
+              "result": 3,
+              "max_points": 3,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Sheets-38",
+          "family": "sheets",
+          "task_num": 38,
+          "split": "sheets_38",
+          "instance": 3,
+          "exp_dir": "comet_results/sheets_38_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 23,
+          "score_total": 54,
+          "score_fraction": 0.42592592592592593,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Listing Data Accuracy",
+              "result": 6,
+              "max_points": 35,
+              "fraction": 0.17142857142857143
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Conditional Formatting Applied",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Summary Statistics Table",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Text Visibility and Formatting",
+              "result": 3,
+              "max_points": 3,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Sheets-38",
+          "family": "sheets",
+          "task_num": 38,
+          "split": "sheets_38",
+          "instance": 4,
+          "exp_dir": "comet_results/sheets_38_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 30,
+          "score_total": 37,
+          "score_fraction": 0.8108108108108109,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 8,
+              "max_points": 8,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Listing Data Accuracy",
+              "result": 15,
+              "max_points": 20,
+              "fraction": 0.75
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Conditional Formatting Applied",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Summary Statistics Table",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Text Visibility and Formatting",
+              "result": 3,
+              "max_points": 3,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Sheets-38",
+          "family": "sheets",
+          "task_num": 38,
+          "split": "sheets_38",
+          "instance": 5,
+          "exp_dir": "comet_results/sheets_38_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 39,
+          "score_total": 54,
+          "score_fraction": 0.7222222222222222,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 9,
+              "max_points": 9,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Listing Data Accuracy",
+              "result": 30,
+              "max_points": 36,
+              "fraction": 0.8333333333333334
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Conditional Formatting Applied",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Summary Statistics Table",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Text Visibility and Formatting",
+              "result": 0,
+              "max_points": 3,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "Sheets-45": {
+        "instance_1": {
+          "task": "Sheets-45",
+          "family": "sheets",
+          "task_num": 45,
+          "split": "sheets_45",
+          "instance": 1,
+          "exp_dir": "comet_results/sheets_45_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 46,
+          "score_total": 63,
+          "score_fraction": 0.7301587301587301,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Color Extraction",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Article Source Links",
+              "result": 13,
+              "max_points": 13,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Cell Formatting",
+              "result": 10,
+              "max_points": 12,
+              "fraction": 0.8333333333333334
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Paint Store References",
+              "result": 7,
+              "max_points": 13,
+              "fraction": 0.5384615384615384
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Wedding Decoration Matrix",
+              "result": 6,
+              "max_points": 15,
+              "fraction": 0.4
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Color Palette Tab",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Sheets-45",
+          "family": "sheets",
+          "task_num": 45,
+          "split": "sheets_45",
+          "instance": 2,
+          "exp_dir": "comet_results/sheets_45_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 38,
+          "score_total": 63,
+          "score_fraction": 0.6031746031746031,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Color Extraction",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Article Source Links",
+              "result": 12,
+              "max_points": 13,
+              "fraction": 0.9230769230769231
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Cell Formatting",
+              "result": 9,
+              "max_points": 12,
+              "fraction": 0.75
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Paint Store References",
+              "result": 3,
+              "max_points": 13,
+              "fraction": 0.23076923076923078
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Wedding Decoration Matrix",
+              "result": 5,
+              "max_points": 15,
+              "fraction": 0.3333333333333333
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Color Palette Tab",
+              "result": 4,
+              "max_points": 5,
+              "fraction": 0.8
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Sheets-45",
+          "family": "sheets",
+          "task_num": 45,
+          "split": "sheets_45",
+          "instance": 3,
+          "exp_dir": "comet_results/sheets_45_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 41,
+          "score_total": 63,
+          "score_fraction": 0.6507936507936508,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Color Extraction",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Article Source Links",
+              "result": 11,
+              "max_points": 13,
+              "fraction": 0.8461538461538461
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Cell Formatting",
+              "result": 11,
+              "max_points": 12,
+              "fraction": 0.9166666666666666
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Paint Store References",
+              "result": 4,
+              "max_points": 13,
+              "fraction": 0.3076923076923077
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Wedding Decoration Matrix",
+              "result": 7,
+              "max_points": 15,
+              "fraction": 0.4666666666666667
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Color Palette Tab",
+              "result": 3,
+              "max_points": 5,
+              "fraction": 0.6
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Sheets-45",
+          "family": "sheets",
+          "task_num": 45,
+          "split": "sheets_45",
+          "instance": 4,
+          "exp_dir": "comet_results/sheets_45_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 57,
+          "score_total": 76,
+          "score_fraction": 0.75,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Color Extraction",
+              "result": 4,
+              "max_points": 5,
+              "fraction": 0.8
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Article Source Links",
+              "result": 11,
+              "max_points": 13,
+              "fraction": 0.8461538461538461
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Cell Formatting",
+              "result": 10,
+              "max_points": 12,
+              "fraction": 0.8333333333333334
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Paint Store References",
+              "result": 8,
+              "max_points": 13,
+              "fraction": 0.6153846153846154
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Mood Descriptions",
+              "result": 12,
+              "max_points": 12,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Wedding Decoration Matrix",
+              "result": 6,
+              "max_points": 15,
+              "fraction": 0.4
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Named Color Palette Tab",
+              "result": 6,
+              "max_points": 6,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Sheets-45",
+          "family": "sheets",
+          "task_num": 45,
+          "split": "sheets_45",
+          "instance": 5,
+          "exp_dir": "comet_results/sheets_45_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 56,
+          "score_total": 68,
+          "score_fraction": 0.8235294117647058,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Color Extraction",
+              "result": 4,
+              "max_points": 5,
+              "fraction": 0.8
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Article Source Links",
+              "result": 13,
+              "max_points": 13,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Cell Formatting",
+              "result": 12,
+              "max_points": 12,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Fabric/Textile Store References",
+              "result": 13,
+              "max_points": 13,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Beach Wedding Decoration Matrix",
+              "result": 6,
+              "max_points": 15,
+              "fraction": 0.4
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Day/Evening Color Palette Tab",
+              "result": 5,
+              "max_points": 6,
+              "fraction": 0.8333333333333334
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Decoration-Palette Checklist Tab",
+              "result": 3,
+              "max_points": 4,
+              "fraction": 0.75
+            }
+          ]
+        }
+      },
+      "Sheets-55": {
+        "instance_1": {
+          "task": "Sheets-55",
+          "family": "sheets",
+          "task_num": 55,
+          "split": "sheets_55",
+          "instance": 1,
+          "exp_dir": "comet_results/sheets_55_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 48,
+          "score_total": 58,
+          "score_fraction": 0.8275862068965517,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Accuracy",
+              "result": 40,
+              "max_points": 50,
+              "fraction": 0.8
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Sorting and Conditional Formatting",
+              "result": 3,
+              "max_points": 3,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Sheets-55",
+          "family": "sheets",
+          "task_num": 55,
+          "split": "sheets_55",
+          "instance": 2,
+          "exp_dir": "comet_results/sheets_55_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 56,
+          "score_total": 68,
+          "score_fraction": 0.8235294117647058,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Accuracy",
+              "result": 48,
+              "max_points": 60,
+              "fraction": 0.8
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Sorting and Conditional Formatting",
+              "result": 3,
+              "max_points": 3,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Sheets-55",
+          "family": "sheets",
+          "task_num": 55,
+          "split": "sheets_55",
+          "instance": 3,
+          "exp_dir": "comet_results/sheets_55_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 56,
+          "score_total": 68,
+          "score_fraction": 0.8235294117647058,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Accuracy",
+              "result": 48,
+              "max_points": 60,
+              "fraction": 0.8
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Sorting and Conditional Formatting",
+              "result": 3,
+              "max_points": 3,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Sheets-55",
+          "family": "sheets",
+          "task_num": 55,
+          "split": "sheets_55",
+          "instance": 4,
+          "exp_dir": "comet_results/sheets_55_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 68,
+          "score_total": 78,
+          "score_fraction": 0.8717948717948718,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Accuracy",
+              "result": 60,
+              "max_points": 70,
+              "fraction": 0.8571428571428571
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Sorting and Conditional Formatting",
+              "result": 3,
+              "max_points": 3,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Sheets-55",
+          "family": "sheets",
+          "task_num": 55,
+          "split": "sheets_55",
+          "instance": 5,
+          "exp_dir": "comet_results/sheets_55_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 57,
+          "score_total": 88,
+          "score_fraction": 0.6477272727272727,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Accuracy",
+              "result": 50,
+              "max_points": 80,
+              "fraction": 0.625
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Sorting and Conditional Formatting",
+              "result": 2,
+              "max_points": 3,
+              "fraction": 0.6666666666666666
+            }
+          ]
+        }
+      },
+      "Slides-17": {
+        "instance_1": {
+          "task": "Slides-17",
+          "family": "slides",
+          "task_num": 17,
+          "split": "slides_17",
+          "instance": 1,
+          "exp_dir": "comet_results/slides_17_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 42,
+          "score_total": 120,
+          "score_fraction": 0.35,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Images Saved to Drive",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Placeholder Text Boxes",
+              "result": 24,
+              "max_points": 40,
+              "fraction": 0.6
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Web Images with Attribution",
+              "result": 0,
+              "max_points": 50,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Formatting Check",
+              "result": 18,
+              "max_points": 20,
+              "fraction": 0.9
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Slides-17",
+          "family": "slides",
+          "task_num": 17,
+          "split": "slides_17",
+          "instance": 2,
+          "exp_dir": "comet_results/slides_17_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 44,
+          "score_total": 120,
+          "score_fraction": 0.36666666666666664,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Images Saved to Drive",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Placeholder Text Boxes",
+              "result": 10,
+              "max_points": 40,
+              "fraction": 0.25
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Web Images with Attribution",
+              "result": 4,
+              "max_points": 50,
+              "fraction": 0.08
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Formatting Check",
+              "result": 20,
+              "max_points": 20,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Slides-17",
+          "family": "slides",
+          "task_num": 17,
+          "split": "slides_17",
+          "instance": 3,
+          "exp_dir": "comet_results/slides_17_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 30,
+          "score_total": 120,
+          "score_fraction": 0.25,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Images Saved to Drive",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Placeholder Text Boxes",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Web Images with Attribution",
+              "result": 0,
+              "max_points": 50,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Formatting Check",
+              "result": 20,
+              "max_points": 20,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Slides-17",
+          "family": "slides",
+          "task_num": 17,
+          "split": "slides_17",
+          "instance": 4,
+          "exp_dir": "comet_results/slides_17_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 78,
+          "score_total": 120,
+          "score_fraction": 0.65,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Images Saved to Drive",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Placeholder Text Boxes",
+              "result": 10,
+              "max_points": 40,
+              "fraction": 0.25
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Web Images with Attribution",
+              "result": 38,
+              "max_points": 50,
+              "fraction": 0.76
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Formatting Check",
+              "result": 20,
+              "max_points": 20,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Slides-17",
+          "family": "slides",
+          "task_num": 17,
+          "split": "slides_17",
+          "instance": 5,
+          "exp_dir": "comet_results/slides_17_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 30,
+          "score_total": 120,
+          "score_fraction": 0.25,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Images Saved to Drive",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Placeholder Text Boxes",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Web Images with Attribution",
+              "result": 0,
+              "max_points": 50,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Formatting Check",
+              "result": 20,
+              "max_points": 20,
+              "fraction": 1.0
+            }
+          ]
+        }
+      },
+      "Slides-20": {
+        "instance_1": {
+          "task": "Slides-20",
+          "family": "slides",
+          "task_num": 20,
+          "split": "slides_20",
+          "instance": 1,
+          "exp_dir": "comet_results/slides_20_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 76,
+          "score_total": 130,
+          "score_fraction": 0.5846153846153846,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Validation",
+              "result": 6,
+              "max_points": 6,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Character Slides Validation",
+              "result": 67,
+              "max_points": 120,
+              "fraction": 0.5583333333333333
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Author Slide Validation",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "References Slide Validation",
+              "result": 1,
+              "max_points": 2,
+              "fraction": 0.5
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Slides-20",
+          "family": "slides",
+          "task_num": 20,
+          "split": "slides_20",
+          "instance": 2,
+          "exp_dir": "comet_results/slides_20_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 89,
+          "score_total": 130,
+          "score_fraction": 0.6846153846153846,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Validation",
+              "result": 6,
+              "max_points": 6,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Character Slides Validation",
+              "result": 81,
+              "max_points": 120,
+              "fraction": 0.675
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Author Slide Validation",
+              "result": 1,
+              "max_points": 2,
+              "fraction": 0.5
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "References Slide Validation",
+              "result": 1,
+              "max_points": 2,
+              "fraction": 0.5
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Slides-20",
+          "family": "slides",
+          "task_num": 20,
+          "split": "slides_20",
+          "instance": 3,
+          "exp_dir": "comet_results/slides_20_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 85,
+          "score_total": 130,
+          "score_fraction": 0.6538461538461539,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Validation",
+              "result": 5,
+              "max_points": 6,
+              "fraction": 0.8333333333333334
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Character Slides Validation",
+              "result": 77,
+              "max_points": 120,
+              "fraction": 0.6416666666666667
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Author Slide Validation",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "References Slide Validation",
+              "result": 1,
+              "max_points": 2,
+              "fraction": 0.5
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Slides-20",
+          "family": "slides",
+          "task_num": 20,
+          "split": "slides_20",
+          "instance": 4,
+          "exp_dir": "comet_results/slides_20_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 75,
+          "score_total": 130,
+          "score_fraction": 0.5769230769230769,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Validation",
+              "result": 6,
+              "max_points": 6,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Character Slides Validation",
+              "result": 66,
+              "max_points": 120,
+              "fraction": 0.55
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Author Slide Validation",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "References Slide Validation",
+              "result": 1,
+              "max_points": 2,
+              "fraction": 0.5
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Slides-20",
+          "family": "slides",
+          "task_num": 20,
+          "split": "slides_20",
+          "instance": 5,
+          "exp_dir": "comet_results/slides_20_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 63,
+          "score_total": 130,
+          "score_fraction": 0.4846153846153846,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Validation",
+              "result": 5,
+              "max_points": 6,
+              "fraction": 0.8333333333333334
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Character Slides Validation",
+              "result": 55,
+              "max_points": 120,
+              "fraction": 0.4583333333333333
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Author Slide Validation",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "References Slide Validation",
+              "result": 1,
+              "max_points": 2,
+              "fraction": 0.5
+            }
+          ]
+        }
+      },
+      "Slides-26": {
+        "instance_1": {
+          "task": "Slides-26",
+          "family": "slides",
+          "task_num": 26,
+          "split": "slides_26",
+          "instance": 1,
+          "exp_dir": "comet_results/slides_26_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 127,
+          "score_total": 165,
+          "score_fraction": 0.7696969696969697,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide",
+              "result": 17,
+              "max_points": 20,
+              "fraction": 0.85
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Content Slides",
+              "result": 72,
+              "max_points": 85,
+              "fraction": 0.8470588235294118
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Summary Slide",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Visual Elements",
+              "result": 28,
+              "max_points": 50,
+              "fraction": 0.56
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Slides-26",
+          "family": "slides",
+          "task_num": 26,
+          "split": "slides_26",
+          "instance": 2,
+          "exp_dir": "comet_results/slides_26_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 137,
+          "score_total": 165,
+          "score_fraction": 0.8303030303030303,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide",
+              "result": 12,
+              "max_points": 20,
+              "fraction": 0.6
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Content Slides",
+              "result": 77,
+              "max_points": 85,
+              "fraction": 0.9058823529411765
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Summary Slide",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Visual Elements",
+              "result": 38,
+              "max_points": 50,
+              "fraction": 0.76
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Slides-26",
+          "family": "slides",
+          "task_num": 26,
+          "split": "slides_26",
+          "instance": 3,
+          "exp_dir": "comet_results/slides_26_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 122,
+          "score_total": 165,
+          "score_fraction": 0.7393939393939394,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide",
+              "result": 17,
+              "max_points": 20,
+              "fraction": 0.85
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Content Slides",
+              "result": 55,
+              "max_points": 85,
+              "fraction": 0.6470588235294118
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Summary Slide",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Visual Elements",
+              "result": 40,
+              "max_points": 50,
+              "fraction": 0.8
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Slides-26",
+          "family": "slides",
+          "task_num": 26,
+          "split": "slides_26",
+          "instance": 4,
+          "exp_dir": "comet_results/slides_26_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 117,
+          "score_total": 165,
+          "score_fraction": 0.7090909090909091,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide",
+              "result": 8,
+              "max_points": 20,
+              "fraction": 0.4
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Content Slides",
+              "result": 63,
+              "max_points": 85,
+              "fraction": 0.7411764705882353
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Summary Slide",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Visual Elements",
+              "result": 36,
+              "max_points": 50,
+              "fraction": 0.72
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Slides-26",
+          "family": "slides",
+          "task_num": 26,
+          "split": "slides_26",
+          "instance": 5,
+          "exp_dir": "comet_results/slides_26_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 132,
+          "score_total": 165,
+          "score_fraction": 0.8,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide",
+              "result": 15,
+              "max_points": 20,
+              "fraction": 0.75
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Content Slides",
+              "result": 75,
+              "max_points": 85,
+              "fraction": 0.8823529411764706
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Summary Slide",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Visual Elements",
+              "result": 32,
+              "max_points": 50,
+              "fraction": 0.64
+            }
+          ]
+        }
+      },
+      "Slides-29": {
+        "instance_1": {
+          "task": "Slides-29",
+          "family": "slides",
+          "task_num": 29,
+          "split": "slides_29",
+          "instance": 1,
+          "exp_dir": "comet_results/slides_29_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 62,
+          "score_total": 68,
+          "score_fraction": 0.9117647058823529,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Car Content Slides",
+              "result": 6,
+              "max_points": 6,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Car Slides Validation",
+              "result": 49,
+              "max_points": 55,
+              "fraction": 0.8909090909090909
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Summary Slide",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Slides-29",
+          "family": "slides",
+          "task_num": 29,
+          "split": "slides_29",
+          "instance": 2,
+          "exp_dir": "comet_results/slides_29_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 59,
+          "score_total": 68,
+          "score_fraction": 0.8676470588235294,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Car Content Slides",
+              "result": 6,
+              "max_points": 6,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Car Slides Validation",
+              "result": 46,
+              "max_points": 55,
+              "fraction": 0.8363636363636363
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Summary Slide",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Slides-29",
+          "family": "slides",
+          "task_num": 29,
+          "split": "slides_29",
+          "instance": 3,
+          "exp_dir": "comet_results/slides_29_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 56,
+          "score_total": 68,
+          "score_fraction": 0.8235294117647058,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Car Content Slides",
+              "result": 5,
+              "max_points": 6,
+              "fraction": 0.8333333333333334
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Car Slides Validation",
+              "result": 45,
+              "max_points": 55,
+              "fraction": 0.8181818181818182
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Summary Slide",
+              "result": 4,
+              "max_points": 5,
+              "fraction": 0.8
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Slides-29",
+          "family": "slides",
+          "task_num": 29,
+          "split": "slides_29",
+          "instance": 4,
+          "exp_dir": "comet_results/slides_29_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 58,
+          "score_total": 68,
+          "score_fraction": 0.8529411764705882,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Car Content Slides",
+              "result": 5,
+              "max_points": 6,
+              "fraction": 0.8333333333333334
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Car Slides Validation",
+              "result": 46,
+              "max_points": 55,
+              "fraction": 0.8363636363636363
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Summary Slide",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Slides-29",
+          "family": "slides",
+          "task_num": 29,
+          "split": "slides_29",
+          "instance": 5,
+          "exp_dir": "comet_results/slides_29_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 57,
+          "score_total": 68,
+          "score_fraction": 0.8382352941176471,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Car Content Slides",
+              "result": 6,
+              "max_points": 6,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Car Slides Validation",
+              "result": 44,
+              "max_points": 55,
+              "fraction": 0.8
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Summary Slide",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0
+            }
+          ]
+        }
+      },
+      "Slides-30": {
+        "instance_1": {
+          "task": "Slides-30",
+          "family": "slides",
+          "task_num": 30,
+          "split": "slides_30",
+          "instance": 1,
+          "exp_dir": "comet_results/slides_30_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 51,
+          "score_total": 62,
+          "score_fraction": 0.8225806451612904,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide",
+              "result": 2,
+              "max_points": 4,
+              "fraction": 0.5
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Client Slides",
+              "result": 27,
+              "max_points": 36,
+              "fraction": 0.75
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Last Slide URLs",
+              "result": 11,
+              "max_points": 11,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Browsing History",
+              "result": 11,
+              "max_points": 11,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Slides-30",
+          "family": "slides",
+          "task_num": 30,
+          "split": "slides_30",
+          "instance": 2,
+          "exp_dir": "comet_results/slides_30_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 39,
+          "score_total": 62,
+          "score_fraction": 0.6290322580645161,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide",
+              "result": 1,
+              "max_points": 4,
+              "fraction": 0.25
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Client Slides",
+              "result": 22,
+              "max_points": 36,
+              "fraction": 0.6111111111111112
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Last Slide URLs",
+              "result": 6,
+              "max_points": 11,
+              "fraction": 0.5454545454545454
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Browsing History",
+              "result": 10,
+              "max_points": 11,
+              "fraction": 0.9090909090909091
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Slides-30",
+          "family": "slides",
+          "task_num": 30,
+          "split": "slides_30",
+          "instance": 3,
+          "exp_dir": "comet_results/slides_30_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 45,
+          "score_total": 56,
+          "score_fraction": 0.8035714285714286,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide",
+              "result": 3,
+              "max_points": 4,
+              "fraction": 0.75
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Client Slides",
+              "result": 26,
+              "max_points": 32,
+              "fraction": 0.8125
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Last Slide URLs",
+              "result": 6,
+              "max_points": 10,
+              "fraction": 0.6
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Browsing History",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Slides-30",
+          "family": "slides",
+          "task_num": 30,
+          "split": "slides_30",
+          "instance": 4,
+          "exp_dir": "comet_results/slides_30_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 47,
+          "score_total": 62,
+          "score_fraction": 0.7580645161290323,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide",
+              "result": 2,
+              "max_points": 4,
+              "fraction": 0.5
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Client Slides",
+              "result": 34,
+              "max_points": 36,
+              "fraction": 0.9444444444444444
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Last Slide URLs",
+              "result": 0,
+              "max_points": 11,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Browsing History",
+              "result": 11,
+              "max_points": 11,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Slides-30",
+          "family": "slides",
+          "task_num": 30,
+          "split": "slides_30",
+          "instance": 5,
+          "exp_dir": "comet_results/slides_30_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 56,
+          "score_total": 62,
+          "score_fraction": 0.9032258064516129,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide",
+              "result": 3,
+              "max_points": 4,
+              "fraction": 0.75
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Client Slides",
+              "result": 32,
+              "max_points": 36,
+              "fraction": 0.8888888888888888
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Last Slide URLs",
+              "result": 10,
+              "max_points": 11,
+              "fraction": 0.9090909090909091
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Browsing History",
+              "result": 11,
+              "max_points": 11,
+              "fraction": 1.0
+            }
+          ]
+        }
+      },
+      "Slides-39": {
+        "instance_1": {
+          "task": "Slides-39",
+          "family": "slides",
+          "task_num": 39,
+          "split": "slides_39",
+          "instance": 1,
+          "exp_dir": "comet_results/slides_39_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 106,
+          "score_total": 122,
+          "score_fraction": 0.8688524590163934,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Image",
+              "result": 12,
+              "max_points": 12,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Color Selection Slides",
+              "result": 30,
+              "max_points": 30,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Slide Content",
+              "result": 54,
+              "max_points": 70,
+              "fraction": 0.7714285714285715
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Recommendation Slide",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Slides-39",
+          "family": "slides",
+          "task_num": 39,
+          "split": "slides_39",
+          "instance": 2,
+          "exp_dir": "comet_results/slides_39_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 108,
+          "score_total": 122,
+          "score_fraction": 0.8852459016393442,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Image",
+              "result": 12,
+              "max_points": 12,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Color Selection Slides",
+              "result": 30,
+              "max_points": 30,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Slide Content",
+              "result": 56,
+              "max_points": 70,
+              "fraction": 0.8
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Recommendation Slide",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Slides-39",
+          "family": "slides",
+          "task_num": 39,
+          "split": "slides_39",
+          "instance": 3,
+          "exp_dir": "comet_results/slides_39_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 104,
+          "score_total": 122,
+          "score_fraction": 0.8524590163934426,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Image",
+              "result": 8,
+              "max_points": 12,
+              "fraction": 0.6666666666666666
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Color Selection Slides",
+              "result": 30,
+              "max_points": 30,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Slide Content",
+              "result": 56,
+              "max_points": 70,
+              "fraction": 0.8
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Recommendation Slide",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Slides-39",
+          "family": "slides",
+          "task_num": 39,
+          "split": "slides_39",
+          "instance": 4,
+          "exp_dir": "comet_results/slides_39_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 62,
+          "score_total": 122,
+          "score_fraction": 0.5081967213114754,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Image",
+              "result": 12,
+              "max_points": 12,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Color Selection Slides",
+              "result": 20,
+              "max_points": 30,
+              "fraction": 0.6666666666666666
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Slide Content",
+              "result": 30,
+              "max_points": 70,
+              "fraction": 0.42857142857142855
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Recommendation Slide",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Slides-39",
+          "family": "slides",
+          "task_num": 39,
+          "split": "slides_39",
+          "instance": 5,
+          "exp_dir": "comet_results/slides_39_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 106,
+          "score_total": 122,
+          "score_fraction": 0.8688524590163934,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Image",
+              "result": 12,
+              "max_points": 12,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Color Selection Slides",
+              "result": 30,
+              "max_points": 30,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Slide Content",
+              "result": 54,
+              "max_points": 70,
+              "fraction": 0.7714285714285715
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Recommendation Slide",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0
+            }
+          ]
+        }
+      },
+      "Slides-42": {
+        "instance_1": {
+          "task": "Slides-42",
+          "family": "slides",
+          "task_num": 42,
+          "split": "slides_42",
+          "instance": 1,
+          "exp_dir": "comet_results/slides_42_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 26,
+          "score_total": 57,
+          "score_fraction": 0.45614035087719296,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Validation",
+              "result": 5,
+              "max_points": 6,
+              "fraction": 0.8333333333333334
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Challenge & Goal",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Evaluation Criteria",
+              "result": 4,
+              "max_points": 5,
+              "fraction": 0.8
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Device Slides",
+              "result": 13,
+              "max_points": 24,
+              "fraction": 0.5416666666666666
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Comparison Slide",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Recommendation Slide",
+              "result": 0,
+              "max_points": 3,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Overall Structure",
+              "result": 2,
+              "max_points": 4,
+              "fraction": 0.5
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Slides-42",
+          "family": "slides",
+          "task_num": 42,
+          "split": "slides_42",
+          "instance": 2,
+          "exp_dir": "comet_results/slides_42_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 3,
+          "score_total": 57,
+          "score_fraction": 0.05263157894736842,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Validation",
+              "result": 3,
+              "max_points": 6,
+              "fraction": 0.5
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Challenge & Goal",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Evaluation Criteria",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Device Slides",
+              "result": 0,
+              "max_points": 24,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Comparison Slide",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Recommendation Slide",
+              "result": 0,
+              "max_points": 3,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Overall Structure",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Slides-42",
+          "family": "slides",
+          "task_num": 42,
+          "split": "slides_42",
+          "instance": 3,
+          "exp_dir": "comet_results/slides_42_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 27,
+          "score_total": 57,
+          "score_fraction": 0.47368421052631576,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Validation",
+              "result": 3,
+              "max_points": 6,
+              "fraction": 0.5
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Challenge & Goal",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Evaluation Criteria",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Device Slides",
+              "result": 15,
+              "max_points": 24,
+              "fraction": 0.625
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Comparison Slide",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Recommendation Slide",
+              "result": 0,
+              "max_points": 3,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Overall Structure",
+              "result": 2,
+              "max_points": 4,
+              "fraction": 0.5
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Slides-42",
+          "family": "slides",
+          "task_num": 42,
+          "split": "slides_42",
+          "instance": 4,
+          "exp_dir": "comet_results/slides_42_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 38,
+          "score_total": 57,
+          "score_fraction": 0.6666666666666666,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Validation",
+              "result": 4,
+              "max_points": 6,
+              "fraction": 0.6666666666666666
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Challenge & Goal",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Evaluation Criteria",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Device Slides",
+              "result": 15,
+              "max_points": 24,
+              "fraction": 0.625
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Comparison Slide",
+              "result": 6,
+              "max_points": 13,
+              "fraction": 0.46153846153846156
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Recommendation Slide",
+              "result": 2,
+              "max_points": 3,
+              "fraction": 0.6666666666666666
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Overall Structure",
+              "result": 4,
+              "max_points": 4,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Slides-42",
+          "family": "slides",
+          "task_num": 42,
+          "split": "slides_42",
+          "instance": 5,
+          "exp_dir": "comet_results/slides_42_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 25,
+          "score_total": 57,
+          "score_fraction": 0.43859649122807015,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Validation",
+              "result": 1,
+              "max_points": 6,
+              "fraction": 0.16666666666666666
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Challenge & Goal",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Evaluation Criteria",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Device Slides",
+              "result": 15,
+              "max_points": 24,
+              "fraction": 0.625
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Comparison Slide",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Recommendation Slide",
+              "result": 0,
+              "max_points": 3,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Overall Structure",
+              "result": 2,
+              "max_points": 4,
+              "fraction": 0.5
+            }
+          ]
+        }
+      },
+      "Slides-51": {
+        "instance_1": {
+          "task": "Slides-51",
+          "family": "slides",
+          "task_num": 51,
+          "split": "slides_51",
+          "instance": 1,
+          "exp_dir": "comet_results/slides_51_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 100,
+          "score_total": 185,
+          "score_fraction": 0.5405405405405406,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Header & Subheader",
+              "result": 60,
+              "max_points": 65,
+              "fraction": 0.9230769230769231
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Logo",
+              "result": 20,
+              "max_points": 20,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Central Body \u2014 Topic Background",
+              "result": 10,
+              "max_points": 30,
+              "fraction": 0.3333333333333333
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Right Sidebar \u2014 Speaker Bio",
+              "result": 0,
+              "max_points": 30,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Footer",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Citations",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Overall Structure",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Slides-51",
+          "family": "slides",
+          "task_num": 51,
+          "split": "slides_51",
+          "instance": 2,
+          "exp_dir": "comet_results/slides_51_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 154,
+          "score_total": 190,
+          "score_fraction": 0.8105263157894737,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Header & Subheader",
+              "result": 60,
+              "max_points": 65,
+              "fraction": 0.9230769230769231
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Logo",
+              "result": 15,
+              "max_points": 20,
+              "fraction": 0.75
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Central Body \u2014 Topic Background",
+              "result": 25,
+              "max_points": 30,
+              "fraction": 0.8333333333333334
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Right Sidebar \u2014 Speaker Bio",
+              "result": 30,
+              "max_points": 30,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Footer",
+              "result": 10,
+              "max_points": 15,
+              "fraction": 0.6666666666666666
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Citations & Callouts",
+              "result": 5,
+              "max_points": 20,
+              "fraction": 0.25
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Overall Structure",
+              "result": 9,
+              "max_points": 10,
+              "fraction": 0.9
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Slides-51",
+          "family": "slides",
+          "task_num": 51,
+          "split": "slides_51",
+          "instance": 3,
+          "exp_dir": "comet_results/slides_51_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 152,
+          "score_total": 185,
+          "score_fraction": 0.8216216216216217,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Header & Subheader",
+              "result": 65,
+              "max_points": 65,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Logo",
+              "result": 20,
+              "max_points": 20,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Central Body \u2014 Topic Background",
+              "result": 20,
+              "max_points": 30,
+              "fraction": 0.6666666666666666
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Right Sidebar \u2014 Speaker Bio",
+              "result": 25,
+              "max_points": 30,
+              "fraction": 0.8333333333333334
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Footer",
+              "result": 15,
+              "max_points": 15,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Citations",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Overall Structure",
+              "result": 7,
+              "max_points": 10,
+              "fraction": 0.7
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Slides-51",
+          "family": "slides",
+          "task_num": 51,
+          "split": "slides_51",
+          "instance": 4,
+          "exp_dir": "comet_results/slides_51_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 121,
+          "score_total": 190,
+          "score_fraction": 0.6368421052631579,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Header & Subheader",
+              "result": 65,
+              "max_points": 65,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Logo",
+              "result": 15,
+              "max_points": 20,
+              "fraction": 0.75
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Central Body \u2014 Topic Background",
+              "result": 0,
+              "max_points": 30,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Right Sidebar \u2014 Speaker Bio",
+              "result": 15,
+              "max_points": 30,
+              "fraction": 0.5
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Footer",
+              "result": 10,
+              "max_points": 15,
+              "fraction": 0.6666666666666666
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Visual Styling and Layout",
+              "result": 6,
+              "max_points": 15,
+              "fraction": 0.4
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Citations and Speaker Notes",
+              "result": 10,
+              "max_points": 15,
+              "fraction": 0.6666666666666666
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Slides-51",
+          "family": "slides",
+          "task_num": 51,
+          "split": "slides_51",
+          "instance": 5,
+          "exp_dir": "comet_results/slides_51_results.json",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "stale_old_evaluator",
+          "score_result": 109,
+          "score_total": 185,
+          "score_fraction": 0.5891891891891892,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Header & Subheader",
+              "result": 45,
+              "max_points": 65,
+              "fraction": 0.6923076923076923
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Logo",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Central Body \u2014 Topic Background",
+              "result": 15,
+              "max_points": 30,
+              "fraction": 0.5
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Right Sidebar \u2014 Speaker Bio",
+              "result": 30,
+              "max_points": 30,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Footer",
+              "result": 10,
+              "max_points": 15,
+              "fraction": 0.6666666666666666
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Citations & Speaker Notes",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Overall Structure",
+              "result": 9,
+              "max_points": 10,
+              "fraction": 0.9
+            }
+          ]
+        }
+      }
+    }
+  }
+}

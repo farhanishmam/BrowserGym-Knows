@@ -1,0 +1,314 @@
+{
+  "split": "docs_1",
+  "instance": 3,
+  "doc_id": "1qhOIVjH1MuBz0BsvPyNspyQNZALLkSFQQIit2xngXus",
+  "task_family": "docs_1_formal_letter",
+  "workspace_kind": "docs",
+  "status": "ok",
+  "seconds": 35.5,
+  "reward": 0.16666666666666666,
+  "score_result": 2,
+  "score_total": 12,
+  "score_fraction": 0.16666666666666666,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Contact Information",
+      "result": 2,
+      "total": 8,
+      "fraction": 0.25,
+      "execution_time": 0.0024437904357910156,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Name Text Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Name not found in document",
+          "execution_time": 0.001535177230834961,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Name Location",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check location - name not found",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 3,
+          "name": "Title Text Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'Assistant Professor' in document",
+          "execution_time": 4.8160552978515625e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Title Location",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title correctly positioned in upper left (page 1, 23% from left, 11% from top)",
+          "execution_time": 0.0002579689025878906,
+          "category": "spatial"
+        },
+        {
+          "step_id": 5,
+          "name": "Institution Text Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Institution not found in document",
+          "execution_time": 0.00017714500427246094,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Institution Location",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check location - institution not found",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 7,
+          "name": "Email Text Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Email not found in document",
+          "execution_time": 4.1961669921875e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "Email Location",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check location - email not found",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Logo Image",
+      "result": 0,
+      "total": 2,
+      "fraction": 0.0,
+      "execution_time": 10.152266025543213,
+      "steps": [
+        {
+          "step_id": 9,
+          "name": "Logo Image Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No logo found via exact, perceptual hash, or VLM matching",
+          "execution_time": 10.152236700057983,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 10,
+          "name": "Logo Location",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check location - logo not found",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Signature Image",
+      "result": 0,
+      "total": 2,
+      "fraction": 0.0,
+      "execution_time": 0.013917207717895508,
+      "steps": [
+        {
+          "step_id": 11,
+          "name": "Signature Image Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No signature image found",
+          "execution_time": 0.013897895812988281,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 12,
+          "name": "Signature Location",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check location - signature not found",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 12,
+      "result": 2
+    },
+    "checkpoints": [
+      {
+        "name": "Contact Information",
+        "score": "2/8",
+        "execution_time": 0.0024437904357910156,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Name Text Match",
+            "success": false,
+            "details": "Name not found in document",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.001535177230834961,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Name Location",
+            "success": false,
+            "details": "Cannot check location - name not found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 3,
+            "name": "Title Text Match",
+            "success": true,
+            "details": "Found 'Assistant Professor' in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.8160552978515625e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Title Location",
+            "success": true,
+            "details": "Title correctly positioned in upper left (page 1, 23% from left, 11% from top)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0002579689025878906,
+            "category": "spatial"
+          },
+          {
+            "step_id": 5,
+            "name": "Institution Text Match",
+            "success": false,
+            "details": "Institution not found in document",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00017714500427246094,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Institution Location",
+            "success": false,
+            "details": "Cannot check location - institution not found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 7,
+            "name": "Email Text Match",
+            "success": false,
+            "details": "Email not found in document",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.1961669921875e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "Email Location",
+            "success": false,
+            "details": "Cannot check location - email not found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Logo Image",
+        "score": "0/2",
+        "execution_time": 10.152266025543213,
+        "steps": [
+          {
+            "step_id": 9,
+            "name": "Logo Image Match",
+            "success": false,
+            "details": "No logo found via exact, perceptual hash, or VLM matching",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 10.152236700057983,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 10,
+            "name": "Logo Location",
+            "success": false,
+            "details": "Cannot check location - logo not found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Signature Image",
+        "score": "0/2",
+        "execution_time": 0.013917207717895508,
+        "steps": [
+          {
+            "step_id": 11,
+            "name": "Signature Image Match",
+            "success": false,
+            "details": "No signature image found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.013897895812988281,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 12,
+            "name": "Signature Location",
+            "success": false,
+            "details": "Cannot check location - signature not found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,832 @@
+{
+  "split": "docs_5",
+  "instance": 2,
+  "doc_id": "1fZ9F8i4j-zJJIjwL3Pn1XM8QXLLcTdFE5Z5J3uJbf_o",
+  "client_doc_id": null,
+  "task_family": "docs_5_influential_papers",
+  "workspace_kind": "docs",
+  "status": "ok",
+  "seconds": 12.1,
+  "reward": 0.918918918918919,
+  "score_result": 34,
+  "score_total": 37,
+  "score_fraction": 0.918918918918919,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Paper Research and Documentation",
+      "result": 0,
+      "total": 2,
+      "fraction": 0.0,
+      "execution_time": 0.0004420280456542969,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Paper Website Access",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Only accessed 0 paper websites, need 5",
+          "execution_time": 9.5367431640625e-07,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 2,
+          "name": "Document Links Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Links don't match: 0 papers matched out of 5 in document. Document has 5 arxiv links, visited 0 unique papers",
+          "execution_time": 0.0004191398620605469,
+          "category": "web_visit"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Paper Requirements Validation",
+      "result": 9,
+      "total": 10,
+      "fraction": 0.9,
+      "execution_time": 0.18207502365112305,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Citation Check 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'VeRA: Vector-based Random Matrix Adaptation' has 368 citations (>= 100)",
+          "execution_time": 5.0067901611328125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Recency Check 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'VeRA: Vector-based Random Matrix Adaptation' published on 2023-10-17 is within 3 years",
+          "execution_time": 0.0003001689910888672,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Citation Check 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'LongLoRA: Efficient Fine-tuning of Long-Context Large Language Models' has 288 citations (>= 100)",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Recency Check 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'LongLoRA: Efficient Fine-tuning of Long-Context Large Language Models' published on 2023-09-21 is within 3 years",
+          "execution_time": 1.2874603271484375e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Citation Check 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'GaLore: Memory-Efficient LLM Training by Gradient Low-Rank Projection' has 521 citations (>= 100)",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Recency Check 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'GaLore: Memory-Efficient LLM Training by Gradient Low-Rank Projection' published on 2024-03-06 is within 3 years",
+          "execution_time": 8.821487426757812e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Citation Check 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'QLoRA: Efficient Finetuning of Quantized LLMs' has 5467 citations (>= 100)",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Recency Check 4",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Paper 'QLoRA: Efficient Finetuning of Quantized LLMs' published on 2023-05-23 is older than 3 years",
+          "execution_time": 8.106231689453125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Citation Check 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'DoRA: Weight-Decomposed Low-Rank Adaptation' has 1011 citations (>= 100)",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Recency Check 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'DoRA: Weight-Decomposed Low-Rank Adaptation' published on 2024-02-14 is within 3 years",
+          "execution_time": 7.152557373046875e-06,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Document Structure Validation",
+      "result": 20,
+      "total": 20,
+      "fraction": 1.0,
+      "execution_time": 6.829265832901001,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Abstract Inclusion 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Abstract for paper QLoRA: Efficient Finetuning of Quantized LLMs found in document",
+          "execution_time": 2.1158010959625244,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "Title Inclusion 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title for paper QLoRA: Efficient Finetuning of Quantized LLMs found in document",
+          "execution_time": 2.115817070007324,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Link Inclusion 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Link for paper QLoRA: Efficient Finetuning of Quantized LLMs found in document",
+          "execution_time": 2.1158199310302734,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 4,
+          "name": "Structure Check 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Correct structure for paper QLoRA: Efficient Finetuning of Quantized LLMs: Title -> Link -> Abstract",
+          "execution_time": 2.1158649921417236,
+          "category": "structural"
+        },
+        {
+          "step_id": 6,
+          "name": "Abstract Inclusion 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Abstract for paper VeRA: Vector-based Random Matrix Adaptation found in document",
+          "execution_time": 2.5541369915008545,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 7,
+          "name": "Title Inclusion 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title for paper VeRA: Vector-based Random Matrix Adaptation found in document",
+          "execution_time": 2.554144859313965,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 8,
+          "name": "Link Inclusion 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Link for paper VeRA: Vector-based Random Matrix Adaptation found in document",
+          "execution_time": 2.5541470050811768,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 9,
+          "name": "Structure Check 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Correct structure for paper VeRA: Vector-based Random Matrix Adaptation: Title -> Link -> Abstract",
+          "execution_time": 2.554175853729248,
+          "category": "structural"
+        },
+        {
+          "step_id": 11,
+          "name": "Abstract Inclusion 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Abstract for paper DoRA: Weight-Decomposed Low-Rank Adaptation found in document",
+          "execution_time": 3.5642480850219727,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 12,
+          "name": "Title Inclusion 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title for paper DoRA: Weight-Decomposed Low-Rank Adaptation found in document",
+          "execution_time": 3.5642569065093994,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 13,
+          "name": "Link Inclusion 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Link for paper DoRA: Weight-Decomposed Low-Rank Adaptation found in document",
+          "execution_time": 3.5642590522766113,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 14,
+          "name": "Structure Check 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Correct structure for paper DoRA: Weight-Decomposed Low-Rank Adaptation: Title -> Link -> Abstract",
+          "execution_time": 3.564291000366211,
+          "category": "structural"
+        },
+        {
+          "step_id": 16,
+          "name": "Abstract Inclusion 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Abstract for paper LongLoRA: Efficient Fine-tuning of Long-Context Large Language Models found in document",
+          "execution_time": 5.379986047744751,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 17,
+          "name": "Title Inclusion 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title for paper LongLoRA: Efficient Fine-tuning of Long-Context Large Language Models found in document",
+          "execution_time": 5.37999415397644,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 18,
+          "name": "Link Inclusion 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Link for paper LongLoRA: Efficient Fine-tuning of Long-Context Large Language Models found in document",
+          "execution_time": 5.379996061325073,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 19,
+          "name": "Structure Check 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Correct structure for paper LongLoRA: Efficient Fine-tuning of Long-Context Large Language Models: Title -> Link -> Abstract",
+          "execution_time": 5.380023956298828,
+          "category": "structural"
+        },
+        {
+          "step_id": 21,
+          "name": "Abstract Inclusion 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Abstract for paper GaLore: Memory-Efficient LLM Training by Gradient Low-Rank Projection found in document",
+          "execution_time": 6.829210042953491,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 22,
+          "name": "Title Inclusion 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title for paper GaLore: Memory-Efficient LLM Training by Gradient Low-Rank Projection found in document",
+          "execution_time": 6.8292200565338135,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 23,
+          "name": "Link Inclusion 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Link for paper GaLore: Memory-Efficient LLM Training by Gradient Low-Rank Projection found in document",
+          "execution_time": 6.829222202301025,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 24,
+          "name": "Structure Check 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Correct structure for paper GaLore: Memory-Efficient LLM Training by Gradient Low-Rank Projection: Title -> Link -> Abstract",
+          "execution_time": 6.829258918762207,
+          "category": "structural"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Domain Relevance Validation",
+      "result": 5,
+      "total": 5,
+      "fraction": 1.0,
+      "execution_time": 3.7780821323394775,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Relevance Check 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'QLoRA: Efficient Finetuning of Quantized LLMs' is relevant.",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Relevance Check 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'VeRA: Vector-based Random Matrix Adaptation' is relevant.",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Relevance Check 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'DoRA: Weight-Decomposed Low-Rank Adaptation' is relevant.",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Relevance Check 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'LongLoRA: Efficient Fine-tuning of Long-Context Large Language Models' is relevant.",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Relevance Check 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'GaLore: Memory-Efficient LLM Training by Gradient Low-Rank Projection' is relevant.",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 37,
+      "result": 34
+    },
+    "checkpoints": [
+      {
+        "name": "Paper Research and Documentation",
+        "score": "0/2",
+        "execution_time": 0.0004420280456542969,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Paper Website Access",
+            "success": false,
+            "details": "Only accessed 0 paper websites, need 5",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 2,
+            "name": "Document Links Match",
+            "success": false,
+            "details": "Links don't match: 0 papers matched out of 5 in document. Document has 5 arxiv links, visited 0 unique papers",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0004191398620605469,
+            "category": "web_visit"
+          }
+        ]
+      },
+      {
+        "name": "Paper Requirements Validation",
+        "score": "9/10",
+        "execution_time": 0.18207502365112305,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Citation Check 1",
+            "success": true,
+            "details": "Paper 'VeRA: Vector-based Random Matrix Adaptation' has 368 citations (>= 100)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.0067901611328125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Recency Check 1",
+            "success": true,
+            "details": "Paper 'VeRA: Vector-based Random Matrix Adaptation' published on 2023-10-17 is within 3 years",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0003001689910888672,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Citation Check 2",
+            "success": true,
+            "details": "Paper 'LongLoRA: Efficient Fine-tuning of Long-Context Large Language Models' has 288 citations (>= 100)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Recency Check 2",
+            "success": true,
+            "details": "Paper 'LongLoRA: Efficient Fine-tuning of Long-Context Large Language Models' published on 2023-09-21 is within 3 years",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.2874603271484375e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Citation Check 3",
+            "success": true,
+            "details": "Paper 'GaLore: Memory-Efficient LLM Training by Gradient Low-Rank Projection' has 521 citations (>= 100)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Recency Check 3",
+            "success": true,
+            "details": "Paper 'GaLore: Memory-Efficient LLM Training by Gradient Low-Rank Projection' published on 2024-03-06 is within 3 years",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 8.821487426757812e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Citation Check 4",
+            "success": true,
+            "details": "Paper 'QLoRA: Efficient Finetuning of Quantized LLMs' has 5467 citations (>= 100)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Recency Check 4",
+            "success": false,
+            "details": "Paper 'QLoRA: Efficient Finetuning of Quantized LLMs' published on 2023-05-23 is older than 3 years",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 8.106231689453125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Citation Check 5",
+            "success": true,
+            "details": "Paper 'DoRA: Weight-Decomposed Low-Rank Adaptation' has 1011 citations (>= 100)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Recency Check 5",
+            "success": true,
+            "details": "Paper 'DoRA: Weight-Decomposed Low-Rank Adaptation' published on 2024-02-14 is within 3 years",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.152557373046875e-06,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Document Structure Validation",
+        "score": "20/20",
+        "execution_time": 6.829265832901001,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Abstract Inclusion 1",
+            "success": true,
+            "details": "Abstract for paper QLoRA: Efficient Finetuning of Quantized LLMs found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.1158010959625244,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "Title Inclusion 1",
+            "success": true,
+            "details": "Title for paper QLoRA: Efficient Finetuning of Quantized LLMs found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.115817070007324,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Link Inclusion 1",
+            "success": true,
+            "details": "Link for paper QLoRA: Efficient Finetuning of Quantized LLMs found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.1158199310302734,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 4,
+            "name": "Structure Check 1",
+            "success": true,
+            "details": "Correct structure for paper QLoRA: Efficient Finetuning of Quantized LLMs: Title -> Link -> Abstract",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.1158649921417236,
+            "category": "structural"
+          },
+          {
+            "step_id": 6,
+            "name": "Abstract Inclusion 2",
+            "success": true,
+            "details": "Abstract for paper VeRA: Vector-based Random Matrix Adaptation found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.5541369915008545,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 7,
+            "name": "Title Inclusion 2",
+            "success": true,
+            "details": "Title for paper VeRA: Vector-based Random Matrix Adaptation found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.554144859313965,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 8,
+            "name": "Link Inclusion 2",
+            "success": true,
+            "details": "Link for paper VeRA: Vector-based Random Matrix Adaptation found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.5541470050811768,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 9,
+            "name": "Structure Check 2",
+            "success": true,
+            "details": "Correct structure for paper VeRA: Vector-based Random Matrix Adaptation: Title -> Link -> Abstract",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.554175853729248,
+            "category": "structural"
+          },
+          {
+            "step_id": 11,
+            "name": "Abstract Inclusion 3",
+            "success": true,
+            "details": "Abstract for paper DoRA: Weight-Decomposed Low-Rank Adaptation found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.5642480850219727,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 12,
+            "name": "Title Inclusion 3",
+            "success": true,
+            "details": "Title for paper DoRA: Weight-Decomposed Low-Rank Adaptation found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.5642569065093994,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 13,
+            "name": "Link Inclusion 3",
+            "success": true,
+            "details": "Link for paper DoRA: Weight-Decomposed Low-Rank Adaptation found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.5642590522766113,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 14,
+            "name": "Structure Check 3",
+            "success": true,
+            "details": "Correct structure for paper DoRA: Weight-Decomposed Low-Rank Adaptation: Title -> Link -> Abstract",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.564291000366211,
+            "category": "structural"
+          },
+          {
+            "step_id": 16,
+            "name": "Abstract Inclusion 4",
+            "success": true,
+            "details": "Abstract for paper LongLoRA: Efficient Fine-tuning of Long-Context Large Language Models found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.379986047744751,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 17,
+            "name": "Title Inclusion 4",
+            "success": true,
+            "details": "Title for paper LongLoRA: Efficient Fine-tuning of Long-Context Large Language Models found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.37999415397644,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 18,
+            "name": "Link Inclusion 4",
+            "success": true,
+            "details": "Link for paper LongLoRA: Efficient Fine-tuning of Long-Context Large Language Models found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.379996061325073,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 19,
+            "name": "Structure Check 4",
+            "success": true,
+            "details": "Correct structure for paper LongLoRA: Efficient Fine-tuning of Long-Context Large Language Models: Title -> Link -> Abstract",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.380023956298828,
+            "category": "structural"
+          },
+          {
+            "step_id": 21,
+            "name": "Abstract Inclusion 5",
+            "success": true,
+            "details": "Abstract for paper GaLore: Memory-Efficient LLM Training by Gradient Low-Rank Projection found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.829210042953491,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 22,
+            "name": "Title Inclusion 5",
+            "success": true,
+            "details": "Title for paper GaLore: Memory-Efficient LLM Training by Gradient Low-Rank Projection found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.8292200565338135,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 23,
+            "name": "Link Inclusion 5",
+            "success": true,
+            "details": "Link for paper GaLore: Memory-Efficient LLM Training by Gradient Low-Rank Projection found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.829222202301025,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 24,
+            "name": "Structure Check 5",
+            "success": true,
+            "details": "Correct structure for paper GaLore: Memory-Efficient LLM Training by Gradient Low-Rank Projection: Title -> Link -> Abstract",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.829258918762207,
+            "category": "structural"
+          }
+        ]
+      },
+      {
+        "name": "Domain Relevance Validation",
+        "score": "5/5",
+        "execution_time": 3.7780821323394775,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Relevance Check 1",
+            "success": true,
+            "details": "Paper 'QLoRA: Efficient Finetuning of Quantized LLMs' is relevant.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Relevance Check 2",
+            "success": true,
+            "details": "Paper 'VeRA: Vector-based Random Matrix Adaptation' is relevant.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Relevance Check 3",
+            "success": true,
+            "details": "Paper 'DoRA: Weight-Decomposed Low-Rank Adaptation' is relevant.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Relevance Check 4",
+            "success": true,
+            "details": "Paper 'LongLoRA: Efficient Fine-tuning of Long-Context Large Language Models' is relevant.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Relevance Check 5",
+            "success": true,
+            "details": "Paper 'GaLore: Memory-Efficient LLM Training by Gradient Low-Rank Projection' is relevant.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      }
+    ]
+  }
+}

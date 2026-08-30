@@ -1,0 +1,903 @@
+{
+  "split": "slides_51",
+  "instance": 4,
+  "doc_id": "1JJElWuNcREXkL_ADHmBFzhEOaNahbJxW24Vt_se-XaU",
+  "client_doc_id": null,
+  "task_family": "slides_51_event_announcement_poster",
+  "workspace_kind": "slides",
+  "status": "ok",
+  "seconds": 42.6,
+  "reward": 0.6368421052631579,
+  "score_result": 121,
+  "score_total": 190,
+  "score_fraction": 0.6368421052631579,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Header & Subheader",
+      "result": 65,
+      "total": 65,
+      "fraction": 1.0,
+      "execution_time": 0.0008552074432373047,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Event Name at Top",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "y=81375, threshold=1543050",
+          "execution_time": null,
+          "category": "spatial"
+        },
+        {
+          "step_id": 2,
+          "name": "Event Name Centered",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "alignment=CENTER, box_center_x=3498975, slide_center=4572000",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Event Name Bold",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Bold: yes",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Event Name Font Size >= 20",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Font size: 30pt",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "Event Name Navy Blue Color",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "r=0.00 g=0.00 b=0.35",
+          "execution_time": null,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 6,
+          "name": "Event Name Text Content",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Header text: 'Global Supply Chain Resilience Summit'",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Subheader Below Header",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "sub_center=339652, header_center=320475",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 8,
+          "name": "Subheader Left-Aligned",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "alignment=START, x=7617059, threshold=2286000",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 9,
+          "name": "Subheader Italic & Smaller Font",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Italic: yes, font: 12pt < header 30pt",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 10,
+          "name": "Subheader Contains Date",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Date: 09/14/2026",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 11,
+          "name": "Subheader Contains Location",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Location keywords (Tang Center, E51-335, Cambridge): found",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 12,
+          "name": "Subheader Contains Host",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Host keywords (MIT Sloan): found",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 13,
+          "name": "Visual Contrast",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Size: 30pt vs 12pt | Bold vs italic: True vs True",
+          "execution_time": null,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Logo",
+      "result": 15,
+      "total": 20,
+      "fraction": 0.75,
+      "execution_time": 3.478188991546631,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Org Logo",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "VLM match against example logos: yes",
+          "execution_time": 3.4779441356658936,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Logo Top Right",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "logo bbox (7589520,137160) vs top-right zone (5486400,0)",
+          "execution_time": 2.09808349609375e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 3,
+          "name": "Logo Scale",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Scale: 2.3% of slide (appropriate)",
+          "execution_time": 3.814697265625e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 4,
+          "name": "Logo No Overlap with Header/Subheader",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "Overlaps header: no (0%) | Overlaps subheader: yes (100%)",
+          "execution_time": 0.00018787384033203125,
+          "category": "spatial"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Central Body \u2014 Topic Background",
+      "result": 0,
+      "total": 30,
+      "fraction": 0.0,
+      "execution_time": 8.20159912109375e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Body Summary in Central Area",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "No substantial text box found in central area",
+          "execution_time": 2.002716064453125e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 2,
+          "name": "1-2 Paragraphs",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "No body text",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 3,
+          "name": "Covers global supply chain resilience",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "No body text",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 4,
+          "name": "Tied to Yossi Sheffi's Work",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "No body text",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 5,
+          "name": "Engaging Content",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "No body text",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 6,
+          "name": "At Least 2 Relevant Cited Sources",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "Missing body text or speaker notes",
+          "execution_time": 1.71661376953125e-05,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Right Sidebar \u2014 Speaker Bio",
+      "result": 15,
+      "total": 30,
+      "fraction": 0.5,
+      "execution_time": 4.452027797698975,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Charcoal Grey Sidebar Exists",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "Charcoal-grey-filled shapes on right: 0 | Sidebar has target fill: False",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "Sidebar Contains Text",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Sidebar text length: 870 chars",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Speaker Affiliation Correct",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "Text mentions affiliation keyword: yes | LLM: No. The poster text refers to Yossi Sheffi and mentions \"MIT researchers\" generally, but does not explicitly state his c",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Educational Background Accurate",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "Institution: yes (mit) | LLM: No. The provided bio does not mention his degrees or the universities he attended.",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "3+ Professional Achievements",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Achievements found: 5/3 (100%)",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 6,
+          "name": "Connection to Supply Chain",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Text mentions topic keyword: yes | LLM: Yes. The bio explicitly mentions his role as director of the MIT Center for Transportation & Logistics, his authorship o",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Footer",
+      "result": 10,
+      "total": 15,
+      "fraction": 0.6666666666666666,
+      "execution_time": 0.0004069805145263672,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Footer at Bottom Right",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "Footer bbox (2085125,5716275) vs footer zone (3657600,4629150, w=5486400 h=514350) | content: 121 chars",
+          "execution_time": 1.5020370483398438e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 2,
+          "name": "Org Contact Info",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Contact keyword matched: mit.edu",
+          "execution_time": 3.886222839355469e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Yossi Sheffi's Webpage URL",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Webpage URL: found (sheffi.mit.edu)",
+          "execution_time": 2.3126602172851562e-05,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Visual Styling and Layout",
+      "result": 6,
+      "total": 15,
+      "fraction": 0.4,
+      "execution_time": 0.0002448558807373047,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Color Scheme (Navy Blue + Charcoal Grey)",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "Header Navy Blue: yes | Sidebar Charcoal Grey: no",
+          "execution_time": 0.00011706352233886719,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "No Overlapping Elements",
+          "success": false,
+          "score": 2,
+          "max_score": 5,
+          "details": "Non-overlapping: 3/6 (50%) |   text(g3e78609) & image(g3e78609): 100% |   text(g3e78609) & image(g3e78609): 100%",
+          "execution_time": 7.700920104980469e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 3,
+          "name": "All Elements On Slide",
+          "success": false,
+          "score": 4,
+          "max_score": 5,
+          "details": "On slide: 5/6 (83%) |   text(g3e78609): area_on=0%",
+          "execution_time": 2.09808349609375e-05,
+          "category": "spatial"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "name": "Citations and Speaker Notes",
+      "result": 10,
+      "total": 15,
+      "fraction": 0.6666666666666666,
+      "execution_time": 34.07314395904541,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Citations Present in Speaker Notes",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Speaker notes: 2214 chars | URLs in notes: 14",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Sources for Topic Summary",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "1 URL(s): 0 supported, 1 not supported, 0 unverifiable",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Sources for Speaker Bio",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "6 URL(s): 5 supported, 0 not supported, 1 unverifiable",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 190,
+      "result": 121
+    },
+    "checkpoints": [
+      {
+        "name": "Header & Subheader",
+        "score": "65/65",
+        "execution_time": 0.0008552074432373047,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Event Name at Top",
+            "success": true,
+            "details": "y=81375, threshold=1543050",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "spatial"
+          },
+          {
+            "step_id": 2,
+            "name": "Event Name Centered",
+            "success": true,
+            "details": "alignment=CENTER, box_center_x=3498975, slide_center=4572000",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Event Name Bold",
+            "success": true,
+            "details": "Bold: yes",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Event Name Font Size >= 20",
+            "success": true,
+            "details": "Font size: 30pt",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "Event Name Navy Blue Color",
+            "success": true,
+            "details": "r=0.00 g=0.00 b=0.35",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 6,
+            "name": "Event Name Text Content",
+            "success": true,
+            "details": "Header text: 'Global Supply Chain Resilience Summit'",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Subheader Below Header",
+            "success": true,
+            "details": "sub_center=339652, header_center=320475",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 8,
+            "name": "Subheader Left-Aligned",
+            "success": true,
+            "details": "alignment=START, x=7617059, threshold=2286000",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 9,
+            "name": "Subheader Italic & Smaller Font",
+            "success": true,
+            "details": "Italic: yes, font: 12pt < header 30pt",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 10,
+            "name": "Subheader Contains Date",
+            "success": true,
+            "details": "Date: 09/14/2026",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 11,
+            "name": "Subheader Contains Location",
+            "success": true,
+            "details": "Location keywords (Tang Center, E51-335, Cambridge): found",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 12,
+            "name": "Subheader Contains Host",
+            "success": true,
+            "details": "Host keywords (MIT Sloan): found",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 13,
+            "name": "Visual Contrast",
+            "success": true,
+            "details": "Size: 30pt vs 12pt | Bold vs italic: True vs True",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Logo",
+        "score": "15/20",
+        "execution_time": 3.478188991546631,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Org Logo",
+            "success": true,
+            "details": "VLM match against example logos: yes",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 3.4779441356658936,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Logo Top Right",
+            "success": true,
+            "details": "logo bbox (7589520,137160) vs top-right zone (5486400,0)",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 2.09808349609375e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 3,
+            "name": "Logo Scale",
+            "success": true,
+            "details": "Scale: 2.3% of slide (appropriate)",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 3.814697265625e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 4,
+            "name": "Logo No Overlap with Header/Subheader",
+            "success": false,
+            "details": "Overlaps header: no (0%) | Overlaps subheader: yes (100%)",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": 0.00018787384033203125,
+            "category": "spatial"
+          }
+        ]
+      },
+      {
+        "name": "Central Body \u2014 Topic Background",
+        "score": "0/30",
+        "execution_time": 8.20159912109375e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Body Summary in Central Area",
+            "success": false,
+            "details": "No substantial text box found in central area",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": 2.002716064453125e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 2,
+            "name": "1-2 Paragraphs",
+            "success": false,
+            "details": "No body text",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 3,
+            "name": "Covers global supply chain resilience",
+            "success": false,
+            "details": "No body text",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 4,
+            "name": "Tied to Yossi Sheffi's Work",
+            "success": false,
+            "details": "No body text",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 5,
+            "name": "Engaging Content",
+            "success": false,
+            "details": "No body text",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 6,
+            "name": "At Least 2 Relevant Cited Sources",
+            "success": false,
+            "details": "Missing body text or speaker notes",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": 1.71661376953125e-05,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Right Sidebar \u2014 Speaker Bio",
+        "score": "15/30",
+        "execution_time": 4.452027797698975,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Charcoal Grey Sidebar Exists",
+            "success": false,
+            "details": "Charcoal-grey-filled shapes on right: 0 | Sidebar has target fill: False",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "Sidebar Contains Text",
+            "success": true,
+            "details": "Sidebar text length: 870 chars",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Speaker Affiliation Correct",
+            "success": false,
+            "details": "Text mentions affiliation keyword: yes | LLM: No. The poster text refers to Yossi Sheffi and mentions \"MIT researchers\" generally, but does not explicitly state his c",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Educational Background Accurate",
+            "success": false,
+            "details": "Institution: yes (mit) | LLM: No. The provided bio does not mention his degrees or the universities he attended.",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "3+ Professional Achievements",
+            "success": true,
+            "details": "Achievements found: 5/3 (100%)",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 6,
+            "name": "Connection to Supply Chain",
+            "success": true,
+            "details": "Text mentions topic keyword: yes | LLM: Yes. The bio explicitly mentions his role as director of the MIT Center for Transportation & Logistics, his authorship o",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Footer",
+        "score": "10/15",
+        "execution_time": 0.0004069805145263672,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Footer at Bottom Right",
+            "success": false,
+            "details": "Footer bbox (2085125,5716275) vs footer zone (3657600,4629150, w=5486400 h=514350) | content: 121 chars",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": 1.5020370483398438e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 2,
+            "name": "Org Contact Info",
+            "success": true,
+            "details": "Contact keyword matched: mit.edu",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 3.886222839355469e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Yossi Sheffi's Webpage URL",
+            "success": true,
+            "details": "Webpage URL: found (sheffi.mit.edu)",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 2.3126602172851562e-05,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Visual Styling and Layout",
+        "score": "6/15",
+        "execution_time": 0.0002448558807373047,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Color Scheme (Navy Blue + Charcoal Grey)",
+            "success": false,
+            "details": "Header Navy Blue: yes | Sidebar Charcoal Grey: no",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": 0.00011706352233886719,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "No Overlapping Elements",
+            "success": false,
+            "details": "Non-overlapping: 3/6 (50%) |   text(g3e78609) & image(g3e78609): 100% |   text(g3e78609) & image(g3e78609): 100%",
+            "score": 2,
+            "max_score": 5,
+            "execution_time": 7.700920104980469e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 3,
+            "name": "All Elements On Slide",
+            "success": false,
+            "details": "On slide: 5/6 (83%) |   text(g3e78609): area_on=0%",
+            "score": 4,
+            "max_score": 5,
+            "execution_time": 2.09808349609375e-05,
+            "category": "spatial"
+          }
+        ]
+      },
+      {
+        "name": "Citations and Speaker Notes",
+        "score": "10/15",
+        "execution_time": 34.07314395904541,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Citations Present in Speaker Notes",
+            "success": true,
+            "details": "Speaker notes: 2214 chars | URLs in notes: 14",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Sources for Topic Summary",
+            "success": false,
+            "details": "1 URL(s): 0 supported, 1 not supported, 0 unverifiable",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Sources for Speaker Bio",
+            "success": true,
+            "details": "6 URL(s): 5 supported, 0 not supported, 1 unverifiable",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      }
+    ]
+  }
+}

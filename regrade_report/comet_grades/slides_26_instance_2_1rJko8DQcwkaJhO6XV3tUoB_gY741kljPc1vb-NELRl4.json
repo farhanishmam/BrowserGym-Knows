@@ -1,0 +1,572 @@
+{
+  "split": "slides_26",
+  "instance": 2,
+  "doc_id": "1rJko8DQcwkaJhO6XV3tUoB_gY741kljPc1vb-NELRl4",
+  "client_doc_id": null,
+  "task_family": "slides_26_basic_educational_slide_deck",
+  "workspace_kind": "slides",
+  "status": "ok",
+  "seconds": 49.8,
+  "reward": 0.8424242424242424,
+  "score_result": 139,
+  "score_total": 165,
+  "score_fraction": 0.8424242424242424,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Title Slide",
+      "result": 12,
+      "total": 20,
+      "fraction": 0.6,
+      "execution_time": 0.03875398635864258,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Topic Big Bold Font",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Topic found via largest matching box. Bold: True, Font: 54PT, Big (>=40pt): True",
+          "execution_time": 5.3882598876953125e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Topic Dark Orange",
+          "success": true,
+          "score": 2,
+          "max_score": 2,
+          "details": "RGB: (0.753, 0.251, 0.000), dark orange: True",
+          "execution_time": 2.6226043701171875e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Presenter Name",
+          "success": true,
+          "score": 3,
+          "max_score": 3,
+          "details": "Found 'Mr. Daniel Lee' on title slide",
+          "execution_time": 1.1920928955078125e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Background Image Relevant",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "Title slide has 1 image(s) but none cover the slide as a background (need \u226570% of slide area or pageBackgroundFill)",
+          "execution_time": 2.09808349609375e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 5,
+          "name": "Image Credit Small Font",
+          "success": true,
+          "score": 2,
+          "max_score": 2,
+          "details": "Found small-font credit text: 'Image: Zephyris, DNA Structure, Wikimedia Commons (CC BY-SA 3.0)'",
+          "execution_time": 2.6226043701171875e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 6,
+          "name": "Image Source URL Matches",
+          "success": false,
+          "score": 0,
+          "max_score": 3,
+          "details": "No saved title image available to verify source URL",
+          "execution_time": 0.03851580619812012,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Content Slides",
+      "result": 79,
+      "total": 85,
+      "fraction": 0.9294117647058824,
+      "execution_time": 41.11909794807434,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Slide Count",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Found 5/5 content slides",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Topic Relevance",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "5/5 content slides related to topic",
+          "execution_time": 1.6029369831085205,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Source in Lower-Left",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "5/5 slides have full credit citation",
+          "execution_time": 0.0002570152282714844,
+          "category": "spatial"
+        },
+        {
+          "step_id": 4,
+          "name": "Info From Source",
+          "success": false,
+          "score": 6,
+          "max_score": 10,
+          "details": "3/5 slides have content traceable to cited source (2 URL unfetchable [3: All fetch strategies failed; curl-cffi not installed (url='Yourgenome.org'); 4: All fetch strategies failed; curl-cffi not installed (url='NobelPrize.org')], failed: slide(s) [3, 4])",
+          "execution_time": 5.306775808334351,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 5,
+          "name": "Unique Headings",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "5/5 slides have headings, all unique, 5/5 related to topic",
+          "execution_time": 1.4538230895996094,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 6,
+          "name": "Heading Bold Italic",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "5/5 slides have bold+italic headings",
+          "execution_time": 9.608268737792969e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Bullet Points",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "5/5 slides present information in bullet points",
+          "execution_time": 9.512901306152344e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 8,
+          "name": "No Text Overflow",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "5/5 slides keep every text box within the slide",
+          "execution_time": 2.3126602172851562e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 9,
+          "name": "Content Paraphrased",
+          "success": false,
+          "score": 8,
+          "max_score": 10,
+          "details": "3/5 slides fully paraphrased (2 partial (source unfetchable, bullets present), failed: slide(s) [3, 4])",
+          "execution_time": 0.4048769474029541,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 10,
+          "name": "Content Left Side",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "5/5 slides have content on the left side",
+          "execution_time": 0.00014090538024902344,
+          "category": "spatial"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Summary Slide",
+      "result": 10,
+      "total": 10,
+      "fraction": 1.0,
+      "execution_time": 1.5323107242584229,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Covers All Concepts",
+          "success": true,
+          "score": 4,
+          "max_score": 4,
+          "details": "Summary covers all 5 content topics: True",
+          "execution_time": 7.867813110351562e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Original Text",
+          "success": true,
+          "score": 3,
+          "max_score": 3,
+          "details": "Summary text is original (no verbatim matches with content slides)",
+          "execution_time": 0.02205181121826172,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Engagement Prompt",
+          "success": true,
+          "score": 3,
+          "max_score": 3,
+          "details": "Engagement prompt found: True",
+          "execution_time": 7.152557373046875e-06,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Visual Elements",
+      "result": 38,
+      "total": 50,
+      "fraction": 0.76,
+      "execution_time": 6.396891117095947,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Image Relevant",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "5/5 slides have relevant images",
+          "execution_time": 3.3604109287261963,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Image Right Side",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "5/5 slides have images on the right side",
+          "execution_time": 2.193450927734375e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 3,
+          "name": "Image Source Credit",
+          "success": false,
+          "score": 8,
+          "max_score": 10,
+          "details": "4/5 slides have image source credit beneath image (failed: slide(s) [4])",
+          "execution_time": 0.00034880638122558594,
+          "category": "spatial"
+        },
+        {
+          "step_id": 4,
+          "name": "Image Source URL Matches",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/5 slides have source URL matching the slide image (5 no URL below image or in ALT text)",
+          "execution_time": 5.3882598876953125e-05,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 5,
+          "name": "Images Unique",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "5/5 unique image(s) across content slides",
+          "execution_time": 0.6263101100921631,
+          "category": "fuzzy_match"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 165,
+      "result": 139
+    },
+    "checkpoints": [
+      {
+        "name": "Title Slide",
+        "score": "12/20",
+        "execution_time": 0.03875398635864258,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Topic Big Bold Font",
+            "success": true,
+            "details": "Topic found via largest matching box. Bold: True, Font: 54PT, Big (>=40pt): True",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 5.3882598876953125e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Topic Dark Orange",
+            "success": true,
+            "details": "RGB: (0.753, 0.251, 0.000), dark orange: True",
+            "score": 2,
+            "max_score": 2,
+            "execution_time": 2.6226043701171875e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Presenter Name",
+            "success": true,
+            "details": "Found 'Mr. Daniel Lee' on title slide",
+            "score": 3,
+            "max_score": 3,
+            "execution_time": 1.1920928955078125e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Background Image Relevant",
+            "success": false,
+            "details": "Title slide has 1 image(s) but none cover the slide as a background (need \u226570% of slide area or pageBackgroundFill)",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": 2.09808349609375e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 5,
+            "name": "Image Credit Small Font",
+            "success": true,
+            "details": "Found small-font credit text: 'Image: Zephyris, DNA Structure, Wikimedia Commons (CC BY-SA 3.0)'",
+            "score": 2,
+            "max_score": 2,
+            "execution_time": 2.6226043701171875e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 6,
+            "name": "Image Source URL Matches",
+            "success": false,
+            "details": "No saved title image available to verify source URL",
+            "score": 0,
+            "max_score": 3,
+            "execution_time": 0.03851580619812012,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Content Slides",
+        "score": "79/85",
+        "execution_time": 41.11909794807434,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Slide Count",
+            "success": true,
+            "details": "Found 5/5 content slides",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Topic Relevance",
+            "success": true,
+            "details": "5/5 content slides related to topic",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 1.6029369831085205,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Source in Lower-Left",
+            "success": true,
+            "details": "5/5 slides have full credit citation",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0.0002570152282714844,
+            "category": "spatial"
+          },
+          {
+            "step_id": 4,
+            "name": "Info From Source",
+            "success": false,
+            "details": "3/5 slides have content traceable to cited source (2 URL unfetchable [3: All fetch strategies failed; curl-cffi not installed (url='Yourgenome.org'); 4: All fetch strategies failed; curl-cffi not installed (url='NobelPrize.org')], failed: slide(s) [3, 4])",
+            "score": 6,
+            "max_score": 10,
+            "execution_time": 5.306775808334351,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 5,
+            "name": "Unique Headings",
+            "success": true,
+            "details": "5/5 slides have headings, all unique, 5/5 related to topic",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 1.4538230895996094,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 6,
+            "name": "Heading Bold Italic",
+            "success": true,
+            "details": "5/5 slides have bold+italic headings",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 9.608268737792969e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Bullet Points",
+            "success": true,
+            "details": "5/5 slides present information in bullet points",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 9.512901306152344e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 8,
+            "name": "No Text Overflow",
+            "success": true,
+            "details": "5/5 slides keep every text box within the slide",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 2.3126602172851562e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 9,
+            "name": "Content Paraphrased",
+            "success": false,
+            "details": "3/5 slides fully paraphrased (2 partial (source unfetchable, bullets present), failed: slide(s) [3, 4])",
+            "score": 8,
+            "max_score": 10,
+            "execution_time": 0.4048769474029541,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 10,
+            "name": "Content Left Side",
+            "success": true,
+            "details": "5/5 slides have content on the left side",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0.00014090538024902344,
+            "category": "spatial"
+          }
+        ]
+      },
+      {
+        "name": "Summary Slide",
+        "score": "10/10",
+        "execution_time": 1.5323107242584229,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Covers All Concepts",
+            "success": true,
+            "details": "Summary covers all 5 content topics: True",
+            "score": 4,
+            "max_score": 4,
+            "execution_time": 7.867813110351562e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Original Text",
+            "success": true,
+            "details": "Summary text is original (no verbatim matches with content slides)",
+            "score": 3,
+            "max_score": 3,
+            "execution_time": 0.02205181121826172,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Engagement Prompt",
+            "success": true,
+            "details": "Engagement prompt found: True",
+            "score": 3,
+            "max_score": 3,
+            "execution_time": 7.152557373046875e-06,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Visual Elements",
+        "score": "38/50",
+        "execution_time": 6.396891117095947,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Image Relevant",
+            "success": true,
+            "details": "5/5 slides have relevant images",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 3.3604109287261963,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Image Right Side",
+            "success": true,
+            "details": "5/5 slides have images on the right side",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 2.193450927734375e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 3,
+            "name": "Image Source Credit",
+            "success": false,
+            "details": "4/5 slides have image source credit beneath image (failed: slide(s) [4])",
+            "score": 8,
+            "max_score": 10,
+            "execution_time": 0.00034880638122558594,
+            "category": "spatial"
+          },
+          {
+            "step_id": 4,
+            "name": "Image Source URL Matches",
+            "success": false,
+            "details": "0/5 slides have source URL matching the slide image (5 no URL below image or in ALT text)",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 5.3882598876953125e-05,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 5,
+            "name": "Images Unique",
+            "success": true,
+            "details": "5/5 unique image(s) across content slides",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0.6263101100921631,
+            "category": "fuzzy_match"
+          }
+        ]
+      }
+    ]
+  }
+}

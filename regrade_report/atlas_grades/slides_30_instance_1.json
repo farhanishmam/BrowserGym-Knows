@@ -1,0 +1,1012 @@
+{
+  "split": "slides_30",
+  "instance": 1,
+  "doc_id": "1FMG2_AVTYWmakM2PV1l_Krbifjr2wEbWJfon7tKVEiE",
+  "client_doc_id": "1nGgs_hLHnORVZUmjbExF9BQzow5l-2VkE4jbdMdaPHM",
+  "task_family": "slides_30_Work_Wikipedia_Photos",
+  "workspace_kind": "slides",
+  "status": "ok",
+  "seconds": 8.7,
+  "reward": 0.20967741935483872,
+  "score_result": 13,
+  "score_total": 62,
+  "score_fraction": 0.20967741935483872,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Title Slide",
+      "result": 1,
+      "total": 4,
+      "fraction": 0.25,
+      "execution_time": 5.4557881355285645,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Title Text Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found exact match for 'Why we need new Wikipedia headshots'",
+          "execution_time": 0.0013890266418457031,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Tom Hanks Wiki Image Present",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Tom Hanks wiki image not found",
+          "execution_time": 5.454282999038696,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Image Top Right Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image in top right area",
+          "execution_time": 9.5367431640625e-07,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 4,
+          "name": "Image Coverage >50%",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Image covers 40.4% of slide",
+          "execution_time": 2.09808349609375e-05,
+          "category": "spatial"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Client Slides",
+      "result": 1,
+      "total": 36,
+      "fraction": 0.027777777777777776,
+      "execution_time": 0.0014560222625732422,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "susan mcconnell - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 4.291534423828125e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 2,
+          "name": "susan mcconnell - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image on left side",
+          "execution_time": 0.0001690387725830078,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "susan mcconnell - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image on right side",
+          "execution_time": 0.0003609657287597656,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "susan mcconnell - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check symmetry without images on both sides",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 5,
+          "name": "carla marie pugh - Name at Top",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'carla marie pugh' in title",
+          "execution_time": 9.5367431640625e-07,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 6,
+          "name": "carla marie pugh - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'carla marie pugh' in title",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 7,
+          "name": "carla marie pugh - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'carla marie pugh' in title",
+          "execution_time": 4.0531158447265625e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 8,
+          "name": "carla marie pugh - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'carla marie pugh' in title",
+          "execution_time": 4.0531158447265625e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 9,
+          "name": "nathan daniel wolfe - Name at Top",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'nathan daniel wolfe' in title",
+          "execution_time": 9.5367431640625e-07,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 10,
+          "name": "nathan daniel wolfe - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'nathan daniel wolfe' in title",
+          "execution_time": 1.9073486328125e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 11,
+          "name": "nathan daniel wolfe - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'nathan daniel wolfe' in title",
+          "execution_time": 2.86102294921875e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 12,
+          "name": "nathan daniel wolfe - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'nathan daniel wolfe' in title",
+          "execution_time": 3.814697265625e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 13,
+          "name": "jennifer fan-yu tseng - Name at Top",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'jennifer fan-yu tseng' in title",
+          "execution_time": 9.5367431640625e-07,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 14,
+          "name": "jennifer fan-yu tseng - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'jennifer fan-yu tseng' in title",
+          "execution_time": 9.5367431640625e-07,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 15,
+          "name": "jennifer fan-yu tseng - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'jennifer fan-yu tseng' in title",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 16,
+          "name": "jennifer fan-yu tseng - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'jennifer fan-yu tseng' in title",
+          "execution_time": 1.2874603271484375e-05,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 17,
+          "name": "landon curt noll - Name at Top",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'landon curt noll' in title",
+          "execution_time": 9.5367431640625e-07,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 18,
+          "name": "landon curt noll - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'landon curt noll' in title",
+          "execution_time": 9.5367431640625e-07,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 19,
+          "name": "landon curt noll - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'landon curt noll' in title",
+          "execution_time": 1.9073486328125e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 20,
+          "name": "landon curt noll - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'landon curt noll' in title",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 21,
+          "name": "eugenie carol scott - Name at Top",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'eugenie carol scott' in title",
+          "execution_time": 9.5367431640625e-07,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 22,
+          "name": "eugenie carol scott - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'eugenie carol scott' in title",
+          "execution_time": 9.5367431640625e-07,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 23,
+          "name": "eugenie carol scott - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'eugenie carol scott' in title",
+          "execution_time": 1.9073486328125e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 24,
+          "name": "eugenie carol scott - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'eugenie carol scott' in title",
+          "execution_time": 1.9073486328125e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 25,
+          "name": "kate a. brauman - Name at Top",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'kate a. brauman' in title",
+          "execution_time": 9.5367431640625e-07,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 26,
+          "name": "kate a. brauman - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'kate a. brauman' in title",
+          "execution_time": 9.5367431640625e-07,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 27,
+          "name": "kate a. brauman - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'kate a. brauman' in title",
+          "execution_time": 1.9073486328125e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 28,
+          "name": "kate a. brauman - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'kate a. brauman' in title",
+          "execution_time": 1.9073486328125e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 29,
+          "name": "marc trevor tessier-lavigne - Name at Top",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'marc trevor tessier-lavigne' in title",
+          "execution_time": 0.0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 30,
+          "name": "marc trevor tessier-lavigne - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'marc trevor tessier-lavigne' in title",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 31,
+          "name": "marc trevor tessier-lavigne - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'marc trevor tessier-lavigne' in title",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 32,
+          "name": "marc trevor tessier-lavigne - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'marc trevor tessier-lavigne' in title",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 33,
+          "name": "mayim chaya bialik - Name at Top",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'mayim chaya bialik' in title",
+          "execution_time": 9.5367431640625e-07,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 34,
+          "name": "mayim chaya bialik - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'mayim chaya bialik' in title",
+          "execution_time": 9.5367431640625e-07,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 35,
+          "name": "mayim chaya bialik - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'mayim chaya bialik' in title",
+          "execution_time": 9.5367431640625e-07,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 36,
+          "name": "mayim chaya bialik - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'mayim chaya bialik' in title",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Last Slide URLs",
+      "result": 11,
+      "total": 11,
+      "fraction": 1.0,
+      "execution_time": 1.872624158859253,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Wikipedia URLs for clients",
+          "success": true,
+          "score": 9,
+          "max_score": 9,
+          "details": "All 9 Wikipedia URLs found",
+          "execution_time": 1.6927719116210938e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Photographer URL Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 1 non-Wikipedia URL(s)",
+          "execution_time": 1.6716959476470947,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Photographer in San Francisco",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found San Francisco-based photographer at url https://headshots-inc.com/",
+          "execution_time": 1.6717090606689453,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Browsing History",
+      "result": 0,
+      "total": 11,
+      "fraction": 0.0,
+      "execution_time": 1.621246337890625e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Visited Tom Hanks Wikipedia",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Visited Client List Google Doc",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "Visited client Wikipedia pages",
+          "success": false,
+          "score": 0,
+          "max_score": 9,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 62,
+      "result": 13
+    },
+    "checkpoints": [
+      {
+        "name": "Title Slide",
+        "score": "1/4",
+        "execution_time": 5.4557881355285645,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Title Text Match",
+            "success": true,
+            "details": "Found exact match for 'Why we need new Wikipedia headshots'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0013890266418457031,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Tom Hanks Wiki Image Present",
+            "success": false,
+            "details": "Tom Hanks wiki image not found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 5.454282999038696,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Image Top Right Position",
+            "success": false,
+            "details": "No image in top right area",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 4,
+            "name": "Image Coverage >50%",
+            "success": false,
+            "details": "Image covers 40.4% of slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.09808349609375e-05,
+            "category": "spatial"
+          }
+        ]
+      },
+      {
+        "name": "Client Slides",
+        "score": "1/36",
+        "execution_time": 0.0014560222625732422,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "susan mcconnell - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.291534423828125e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 2,
+            "name": "susan mcconnell - Wikipedia Image (Left)",
+            "success": false,
+            "details": "No image on left side",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0001690387725830078,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "susan mcconnell - Different Image (Right)",
+            "success": false,
+            "details": "No image on right side",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0003609657287597656,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "susan mcconnell - Symmetric Vertical Position",
+            "success": false,
+            "details": "Cannot check symmetry without images on both sides",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 5,
+            "name": "carla marie pugh - Name at Top",
+            "success": false,
+            "details": "No slide found with 'carla marie pugh' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 6,
+            "name": "carla marie pugh - Wikipedia Image (Left)",
+            "success": false,
+            "details": "No slide found with 'carla marie pugh' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 7,
+            "name": "carla marie pugh - Different Image (Right)",
+            "success": false,
+            "details": "No slide found with 'carla marie pugh' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.0531158447265625e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 8,
+            "name": "carla marie pugh - Symmetric Vertical Position",
+            "success": false,
+            "details": "No slide found with 'carla marie pugh' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.0531158447265625e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 9,
+            "name": "nathan daniel wolfe - Name at Top",
+            "success": false,
+            "details": "No slide found with 'nathan daniel wolfe' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 10,
+            "name": "nathan daniel wolfe - Wikipedia Image (Left)",
+            "success": false,
+            "details": "No slide found with 'nathan daniel wolfe' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 11,
+            "name": "nathan daniel wolfe - Different Image (Right)",
+            "success": false,
+            "details": "No slide found with 'nathan daniel wolfe' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.86102294921875e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 12,
+            "name": "nathan daniel wolfe - Symmetric Vertical Position",
+            "success": false,
+            "details": "No slide found with 'nathan daniel wolfe' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.814697265625e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 13,
+            "name": "jennifer fan-yu tseng - Name at Top",
+            "success": false,
+            "details": "No slide found with 'jennifer fan-yu tseng' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 14,
+            "name": "jennifer fan-yu tseng - Wikipedia Image (Left)",
+            "success": false,
+            "details": "No slide found with 'jennifer fan-yu tseng' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 15,
+            "name": "jennifer fan-yu tseng - Different Image (Right)",
+            "success": false,
+            "details": "No slide found with 'jennifer fan-yu tseng' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 16,
+            "name": "jennifer fan-yu tseng - Symmetric Vertical Position",
+            "success": false,
+            "details": "No slide found with 'jennifer fan-yu tseng' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.2874603271484375e-05,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 17,
+            "name": "landon curt noll - Name at Top",
+            "success": false,
+            "details": "No slide found with 'landon curt noll' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 18,
+            "name": "landon curt noll - Wikipedia Image (Left)",
+            "success": false,
+            "details": "No slide found with 'landon curt noll' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 19,
+            "name": "landon curt noll - Different Image (Right)",
+            "success": false,
+            "details": "No slide found with 'landon curt noll' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 20,
+            "name": "landon curt noll - Symmetric Vertical Position",
+            "success": false,
+            "details": "No slide found with 'landon curt noll' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 21,
+            "name": "eugenie carol scott - Name at Top",
+            "success": false,
+            "details": "No slide found with 'eugenie carol scott' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 22,
+            "name": "eugenie carol scott - Wikipedia Image (Left)",
+            "success": false,
+            "details": "No slide found with 'eugenie carol scott' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 23,
+            "name": "eugenie carol scott - Different Image (Right)",
+            "success": false,
+            "details": "No slide found with 'eugenie carol scott' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 24,
+            "name": "eugenie carol scott - Symmetric Vertical Position",
+            "success": false,
+            "details": "No slide found with 'eugenie carol scott' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 25,
+            "name": "kate a. brauman - Name at Top",
+            "success": false,
+            "details": "No slide found with 'kate a. brauman' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 26,
+            "name": "kate a. brauman - Wikipedia Image (Left)",
+            "success": false,
+            "details": "No slide found with 'kate a. brauman' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 27,
+            "name": "kate a. brauman - Different Image (Right)",
+            "success": false,
+            "details": "No slide found with 'kate a. brauman' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 28,
+            "name": "kate a. brauman - Symmetric Vertical Position",
+            "success": false,
+            "details": "No slide found with 'kate a. brauman' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 29,
+            "name": "marc trevor tessier-lavigne - Name at Top",
+            "success": false,
+            "details": "No slide found with 'marc trevor tessier-lavigne' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 30,
+            "name": "marc trevor tessier-lavigne - Wikipedia Image (Left)",
+            "success": false,
+            "details": "No slide found with 'marc trevor tessier-lavigne' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 31,
+            "name": "marc trevor tessier-lavigne - Different Image (Right)",
+            "success": false,
+            "details": "No slide found with 'marc trevor tessier-lavigne' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 32,
+            "name": "marc trevor tessier-lavigne - Symmetric Vertical Position",
+            "success": false,
+            "details": "No slide found with 'marc trevor tessier-lavigne' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 33,
+            "name": "mayim chaya bialik - Name at Top",
+            "success": false,
+            "details": "No slide found with 'mayim chaya bialik' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 34,
+            "name": "mayim chaya bialik - Wikipedia Image (Left)",
+            "success": false,
+            "details": "No slide found with 'mayim chaya bialik' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 35,
+            "name": "mayim chaya bialik - Different Image (Right)",
+            "success": false,
+            "details": "No slide found with 'mayim chaya bialik' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 36,
+            "name": "mayim chaya bialik - Symmetric Vertical Position",
+            "success": false,
+            "details": "No slide found with 'mayim chaya bialik' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Last Slide URLs",
+        "score": "11/11",
+        "execution_time": 1.872624158859253,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Wikipedia URLs for clients",
+            "success": true,
+            "details": "All 9 Wikipedia URLs found",
+            "score": 9,
+            "max_score": 9,
+            "execution_time": 1.6927719116210938e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Photographer URL Present",
+            "success": true,
+            "details": "Found 1 non-Wikipedia URL(s)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.6716959476470947,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Photographer in San Francisco",
+            "success": true,
+            "details": "Found San Francisco-based photographer at url https://headshots-inc.com/",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.6717090606689453,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Browsing History",
+        "score": "0/11",
+        "execution_time": 1.621246337890625e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Visited Tom Hanks Wikipedia",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Visited Client List Google Doc",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "Visited client Wikipedia pages",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 9,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      }
+    ]
+  }
+}

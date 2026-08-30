@@ -1,0 +1,1012 @@
+{
+  "split": "slides_30",
+  "instance": 1,
+  "doc_id": "1J9NpfEnoo2I2eHRMGM_rd7iJqCSmcbMEjuQuFQDXYR4",
+  "client_doc_id": "1nGgs_hLHnORVZUmjbExF9BQzow5l-2VkE4jbdMdaPHM",
+  "task_family": "slides_30_Work_Wikipedia_Photos",
+  "workspace_kind": "slides",
+  "status": "ok",
+  "seconds": 21.9,
+  "reward": 0.4838709677419355,
+  "score_result": 30,
+  "score_total": 62,
+  "score_fraction": 0.4838709677419355,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Title Slide",
+      "result": 2,
+      "total": 4,
+      "fraction": 0.5,
+      "execution_time": 5.7304041385650635,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Title Text Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found exact match for 'Why we need new Wikipedia headshots'",
+          "execution_time": 0.0006880760192871094,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Tom Hanks Wiki Image Present",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Tom Hanks wiki image not found",
+          "execution_time": 5.7296059131622314,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Image Top Right Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image in top right area",
+          "execution_time": 9.5367431640625e-07,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 4,
+          "name": "Image Coverage >50%",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Image covers 53.8% of slide",
+          "execution_time": 2.7894973754882812e-05,
+          "category": "spatial"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Client Slides",
+      "result": 17,
+      "total": 36,
+      "fraction": 0.4722222222222222,
+      "execution_time": 12.603878736495972,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "susan mcconnell - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 5.245208740234375e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 2,
+          "name": "susan mcconnell - Wikipedia Image (Left)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide image matches Wikipedia image",
+          "execution_time": 0.9846169948577881,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "susan mcconnell - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Right image is not a different photo of susan mcconnell",
+          "execution_time": 2.775487184524536,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "susan mcconnell - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Right image is the same photo as the left (matched by exact); no distinct internet image to be symmetric with",
+          "execution_time": 0.0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 5,
+          "name": "carla marie pugh - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 1.9073486328125e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 6,
+          "name": "carla marie pugh - Wikipedia Image (Left)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide image matches Wikipedia image",
+          "execution_time": 0.7994890213012695,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 7,
+          "name": "carla marie pugh - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Right image is not a different photo of carla marie pugh",
+          "execution_time": 3.066357135772705,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 8,
+          "name": "carla marie pugh - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Right image is the same photo as the left (matched by exact); no distinct internet image to be symmetric with",
+          "execution_time": 9.5367431640625e-07,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 9,
+          "name": "nathan daniel wolfe - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 10,
+          "name": "nathan daniel wolfe - Wikipedia Image (Left)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide image matches Wikipedia image",
+          "execution_time": 1.180661916732788,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 11,
+          "name": "nathan daniel wolfe - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Right image is not a different photo of nathan daniel wolfe",
+          "execution_time": 1.9667150974273682,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 12,
+          "name": "nathan daniel wolfe - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Right image is the same photo as the left (matched by exact); no distinct internet image to be symmetric with",
+          "execution_time": 0.0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 13,
+          "name": "jennifer fan-yu tseng - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 14,
+          "name": "jennifer fan-yu tseng - Wikipedia Image (Left)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide image matches Wikipedia image",
+          "execution_time": 0.6115720272064209,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 15,
+          "name": "jennifer fan-yu tseng - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Right image is not a different photo of jennifer fan-yu tseng",
+          "execution_time": 2.3871231079101562,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 16,
+          "name": "jennifer fan-yu tseng - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Right image is the same photo as the left (matched by exact); no distinct internet image to be symmetric with",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 17,
+          "name": "landon curt noll - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 18,
+          "name": "landon curt noll - Wikipedia Image (Left)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide image matches Wikipedia image",
+          "execution_time": 0.8305761814117432,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 19,
+          "name": "landon curt noll - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Right image is not a different photo of landon curt noll",
+          "execution_time": 2.3864428997039795,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 20,
+          "name": "landon curt noll - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Right image is the same photo as the left (matched by exact); no distinct internet image to be symmetric with",
+          "execution_time": 9.5367431640625e-07,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 21,
+          "name": "eugenie carol scott - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 22,
+          "name": "eugenie carol scott - Wikipedia Image (Left)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide image matches Wikipedia image",
+          "execution_time": 0.9231371879577637,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 23,
+          "name": "eugenie carol scott - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Right image is not a different photo of eugenie carol scott",
+          "execution_time": 2.362868070602417,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 24,
+          "name": "eugenie carol scott - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Right image is the same photo as the left (matched by exact); no distinct internet image to be symmetric with",
+          "execution_time": 9.5367431640625e-07,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 25,
+          "name": "kate a. brauman - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 5.245208740234375e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 26,
+          "name": "kate a. brauman - Wikipedia Image (Left)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide image matches Wikipedia image",
+          "execution_time": 0.9342200756072998,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 27,
+          "name": "kate a. brauman - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Right image is not a different photo of kate a. brauman",
+          "execution_time": 2.026283025741577,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 28,
+          "name": "kate a. brauman - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Right image is the same photo as the left (matched by exact); no distinct internet image to be symmetric with",
+          "execution_time": 9.5367431640625e-07,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 29,
+          "name": "marc trevor tessier-lavigne - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 5.0067901611328125e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 30,
+          "name": "marc trevor tessier-lavigne - Wikipedia Image (Left)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide image matches Wikipedia image",
+          "execution_time": 0.7658097743988037,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 31,
+          "name": "marc trevor tessier-lavigne - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Right image is not a different photo of marc trevor tessier-lavigne",
+          "execution_time": 2.3005480766296387,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 32,
+          "name": "marc trevor tessier-lavigne - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Right image is the same photo as the left (matched by exact); no distinct internet image to be symmetric with",
+          "execution_time": 9.5367431640625e-07,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 33,
+          "name": "mayim chaya bialik - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 34,
+          "name": "mayim chaya bialik - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Slide image does not match Wikipedia image",
+          "execution_time": 3.67815899848938,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 35,
+          "name": "mayim chaya bialik - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Right image is not a different photo of mayim chaya bialik",
+          "execution_time": 1.7715818881988525,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 36,
+          "name": "mayim chaya bialik - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Right image is the same photo as the left (matched by exact); no distinct internet image to be symmetric with",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Last Slide URLs",
+      "result": 11,
+      "total": 11,
+      "fraction": 1.0,
+      "execution_time": 2.2459380626678467,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Wikipedia URLs for clients",
+          "success": true,
+          "score": 9,
+          "max_score": 9,
+          "details": "All 9 Wikipedia URLs found",
+          "execution_time": 2.002716064453125e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Photographer URL Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 1 non-Wikipedia URL(s)",
+          "execution_time": 1.8194591999053955,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Photographer in San Francisco",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found San Francisco-based photographer at url https://www.slavablazer.com",
+          "execution_time": 1.8194680213928223,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Browsing History",
+      "result": 0,
+      "total": 11,
+      "fraction": 0.0,
+      "execution_time": 8.821487426757812e-06,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Visited Tom Hanks Wikipedia",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Visited Client List Google Doc",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "Visited client Wikipedia pages",
+          "success": false,
+          "score": 0,
+          "max_score": 9,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 62,
+      "result": 30
+    },
+    "checkpoints": [
+      {
+        "name": "Title Slide",
+        "score": "2/4",
+        "execution_time": 5.7304041385650635,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Title Text Match",
+            "success": true,
+            "details": "Found exact match for 'Why we need new Wikipedia headshots'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0006880760192871094,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Tom Hanks Wiki Image Present",
+            "success": false,
+            "details": "Tom Hanks wiki image not found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 5.7296059131622314,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Image Top Right Position",
+            "success": false,
+            "details": "No image in top right area",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 4,
+            "name": "Image Coverage >50%",
+            "success": true,
+            "details": "Image covers 53.8% of slide",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.7894973754882812e-05,
+            "category": "spatial"
+          }
+        ]
+      },
+      {
+        "name": "Client Slides",
+        "score": "17/36",
+        "execution_time": 12.603878736495972,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "susan mcconnell - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.245208740234375e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 2,
+            "name": "susan mcconnell - Wikipedia Image (Left)",
+            "success": true,
+            "details": "Slide image matches Wikipedia image",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.9846169948577881,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "susan mcconnell - Different Image (Right)",
+            "success": false,
+            "details": "Right image is not a different photo of susan mcconnell",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.775487184524536,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "susan mcconnell - Symmetric Vertical Position",
+            "success": false,
+            "details": "Right image is the same photo as the left (matched by exact); no distinct internet image to be symmetric with",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 5,
+            "name": "carla marie pugh - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 6,
+            "name": "carla marie pugh - Wikipedia Image (Left)",
+            "success": true,
+            "details": "Slide image matches Wikipedia image",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.7994890213012695,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 7,
+            "name": "carla marie pugh - Different Image (Right)",
+            "success": false,
+            "details": "Right image is not a different photo of carla marie pugh",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.066357135772705,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 8,
+            "name": "carla marie pugh - Symmetric Vertical Position",
+            "success": false,
+            "details": "Right image is the same photo as the left (matched by exact); no distinct internet image to be symmetric with",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 9,
+            "name": "nathan daniel wolfe - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 10,
+            "name": "nathan daniel wolfe - Wikipedia Image (Left)",
+            "success": true,
+            "details": "Slide image matches Wikipedia image",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.180661916732788,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 11,
+            "name": "nathan daniel wolfe - Different Image (Right)",
+            "success": false,
+            "details": "Right image is not a different photo of nathan daniel wolfe",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.9667150974273682,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 12,
+            "name": "nathan daniel wolfe - Symmetric Vertical Position",
+            "success": false,
+            "details": "Right image is the same photo as the left (matched by exact); no distinct internet image to be symmetric with",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 13,
+            "name": "jennifer fan-yu tseng - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 14,
+            "name": "jennifer fan-yu tseng - Wikipedia Image (Left)",
+            "success": true,
+            "details": "Slide image matches Wikipedia image",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.6115720272064209,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 15,
+            "name": "jennifer fan-yu tseng - Different Image (Right)",
+            "success": false,
+            "details": "Right image is not a different photo of jennifer fan-yu tseng",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.3871231079101562,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 16,
+            "name": "jennifer fan-yu tseng - Symmetric Vertical Position",
+            "success": false,
+            "details": "Right image is the same photo as the left (matched by exact); no distinct internet image to be symmetric with",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 17,
+            "name": "landon curt noll - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 18,
+            "name": "landon curt noll - Wikipedia Image (Left)",
+            "success": true,
+            "details": "Slide image matches Wikipedia image",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.8305761814117432,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 19,
+            "name": "landon curt noll - Different Image (Right)",
+            "success": false,
+            "details": "Right image is not a different photo of landon curt noll",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.3864428997039795,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 20,
+            "name": "landon curt noll - Symmetric Vertical Position",
+            "success": false,
+            "details": "Right image is the same photo as the left (matched by exact); no distinct internet image to be symmetric with",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 21,
+            "name": "eugenie carol scott - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 22,
+            "name": "eugenie carol scott - Wikipedia Image (Left)",
+            "success": true,
+            "details": "Slide image matches Wikipedia image",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.9231371879577637,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 23,
+            "name": "eugenie carol scott - Different Image (Right)",
+            "success": false,
+            "details": "Right image is not a different photo of eugenie carol scott",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.362868070602417,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 24,
+            "name": "eugenie carol scott - Symmetric Vertical Position",
+            "success": false,
+            "details": "Right image is the same photo as the left (matched by exact); no distinct internet image to be symmetric with",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 25,
+            "name": "kate a. brauman - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.245208740234375e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 26,
+            "name": "kate a. brauman - Wikipedia Image (Left)",
+            "success": true,
+            "details": "Slide image matches Wikipedia image",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.9342200756072998,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 27,
+            "name": "kate a. brauman - Different Image (Right)",
+            "success": false,
+            "details": "Right image is not a different photo of kate a. brauman",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.026283025741577,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 28,
+            "name": "kate a. brauman - Symmetric Vertical Position",
+            "success": false,
+            "details": "Right image is the same photo as the left (matched by exact); no distinct internet image to be symmetric with",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 29,
+            "name": "marc trevor tessier-lavigne - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.0067901611328125e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 30,
+            "name": "marc trevor tessier-lavigne - Wikipedia Image (Left)",
+            "success": true,
+            "details": "Slide image matches Wikipedia image",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.7658097743988037,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 31,
+            "name": "marc trevor tessier-lavigne - Different Image (Right)",
+            "success": false,
+            "details": "Right image is not a different photo of marc trevor tessier-lavigne",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.3005480766296387,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 32,
+            "name": "marc trevor tessier-lavigne - Symmetric Vertical Position",
+            "success": false,
+            "details": "Right image is the same photo as the left (matched by exact); no distinct internet image to be symmetric with",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 33,
+            "name": "mayim chaya bialik - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 34,
+            "name": "mayim chaya bialik - Wikipedia Image (Left)",
+            "success": false,
+            "details": "Slide image does not match Wikipedia image",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.67815899848938,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 35,
+            "name": "mayim chaya bialik - Different Image (Right)",
+            "success": false,
+            "details": "Right image is not a different photo of mayim chaya bialik",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.7715818881988525,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 36,
+            "name": "mayim chaya bialik - Symmetric Vertical Position",
+            "success": false,
+            "details": "Right image is the same photo as the left (matched by exact); no distinct internet image to be symmetric with",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Last Slide URLs",
+        "score": "11/11",
+        "execution_time": 2.2459380626678467,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Wikipedia URLs for clients",
+            "success": true,
+            "details": "All 9 Wikipedia URLs found",
+            "score": 9,
+            "max_score": 9,
+            "execution_time": 2.002716064453125e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Photographer URL Present",
+            "success": true,
+            "details": "Found 1 non-Wikipedia URL(s)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.8194591999053955,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Photographer in San Francisco",
+            "success": true,
+            "details": "Found San Francisco-based photographer at url https://www.slavablazer.com",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.8194680213928223,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Browsing History",
+        "score": "0/11",
+        "execution_time": 8.821487426757812e-06,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Visited Tom Hanks Wikipedia",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Visited Client List Google Doc",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "Visited client Wikipedia pages",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 9,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      }
+    ]
+  }
+}

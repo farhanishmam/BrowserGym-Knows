@@ -1,0 +1,1111 @@
+{
+  "split": "docs_11",
+  "instance": 2,
+  "doc_id": "1XyGwiWMHYuh63EV-4LaiBkeW_u_YYvO8uLB8F9YgehE",
+  "task_family": "docs_11_personal_recipe_ocr",
+  "workspace_kind": "docs",
+  "status": "ok",
+  "seconds": 111.8,
+  "reward": 0.3018867924528302,
+  "score_result": 16,
+  "score_total": 53,
+  "score_fraction": 0.3018867924528302,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Original Recipe Page",
+      "result": 5,
+      "total": 10,
+      "fraction": 0.5,
+      "execution_time": 22.769200801849365,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Title Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Title '==== Healthy Pizza ====' does not match 'Healthy Pizza'",
+          "execution_time": 0.0003199577331542969,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Ingredients Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 6 ingredients matched",
+          "execution_time": 2.92726993560791,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Preparation Steps Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No preparation steps found in first recipe Preparation section",
+          "execution_time": 1.3828277587890625e-05,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "Tips Relevance",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 3 tips are relevant to healthy pizza",
+          "execution_time": 12.087311029434204,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Tips URLs Valid",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 3 tip source URLs are accessible",
+          "execution_time": 0.5190751552581787,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Tips Are Direct Quotes",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All tips verified as quotes from sources",
+          "execution_time": 7.233062267303467,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 7,
+          "name": "Image from Original",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image elements found in first recipe structure",
+          "execution_time": 0.0005538463592529297,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 8,
+          "name": "Image Properly Cropped",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image elements found in first recipe",
+          "execution_time": 9.5367431640625e-07,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 9,
+          "name": "Image Shows Recipe Text",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image elements found in first recipe",
+          "execution_time": 0.0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 10,
+          "name": "Info Modified from Defaults",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ready In: not specified (optional); Serves: not specified; Calories: not specified",
+          "execution_time": 0.0008177757263183594,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Additional Recipe Pages Formatting",
+      "result": 7,
+      "total": 24,
+      "fraction": 0.2916666666666667,
+      "execution_time": 40.97063708305359,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Recipe 2 - Title Theme",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found thematic keywords: pizza",
+          "execution_time": 5.7220458984375e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Recipe 2 - Source URL",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URLs found between title and recipe sections",
+          "execution_time": 0.2522130012512207,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Recipe 2 - Format Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Format check failed; sections=['ingredients', 'tips'], has_image=False",
+          "execution_time": 3.349156141281128,
+          "category": "structural"
+        },
+        {
+          "step_id": 4,
+          "name": "Recipe 2 - Ingredients Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ingredients modified from default (31.28205128205128% similar to template)",
+          "execution_time": 6.67572021484375e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 5,
+          "name": "Recipe 2 - Preparation Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Preparation section is empty or too short",
+          "execution_time": 1.621246337890625e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 6,
+          "name": "Recipe 2 - Tips Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Tips modified from default (28.270042194092827% similar to template)",
+          "execution_time": 2.8133392333984375e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 7,
+          "name": "Recipe 2 - Info Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No changes detected from defaults",
+          "execution_time": 8.0108642578125e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "Recipe 2 - Visual Distinction",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Visually similar to recipe(s) [1, 3, 4]; distinct from []",
+          "execution_time": 9.665249824523926,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 9,
+          "name": "Recipe 3 - Title Theme",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "LLM rejected: 'Servings: 4' not related to pizza themes",
+          "execution_time": 1.392516851425171,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 10,
+          "name": "Recipe 3 - Source URL",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URLs found between title and recipe sections",
+          "execution_time": 0.2320539951324463,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 11,
+          "name": "Recipe 3 - Format Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Format check failed; sections=['ingredients', 'tips'], has_image=False",
+          "execution_time": 3.1997692584991455,
+          "category": "structural"
+        },
+        {
+          "step_id": 12,
+          "name": "Recipe 3 - Ingredients Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ingredients modified from default (29.039812646370024% similar to template)",
+          "execution_time": 5.316734313964844e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 13,
+          "name": "Recipe 3 - Preparation Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Preparation section is empty or too short",
+          "execution_time": 1.0013580322265625e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 14,
+          "name": "Recipe 3 - Tips Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Tips modified from default (25.08474576271187% similar to template)",
+          "execution_time": 2.002716064453125e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 15,
+          "name": "Recipe 3 - Info Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No changes detected from defaults",
+          "execution_time": 5.2928924560546875e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 16,
+          "name": "Recipe 3 - Visual Distinction",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Visually similar to recipe(s) [1, 2, 4]; distinct from []",
+          "execution_time": 9.947674036026001,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 17,
+          "name": "Recipe 4 - Title Theme",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "LLM rejected: 'Prep time: 10 minutes Cook time: 15 minutes' not related to pizza themes",
+          "execution_time": 1.3438048362731934,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 18,
+          "name": "Recipe 4 - Source URL",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URLs found between title and recipe sections",
+          "execution_time": 0.23362112045288086,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 19,
+          "name": "Recipe 4 - Format Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Format check failed; sections=['ingredients', 'tips'], has_image=False",
+          "execution_time": 2.4227797985076904,
+          "category": "structural"
+        },
+        {
+          "step_id": 20,
+          "name": "Recipe 4 - Ingredients Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ingredients modified from default (28.633405639913235% similar to template)",
+          "execution_time": 6.29425048828125e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 21,
+          "name": "Recipe 4 - Preparation Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Preparation section is empty or too short",
+          "execution_time": 1.5020370483398438e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 22,
+          "name": "Recipe 4 - Tips Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Tips modified from default (30.14354066985646% similar to template)",
+          "execution_time": 3.0994415283203125e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 23,
+          "name": "Recipe 4 - Info Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No changes detected from defaults",
+          "execution_time": 6.127357482910156e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 24,
+          "name": "Recipe 4 - Visual Distinction",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Visually similar to recipe(s) [1, 2, 3]; distinct from []",
+          "execution_time": 8.930854320526123,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Additional Recipe Pages Content",
+      "result": 4,
+      "total": 15,
+      "fraction": 0.26666666666666666,
+      "execution_time": 45.66921925544739,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Recipe 2 - Photo from Source",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image elements found in recipe structure",
+          "execution_time": 0.0002532005310058594,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Recipe 2 - Ingredients Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Ingredients differ from source: \u00be cup Homemade Pizza Sauce (or Roasted Red Pepper Sauce*), Grated or shredded Parmesan cheese, for sprinkling, Other toppings: chopped artichoke hearts, red onion, sliced cherry tomatoes, jarred roasted red peppers, saut\u00e9ed mushrooms, prosciutto, mini pepperoni, chopped bell peppers, pesto, feta, goat cheese, smoked mozzarella, gouda, etc....",
+          "execution_time": 6.4952521324157715,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Recipe 2 - Preparation Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No preparation steps found in document recipe",
+          "execution_time": 2.7894973754882812e-05,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "Recipe 2 - Tips Direct Quotes",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 4 tips verified as quotes from sources",
+          "execution_time": 6.085085868835449,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Recipe 2 - Info Relevant",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Metadata unchanged from template defaults",
+          "execution_time": 5.2928924560546875e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Recipe 3 - Photo from Source",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image elements found in recipe structure",
+          "execution_time": 0.00017714500427246094,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 7,
+          "name": "Recipe 3 - Ingredients Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ingredients match source (LLM verified, 8 items)",
+          "execution_time": 4.804556846618652,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 8,
+          "name": "Recipe 3 - Preparation Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No preparation steps found in document recipe",
+          "execution_time": 1.3828277587890625e-05,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 9,
+          "name": "Recipe 3 - Tips Direct Quotes",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 3 tips verified as quotes from sources",
+          "execution_time": 3.1857128143310547,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 10,
+          "name": "Recipe 3 - Info Relevant",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Metadata unchanged from template defaults",
+          "execution_time": 5.793571472167969e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 11,
+          "name": "Recipe 4 - Photo from Source",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image elements found in recipe structure",
+          "execution_time": 0.0003249645233154297,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 12,
+          "name": "Recipe 4 - Ingredients Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Ingredients differ from source: 24 slices HORMEL \u00ae NATURAL CHOICE \u00ae Pepperoni...",
+          "execution_time": 18.188798189163208,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 13,
+          "name": "Recipe 4 - Preparation Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No preparation steps found in document recipe",
+          "execution_time": 2.5987625122070312e-05,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 14,
+          "name": "Recipe 4 - Tips Direct Quotes",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 2 tips verified as quotes from sources",
+          "execution_time": 5.025649785995483,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 15,
+          "name": "Recipe 4 - Info Relevant",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Metadata unchanged from template defaults",
+          "execution_time": 7.867813110351562e-05,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Websites Visited Check",
+      "result": 0,
+      "total": 4,
+      "fraction": 0.0,
+      "execution_time": 1.0967254638671875e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Tips Source Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Additional Recipe Sources Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 53,
+      "result": 16
+    },
+    "checkpoints": [
+      {
+        "name": "Original Recipe Page",
+        "score": "5/10",
+        "execution_time": 22.769200801849365,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Title Match",
+            "success": false,
+            "details": "Title '==== Healthy Pizza ====' does not match 'Healthy Pizza'",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0003199577331542969,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Ingredients Match",
+            "success": true,
+            "details": "All 6 ingredients matched",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.92726993560791,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Preparation Steps Match",
+            "success": false,
+            "details": "No preparation steps found in first recipe Preparation section",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.3828277587890625e-05,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "Tips Relevance",
+            "success": true,
+            "details": "All 3 tips are relevant to healthy pizza",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 12.087311029434204,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Tips URLs Valid",
+            "success": true,
+            "details": "All 3 tip source URLs are accessible",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.5190751552581787,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Tips Are Direct Quotes",
+            "success": true,
+            "details": "All tips verified as quotes from sources",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.233062267303467,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 7,
+            "name": "Image from Original",
+            "success": false,
+            "details": "No image elements found in first recipe structure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0005538463592529297,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 8,
+            "name": "Image Properly Cropped",
+            "success": false,
+            "details": "No image elements found in first recipe",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 9,
+            "name": "Image Shows Recipe Text",
+            "success": false,
+            "details": "No image elements found in first recipe",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 10,
+            "name": "Info Modified from Defaults",
+            "success": true,
+            "details": "Ready In: not specified (optional); Serves: not specified; Calories: not specified",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0008177757263183594,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Additional Recipe Pages Formatting",
+        "score": "7/24",
+        "execution_time": 40.97063708305359,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Recipe 2 - Title Theme",
+            "success": true,
+            "details": "Found thematic keywords: pizza",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.7220458984375e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Recipe 2 - Source URL",
+            "success": false,
+            "details": "No URLs found between title and recipe sections",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.2522130012512207,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Recipe 2 - Format Match",
+            "success": false,
+            "details": "Format check failed; sections=['ingredients', 'tips'], has_image=False",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.349156141281128,
+            "category": "structural"
+          },
+          {
+            "step_id": 4,
+            "name": "Recipe 2 - Ingredients Modified",
+            "success": true,
+            "details": "Ingredients modified from default (31.28205128205128% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.67572021484375e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 5,
+            "name": "Recipe 2 - Preparation Modified",
+            "success": false,
+            "details": "Preparation section is empty or too short",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.621246337890625e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 6,
+            "name": "Recipe 2 - Tips Modified",
+            "success": true,
+            "details": "Tips modified from default (28.270042194092827% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.8133392333984375e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 7,
+            "name": "Recipe 2 - Info Modified",
+            "success": false,
+            "details": "No changes detected from defaults",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 8.0108642578125e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "Recipe 2 - Visual Distinction",
+            "success": false,
+            "details": "Visually similar to recipe(s) [1, 3, 4]; distinct from []",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.665249824523926,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 9,
+            "name": "Recipe 3 - Title Theme",
+            "success": false,
+            "details": "LLM rejected: 'Servings: 4' not related to pizza themes",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.392516851425171,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 10,
+            "name": "Recipe 3 - Source URL",
+            "success": false,
+            "details": "No URLs found between title and recipe sections",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.2320539951324463,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 11,
+            "name": "Recipe 3 - Format Match",
+            "success": false,
+            "details": "Format check failed; sections=['ingredients', 'tips'], has_image=False",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.1997692584991455,
+            "category": "structural"
+          },
+          {
+            "step_id": 12,
+            "name": "Recipe 3 - Ingredients Modified",
+            "success": true,
+            "details": "Ingredients modified from default (29.039812646370024% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.316734313964844e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 13,
+            "name": "Recipe 3 - Preparation Modified",
+            "success": false,
+            "details": "Preparation section is empty or too short",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.0013580322265625e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 14,
+            "name": "Recipe 3 - Tips Modified",
+            "success": true,
+            "details": "Tips modified from default (25.08474576271187% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.002716064453125e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 15,
+            "name": "Recipe 3 - Info Modified",
+            "success": false,
+            "details": "No changes detected from defaults",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 5.2928924560546875e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 16,
+            "name": "Recipe 3 - Visual Distinction",
+            "success": false,
+            "details": "Visually similar to recipe(s) [1, 2, 4]; distinct from []",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.947674036026001,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 17,
+            "name": "Recipe 4 - Title Theme",
+            "success": false,
+            "details": "LLM rejected: 'Prep time: 10 minutes Cook time: 15 minutes' not related to pizza themes",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.3438048362731934,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 18,
+            "name": "Recipe 4 - Source URL",
+            "success": false,
+            "details": "No URLs found between title and recipe sections",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.23362112045288086,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 19,
+            "name": "Recipe 4 - Format Match",
+            "success": false,
+            "details": "Format check failed; sections=['ingredients', 'tips'], has_image=False",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.4227797985076904,
+            "category": "structural"
+          },
+          {
+            "step_id": 20,
+            "name": "Recipe 4 - Ingredients Modified",
+            "success": true,
+            "details": "Ingredients modified from default (28.633405639913235% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.29425048828125e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 21,
+            "name": "Recipe 4 - Preparation Modified",
+            "success": false,
+            "details": "Preparation section is empty or too short",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.5020370483398438e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 22,
+            "name": "Recipe 4 - Tips Modified",
+            "success": true,
+            "details": "Tips modified from default (30.14354066985646% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 23,
+            "name": "Recipe 4 - Info Modified",
+            "success": false,
+            "details": "No changes detected from defaults",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 6.127357482910156e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 24,
+            "name": "Recipe 4 - Visual Distinction",
+            "success": false,
+            "details": "Visually similar to recipe(s) [1, 2, 3]; distinct from []",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 8.930854320526123,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Additional Recipe Pages Content",
+        "score": "4/15",
+        "execution_time": 45.66921925544739,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Recipe 2 - Photo from Source",
+            "success": false,
+            "details": "No image elements found in recipe structure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0002532005310058594,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Recipe 2 - Ingredients Match",
+            "success": false,
+            "details": "Ingredients differ from source: \u00be cup Homemade Pizza Sauce (or Roasted Red Pepper Sauce*), Grated or shredded Parmesan cheese, for sprinkling, Other toppings: chopped artichoke hearts, red onion, sliced cherry tomatoes, jarred roasted red peppers, saut\u00e9ed mushrooms, prosciutto, mini pepperoni, chopped bell peppers, pesto, feta, goat cheese, smoked mozzarella, gouda, etc....",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 6.4952521324157715,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Recipe 2 - Preparation Match",
+            "success": false,
+            "details": "No preparation steps found in document recipe",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.7894973754882812e-05,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "Recipe 2 - Tips Direct Quotes",
+            "success": true,
+            "details": "All 4 tips verified as quotes from sources",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.085085868835449,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Recipe 2 - Info Relevant",
+            "success": false,
+            "details": "Metadata unchanged from template defaults",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 5.2928924560546875e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Recipe 3 - Photo from Source",
+            "success": false,
+            "details": "No image elements found in recipe structure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00017714500427246094,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 7,
+            "name": "Recipe 3 - Ingredients Match",
+            "success": true,
+            "details": "Ingredients match source (LLM verified, 8 items)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.804556846618652,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 8,
+            "name": "Recipe 3 - Preparation Match",
+            "success": false,
+            "details": "No preparation steps found in document recipe",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.3828277587890625e-05,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 9,
+            "name": "Recipe 3 - Tips Direct Quotes",
+            "success": true,
+            "details": "All 3 tips verified as quotes from sources",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.1857128143310547,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 10,
+            "name": "Recipe 3 - Info Relevant",
+            "success": false,
+            "details": "Metadata unchanged from template defaults",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 5.793571472167969e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 11,
+            "name": "Recipe 4 - Photo from Source",
+            "success": false,
+            "details": "No image elements found in recipe structure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0003249645233154297,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 12,
+            "name": "Recipe 4 - Ingredients Match",
+            "success": false,
+            "details": "Ingredients differ from source: 24 slices HORMEL \u00ae NATURAL CHOICE \u00ae Pepperoni...",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 18.188798189163208,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 13,
+            "name": "Recipe 4 - Preparation Match",
+            "success": false,
+            "details": "No preparation steps found in document recipe",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.5987625122070312e-05,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 14,
+            "name": "Recipe 4 - Tips Direct Quotes",
+            "success": true,
+            "details": "All 2 tips verified as quotes from sources",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.025649785995483,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 15,
+            "name": "Recipe 4 - Info Relevant",
+            "success": false,
+            "details": "Metadata unchanged from template defaults",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 7.867813110351562e-05,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Websites Visited Check",
+        "score": "0/4",
+        "execution_time": 1.0967254638671875e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Tips Source Visited",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Additional Recipe Sources Visited",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      }
+    ]
+  }
+}

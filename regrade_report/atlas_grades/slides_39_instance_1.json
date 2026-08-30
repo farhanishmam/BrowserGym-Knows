@@ -1,0 +1,472 @@
+{
+  "split": "slides_39",
+  "instance": 1,
+  "doc_id": "1HCGX_r1wZm8MBdt7VPzQnY7svTTXnjpi3bNFZ-RW85k",
+  "client_doc_id": null,
+  "task_family": "slides_39_Personal_Lookbook_PaintColors",
+  "workspace_kind": "slides",
+  "status": "ok",
+  "seconds": 18.1,
+  "reward": 0.3442622950819672,
+  "score_result": 42,
+  "score_total": 122,
+  "score_fraction": 0.3442622950819672,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Title Slide Image",
+      "result": 6,
+      "total": 12,
+      "fraction": 0.5,
+      "execution_time": 5.205492973327637,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Title is Room/Project",
+          "success": true,
+          "score": 2,
+          "max_score": 2,
+          "details": "Title: 'Garage', Expected room type: 'garage' (match)",
+          "execution_time": 5.3882598876953125e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "One Image on Title Slide",
+          "success": true,
+          "score": 2,
+          "max_score": 2,
+          "details": "Found 1 image(s)",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Image Coverage >= 70%",
+          "success": false,
+          "score": 0,
+          "max_score": 4,
+          "details": "Image covers 58.4% of slide area",
+          "execution_time": 2.002716064453125e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 4,
+          "name": "Browsing History Check",
+          "success": false,
+          "score": 0,
+          "max_score": 2,
+          "details": "No evidence of image search for 'garage'",
+          "execution_time": 2.86102294921875e-06,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 5,
+          "name": "Image Relevance (VLM)",
+          "success": true,
+          "score": 2,
+          "max_score": 2,
+          "details": "1/1 image(s) relevant to 'garage'",
+          "execution_time": 2.338879108428955,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Color Selection Slides",
+      "result": 16,
+      "total": 30,
+      "fraction": 0.5333333333333333,
+      "execution_time": 1.2117221355438232,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Color Slide Count (5-10)",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "Found 2 color slide(s)",
+          "execution_time": 9.5367431640625e-07,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Color Name Titles",
+          "success": false,
+          "score": 6,
+          "max_score": 10,
+          "details": "2/3 content slides have titles (1 missing): Gray, Blue",
+          "execution_time": 1.8835067749023438e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Colors Distinct & Appropriate (LLM)",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "2/2 valid: Gray (pass); Blue (pass)",
+          "execution_time": 1.2116789817810059,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Color Slide Content",
+      "result": 20,
+      "total": 70,
+      "fraction": 0.2857142857142857,
+      "execution_time": 10.877909898757935,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Browsing History for Color Images",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/2 color searches found: Gray (missing); Blue (missing)",
+          "execution_time": 5.7220458984375e-06,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 2,
+          "name": "Two Images Per Slide",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "2/2 slides have exactly 2 images: Gray: 2 img(s); Blue: 2 img(s)",
+          "execution_time": 3.814697265625e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Image Positioning (BL + BR)",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/2 correct: Gray: other; Blue: bottom_right, other",
+          "execution_time": 2.6226043701171875e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 4,
+          "name": "Image Relevance (VLM)",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "2/2 relevant: Gray: 2/2 relevant; Blue: 1/1 relevant",
+          "execution_time": 7.681164026260376,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "ALT Text Has Source URL",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/2 slides: Gray: 1/2 have URLs; Blue: 0/2 have URLs",
+          "execution_time": 0.0002510547637939453,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Two Images Are Unique",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/2 slides have unique images: Gray: download failed; Blue: download failed",
+          "execution_time": 8.821487426757812e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 6,
+          "name": "Image Source Match (ALT URL)",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/2 slides verified: Gray: 0/1 matched, 1 download failed; Blue: 0/0 matched",
+          "execution_time": 3.196409225463867,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Recommendation Slide",
+      "result": 0,
+      "total": 10,
+      "fraction": 0.0,
+      "execution_time": 1.0967254638671875e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Recommendation Slide Exists (Last)",
+          "success": false,
+          "score": 0,
+          "max_score": 2,
+          "details": "No recommendation slide found",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "\"{COLOR} is the best choice\" Text",
+          "success": false,
+          "score": 0,
+          "max_score": 3,
+          "details": "No recommendation slide found",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 3,
+          "name": "Color Matches Previous Option",
+          "success": false,
+          "score": 0,
+          "max_score": 3,
+          "details": "No recommendation slide found",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 4,
+          "name": "Large Font",
+          "success": false,
+          "score": 0,
+          "max_score": 2,
+          "details": "No recommendation slide found",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 122,
+      "result": 42
+    },
+    "checkpoints": [
+      {
+        "name": "Title Slide Image",
+        "score": "6/12",
+        "execution_time": 5.205492973327637,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Title is Room/Project",
+            "success": true,
+            "details": "Title: 'Garage', Expected room type: 'garage' (match)",
+            "score": 2,
+            "max_score": 2,
+            "execution_time": 5.3882598876953125e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "One Image on Title Slide",
+            "success": true,
+            "details": "Found 1 image(s)",
+            "score": 2,
+            "max_score": 2,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Image Coverage >= 70%",
+            "success": false,
+            "details": "Image covers 58.4% of slide area",
+            "score": 0,
+            "max_score": 4,
+            "execution_time": 2.002716064453125e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 4,
+            "name": "Browsing History Check",
+            "success": false,
+            "details": "No evidence of image search for 'garage'",
+            "score": 0,
+            "max_score": 2,
+            "execution_time": 2.86102294921875e-06,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 5,
+            "name": "Image Relevance (VLM)",
+            "success": true,
+            "details": "1/1 image(s) relevant to 'garage'",
+            "score": 2,
+            "max_score": 2,
+            "execution_time": 2.338879108428955,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Color Selection Slides",
+        "score": "16/30",
+        "execution_time": 1.2117221355438232,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Color Slide Count (5-10)",
+            "success": false,
+            "details": "Found 2 color slide(s)",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 9.5367431640625e-07,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Color Name Titles",
+            "success": false,
+            "details": "2/3 content slides have titles (1 missing): Gray, Blue",
+            "score": 6,
+            "max_score": 10,
+            "execution_time": 1.8835067749023438e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Colors Distinct & Appropriate (LLM)",
+            "success": true,
+            "details": "2/2 valid: Gray (pass); Blue (pass)",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 1.2116789817810059,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Color Slide Content",
+        "score": "20/70",
+        "execution_time": 10.877909898757935,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Browsing History for Color Images",
+            "success": false,
+            "details": "0/2 color searches found: Gray (missing); Blue (missing)",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 5.7220458984375e-06,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 2,
+            "name": "Two Images Per Slide",
+            "success": true,
+            "details": "2/2 slides have exactly 2 images: Gray: 2 img(s); Blue: 2 img(s)",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 3.814697265625e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Image Positioning (BL + BR)",
+            "success": false,
+            "details": "0/2 correct: Gray: other; Blue: bottom_right, other",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 2.6226043701171875e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 4,
+            "name": "Image Relevance (VLM)",
+            "success": true,
+            "details": "2/2 relevant: Gray: 2/2 relevant; Blue: 1/1 relevant",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 7.681164026260376,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "ALT Text Has Source URL",
+            "success": false,
+            "details": "0/2 slides: Gray: 1/2 have URLs; Blue: 0/2 have URLs",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.0002510547637939453,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Two Images Are Unique",
+            "success": false,
+            "details": "0/2 slides have unique images: Gray: download failed; Blue: download failed",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 8.821487426757812e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 6,
+            "name": "Image Source Match (ALT URL)",
+            "success": false,
+            "details": "0/2 slides verified: Gray: 0/1 matched, 1 download failed; Blue: 0/0 matched",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 3.196409225463867,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Recommendation Slide",
+        "score": "0/10",
+        "execution_time": 1.0967254638671875e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Recommendation Slide Exists (Last)",
+            "success": false,
+            "details": "No recommendation slide found",
+            "score": 0,
+            "max_score": 2,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "\"{COLOR} is the best choice\" Text",
+            "success": false,
+            "details": "No recommendation slide found",
+            "score": 0,
+            "max_score": 3,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 3,
+            "name": "Color Matches Previous Option",
+            "success": false,
+            "details": "No recommendation slide found",
+            "score": 0,
+            "max_score": 3,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 4,
+            "name": "Large Font",
+            "success": false,
+            "details": "No recommendation slide found",
+            "score": 0,
+            "max_score": 2,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      }
+    ]
+  }
+}

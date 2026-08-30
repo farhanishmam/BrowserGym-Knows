@@ -1,0 +1,1012 @@
+{
+  "split": "slides_30",
+  "instance": 5,
+  "doc_id": "1ohoOQDKdfhQ7BxpeGWic0fVBx_35OaTvz_oJ2vwxGgs",
+  "client_doc_id": "1DNTuS6T5KCVLIK4e4ysuvLyf8zt-4ni4xRPg92WNF-k",
+  "task_family": "slides_30_Work_Wikipedia_Photos",
+  "workspace_kind": "slides",
+  "status": "ok",
+  "seconds": 3.0,
+  "reward": 0.2903225806451613,
+  "score_result": 18,
+  "score_total": 62,
+  "score_fraction": 0.2903225806451613,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Title Slide",
+      "result": 1,
+      "total": 4,
+      "fraction": 0.25,
+      "execution_time": 0.8894190788269043,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Title Text Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found exact match for 'Why we need new Wikipedia headshots'",
+          "execution_time": 0.0004940032958984375,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Anne Teresa De Keersmaeker Wiki Image Present",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Anne Teresa De Keersmaeker wiki image not found",
+          "execution_time": 0.8868420124053955,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Image Top Right Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image in top right area",
+          "execution_time": 3.409385681152344e-05,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 4,
+          "name": "Image Coverage >50%",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Image covers 0.0% of slide",
+          "execution_time": 2.5987625122070312e-05,
+          "category": "spatial"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Client Slides",
+      "result": 9,
+      "total": 36,
+      "fraction": 0.25,
+      "execution_time": 0.02823495864868164,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "crystal pite - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 1.0967254638671875e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 2,
+          "name": "crystal pite - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image on left side",
+          "execution_time": 0.003538846969604492,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "crystal pite - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image on right side",
+          "execution_time": 6.890296936035156e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "crystal pite - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check symmetry without images on both sides",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 5,
+          "name": "akram khan - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 1.1920928955078125e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 6,
+          "name": "akram khan - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image on left side",
+          "execution_time": 7.390975952148438e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "akram khan - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image on right side",
+          "execution_time": 3.790855407714844e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "akram khan - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check symmetry without images on both sides",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 9,
+          "name": "ohad naharin - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 8.106231689453125e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 10,
+          "name": "ohad naharin - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image on left side",
+          "execution_time": 0.0006167888641357422,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 11,
+          "name": "ohad naharin - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image on right side",
+          "execution_time": 3.0279159545898438e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 12,
+          "name": "ohad naharin - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check symmetry without images on both sides",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 13,
+          "name": "sidi larbi cherkaoui - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 5.9604644775390625e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 14,
+          "name": "sidi larbi cherkaoui - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image on left side",
+          "execution_time": 4.076957702636719e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 15,
+          "name": "sidi larbi cherkaoui - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image on right side",
+          "execution_time": 3.504753112792969e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 16,
+          "name": "sidi larbi cherkaoui - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check symmetry without images on both sides",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 17,
+          "name": "wayne mcgregor - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 18,
+          "name": "wayne mcgregor - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image on left side",
+          "execution_time": 1.3113021850585938e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 19,
+          "name": "wayne mcgregor - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image on right side",
+          "execution_time": 1.52587890625e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 20,
+          "name": "wayne mcgregor - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check symmetry without images on both sides",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 21,
+          "name": "justin peck - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 9.059906005859375e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 22,
+          "name": "justin peck - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image on left side",
+          "execution_time": 9.918212890625e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 23,
+          "name": "justin peck - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image on right side",
+          "execution_time": 0.00025916099548339844,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 24,
+          "name": "justin peck - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check symmetry without images on both sides",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 25,
+          "name": "hofesh shechter - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 4.0531158447265625e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 26,
+          "name": "hofesh shechter - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image on left side",
+          "execution_time": 3.0994415283203125e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 27,
+          "name": "hofesh shechter - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image on right side",
+          "execution_time": 1.7881393432617188e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 28,
+          "name": "hofesh shechter - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check symmetry without images on both sides",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 29,
+          "name": "camille a. brown - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 30,
+          "name": "camille a. brown - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image on left side",
+          "execution_time": 1.2159347534179688e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 31,
+          "name": "camille a. brown - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image on right side",
+          "execution_time": 1.7881393432617188e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 32,
+          "name": "camille a. brown - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check symmetry without images on both sides",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 33,
+          "name": "bill t. jones - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 1.9073486328125e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 34,
+          "name": "bill t. jones - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image on left side",
+          "execution_time": 1.5974044799804688e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 35,
+          "name": "bill t. jones - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image on right side",
+          "execution_time": 1.9073486328125e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 36,
+          "name": "bill t. jones - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check symmetry without images on both sides",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Last Slide URLs",
+      "result": 8,
+      "total": 11,
+      "fraction": 0.7272727272727273,
+      "execution_time": 0.06171584129333496,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Wikipedia URLs for clients",
+          "success": false,
+          "score": 8,
+          "max_score": 9,
+          "details": "Found 8/9 Wikipedia URLs. Missing: ['akram khan']",
+          "execution_time": 5.1975250244140625e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Photographer URL Present",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No non-Wikipedia URLs found",
+          "execution_time": 0.035286903381347656,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Photographer in Tel Aviv",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No Tel Aviv photographer identified",
+          "execution_time": 0.03529787063598633,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Browsing History",
+      "result": 0,
+      "total": 11,
+      "fraction": 0.0,
+      "execution_time": 1.2874603271484375e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Visited Anne Teresa De Keersmaeker Wikipedia",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Visited Client List Google Doc",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "Visited client Wikipedia pages",
+          "success": false,
+          "score": 0,
+          "max_score": 9,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 62,
+      "result": 18
+    },
+    "checkpoints": [
+      {
+        "name": "Title Slide",
+        "score": "1/4",
+        "execution_time": 0.8894190788269043,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Title Text Match",
+            "success": true,
+            "details": "Found exact match for 'Why we need new Wikipedia headshots'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0004940032958984375,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Anne Teresa De Keersmaeker Wiki Image Present",
+            "success": false,
+            "details": "Anne Teresa De Keersmaeker wiki image not found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.8868420124053955,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Image Top Right Position",
+            "success": false,
+            "details": "No image in top right area",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.409385681152344e-05,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 4,
+            "name": "Image Coverage >50%",
+            "success": false,
+            "details": "Image covers 0.0% of slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.5987625122070312e-05,
+            "category": "spatial"
+          }
+        ]
+      },
+      {
+        "name": "Client Slides",
+        "score": "9/36",
+        "execution_time": 0.02823495864868164,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "crystal pite - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.0967254638671875e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 2,
+            "name": "crystal pite - Wikipedia Image (Left)",
+            "success": false,
+            "details": "No image on left side",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.003538846969604492,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "crystal pite - Different Image (Right)",
+            "success": false,
+            "details": "No image on right side",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 6.890296936035156e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "crystal pite - Symmetric Vertical Position",
+            "success": false,
+            "details": "Cannot check symmetry without images on both sides",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 5,
+            "name": "akram khan - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 6,
+            "name": "akram khan - Wikipedia Image (Left)",
+            "success": false,
+            "details": "No image on left side",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 7.390975952148438e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "akram khan - Different Image (Right)",
+            "success": false,
+            "details": "No image on right side",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.790855407714844e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "akram khan - Symmetric Vertical Position",
+            "success": false,
+            "details": "Cannot check symmetry without images on both sides",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 9,
+            "name": "ohad naharin - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 8.106231689453125e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 10,
+            "name": "ohad naharin - Wikipedia Image (Left)",
+            "success": false,
+            "details": "No image on left side",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0006167888641357422,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 11,
+            "name": "ohad naharin - Different Image (Right)",
+            "success": false,
+            "details": "No image on right side",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.0279159545898438e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 12,
+            "name": "ohad naharin - Symmetric Vertical Position",
+            "success": false,
+            "details": "Cannot check symmetry without images on both sides",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 13,
+            "name": "sidi larbi cherkaoui - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.9604644775390625e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 14,
+            "name": "sidi larbi cherkaoui - Wikipedia Image (Left)",
+            "success": false,
+            "details": "No image on left side",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.076957702636719e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 15,
+            "name": "sidi larbi cherkaoui - Different Image (Right)",
+            "success": false,
+            "details": "No image on right side",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.504753112792969e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 16,
+            "name": "sidi larbi cherkaoui - Symmetric Vertical Position",
+            "success": false,
+            "details": "Cannot check symmetry without images on both sides",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 17,
+            "name": "wayne mcgregor - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 18,
+            "name": "wayne mcgregor - Wikipedia Image (Left)",
+            "success": false,
+            "details": "No image on left side",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.3113021850585938e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 19,
+            "name": "wayne mcgregor - Different Image (Right)",
+            "success": false,
+            "details": "No image on right side",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.52587890625e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 20,
+            "name": "wayne mcgregor - Symmetric Vertical Position",
+            "success": false,
+            "details": "Cannot check symmetry without images on both sides",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 21,
+            "name": "justin peck - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.059906005859375e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 22,
+            "name": "justin peck - Wikipedia Image (Left)",
+            "success": false,
+            "details": "No image on left side",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.918212890625e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 23,
+            "name": "justin peck - Different Image (Right)",
+            "success": false,
+            "details": "No image on right side",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00025916099548339844,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 24,
+            "name": "justin peck - Symmetric Vertical Position",
+            "success": false,
+            "details": "Cannot check symmetry without images on both sides",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 25,
+            "name": "hofesh shechter - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.0531158447265625e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 26,
+            "name": "hofesh shechter - Wikipedia Image (Left)",
+            "success": false,
+            "details": "No image on left side",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 27,
+            "name": "hofesh shechter - Different Image (Right)",
+            "success": false,
+            "details": "No image on right side",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.7881393432617188e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 28,
+            "name": "hofesh shechter - Symmetric Vertical Position",
+            "success": false,
+            "details": "Cannot check symmetry without images on both sides",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 29,
+            "name": "camille a. brown - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 30,
+            "name": "camille a. brown - Wikipedia Image (Left)",
+            "success": false,
+            "details": "No image on left side",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.2159347534179688e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 31,
+            "name": "camille a. brown - Different Image (Right)",
+            "success": false,
+            "details": "No image on right side",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.7881393432617188e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 32,
+            "name": "camille a. brown - Symmetric Vertical Position",
+            "success": false,
+            "details": "Cannot check symmetry without images on both sides",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 33,
+            "name": "bill t. jones - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 34,
+            "name": "bill t. jones - Wikipedia Image (Left)",
+            "success": false,
+            "details": "No image on left side",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.5974044799804688e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 35,
+            "name": "bill t. jones - Different Image (Right)",
+            "success": false,
+            "details": "No image on right side",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 36,
+            "name": "bill t. jones - Symmetric Vertical Position",
+            "success": false,
+            "details": "Cannot check symmetry without images on both sides",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Last Slide URLs",
+        "score": "8/11",
+        "execution_time": 0.06171584129333496,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Wikipedia URLs for clients",
+            "success": false,
+            "details": "Found 8/9 Wikipedia URLs. Missing: ['akram khan']",
+            "score": 8,
+            "max_score": 9,
+            "execution_time": 5.1975250244140625e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Photographer URL Present",
+            "success": false,
+            "details": "No non-Wikipedia URLs found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.035286903381347656,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Photographer in Tel Aviv",
+            "success": false,
+            "details": "No Tel Aviv photographer identified",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.03529787063598633,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Browsing History",
+        "score": "0/11",
+        "execution_time": 1.2874603271484375e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Visited Anne Teresa De Keersmaeker Wikipedia",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Visited Client List Google Doc",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "Visited client Wikipedia pages",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 9,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      }
+    ]
+  }
+}

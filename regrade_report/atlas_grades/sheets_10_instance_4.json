@@ -1,0 +1,649 @@
+{
+  "split": "sheets_10",
+  "instance": 4,
+  "doc_id": "15vJPZOU81y_H3tOu1k8Ar7KB1UDcD5LxOCIlawooL40",
+  "client_doc_id": null,
+  "task_family": "sheets_10_paper_sorting",
+  "workspace_kind": "sheets",
+  "status": "ok",
+  "seconds": 0.7,
+  "reward": 0.16167664670658682,
+  "score_result": 27,
+  "score_total": 167,
+  "score_fraction": 0.16167664670658682,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Spreadsheet Structure",
+      "result": 7,
+      "total": 7,
+      "fraction": 1.0,
+      "execution_time": 0.03192496299743652,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Title Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column: 'Title'",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Authors Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column: 'Authors'",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Abstract Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column: 'Abstract'",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "arXiv Link Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column: 'arXiv Link'",
+          "execution_time": 0.0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "Drive Link Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column: 'Drive PDF Link'",
+          "execution_time": 0.0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Figure 1 Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column: 'Figure'",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "New Papers Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column: 'New'",
+          "execution_time": 0.0,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Original Papers Validation",
+      "result": 19,
+      "total": 45,
+      "fraction": 0.4222222222222222,
+      "execution_time": 0.01909923553466797,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Titles Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "4/5 titles match",
+          "execution_time": 0.019082069396972656,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "Authors Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "4/5 author lists match",
+          "execution_time": 0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Abstracts Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "3/5 abstracts match",
+          "execution_time": 0,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 4,
+          "name": "arXiv Links Valid",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "4/5 arXiv links valid",
+          "execution_time": 0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "Drive Links Valid",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "0/5 Drive links valid",
+          "execution_time": 0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Figure 1 Images",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "0/4 figures correct (0/10)",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 7,
+          "name": "Checkbox Unchecked",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "4/5 original papers have unchecked checkbox",
+          "execution_time": 0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "arXiv URLs Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "New Papers Discovery",
+      "result": 0,
+      "total": 5,
+      "fraction": 0.0,
+      "execution_time": 0.0008668899536132812,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Paper Coverage",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "0/5 original papers have enough new papers. Missing: VQDNA: Unleashing the Power of...: found 0, need 3; SpaDiT: Diffusion Transformer ...: found 0, need 1; A Review of Graph Neural Netwo...: found 0, need 3; PerturBench: Benchmarking Mach...: found 0, need 3; SGNet: Folding Symmetrical Pro...: found 0, need 3",
+          "execution_time": 0.0008649826049804688,
+          "category": "fuzzy_match"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "New Papers Validation",
+      "result": 0,
+      "total": 98,
+      "fraction": 0.0,
+      "execution_time": 0.00018405914306640625,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Titles Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "0/13 - No new papers found",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 2,
+          "name": "Authors Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "0/13 - No new papers found",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 3,
+          "name": "Abstracts Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "0/13 - No new papers found",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 4,
+          "name": "arXiv Links Valid",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "0/13 - No new papers found",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 5,
+          "name": "Drive Links Valid",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "0/13 - No new papers found",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 6,
+          "name": "Figure 1 Images",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "0/13 - No new papers found",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 7,
+          "name": "Checkbox Checked",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "0/13 - No new papers found",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 8,
+          "name": "arXiv URLs Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "0/13 - No new papers found",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Formatting & Organization",
+      "result": 1,
+      "total": 12,
+      "fraction": 0.08333333333333333,
+      "execution_time": 6.771087646484375e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Yellow Highlighting",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "0/1 correct yellow rows (0/10)",
+          "execution_time": 5.0067901611328125e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "Row Grouping",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Colors are properly grouped: set()",
+          "execution_time": 7.152557373046875e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Text Overflow",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "25/30 cells have hidden/clipped text",
+          "execution_time": 3.4809112548828125e-05,
+          "category": "spatial"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 167,
+      "result": 27
+    },
+    "checkpoints": [
+      {
+        "name": "Spreadsheet Structure",
+        "score": "7/7",
+        "execution_time": 0.03192496299743652,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Title Column",
+            "success": true,
+            "details": "Found column: 'Title'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Authors Column",
+            "success": true,
+            "details": "Found column: 'Authors'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Abstract Column",
+            "success": true,
+            "details": "Found column: 'Abstract'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "arXiv Link Column",
+            "success": true,
+            "details": "Found column: 'arXiv Link'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "Drive Link Column",
+            "success": true,
+            "details": "Found column: 'Drive PDF Link'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Figure 1 Column",
+            "success": true,
+            "details": "Found column: 'Figure'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "New Papers Column",
+            "success": true,
+            "details": "Found column: 'New'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Original Papers Validation",
+        "score": "19/45",
+        "execution_time": 0.01909923553466797,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Titles Match",
+            "success": false,
+            "details": "4/5 titles match",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.019082069396972656,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "Authors Match",
+            "success": false,
+            "details": "4/5 author lists match",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Abstracts Match",
+            "success": false,
+            "details": "3/5 abstracts match",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 4,
+            "name": "arXiv Links Valid",
+            "success": false,
+            "details": "4/5 arXiv links valid",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "Drive Links Valid",
+            "success": false,
+            "details": "0/5 Drive links valid",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Figure 1 Images",
+            "success": false,
+            "details": "0/4 figures correct (0/10)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 7,
+            "name": "Checkbox Unchecked",
+            "success": false,
+            "details": "4/5 original papers have unchecked checkbox",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "arXiv URLs Visited",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "New Papers Discovery",
+        "score": "0/5",
+        "execution_time": 0.0008668899536132812,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Paper Coverage",
+            "success": false,
+            "details": "0/5 original papers have enough new papers. Missing: VQDNA: Unleashing the Power of...: found 0, need 3; SpaDiT: Diffusion Transformer ...: found 0, need 1; A Review of Graph Neural Netwo...: found 0, need 3; PerturBench: Benchmarking Mach...: found 0, need 3; SGNet: Folding Symmetrical Pro...: found 0, need 3",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0008649826049804688,
+            "category": "fuzzy_match"
+          }
+        ]
+      },
+      {
+        "name": "New Papers Validation",
+        "score": "0/98",
+        "execution_time": 0.00018405914306640625,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Titles Match",
+            "success": false,
+            "details": "0/13 - No new papers found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 2,
+            "name": "Authors Match",
+            "success": false,
+            "details": "0/13 - No new papers found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 3,
+            "name": "Abstracts Match",
+            "success": false,
+            "details": "0/13 - No new papers found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 4,
+            "name": "arXiv Links Valid",
+            "success": false,
+            "details": "0/13 - No new papers found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 5,
+            "name": "Drive Links Valid",
+            "success": false,
+            "details": "0/13 - No new papers found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 6,
+            "name": "Figure 1 Images",
+            "success": false,
+            "details": "0/13 - No new papers found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 7,
+            "name": "Checkbox Checked",
+            "success": false,
+            "details": "0/13 - No new papers found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 8,
+            "name": "arXiv URLs Visited",
+            "success": false,
+            "details": "0/13 - No new papers found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Formatting & Organization",
+        "score": "1/12",
+        "execution_time": 6.771087646484375e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Yellow Highlighting",
+            "success": false,
+            "details": "0/1 correct yellow rows (0/10)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 5.0067901611328125e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "Row Grouping",
+            "success": true,
+            "details": "Colors are properly grouped: set()",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.152557373046875e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Text Overflow",
+            "success": false,
+            "details": "25/30 cells have hidden/clipped text",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.4809112548828125e-05,
+            "category": "spatial"
+          }
+        ]
+      }
+    ]
+  }
+}

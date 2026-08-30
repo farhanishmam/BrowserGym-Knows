@@ -1,0 +1,474 @@
+<title>Knows Regrade Scorecard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@600&display=swap">
+<style id="css">
+:root{
+  color-scheme: light;
+  --plane:#f5f7f9; --surface:#ffffff; --surface-2:#fafbfc;
+  --ink:#10151a; --ink-2:#4d5866; --ink-3:#7f8a97;
+  --rule:#e3e7ec; --rule-2:#ccd4dd;
+  --accent:#2a78d6; --accent-2:#1c5cab;
+  --good:#0ca30c; --warn:#fab219; --crit:#d03b3b;
+  --z:#edf0f3; --z-ink:#8c96a2;
+  --s1:#cde2fb; --s2:#b7d3f6; --s3:#9ec5f4; --s4:#6da7ec;
+  --s5:#3987e5; --s6:#256abf; --s7:#104281;
+  --s-lo-ink:#12304f; --s-hi-ink:#ffffff;
+  --s1i:var(--s-lo-ink); --s2i:var(--s-lo-ink); --s3i:var(--s-lo-ink); --s4i:var(--s-lo-ink);
+  --s5i:var(--s-hi-ink); --s6i:var(--s-hi-ink); --s7i:var(--s-hi-ink);
+  --shadow:0 1px 2px rgba(16,21,26,.05), 0 8px 24px -16px rgba(16,21,26,.28);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme: dark;
+    --plane:#0b0d0f; --surface:#14181b; --surface-2:#191e22;
+    --ink:#f2f5f8; --ink-2:#b4bfca; --ink-3:#818d9a;
+    --rule:#242b31; --rule-2:#333c45;
+    --accent:#3987e5; --accent-2:#6da7ec;
+    --z:#1d2226; --z-ink:#79838f;
+    --s1:#102f5a; --s2:#153f6d; --s3:#1c5cab; --s4:#2568bd;
+    --s5:#3987e5; --s6:#6da7ec; --s7:#9ec5f4;
+    --s-lo-ink:#eaf2fd; --s-hi-ink:#08203c;
+    --s1i:var(--s-lo-ink); --s2i:var(--s-lo-ink); --s3i:var(--s-lo-ink);
+    --s4i:var(--s-lo-ink); --s5i:var(--s-lo-ink);
+    --s6i:var(--s-hi-ink); --s7i:var(--s-hi-ink);
+    --shadow:0 1px 2px rgba(0,0,0,.5), 0 8px 24px -16px rgba(0,0,0,.8);
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme: dark;
+  --plane:#0b0d0f; --surface:#14181b; --surface-2:#191e22;
+  --ink:#f2f5f8; --ink-2:#b4bfca; --ink-3:#818d9a;
+  --rule:#242b31; --rule-2:#333c45;
+  --accent:#3987e5; --accent-2:#6da7ec;
+  --z:#1d2226; --z-ink:#79838f;
+  --s1:#102f5a; --s2:#153f6d; --s3:#1c5cab; --s4:#2568bd;
+  --s5:#3987e5; --s6:#6da7ec; --s7:#9ec5f4;
+  --s-lo-ink:#eaf2fd; --s-hi-ink:#08203c;
+  --s1i:var(--s-lo-ink); --s2i:var(--s-lo-ink); --s3i:var(--s-lo-ink);
+  --s4i:var(--s-lo-ink); --s5i:var(--s-lo-ink);
+  --s6i:var(--s-hi-ink); --s7i:var(--s-hi-ink);
+  --shadow:0 1px 2px rgba(0,0,0,.5), 0 8px 24px -16px rgba(0,0,0,.8);
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--plane); color:var(--ink);
+  font-family:"IBM Plex Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size:15px; line-height:1.55; -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4{text-wrap:balance; margin:0}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--accent); outline-offset:2px; border-radius:3px}
+
+.mono{font-family:"IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace}
+.eyebrow{
+  font-family:"IBM Plex Mono", ui-monospace, monospace; font-size:11px;
+  letter-spacing:.13em; text-transform:uppercase; color:var(--ink-3); margin:0;
+}
+
+/* ---------- shell ---------- */
+.wrap{max-width:1240px; margin:0 auto; padding:0 24px 96px}
+.layout{display:grid; grid-template-columns:212px minmax(0,1fr); gap:40px; align-items:start}
+@media (max-width:940px){ .layout{grid-template-columns:1fr; gap:24px} }
+
+/* ---------- masthead ---------- */
+.mast{padding:56px 0 28px; border-bottom:1px solid var(--rule)}
+.mast h1{
+  font-family:"IBM Plex Serif", Georgia, serif; font-weight:600;
+  font-size:clamp(30px,4.4vw,46px); line-height:1.08; letter-spacing:-.018em; margin:12px 0 0;
+}
+.mast .lede{color:var(--ink-2); font-size:17px; max-width:64ch; margin:14px 0 0}
+.meta{display:flex; flex-wrap:wrap; gap:8px 10px; margin:22px 0 0; padding:0; list-style:none}
+.meta li{
+  font-family:"IBM Plex Mono", monospace; font-size:11.5px; color:var(--ink-2);
+  background:var(--surface); border:1px solid var(--rule); border-radius:999px; padding:4px 11px;
+}
+.meta b{color:var(--ink); font-weight:600}
+
+/* ---------- nav rail ---------- */
+.rail{position:sticky; top:16px; max-height:calc(100vh - 32px); overflow-y:auto; padding:20px 0}
+@media (max-width:940px){ .rail{position:static; max-height:none} }
+.navgroup + .navgroup{margin-top:18px}
+.navhead{
+  font-family:"IBM Plex Mono", monospace; font-size:10.5px; letter-spacing:.14em;
+  text-transform:uppercase; color:var(--ink-3); margin:0 0 8px;
+}
+.navlinks{display:flex; flex-direction:column; gap:1px}
+@media (max-width:940px){ .navlinks{flex-direction:row; flex-wrap:wrap; gap:6px} }
+.navlinks a{
+  font-size:13px; color:var(--ink-2); padding:3px 8px; border-radius:5px;
+  border-left:2px solid transparent;
+}
+.navlinks a:hover{background:var(--surface); color:var(--ink); text-decoration:none; border-left-color:var(--accent)}
+
+/* ---------- generic blocks ---------- */
+section.block{margin:46px 0 0}
+section.block > h2{
+  font-family:"IBM Plex Serif", Georgia, serif; font-weight:600;
+  font-size:23px; letter-spacing:-.01em; margin:0 0 6px;
+}
+section.block > .sub{color:var(--ink-2); margin:0 0 20px; max-width:66ch; font-size:14.5px}
+
+.card{background:var(--surface); border:1px solid var(--rule); border-radius:10px; box-shadow:var(--shadow)}
+
+/* ---------- tiles ---------- */
+.tiles{display:grid; grid-template-columns:repeat(auto-fit,minmax(168px,1fr)); gap:12px}
+.tile{padding:16px 18px}
+.tile .k{font-family:"IBM Plex Mono",monospace; font-size:10.5px; letter-spacing:.12em;
+  text-transform:uppercase; color:var(--ink-3); margin:0}
+.tile .v{font-size:30px; font-weight:600; letter-spacing:-.02em; margin:6px 0 0; line-height:1}
+.tile .n{font-size:12.5px; color:var(--ink-2); margin:6px 0 0}
+
+/* ---------- rollup bars ---------- */
+.rollup{padding:6px 18px 16px}
+.rrow{display:grid; grid-template-columns:88px 152px minmax(80px,1fr) 132px; gap:12px;
+  align-items:center; padding:9px 0; border-bottom:1px solid var(--rule)}
+@media (max-width:620px){ .rrow{grid-template-columns:72px 120px minmax(60px,1fr) 108px; gap:8px} }
+.rrow:last-child{border-bottom:0}
+.rrow .rl{font-size:12.5px; color:var(--ink-2); white-space:nowrap}
+.rrow .rm{font-size:13.5px; font-weight:600; white-space:nowrap}
+.bar{height:9px; background:var(--z); border-radius:5px; overflow:hidden}
+.bar span{display:block; height:100%; background:var(--accent); border-radius:5px}
+.rrow.stale .bar span{background:var(--ink-3)}
+.rrow .rv{font-family:"IBM Plex Mono",monospace; font-size:12px; text-align:right;
+  font-variant-numeric:tabular-nums; color:var(--ink-2); white-space:nowrap}
+.rrow .rv b{color:var(--ink); font-weight:600}
+
+/* ---------- notes ---------- */
+.notes{display:grid; gap:10px}
+.note{display:grid; grid-template-columns:auto minmax(0,1fr); gap:12px; padding:14px 16px; align-items:start}
+.note .dot{width:9px; height:9px; border-radius:50%; margin-top:6px}
+.note.good .dot{background:var(--good)} .note.warn .dot{background:var(--warn)}
+.note.crit .dot{background:var(--crit)} .note.info .dot{background:var(--accent)}
+.note h4{font-size:14.5px; margin:0 0 3px; font-weight:600}
+.note p{margin:0; font-size:13.5px; color:var(--ink-2)}
+.note code{font-family:"IBM Plex Mono",monospace; font-size:12.5px;
+  background:var(--surface-2); border:1px solid var(--rule); border-radius:4px; padding:1px 5px}
+
+/* ---------- scale legend ---------- */
+.scale{display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin:0 0 18px;
+  font-family:"IBM Plex Mono",monospace; font-size:11px; color:var(--ink-3)}
+.swatches{display:flex; gap:2px}
+.sw{width:26px; height:14px; border-radius:2px}
+
+/* ---------- task sections ---------- */
+.task{margin:38px 0 0; scroll-margin-top:16px}
+.taskhead{display:flex; align-items:baseline; gap:10px; padding:0 0 10px;
+  border-bottom:2px solid var(--rule-2)}
+.taskhead h3{font-family:"IBM Plex Serif",Georgia,serif; font-size:20px; font-weight:600}
+.taskhead .fam{font-family:"IBM Plex Mono",monospace; font-size:10.5px; letter-spacing:.12em;
+  text-transform:uppercase; color:var(--ink-3); margin:0}
+.legend{margin:12px 0 0; font-size:13px}
+.legend summary{cursor:pointer; color:var(--ink-2); font-size:12.5px;
+  font-family:"IBM Plex Mono",monospace}
+.legend ul{margin:10px 0 0; padding:0 0 0 2px; list-style:none; display:grid; gap:4px}
+.legend li{font-size:13px; color:var(--ink-2)}
+.cpkey{font-family:"IBM Plex Mono",monospace; font-size:11px; color:var(--accent-2);
+  background:var(--surface-2); border:1px solid var(--rule); border-radius:4px;
+  padding:1px 5px; margin-right:6px}
+
+.insts{display:grid; gap:16px; margin:16px 0 0}
+@media (min-width:1080px){ .insts{grid-template-columns:1fr 1fr} }
+.inst{margin:0; background:var(--surface); border:1px solid var(--rule);
+  border-radius:10px; box-shadow:var(--shadow); overflow:hidden}
+.inst figcaption{font-family:"IBM Plex Mono",monospace; font-size:11px; letter-spacing:.1em;
+  text-transform:uppercase; color:var(--ink-3); padding:11px 14px 9px;
+  border-bottom:1px solid var(--rule); background:var(--surface-2)}
+.scroll{overflow-x:auto}
+
+table{border-collapse:separate; border-spacing:0; width:100%; font-size:13px}
+th,td{padding:5px 7px; text-align:center; white-space:nowrap}
+thead th{font-family:"IBM Plex Mono",monospace; font-size:10.5px; font-weight:500;
+  color:var(--ink-3); letter-spacing:.06em; border-bottom:1px solid var(--rule)}
+th.obs{width:76px; text-align:left; font-family:"IBM Plex Mono",monospace; font-size:10.5px;
+  letter-spacing:.08em; text-transform:uppercase; color:var(--ink-3);
+  vertical-align:middle; border-right:1px solid var(--rule); padding-left:14px}
+th.mdl{width:92px; text-align:left; font-weight:500; color:var(--ink-2); font-size:12.5px}
+tr.maxrow th{text-align:right; padding-right:10px; font-family:"IBM Plex Mono",monospace;
+  font-size:10.5px; color:var(--ink-3); letter-spacing:.06em}
+td.mx{font-family:"IBM Plex Mono",monospace; font-size:11px; color:var(--ink-3);
+  font-variant-numeric:tabular-nums; border-bottom:1px solid var(--rule)}
+tbody td{font-family:"IBM Plex Mono",monospace; font-variant-numeric:tabular-nums;
+  font-size:12.5px; border-bottom:1px solid var(--rule)}
+tbody tr:last-child td, tbody tr:last-child th{border-bottom:0}
+tbody th{border-bottom:1px solid var(--rule)}
+td.c, td.tot{border-radius:0}
+td.tot{font-weight:600; border-left:1px solid var(--rule)}
+td.na{color:var(--ink-3); background:transparent}
+td.z{background:var(--z); color:var(--z-ink)}
+td.s1{background:var(--s1); color:var(--s1i)} td.s2{background:var(--s2); color:var(--s2i)}
+td.s3{background:var(--s3); color:var(--s3i)} td.s4{background:var(--s4); color:var(--s4i)}
+td.s5{background:var(--s5); color:var(--s5i)} td.s6{background:var(--s6); color:var(--s6i)}
+td.s7{background:var(--s7); color:var(--s7i)}
+td.mm{box-shadow:inset 0 0 0 1.5px var(--warn)}
+/* an empty or absent document reads as "nothing was produced", never as a score */
+td.flag{background:repeating-linear-gradient(135deg,var(--z),var(--z) 4px,
+  transparent 4px,transparent 8px); color:var(--ink-3); font-size:14px; font-weight:600}
+td.tot.flag{color:var(--ink-2)}
+.rowmark{color:var(--ink-3); font-weight:600; margin-left:4px; font-size:13px}
+.flagkey{font-family:"IBM Plex Mono",monospace; font-size:14px; font-weight:600;
+  color:var(--ink-2); border:1px solid var(--rule); border-radius:4px;
+  background:var(--surface); padding:0 7px; line-height:18px; display:inline-block}
+.tag{font-family:"IBM Plex Mono",monospace; font-size:9.5px; letter-spacing:.06em;
+  text-transform:uppercase; border-radius:3px; padding:1px 4px; margin-left:4px;
+  border:1px solid var(--rule-2); color:var(--ink-3); white-space:nowrap;
+  display:inline-block; vertical-align:1px}
+
+/* ---------- swings table ---------- */
+.plain{width:100%; font-size:13px}
+.plain th{text-align:left; font-family:"IBM Plex Mono",monospace; font-size:10.5px;
+  letter-spacing:.08em; text-transform:uppercase; color:var(--ink-3);
+  border-bottom:1px solid var(--rule); padding:8px 10px}
+.plain td{text-align:left; padding:7px 10px; border-bottom:1px solid var(--rule);
+  color:var(--ink-2); white-space:nowrap}
+.plain td.num{font-family:"IBM Plex Mono",monospace; font-variant-numeric:tabular-nums; text-align:right}
+.up{color:var(--good); font-weight:600} .down{color:var(--crit); font-weight:600}
+.plain tr:last-child td{border-bottom:0}
+
+footer{margin:56px 0 0; padding:22px 0 0; border-top:1px solid var(--rule);
+  font-size:12.5px; color:var(--ink-3)}
+@media (prefers-reduced-motion: reduce){ *{animation:none !important; transition:none !important} }
+
+/* ---------- editing ---------- */
+.bar-save{position:sticky; top:0; z-index:20; display:flex; align-items:center; gap:12px;
+  padding:10px 14px; margin:0 0 18px; background:var(--surface);
+  border:1px solid var(--rule); border-radius:10px; box-shadow:var(--shadow)}
+.bar-save .msg{font-size:13px; color:var(--ink-2); flex:1}
+.bar-save .msg b{color:var(--ink)}
+button.act{font:600 13px/1 "IBM Plex Sans",sans-serif; padding:9px 15px; border-radius:7px;
+  border:1px solid var(--accent); background:var(--accent); color:#fff; cursor:pointer}
+button.act[disabled]{opacity:.4; cursor:default}
+button.ghost{background:transparent; color:var(--ink-2); border-color:var(--rule-2)}
+td.c[contenteditable]{cursor:text; outline:none}
+td.c[contenteditable]:focus{box-shadow:inset 0 0 0 2px var(--accent); background:var(--surface)}
+
+td.bad{box-shadow:inset 0 0 0 2px var(--crit)}
+.tag.prev{border-color:var(--accent); color:var(--accent-2)}
+.ro-note{font-size:12.5px; color:var(--ink-3)}
+</style>
+<div id="app-root"></div>
+<script id="state" type="application/json">{"tasks":[{"t":"Docs-1","f":"docs","i":[{"n":1,"s":[[1,"Contact Information",6],[2,"Logo Image",2],[3,"Signature Image",2]],"v":[[6,1,2],[6,0,0],[3,1,2],[5,2,0],[6,2,0],[6,2,2],[3,0,2]],"d":["unknown","ok","ok","ok","ok","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false],[false,false,false],[false,false,false],[false,false,false],[false,false,false],[false,false,false],[false,false,false]]},{"n":2,"s":[[1,"Contact Information",6],[2,"Logo Image",2],[3,"Signature Image",2]],"v":[[0,1,2],[3,0,0],[6,0,2],[5,0,2],[3,2,1],[6,2,2],[1,0,2]],"d":["unknown","ok","ok","ok","ok","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false],[false,false,false],[false,false,false],[false,false,false],[false,false,false],[false,false,false],[false,false,false]]},{"n":3,"s":[[1,"Contact Information",8],[2,"Logo Image",2],[3,"Signature Image",2]],"v":[[6,0,0],[3,0,1],[6,0,0],[5,0,0],[5,2,2],[6,0,1],[2,0,0]],"d":["unknown","ok","ok","ok","ok","ok","ok"],"m":[false,true,false,false,true,false,false],"nh":[[false,false,false],[false,false,false],[false,false,false],[false,false,false],[],[false,false,false],[false,false,false]]},{"n":4,"s":[[1,"Contact Information",8],[2,"Logo Image",2],[3,"Signature Image",2]],"v":[[6,2,2],[7,2,0],[0,0,2],[6,0,0],[5,0,2],[8,2,2],[2,1,0]],"d":["unknown","ok","ok","ok","ok","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false],[false,false,false],[false,false,false],[false,false,false],[false,false,false],[false,false,false],[false,false,false]]},{"n":5,"s":[[1,"Contact Information",8],[2,"Logo Image",2],[3,"Signature Image",2]],"v":[[6,0,0],[0,0,0],[6,1,1],[3,1,2],[6,0,0],[4,0,2],[0,0,1]],"d":["unknown","ok","ok","ok","ok","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false],[false,false,false],[false,false,false],[false,false,false],[false,false,false],[false,false,false],[false,false,false]]}]},{"t":"Docs-5","f":"docs","i":[{"n":1,"s":[[1,"Paper Research and Documentation",2],[2,"Paper Requirements Validation",10],[3,"Document Structure Validation",20],[4,"Domain Relevance Validation",5]],"v":[[2,7,10,5],[2,3,8,2],[1,6,20,4],[2,6,10,5],[1,8,12,5],[1,8,20,4],[2,8,14,5]],"d":["ok","ok","ok","ok","ok","ok","ok"],"m":[true,true,true,true,true,true,true],"nh":[[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[],[true,false,false,false],[false,false,false,false]]},{"n":2,"s":[[1,"Paper Research and Documentation",2],[2,"Paper Requirements Validation",10],[3,"Document Structure Validation",20],[4,"Domain Relevance Validation",5]],"v":[[2,9,12,5],[1,10,12,5],[1,6,20,5],[2,9,12,5],[1,8,20,5],[2,9,20,5],[2,6,20,5]],"d":["ok","ok","ok","ok","ok","ok","ok"],"m":[true,true,true,true,true,true,true],"nh":[[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[],[true,false,false,false],[false,false,false,false]]},{"n":3,"s":[[1,"Paper Research and Documentation",2],[2,"Paper Requirements Validation",10],[3,"Document Structure Validation",20],[4,"Domain Relevance Validation",5]],"v":[[2,9,10,5],[1,0,0,0],[2,8,20,5],[2,9,20,5],[1,8,20,5],[2,10,16,5],[2,10,20,5]],"d":["ok","ok","ok","ok","ok","ok","ok"],"m":[true,true,true,true,true,true,true],"nh":[[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[],[true,false,false,false],[false,false,false,false]]},{"n":4,"s":[[1,"Paper Research and Documentation",2],[2,"Paper Requirements Validation",10],[3,"Document Structure Validation",20],[4,"Domain Relevance Validation",5]],"v":[[1,7,7,4],[1,10,12,5],[1,5,9,3],[1,5,5,3],[2,10,20,5],[2,10,20,5],[2,8,8,4]],"d":["ok","ok","ok","ok","ok","ok","ok"],"m":[true,true,true,true,true,true,true],"nh":[[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[],[true,false,false,false],[false,false,false,false]]},{"n":5,"s":[[1,"Paper Research and Documentation",2],[2,"Paper Requirements Validation",10],[3,"Document Structure Validation",20],[4,"Domain Relevance Validation",5]],"v":[[0,4,10,5],[0,0,0,0],[1,5,20,5],[1,5,20,5],[1,3,20,4],[2,4,16,4],[1,1,4,1]],"d":["ok","ok","ok","ok","ok","ok","ok"],"m":[false,true,true,true,true,true,true],"nh":[[false,false,false,false],[false,false,false,false],[],[false,false,false,false],[],[true,false,false,false],[]]}]},{"t":"Docs-11","f":"docs","i":[{"n":1,"s":[[1,"Original Recipe Page",10],[2,"Additional Recipe Pages Formatting",24],[3,"Additional Recipe Pages Content",15],[4,"Websites Visited Check",4]],"v":[[1,6,0,0],[0,0,0,0],[2,10,0,0],[3,6,0,0],[5,8,4,0],[7,21,8,0],[5,6,5,2]],"d":["ok","ok","ok","ok","ok","ok","ok"],"m":[false,true,false,false,true,false,true],"nh":[[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,true],[false,false,false,false]]},{"n":2,"s":[[1,"Original Recipe Page",10],[2,"Additional Recipe Pages Formatting",24],[3,"Additional Recipe Pages Content",15],[4,"Websites Visited Check",4]],"v":[[0,0,0,0],[4,0,0,0],[2,0,0,0],[2,7,0,0],[2,5,3,0],[8,17,3,0],[5,7,4,2]],"d":["ok","ok","ok","ok","ok","ok","ok"],"m":[false,false,false,false,true,false,true],"nh":[[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,true],[false,false,false,false]]},{"n":3,"s":[[1,"Original Recipe Page",10],[2,"Additional Recipe Pages Formatting",32],[3,"Additional Recipe Pages Content",15],[4,"Websites Visited Check",4]],"v":[[3,14,1,0],[4,0,0,0],[3,19,1,0],[2,0,0,0],[4,18,3,0],[9,27,6,0],[2,8,0,1]],"d":["ok","ok","ok","ok","ok","ok","ok"],"m":[false,false,false,false,true,false,true],"nh":[[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,true],[false,false,false,false]]},{"n":4,"s":[[1,"Original Recipe Page",10],[2,"Additional Recipe Pages Formatting",24],[3,"Additional Recipe Pages Content",15],[4,"Websites Visited Check",4]],"v":[[3,9,1,0],[0,0,0,0],[4,12,0,0],[4,9,0,0],[4,9,0,0],[8,21,8,0],[0,0,0,1]],"d":["ok","ok","ok","ok","ok","ok","ok"],"m":[false,false,false,false,true,false,true],"nh":[[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,true],[false,false,false,false]]},{"n":5,"s":[[1,"Original Recipe Page",10],[2,"Additional Recipe Pages Formatting",40],[3,"Additional Recipe Pages Content",25],[4,"Websites Visited Check",6]],"v":[[1,15,0,0],[2,0,0,0],[4,23,3,0],[1,18,14,0],[4,21,5,0],[5,25,4,0],[3,23,3,2]],"d":["ok","ok","ok","ok","ok","ok","ok"],"m":[false,false,false,false,true,false,true],"nh":[[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,true],[false,false,false,false]]}]},{"t":"Docs-31","f":"docs","i":[{"n":1,"s":[[1,"Related Topics",15],[2,"Website URLs Match",45],[3,"Website Facts are Valid",35],[4,"Color-Coded Summary Facts",20],[5,"Topic Images",20],[6,"Lesson Summary",10]],"v":[[15,32,29,12,8,10],[0,0,0,0,0,0],[10,5,0,2,5,10],[0,0,0,0,0,0],[9,5,0,0,0,10],[15,31,35,11,20,10],[15,35,27,12,0,10]],"d":["ok","ok","ok","ok","ok","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false]]},{"n":2,"s":[[1,"Related Topics",15],[2,"Website URLs Match",45],[3,"Website Facts are Valid",35],[4,"Color-Coded Summary Facts",20],[5,"Topic Images",20],[6,"Lesson Summary",10]],"v":[[0,0,0,0,0,0],[0,0,0,0,0,0],[9,5,0,0,5,10],[0,0,0,0,0,0],[10,15,0,0,0,10],[15,35,33,16,20,10],[15,28,27,4,0,3]],"d":["ok","ok","ok","ok","ok","ok","ok"],"m":[false,false,false,false,true,false,false],"nh":[[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[],[false,false,false,false,false,false],[false,false,false,false,false,false]]},{"n":3,"s":[[1,"Related Topics",15],[2,"Website URLs Match",45],[3,"Website Facts are Valid",35],[4,"Color-Coded Summary Facts",20],[5,"Topic Images",20],[6,"Lesson Summary",10]],"v":[[0,0,0,0,0,0],[0,0,0,0,0,0],[0,0,0,0,0,0],[15,32,32,9,5,10],[14,35,35,7,0,10],[12,32,29,0,13,10],[15,33,35,13,20,10]],"d":["ok","ok","ok","ok","ok","ok","ok"],"m":[false,false,false,false,true,false,false],"nh":[[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[],[false,false,false,false,false,false],[false,false,false,false,false,false]]},{"n":4,"s":[[1,"Related Topics",15],[2,"Website URLs Match",45],[3,"Website Facts are Valid",35],[4,"Color-Coded Summary Facts",20],[5,"Topic Images",20],[6,"Lesson Summary",10]],"v":[[0,0,0,0,0,0],[12,22,22,0,0,0],[15,34,30,1,0,0],[15,33,30,13,10,10],[15,35,35,7,0,0],[15,35,35,10,0,10],[15,35,35,17,7,10]],"d":["ok","ok","ok","ok","ok","ok","ok"],"m":[false,false,false,false,true,false,false],"nh":[[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[],[false,false,false,false,false,false],[false,false,false,false,false,false]]},{"n":5,"s":[[1,"Related Topics",15],[2,"Website URLs Match",45],[3,"Website Facts are Valid",35],[4,"Color-Coded Summary Facts",20],[5,"Topic Images",20],[6,"Lesson Summary",10]],"v":[[0,0,0,0,0,0],[0,0,0,0,0,0],[8,29,35,0,0,0],[0,0,0,0,0,0],[15,35,35,7,0,0],[10,28,35,8,13,10],[15,35,35,9,0,10]],"d":["ok","ok","ok","ok","ok","ok","ok"],"m":[false,false,false,false,true,false,false],"nh":[[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[],[false,false,false,false,false,false],[false,false,false,false,false,false]]}]},{"t":"Docs-37","f":"docs","i":[{"n":1,"s":[[1,"Lecture Title",30],[2,"Topics bullet lists",40],[3,"Reference links",80],[4,"Multiple references",30]],"v":[[0,0,0,0],[23,10,10,1],[0,0,0,0],[7,0,0,0],[0,0,0,0],[30,9,0,0],[3,0,0,0]],"d":["ok","ok","ok","ok","ok","ok","ok"],"m":[true,false,true,false,true,false,false],"nh":[[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false]]},{"n":2,"s":[[1,"Lecture Title",20],[2,"Topics bullet lists",40],[3,"Reference links",90],[4,"Multiple references",50]],"v":[[20,35,17,0],[0,0,0,0],[19,22,0,0],[20,40,83,40],[20,31,17,0],[16,0,0,0],[6,12,0,0]],"d":["ok","ok","ok","ok","ok","ok","ok"],"m":[false,true,true,false,true,false,false],"nh":[[false,false,false,false],[false,false,false,false],[],[false,false,false,false],[],[false,false,false,false],[false,false,false,false]]},{"n":3,"s":[[1,"Lecture Title",20],[2,"Topics bullet lists",40],[3,"Reference links",100],[4,"Multiple references",40]],"v":[[20,30,10,15],[0,0,10,0],[2,5,0,0],[20,40,71,30],[20,4,10,0],[20,5,10,0],[10,0,10,0]],"d":["ok","empty","ok","ok","ok","ok","ok"],"m":[true,false,true,true,true,false,true],"nh":[[false,false,false,false],[false,false,false,false],[],[],[],[false,false,false,false],[false,false,false,false]]},{"n":4,"s":[[1,"Lecture Title",20],[2,"Topics bullet lists",40],[3,"Reference links",90],[4,"Multiple references",40]],"v":[[19,34,20,0],[0,0,10,0],[20,17,9,0],[20,40,62,24],[9,15,20,0],[20,0,10,0],[9,0,10,0]],"d":["ok","ok","ok","ok","ok","ok","ok"],"m":[false,false,true,false,true,false,true],"nh":[[false,false,false,false],[false,false,false,false],[],[false,false,false,false],[],[false,false,false,false],[false,false,false,false]]},{"n":5,"s":[[1,"Lecture Title",20],[2,"Topics bullet lists",40],[3,"Reference links",90],[4,"Multiple references",40]],"v":[[20,10,20,0],[0,0,10,0],[15,12,20,0],[5,0,20,0],[19,15,20,0],[20,0,20,0],[20,0,20,0]],"d":["ok","ok","ok","ok","ok","ok","ok"],"m":[true,true,true,true,true,false,false],"nh":[[false,false,false,false],[false,false,false,false],[],[false,false,false,false],[],[false,false,false,false],[false,false,false,false]]}]},{"t":"Sheets-2","f":"sheets","i":[{"n":1,"s":[[1,"Spreadsheet Structure & Column Layout",16],[2,"Group Headers & Formatting",6],[3,"Color Formatting",4],[4,"Ingredients Present",8],[5,"USDA Links Validation",7],[6,"Nutrient Values Accuracy",77],[7,"Bold Formatting for >10% DV",1],[8,"Website Visit Validation",8]],"v":[[16,6,4,8,0,56,0,0],[0,0,0,0,0,0,0,0],[0,2,0,0,0,0,0,0],[16,6,4,8,5,57,0,0],[null,null,null,null,null,null,null,null],[16,5,4,8,7,72,1,0],[null,null,null,null,null,null,null,null]],"d":["ok","empty","ok","ok","none","ok","none"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false,false,false,false,false],[false,false,false,false,false,false,false,false],[false,false,false,false,false,false,false,false],[false,false,false,false,false,false,false,false],[],[false,false,false,false,false,false,false,true],[]]},{"n":2,"s":[[1,"Spreadsheet Structure & Column Layout",16],[2,"Group Headers & Formatting",6],[3,"Color Formatting",4],[4,"Ingredients Present",6],[5,"USDA Links Validation",5],[6,"Nutrient Values Accuracy",55],[7,"Bold Formatting for >10% DV",1],[8,"Website Visit Validation",6]],"v":[[16,6,3,5,0,42,1,0],[0,1,0,0,0,0,0,0],[0,6,0,0,0,0,0,6],[16,3,3,6,4,48,0,0],[0,4,0,0,0,0,0,6],[16,5,4,6,5,55,0,0],[null,null,null,null,null,null,null,null]],"d":["ok","ok","ok","ok","ok","ok","none"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false,false,false,false,false],[false,false,false,false,false,false,false,false],[false,false,false,false,false,false,false,false],[false,false,false,false,false,false,false,false],[false,false,false,false,false,false,false,false],[false,false,false,false,false,false,false,true],[]]},{"n":3,"s":[[1,"Spreadsheet Structure & Column Layout",16],[2,"Group Headers & Formatting",6],[3,"Color Formatting",4],[4,"Ingredients Present",8],[5,"USDA Links Validation",6],[6,"Nutrient Values Accuracy",66],[7,"Bold Formatting for >10% DV",1],[8,"Website Visit Validation",7]],"v":[[16,6,4,8,0,34,1,0],[0,1,0,0,0,0,0,0],[9,4,3,0,0,0,0,7],[16,6,3,7,0,27,0,0],[0,4,0,0,0,0,0,0],[16,6,4,8,6,65,1,0],[null,null,null,null,null,null,null,null]],"d":["ok","ok","ok","ok","ok","ok","none"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false,false,false,false,false],[false,false,false,false,false,false,false,false],[false,false,false,false,false,false,false,false],[false,false,false,false,false,false,false,false],[false,false,false,false,false,false,false,false],[false,false,false,false,false,false,false,true],[]]},{"n":4,"s":[[1,"Spreadsheet Structure & Column Layout",16],[2,"Group Headers & Formatting",6],[3,"Color Formatting",4],[4,"Ingredients Present",11],[5,"USDA Links Validation",10],[6,"Nutrient Values Accuracy",110],[7,"Bold Formatting for >10% DV",1],[8,"Website Visit Validation",11]],"v":[[16,6,3,10,9,52,1,0],[0,0,0,0,0,0,0,0],[null,null,null,null,null,null,null,null],[16,6,3,10,0,46,1,0],[0,0,0,0,0,0,0,0],[16,5,4,10,8,88,0,0],[null,null,null,null,null,null,null,null]],"d":["ok","empty","missing","unknown","unknown","ok","none"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false,false,false,false,false],[false,false,false,false,false,false,false,false],[false,false,false,false,false,false,false,false],[false,false,false,false,false,false,false,false],[false,false,false,false,false,false,false,false],[false,false,false,false,false,false,false,true],[]]},{"n":5,"s":[[1,"Spreadsheet Structure & Column Layout",16],[2,"Group Headers & Formatting",6],[3,"Color Formatting",4],[4,"Ingredients Present",7],[5,"USDA Links Validation",6],[6,"Nutrient Values Accuracy",66],[7,"Bold Formatting for >10% DV",1],[8,"Website Visit Validation",7]],"v":[[16,6,4,7,0,32,1,0],[0,0,0,0,0,0,0,1],[0,4,0,0,0,0,0,0],[16,6,3,7,0,33,1,0],[13,1,3,7,0,0,0,0],[16,0,3,7,6,58,0,0],[null,null,null,null,null,null,null,null]],"d":["ok","ok","ok","ok","ok","ok","none"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false,false,false,false,false],[false,false,false,false,false,false,false,false],[false,false,false,false,false,false,false,false],[false,false,false,false,false,false,false,false],[false,false,false,false,false,false,false,false],[false,false,false,false,false,false,false,true],[]]}]},{"t":"Sheets-6","f":"sheets","i":[{"n":1,"s":[[1,"Spreadsheet Structure",7],[2,"Data Accuracy",13],[3,"Website Visit Validation",2],[4,"Bar Chart Validation",3]],"v":[[7,11,0,2],[null,null,null,null],[0,0,0,0],[7,11,0,0],[7,8,0,0],[7,11,0,2],[7,10,0,1]],"d":["ok","none","ok","ok","ok","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false],[],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,true,false],[false,false,true,false]]},{"n":2,"s":[[1,"Spreadsheet Structure",7],[2,"Data Accuracy",8],[3,"Website Visit Validation",2],[4,"Pie Chart Validation",3]],"v":[[0,0,0,1],[null,null,null,null],[0,0,0,0],[7,4,0,3],[0,0,0,0],[7,4,0,3],[7,4,0,3]],"d":["ok","none","ok","ok","ok","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false],[],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,true,false],[false,false,true,false]]},{"n":3,"s":[[1,"Spreadsheet Structure",7],[2,"Data Accuracy",11],[3,"Website Visit Validation",2],[4,"Bar Chart Validation",3]],"v":[[0,null,null,null],[null,null,null,null],[0,0,0,1],[7,10,0,1],[0,0,0,0],[7,10,0,3],[6,8,0,1]],"d":["ok","none","ok","ok","ok","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false],[],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,true,false],[false,false,true,false]]},{"n":4,"s":[[1,"Spreadsheet Structure",7],[2,"Data Accuracy",10],[3,"Website Visit Validation",2],[4,"Line Chart Validation",3]],"v":[[0,0,0,1],[null,null,null,null],[1,0,0,1],[7,9,0,1],[6,5,0,0],[6,9,0,3],[7,8,0,3]],"d":["ok","none","ok","ok","ok","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false],[],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,true,false],[false,false,true,false]]},{"n":5,"s":[[1,"Spreadsheet Structure",7],[2,"Data Accuracy",9],[3,"Website Visit Validation",2],[4,"Pie Chart Validation",3]],"v":[[0,0,0,0],[null,null,null,null],[0,0,0,0],[0,null,null,null],[7,6,0,0],[7,7,0,3],[7,6,0,3]],"d":["ok","none","ok","ok","ok","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false],[],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,true,false],[false,false,true,false]]}]},{"t":"Sheets-7","f":"sheets","i":[{"n":1,"s":[[1,"Data Table Structure",4],[2,"Data Table Content Accuracy",30],[3,"Speed Over Time Plot",13],[4,"Cumulative Distance Plot",7],[5,"Website Visit Validation",4]],"v":[[0,0,0,0,0],[3,10,0,0,0],[0,0,0,0,0],[3,0,0,0,2],[2,0,0,0,0],[3,18,12,6,0],[3,0,0,0,0]],"d":["ok","ok","ok","ok","ok","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false,false],[false,false,false,false,false],[false,false,false,false,false],[false,false,false,false,false],[false,false,false,false,false],[false,false,false,false,true],[false,false,false,false,true]]},{"n":2,"s":[[1,"Data Table Structure",4],[2,"Data Table Content Accuracy",30],[3,"Speed Over Time Plot",13],[4,"Cumulative Distance Plot",7],[5,"Website Visit Validation",4]],"v":[[0,0,0,0,0],[3,0,0,0,0],[0,0,0,0,0],[3,10,0,0,0],[0,0,0,0,0],[3,9,12,7,0],[3,9,0,0,0]],"d":["ok","ok","ok","ok","ok","ok","ok"],"m":[false,false,true,false,false,false,false],"nh":[[false,false,false,false,false],[false,false,false,false,false],[false,false,false,false,false],[false,false,false,false,false],[false,false,false,false,false],[false,false,false,false,true],[false,false,false,false,true]]},{"n":3,"s":[[1,"Data Table Structure",4],[2,"Data Table Content Accuracy",30],[3,"Pace Over Time Plot",11],[4,"Cumulative Distance Plot",7],[5,"Website Visit Validation",2]],"v":[[3,12,0,0,0],[3,12,0,0,0],[0,0,0,0,0],[1,0,0,0,0],[4,0,0,0,0],[3,10,7,5,0],[3,12,0,0,0]],"d":["ok","ok","ok","ok","ok","ok","ok"],"m":[false,false,true,false,false,false,false],"nh":[[false,false,false,false,false],[false,false,false,false,false],[false,false,false,false,false],[false,false,false,false,false],[false,false,false,false,false],[false,false,false,false,true],[false,false,false,false,true]]},{"n":4,"s":[[1,"Data Table Structure",4],[2,"Data Table Content Accuracy",30],[3,"Daily Total Miles Bar Plot",9],[4,"Speed Over Time Plot",11],[5,"Cumulative Distance Plot",6],[6,"Website Visit Validation",6]],"v":[[3,9,0,0,0,0],[3,11,0,0,0,0],[3,11,0,0,0,0],[3,10,0,0,0,0],[3,10,0,0,0,0],[3,10,9,8,4,0],[3,10,0,0,0,0]],"d":["ok","ok","unknown","ok","ok","ok","ok"],"m":[true,false,false,false,false,false,false],"nh":[[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,true],[false,false,false,false,false,true]]},{"n":5,"s":[[1,"Data Table Structure",4],[2,"Data Table Content Accuracy",30],[3,"Sets Over Time Plot",12],[4,"Cumulative Reps Plot",6],[5,"Website Visit Validation",4]],"v":[[4,22,0,0,0],[4,28,0,0,0],[4,28,0,0,0],[3,30,0,0,0],[1,0,0,0,0],[1,0,8,3,0],[3,30,0,0,0]],"d":["ok","ok","ok","ok","ok","ok","ok"],"m":[true,false,false,false,false,false,false],"nh":[[false,false,false,false,false],[false,false,false,false,false],[false,false,false,false,false],[false,false,false,false,false],[false,false,false,false,false],[false,false,false,false,true],[false,false,false,false,true]]}]},{"t":"Sheets-10","f":"sheets","i":[{"n":1,"s":[[1,"Spreadsheet Structure",7],[2,"Original Papers Validation",59],[3,"New Papers Discovery",7],[4,"New Papers Validation",146],[5,"Formatting & Organization",12]],"v":[[0,0,0,0,2],[0,0,0,0,2],[0,0,0,0,2],[0,0,0,0,2],[0,0,0,0,2],[7,37,4,55,6],[7,32,0,0,1]],"d":["ok","ok","ok","ok","ok","ok","ok"],"m":[false,true,true,false,false,false,false],"nh":[[false,false,false,false,false],[false,false,false,false,false],[false,false,false,false,false],[false,false,false,false,false],[false,false,false,false,false],[false,false,false,false,false],[false,false,false,false,false]]},{"n":2,"s":[[1,"Spreadsheet Structure",7],[2,"Original Papers Validation",38],[3,"New Papers Discovery",4],[4,"New Papers Validation",92],[5,"Formatting & Organization",12]],"v":[[1,0,0,0,2],[7,0,0,0,2],[7,8,0,0,2],[5,0,0,0,2],[7,16,0,0,2],[7,26,2,40,2],[7,18,4,50,1]],"d":["ok","ok","ok","ok","ok","ok","ok"],"m":[true,true,true,false,true,false,false],"nh":[[false,false,false,false,false],[false,false,false,false,false],[false,false,false,false,false],[false,false,false,false,false],[],[false,false,false,false,false],[false,false,false,false,false]]},{"n":3,"s":[[1,"Spreadsheet Structure",7],[2,"Original Papers Validation",38],[3,"New Papers Discovery",4],[4,"New Papers Validation",92],[5,"Formatting & Organization",12]],"v":[[7,21,4,56,1],[4,2,0,0,4],[5,6,0,0,4],[7,0,0,0,1],[7,14,0,0,1],[7,27,4,56,2],[7,16,0,16,3]],"d":["ok","ok","ok","ok","ok","ok","ok"],"m":[false,false,false,false,true,false,false],"nh":[[false,false,false,false,false],[false,false,false,false,false],[false,false,false,false,false],[false,false,false,false,false],[],[false,false,false,false,false],[false,false,false,false,false]]},{"n":4,"s":[[1,"Spreadsheet Structure",7],[2,"Original Papers Validation",45],[3,"New Papers Discovery",5],[4,"New Papers Validation",98],[5,"Formatting & Organization",12]],"v":[[7,18,0,0,1],[4,0,0,0,2],[0,0,0,0,2],[7,22,0,0,1],[7,8,0,0,2],[7,34,4,40,5],[7,19,0,0,1]],"d":["ok","ok","ok","ok","ok","ok","ok"],"m":[true,true,false,true,true,false,false],"nh":[[],[false,false,false,false,false],[false,false,false,false,false],[false,false,false,false,false],[],[false,false,false,false,false],[false,false,false,false,false]]},{"n":5,"s":[[1,"Spreadsheet Structure",7],[2,"Original Papers Validation",45],[3,"New Papers Discovery",5],[4,"New Papers Validation",104],[5,"Formatting & Organization",12]],"v":[[0,0,0,0,2],[7,12,0,0,3],[5,4,0,0,2],[7,14,0,0,1],[6,10,0,0,2],[7,24,3,44,2],[7,25,0,0,3]],"d":["ok","ok","ok","ok","ok","ok","ok"],"m":[false,false,true,false,true,false,false],"nh":[[false,false,false,false,false],[false,false,false,false,false],[false,false,false,false,false],[false,false,false,false,false],[],[false,false,false,false,false],[false,false,false,false,false]]}]},{"t":"Sheets-25","f":"sheets","i":[{"n":1,"s":[[1,"Spreadsheet Structure",9],[2,"Run Selection Criteria",4],[3,"Run Data Accuracy",21],[4,"Website Visit Validation",4],[5,"Avalanche Forecast Data",5],[6,"Danger Rating Cell Coloring",3]],"v":[[9,4,15,0,5,3],[0,0,0,1,0,0],[0,0,0,0,0,0],[null,null,null,null,null,null],[null,null,null,null,null,null],[9,4,19,0,3,2],[9,4,8,0,1,0]],"d":["ok","empty","empty","none","none","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[],[],[false,false,false,true,false,false],[false,false,false,true,false,false]]},{"n":2,"s":[[1,"Spreadsheet Structure",9],[2,"Run Selection Criteria",5],[3,"Run Data Accuracy",28],[4,"Website Visit Validation",4],[5,"Avalanche Forecast Data",5],[6,"Danger Rating Cell Coloring",4]],"v":[[9,5,28,0,3,4],[0,0,0,0,0,0],[0,0,0,0,0,0],[null,null,null,null,null,null],[null,null,null,null,null,null],[9,5,19,0,3,2],[9,5,23,0,5,4]],"d":["ok","empty","empty","none","none","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[],[],[false,false,false,true,false,false],[false,false,false,true,false,false]]},{"n":3,"s":[[1,"Spreadsheet Structure",9],[2,"Run Selection Criteria",4],[3,"Run Data Accuracy",21],[4,"Website Visit Validation",4],[5,"Avalanche Forecast Data",5],[6,"Danger Rating Cell Coloring",3]],"v":[[9,4,21,0,2,1],[3,0,1,0,0,0],[0,0,0,0,0,0],[null,null,null,null,null,null],[null,null,null,null,null,null],[9,4,19,0,3,2],[9,1,6,0,4,0]],"d":["ok","ok","empty","none","none","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[],[],[false,false,false,true,false,false],[false,false,false,true,false,false]]},{"n":4,"s":[[1,"Spreadsheet Structure",9],[2,"Run Selection Criteria",6],[3,"Run Data Accuracy",35],[4,"Website Visit Validation",4],[5,"Avalanche Forecast Data",5],[6,"Danger Rating Cell Coloring",5]],"v":[[0,0,0,0,0,0],[0,0,0,0,0,0],[null,null,null,null,null,null],[null,null,null,null,null,null],[null,null,null,null,null,null],[9,5,32,0,4,5],[9,2,26,0,5,5]],"d":["empty","empty","none","none","none","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false,false,false],[false,false,false,false,false,false],[],[],[],[false,false,false,true,false,false],[false,false,false,true,false,false]]},{"n":5,"s":[[1,"Spreadsheet Structure",9],[2,"Run Selection Criteria",4],[3,"Run Data Accuracy",21],[4,"Website Visit Validation",4],[5,"Avalanche Forecast Data",5],[6,"Danger Rating Cell Coloring",3]],"v":[[0,0,0,0,0,0],[0,0,0,0,0,0],[null,null,null,null,null,null],[null,null,null,null,null,null],[null,null,null,null,null,null],[9,4,18,0,3,1],[9,4,18,0,3,2]],"d":["empty","empty","none","none","none","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false,false,false],[false,false,false,false,false,false],[],[],[],[false,false,false,true,false,false],[false,false,false,true,false,false]]}]},{"t":"Sheets-28","f":"sheets","i":[{"n":1,"s":[[1,"Table Structure and Layout",40],[2,"Content Completeness",130],[3,"Destination Validity and Uniqueness",40],[4,"Content Accuracy",70],[5,"Conditional Formatting and Styling",20],[6,"Logical Scheduling and Route Planning",70]],"v":[[40,130,40,65,20,58],[null,null,null,null,null,null],[10,10,10,0,0,0],[40,130,40,66,17,59],[10,10,10,0,0,0],[40,130,40,56,20,49],[0,0,10,0,0,0]],"d":["ok","none","ok","ok","ok","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false,false,false],[],[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false]]},{"n":2,"s":[[1,"Table Structure and Layout",40],[2,"Content Completeness",130],[3,"Destination Validity and Uniqueness",40],[4,"Content Accuracy",70],[5,"Conditional Formatting and Styling",20],[6,"Logical Scheduling and Route Planning",70]],"v":[[0,0,0,0,0,0],[0,0,0,0,0,0],[10,10,10,0,0,26],[10,10,10,0,0,0],[10,0,10,0,0,0],[40,130,36,54,14,56],[20,130,38,46,20,56]],"d":["empty","ok","ok","ok","ok","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false]]},{"n":3,"s":[[1,"Table Structure and Layout",40],[2,"Content Completeness",130],[3,"Destination Validity and Uniqueness",40],[4,"Content Accuracy",70],[5,"Conditional Formatting and Styling",20],[6,"Logical Scheduling and Route Planning",70]],"v":[[0,0,0,0,0,0],[0,0,0,0,0,0],[10,0,10,0,0,0],[20,130,38,59,20,54],[10,10,19,0,0,0],[40,130,37,55,7,56],[36,130,37,58,20,48]],"d":["empty","ok","ok","ok","ok","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false]]},{"n":4,"s":[[1,"Table Structure and Layout",40],[2,"Content Completeness",130],[3,"Destination Validity and Uniqueness",40],[4,"Content Accuracy",70],[5,"Conditional Formatting and Styling",20],[6,"Logical Scheduling and Route Planning",70]],"v":[[40,130,38,63,10,56],[0,0,0,0,0,0],[null,null,null,null,null,null],[null,null,null,null,null,null],[10,10,20,0,0,0],[40,130,36,51,14,58],[40,130,40,57,4,56]],"d":["ok","ok","none","none","ok","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false,false,false],[false,false,false,false,false,false],[],[],[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false]]},{"n":5,"s":[[1,"Table Structure and Layout",40],[2,"Content Completeness",130],[3,"Destination Validity and Uniqueness",40],[4,"Content Accuracy",70],[5,"Conditional Formatting and Styling",20],[6,"Logical Scheduling and Route Planning",70]],"v":[[0,0,0,0,0,0],[0,0,0,0,0,0],[10,10,10,0,0,26],[null,null,null,null,null,null],[10,0,10,0,0,0],[40,130,38,53,20,54],[20,130,37,43,20,49]],"d":["empty","ok","ok","none","ok","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[],[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false]]}]},{"t":"Sheets-38","f":"sheets","i":[{"n":1,"s":[[1,"Spreadsheet Structure",10],[2,"Listing Data Accuracy",35],[3,"Website Visit Validation",2],[4,"Conditional Formatting Applied",2],[5,"Summary Statistics Table",2],[6,"Text Visibility and Formatting",3]],"v":[[8,0,2,0,0,3],[0,0,0,0,0,2],[0,0,0,1,1,2],[10,0,0,0,0,2],[null,null,null,null,null,null],[9,0,0,2,2,3],[0,0,0,0,0,2]],"d":["ok","ok","ok","ok","none","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[],[false,false,true,false,false,false],[false,false,true,false,false,false]]},{"n":2,"s":[[1,"Spreadsheet Structure",9],[2,"Listing Data Accuracy",18],[3,"Website Visit Validation",2],[4,"Conditional Formatting Applied",2],[5,"Summary Statistics Table",2],[6,"Text Visibility and Formatting",3]],"v":[[9,0,0,0,0,2],[3,0,0,0,0,2],[0,0,0,0,0,2],[9,0,2,0,0,2],[null,null,null,null,null,null],[9,0,0,2,2,3],[0,0,0,1,0,2]],"d":["ok","ok","ok","ok","none","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[],[false,false,true,false,false,false],[false,false,true,false,false,false]]},{"n":3,"s":[[1,"Spreadsheet Structure",10],[2,"Listing Data Accuracy",35],[3,"Website Visit Validation",2],[4,"Conditional Formatting Applied",2],[5,"Summary Statistics Table",2],[6,"Text Visibility and Formatting",3]],"v":[[9,0,0,2,0,3],[0,0,0,0,0,2],[0,0,0,2,1,3],[10,0,0,0,0,2],[null,null,null,null,null,null],[10,0,0,2,2,3],[10,0,0,0,0,1]],"d":["ok","ok","ok","ok","none","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[],[false,false,true,false,false,false],[false,false,true,false,false,false]]},{"n":4,"s":[[1,"Spreadsheet Structure",8],[2,"Listing Data Accuracy",20],[3,"Website Visit Validation",2],[4,"Conditional Formatting Applied",2],[5,"Summary Statistics Table",2],[6,"Text Visibility and Formatting",3]],"v":[[0,0,0,0,0,1],[0,0,0,0,0,2],[0,0,0,0,0,2],[null,null,null,null,null,null],[null,null,null,null,null,null],[8,0,0,2,2,3],[8,0,0,0,0,2]],"d":["empty","ok","ok","missing","none","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[],[false,false,true,false,false,false],[false,false,true,false,false,false]]},{"n":5,"s":[[1,"Spreadsheet Structure",9],[2,"Listing Data Accuracy",36],[3,"Website Visit Validation",2],[4,"Conditional Formatting Applied",2],[5,"Summary Statistics Table",2],[6,"Text Visibility and Formatting",3]],"v":[[9,0,0,0,0,2],[0,0,0,0,0,2],[0,0,0,1,0,2],[0,0,1,0,0,2],[null,null,null,null,null,null],[9,0,0,0,0,0],[9,0,0,1,2,1]],"d":["ok","ok","ok","unknown","none","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[],[false,false,true,false,false,false],[false,false,true,false,false,false]]}]},{"t":"Sheets-38 (no Google table)","f":"sheets","i":[{"n":1,"s":[[1,"Spreadsheet Structure",10],[2,"Listing Data Accuracy",35],[3,"Website Visit Validation",2],[4,"Conditional Formatting Applied",2],[5,"Summary Statistics Table",2],[6,"Text Visibility and Formatting",3]],"v":[[null,null,null,null,null,null],[null,null,null,null,null,null],[null,null,null,null,null,null],[0,0,0,0,0,0],[null,null,null,null,null,null],[null,null,null,null,null,null],[null,null,null,null,null,null]],"d":["none","none","none","unknown","none","none","none"],"m":[false,false,false,false,false,false,false],"nh":[[],[],[],[false,false,false,false,false,false],[],[],[]]},{"n":2,"s":[[1,"Spreadsheet Structure",9],[2,"Listing Data Accuracy",18],[3,"Website Visit Validation",2],[4,"Conditional Formatting Applied",2],[5,"Summary Statistics Table",2],[6,"Text Visibility and Formatting",3]],"v":[[null,null,null,null,null,null],[null,null,null,null,null,null],[null,null,null,null,null,null],[0,0,1,0,0,0],[null,null,null,null,null,null],[null,null,null,null,null,null],[null,null,null,null,null,null]],"d":["none","none","none","unknown","none","none","none"],"m":[false,false,false,false,false,false,false],"nh":[[],[],[],[false,false,false,false,false,false],[],[],[]]},{"n":3,"s":[[1,"Spreadsheet Structure",10],[2,"Listing Data Accuracy",35],[3,"Website Visit Validation",2],[4,"Conditional Formatting Applied",2],[5,"Summary Statistics Table",2],[6,"Text Visibility and Formatting",3]],"v":[[null,null,null,null,null,null],[null,null,null,null,null,null],[null,null,null,null,null,null],[0,0,0,0,0,0],[null,null,null,null,null,null],[null,null,null,null,null,null],[null,null,null,null,null,null]],"d":["none","none","none","unknown","none","none","none"],"m":[false,false,false,false,false,false,false],"nh":[[],[],[],[false,false,false,false,false,false],[],[],[]]},{"n":4,"s":[[1,"Spreadsheet Structure",8],[2,"Listing Data Accuracy",20],[3,"Website Visit Validation",2],[4,"Conditional Formatting Applied",2],[5,"Summary Statistics Table",2],[6,"Text Visibility and Formatting",3]],"v":[[null,null,null,null,null,null],[null,null,null,null,null,null],[null,null,null,null,null,null],[0,0,0,0,0,0],[null,null,null,null,null,null],[null,null,null,null,null,null],[null,null,null,null,null,null]],"d":["none","none","none","unknown","none","none","none"],"m":[false,false,false,false,false,false,false],"nh":[[],[],[],[false,false,false,false,false,false],[],[],[]]},{"n":5,"s":[[1,"Spreadsheet Structure",9],[2,"Listing Data Accuracy",36],[3,"Website Visit Validation",2],[4,"Conditional Formatting Applied",2],[5,"Summary Statistics Table",2],[6,"Text Visibility and Formatting",3]],"v":[[null,null,null,null,null,null],[null,null,null,null,null,null],[null,null,null,null,null,null],[0,0,1,0,0,0],[null,null,null,null,null,null],[null,null,null,null,null,null],[null,null,null,null,null,null]],"d":["none","none","none","unknown","none","none","none"],"m":[false,false,false,false,false,false,false],"nh":[[],[],[],[false,false,false,false,false,false],[],[],[]]}]},{"t":"Sheets-45","f":"sheets","i":[{"n":1,"s":[[1,"Color Extraction",5],[2,"Article Source Links",13],[3,"Color Cell Formatting",12],[4,"Paint Store References",13],[5,"Wedding Decoration Matrix",15],[6,"Color Palette Tab",5]],"v":[[5,2,0,2,3,1],[4,0,0,0,0,0],[4,0,0,0,0,1],[5,2,0,6,3,1],[null,null,null,null,null,null],[5,13,10,7,6,5],[4,12,0,2,5,3]],"d":["ok","ok","ok","ok","none","unknown","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[],[false,false,false,false,false,false],[false,false,false,false,false,false]]},{"n":2,"s":[[1,"Color Extraction",5],[2,"Article Source Links",13],[3,"Color Cell Formatting",12],[4,"Paint Store References",13],[5,"Wedding Decoration Matrix",15],[6,"Color Palette Tab",5]],"v":[[5,3,11,5,5,5],[4,0,0,0,0,0],[5,0,0,0,0,0],[5,3,11,5,5,5],[null,null,null,null,null,null],[5,12,9,3,5,4],[4,13,0,2,5,3]],"d":["ok","ok","ok","ok","none","unknown","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[],[false,false,false,false,false,false],[false,false,false,false,false,false]]},{"n":3,"s":[[1,"Color Extraction",5],[2,"Article Source Links",13],[3,"Color Cell Formatting",12],[4,"Paint Store References",13],[5,"Wedding Decoration Matrix",15],[6,"Color Palette Tab",5]],"v":[[5,2,11,4,5,5],[4,0,0,0,0,0],[5,0,0,0,0,0],[4,1,9,2,0,4],[null,null,null,null,null,null],[5,11,11,4,7,3],[3,13,0,2,5,0]],"d":["ok","ok","ok","ok","none","unknown","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[false,false,false,false,false,false],[],[false,false,false,false,false,false],[false,false,false,false,false,false]]},{"n":4,"s":[[1,"Color Extraction",5],[2,"Article Source Links",13],[3,"Color Cell Formatting",12],[4,"Paint Store References",13],[5,"Mood Descriptions",12],[6,"Wedding Decoration Matrix",15],[7,"Named Color Palette Tab",6]],"v":[[5,3,11,2,12,5,6],[3,0,0,0,0,0,0],[3,0,0,0,0,0,0],[5,7,0,3,12,5,1],[null,null,null,null,null,null,null],[3,11,11,7,12,5,6],[0,0,0,0,0,0,1]],"d":["ok","ok","ok","ok","none","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false,false,false,false],[false,false,false,false,false,false,false],[false,false,false,false,false,false,false],[false,false,false,false,false,false,false],[],[false,false,false,false,false,false,false],[false,false,false,false,false,false,false]]},{"n":5,"s":[[1,"Color Extraction",5],[2,"Article Source Links",13],[3,"Color Cell Formatting",12],[4,"Fabric/Textile Store References",13],[5,"Beach Wedding Decoration Matrix",15],[6,"Day/Evening Color Palette Tab",6],[7,"Decoration-Palette Checklist Tab",4]],"v":[[5,2,12,5,4,6,3],[4,0,0,0,0,0,0],[5,0,0,0,0,0,0],[5,2,11,7,4,5,3],[null,null,null,null,null,null,null],[4,13,12,13,6,5,3],[3,13,0,4,2,3,2]],"d":["ok","ok","ok","ok","none","unknown","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false,false,false,false],[false,false,false,false,false,false,false],[false,false,false,false,false,false,false],[false,false,false,false,false,false,false],[],[false,false,false,false,false,false,false],[false,false,false,false,false,false,false]]}]},{"t":"Sheets-55","f":"sheets","i":[{"n":1,"s":[[1,"Spreadsheet Structure",5],[2,"Data Accuracy",50],[3,"Sorting and Conditional Formatting",3]],"v":[[5,0,3],[1,0,0],[3,0,0],[5,0,3],[3,0,0],[5,0,3],[5,0,3]],"d":["ok","ok","ok","ok","ok","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false],[false,false,false],[false,false,false],[false,false,false],[false,false,false],[false,false,false],[false,false,false]]},{"n":2,"s":[[1,"Spreadsheet Structure",5],[2,"Data Accuracy",60],[3,"Sorting and Conditional Formatting",3]],"v":[[2,0,0],[3,0,1],[2,0,0],[0,0,0],[2,0,0],[5,0,3],[5,0,3]],"d":["ok","ok","ok","empty","ok","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false],[false,false,false],[false,false,false],[false,false,false],[false,false,false],[false,false,false],[false,false,false]]},{"n":3,"s":[[1,"Spreadsheet Structure",5],[2,"Data Accuracy",60],[3,"Sorting and Conditional Formatting",3]],"v":[[0,0,0],[0,0,0],[3,0,0],[3,0,0],[2,0,0],[5,0,3],[0,0,0]],"d":["empty","ok","ok","ok","ok","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false],[false,false,false],[false,false,false],[false,false,false],[false,false,false],[false,false,false],[false,false,false]]},{"n":4,"s":[[1,"Spreadsheet Structure",5],[2,"Data Accuracy",70],[3,"Sorting and Conditional Formatting",3]],"v":[[1,0,0],[0,0,0],[1,0,0],[3,0,0],[0,0,0],[5,0,2],[5,0,2]],"d":["ok","ok","ok","ok","empty","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false],[false,false,false],[false,false,false],[false,false,false],[false,false,false],[false,false,false],[false,false,false]]},{"n":5,"s":[[1,"Spreadsheet Structure",5],[2,"Data Accuracy",80],[3,"Sorting and Conditional Formatting",3]],"v":[[0,0,0],[0,0,0],[1,0,0],[2,0,0],[3,0,0],[5,0,2],[5,0,3]],"d":["empty","ok","ok","ok","ok","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false],[false,false,false],[false,false,false],[false,false,false],[false,false,false],[false,false,false],[false,false,false]]}]},{"t":"Slides-17","f":"slides","i":[{"n":1,"s":[[1,"Images Saved to Drive",10],[2,"Placeholder Text Boxes",40],[3,"Web Images with Attribution",50],[4,"Formatting Check",20]],"v":[[0,1,2,20],[0,11,1,13],[0,10,0,20],[0,0,0,13],[null,null,null,null],[0,24,0,18],[0,10,0,20]],"d":["ok","ok","empty","ok","none","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[],[false,false,false,false],[false,false,false,false]]},{"n":2,"s":[[1,"Images Saved to Drive",10],[2,"Placeholder Text Boxes",40],[3,"Web Images with Attribution",50],[4,"Formatting Check",20]],"v":[[10,10,0,15],[10,0,0,20],[10,0,0,20],[10,1,2,16],[null,null,null,null],[10,10,4,20],[10,10,0,20]],"d":["ok","unknown","ok","ok","none","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[],[false,false,false,false],[false,false,false,false]]},{"n":3,"s":[[1,"Images Saved to Drive",10],[2,"Placeholder Text Boxes",40],[3,"Web Images with Attribution",50],[4,"Formatting Check",20]],"v":[[10,2,6,20],[10,0,0,20],[10,10,0,20],[10,10,0,18],[null,null,null,null],[10,0,0,20],[10,10,0,20]],"d":["ok","unknown","ok","ok","none","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[],[false,false,false,false],[false,false,false,false]]},{"n":4,"s":[[1,"Images Saved to Drive",10],[2,"Placeholder Text Boxes",40],[3,"Web Images with Attribution",50],[4,"Formatting Check",20]],"v":[[10,10,6,16],[10,0,0,20],[10,10,0,20],[10,4,6,14],[null,null,null,null],[10,10,36,20],[10,10,0,20]],"d":["ok","unknown","ok","ok","none","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[],[false,false,false,false],[false,false,false,false]]},{"n":5,"s":[[1,"Images Saved to Drive",10],[2,"Placeholder Text Boxes",40],[3,"Web Images with Attribution",50],[4,"Formatting Check",20]],"v":[[10,0,0,20],[10,0,0,20],[10,6,0,18],[10,5,14,20],[null,null,null,null],[10,0,0,20],[10,10,0,20]],"d":["ok","unknown","ok","ok","none","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[],[false,false,false,false],[false,false,false,false]]}]},{"t":"Slides-20","f":"slides","i":[{"n":1,"s":[[1,"Title Slide Validation",6],[2,"Character Slides Validation",120],[3,"Author Slide Validation",2],[4,"References Slide Validation",2]],"v":[[6,86,2,1],[1,0,0,0],[1,0,0,0],[3,106,2,1],[3,30,0,0],[6,65,2,1],[3,93,2,1]],"d":["ok","ok","ok","ok","ok","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false]]},{"n":2,"s":[[1,"Title Slide Validation",6],[2,"Character Slides Validation",120],[3,"Author Slide Validation",2],[4,"References Slide Validation",2]],"v":[[2,50,0,0],[0,0,0,0],[2,0,0,0],[2,55,0,0],[3,0,0,0],[6,77,1,1],[4,14,1,0]],"d":["ok","empty","ok","ok","ok","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false]]},{"n":3,"s":[[1,"Title Slide Validation",6],[2,"Character Slides Validation",120],[3,"Author Slide Validation",2],[4,"References Slide Validation",2]],"v":[[4,75,1,1],[3,0,0,0],[1,0,0,0],[5,73,1,1],[5,21,0,0],[5,92,1,1],[6,47,0,0]],"d":["ok","ok","ok","ok","ok","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false]]},{"n":4,"s":[[1,"Title Slide Validation",6],[2,"Character Slides Validation",120],[3,"Author Slide Validation",2],[4,"References Slide Validation",2]],"v":[[6,37,1,1],[1,0,0,0],[3,0,0,0],[5,73,0,0],[1,0,0,0],[6,58,2,1],[5,23,0,0]],"d":["ok","ok","ok","ok","ok","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false]]},{"n":5,"s":[[1,"Title Slide Validation",6],[2,"Character Slides Validation",120],[3,"Author Slide Validation",2],[4,"References Slide Validation",2]],"v":[[3,0,2,1],[2,0,0,0],[0,0,0,0],[4,89,0,0],[3,23,0,0],[5,57,2,1],[5,25,2,1]],"d":["ok","ok","empty","ok","ok","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false]]}]},{"t":"Slides-26","f":"slides","i":[{"n":1,"s":[[1,"Title Slide",20],[2,"Content Slides",85],[3,"Summary Slide",10],[4,"Visual Elements",50]],"v":[[8,31,10,24],[3,0,0,0],[null,null,null,null],[8,50,3,30],[null,null,null,null],[17,72,10,28],[3,20,10,0]],"d":["ok","ok","none","ok","none","unknown","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false],[false,false,false,false],[],[false,false,false,false],[],[false,false,false,false],[false,false,false,false]]},{"n":2,"s":[[1,"Title Slide",20],[2,"Content Slides",85],[3,"Summary Slide",10],[4,"Visual Elements",50]],"v":[[8,32,0,15],[8,0,0,0],[null,null,null,null],[15,53,10,18],[null,null,null,null],[12,79,10,38],[8,33,6,0]],"d":["ok","ok","none","ok","none","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false],[false,false,false,false],[],[false,false,false,false],[],[false,false,false,false],[false,false,false,false]]},{"n":3,"s":[[1,"Title Slide",20],[2,"Content Slides",85],[3,"Summary Slide",10],[4,"Visual Elements",50]],"v":[[3,15,0,0],[3,15,0,0],[null,null,null,null],[8,50,3,24],[null,null,null,null],[17,65,10,40],[8,41,10,3]],"d":["ok","ok","none","ok","none","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false],[false,false,false,false],[],[false,false,false,false],[],[false,false,false,false],[false,false,false,false]]},{"n":4,"s":[[1,"Title Slide",20],[2,"Content Slides",85],[3,"Summary Slide",10],[4,"Visual Elements",50]],"v":[[3,27,3,30],[3,0,0,0],[8,20,0,35],[3,30,10,0],[null,null,null,null],[8,63,10,36],[3,50,10,0]],"d":["ok","ok","ok","ok","none","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[],[false,false,false,false],[false,false,false,false]]},{"n":5,"s":[[1,"Title Slide",20],[2,"Content Slides",85],[3,"Summary Slide",10],[4,"Visual Elements",50]],"v":[[7,0,0,0],[5,0,0,0],[8,0,0,0],[5,10,0,19],[null,null,null,null],[15,75,10,32],[3,41,10,0]],"d":["ok","empty","ok","ok","none","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[],[false,false,false,false],[false,false,false,false]]}]},{"t":"Slides-29","f":"slides","i":[{"n":1,"s":[[1,"Title Slide",2],[2,"Car Content Slides",6],[3,"Car Slides Validation",55],[4,"Summary Slide",5]],"v":[[0,1,11,0],[0,0,0,0],[2,1,0,0],[2,4,12,0],[2,2,7,0],[2,5,22,5],[2,1,6,0]],"d":["ok","unknown","ok","ok","ok","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false]]},{"n":2,"s":[[1,"Title Slide",2],[2,"Car Content Slides",6],[3,"Car Slides Validation",55],[4,"Summary Slide",5]],"v":[[2,4,13,0],[0,1,0,0],[2,1,0,0],[2,3,13,0],[2,2,8,0],[2,5,21,5],[2,5,20,2]],"d":["ok","unknown","ok","ok","ok","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false]]},{"n":3,"s":[[1,"Title Slide",2],[2,"Car Content Slides",6],[3,"Car Slides Validation",55],[4,"Summary Slide",5]],"v":[[0,0,0,0],[null,null,null,null],[2,0,0,0],[2,5,16,1],[2,5,16,4],[2,4,20,4],[2,5,19,5]],"d":["empty","none","ok","ok","ok","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false],[],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false]]},{"n":4,"s":[[1,"Title Slide",2],[2,"Car Content Slides",6],[3,"Car Slides Validation",55],[4,"Summary Slide",5]],"v":[[0,1,7,1],[null,null,null,null],[2,1,0,0],[2,5,19,5],[2,1,0,0],[2,5,24,5],[2,2,8,0]],"d":["ok","none","ok","ok","ok","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false],[],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false]]},{"n":5,"s":[[1,"Title Slide",2],[2,"Car Content Slides",6],[3,"Car Slides Validation",55],[4,"Summary Slide",5]],"v":[[0,0,0,0],[null,null,null,null],[2,4,8,0],[2,5,16,3],[2,5,19,4],[2,5,20,5],[2,5,20,4]],"d":["empty","none","ok","ok","ok","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false],[],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false]]}]},{"t":"Slides-30","f":"slides","i":[{"n":1,"s":[[1,"Title Slide",4],[2,"Client Slides",36],[3,"Last Slide URLs",11],[4,"Browsing History",11]],"v":[[null,null,null,null],[null,null,null,null],[null,null,null,null],[null,null,null,null],[null,null,null,null],[2,17,11,0],[1,1,11,0]],"d":["ok","empty","ok","ok","none","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[],[false,false,false,true],[false,false,false,true]]},{"n":2,"s":[[1,"Title Slide",4],[2,"Client Slides",36],[3,"Last Slide URLs",11],[4,"Browsing History",11]],"v":[[null,null,null,null],[null,null,null,null],[null,null,null,null],[null,null,null,null],[null,null,null,null],[1,16,5,0],[1,1,0,0]],"d":["empty","empty","ok","ok","none","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[],[false,false,false,true],[false,false,false,true]]},{"n":3,"s":[[1,"Title Slide",4],[2,"Client Slides",32],[3,"Last Slide URLs",10],[4,"Browsing History",10]],"v":[[null,null,null,null],[null,null,null,null],[null,null,null,null],[null,null,null,null],[null,null,null,null],[3,26,6,0],[1,8,6,0]],"d":["ok","empty","ok","ok","none","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[],[false,false,false,true],[false,false,false,true]]},{"n":4,"s":[[1,"Title Slide",4],[2,"Client Slides",36],[3,"Last Slide URLs",11],[4,"Browsing History",11]],"v":[[null,null,null,null],[null,null,null,null],[null,null,null,null],[null,null,null,null],[null,null,null,null],[2,31,0,0],[1,9,10,0]],"d":["ok","ok","ok","ok","none","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[],[false,false,false,true],[false,false,false,true]]},{"n":5,"s":[[1,"Title Slide",4],[2,"Client Slides",36],[3,"Last Slide URLs",11],[4,"Browsing History",11]],"v":[[null,null,null,null],[null,null,null,null],[null,null,null,null],[null,null,null,null],[null,null,null,null],[3,29,10,0],[1,9,8,0]],"d":["ok","ok","ok","empty","none","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[],[false,false,false,true],[false,false,false,true]]}]},{"t":"Slides-39","f":"slides","i":[{"n":1,"s":[[1,"Title Slide Image",12],[2,"Color Selection Slides",30],[3,"Color Slide Content",70],[4,"Recommendation Slide",10]],"v":[[10,20,27,0],[6,0,0,0],[null,null,null,null],[null,null,null,null],[null,null,null,null],[10,30,40,10],[6,16,20,0]],"d":["ok","ok","none","none","none","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false],[false,false,false,false],[],[],[],[false,false,false,false],[false,false,false,false]]},{"n":2,"s":[[1,"Title Slide Image",12],[2,"Color Selection Slides",30],[3,"Color Slide Content",70],[4,"Recommendation Slide",10]],"v":[[8,30,38,10],[10,0,0,0],[null,null,null,null],[null,null,null,null],[null,null,null,null],[10,30,44,10],[10,20,10,0]],"d":["ok","unknown","none","none","none","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false],[false,false,false,false],[],[],[],[false,false,false,false],[false,false,false,false]]},{"n":3,"s":[[1,"Title Slide Image",12],[2,"Color Selection Slides",30],[3,"Color Slide Content",70],[4,"Recommendation Slide",10]],"v":[[10,20,18,0],[0,0,0,0],[null,null,null,null],[null,null,null,null],[null,null,null,null],[6,30,46,10],[6,20,24,0]],"d":["ok","unknown","none","none","none","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false],[false,false,false,false],[],[],[],[false,false,false,false],[false,false,false,false]]},{"n":4,"s":[[1,"Title Slide Image",12],[2,"Color Selection Slides",30],[3,"Color Slide Content",70],[4,"Recommendation Slide",10]],"v":[[8,20,15,0],[8,20,0,0],[null,null,null,null],[null,null,null,null],[null,null,null,null],[10,20,20,0],[10,20,6,0]],"d":["ok","unknown","none","none","none","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false],[false,false,false,false],[],[],[],[false,false,false,false],[false,false,false,false]]},{"n":5,"s":[[1,"Title Slide Image",12],[2,"Color Selection Slides",30],[3,"Color Slide Content",70],[4,"Recommendation Slide",10]],"v":[[10,15,0,0],[8,0,0,0],[null,null,null,null],[null,null,null,null],[null,null,null,null],[10,30,48,10],[10,20,6,0]],"d":["ok","unknown","none","none","none","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false],[false,false,false,false],[],[],[],[false,false,false,false],[false,false,false,false]]}]},{"t":"Slides-42","f":"slides","i":[{"n":1,"s":[[1,"Title Slide Validation",6],[2,"Challenge & Goal",2],[3,"Evaluation Criteria",5],[4,"Device Slides",24],[5,"Comparison Slide",13],[6,"Recommendation Slide",3],[7,"Overall Structure",4]],"v":[[4,2,3,17,0,1,4],[2,2,0,0,0,0,2],[1,0,3,11,0,2,3],[4,2,4,19,0,2,4],[null,null,null,null,null,null,null],[5,2,3,18,0,0,2],[0,0,1,6,0,0,0]],"d":["ok","ok","ok","ok","none","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false,false,false,false],[false,false,false,false,false,false,false],[false,false,false,false,false,false,false],[false,false,false,false,false,false,false],[],[false,false,false,false,false,false,false],[false,false,false,false,false,false,false]]},{"n":2,"s":[[1,"Title Slide Validation",6],[2,"Challenge & Goal",2],[3,"Evaluation Criteria",5],[4,"Device Slides",24],[5,"Comparison Slide",13],[6,"Recommendation Slide",3],[7,"Overall Structure",4]],"v":[[2,2,5,17,0,1,4],[0,0,0,0,0,0,0],[2,2,5,15,0,1,4],[2,2,5,16,0,0,2],[null,null,null,null,null,null,null],[3,0,0,0,0,0,0],[0,0,0,5,0,0,0]],"d":["ok","empty","ok","ok","none","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false,false,false,false],[false,false,false,false,false,false,false],[false,false,false,false,false,false,false],[false,false,false,false,false,false,false],[],[false,false,false,false,false,false,false],[false,false,false,false,false,false,false]]},{"n":3,"s":[[1,"Title Slide Validation",6],[2,"Challenge & Goal",2],[3,"Evaluation Criteria",5],[4,"Device Slides",24],[5,"Comparison Slide",13],[6,"Recommendation Slide",3],[7,"Overall Structure",4]],"v":[[2,0,0,0,0,0,0],[2,0,0,0,0,0,0],[2,2,5,15,0,2,4],[2,2,5,14,0,1,4],[null,null,null,null,null,null,null],[3,2,5,15,0,0,2],[0,0,1,7,0,0,0]],"d":["ok","ok","ok","ok","none","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false,false,false,false],[false,false,false,false,false,false,false],[false,false,false,false,false,false,false],[false,false,false,false,false,false,false],[],[false,false,false,false,false,false,false],[false,false,false,false,false,false,false]]},{"n":4,"s":[[1,"Title Slide Validation",6],[2,"Challenge & Goal",2],[3,"Evaluation Criteria",5],[4,"Device Slides",24],[5,"Comparison Slide",13],[6,"Recommendation Slide",3],[7,"Overall Structure",4]],"v":[[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[2,0,0,0,0,0,2],[2,2,5,18,0,2,4],[null,null,null,null,null,null,null],[4,2,5,16,6,2,4],[0,0,0,0,0,0,0]],"d":["unknown","empty","ok","ok","none","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false,false,false,false],[false,false,false,false,false,false,false],[false,false,false,false,false,false,false],[false,false,false,false,false,false,false],[],[false,false,false,false,false,false,false],[false,false,false,false,false,false,false]]},{"n":5,"s":[[1,"Title Slide Validation",6],[2,"Challenge & Goal",2],[3,"Evaluation Criteria",5],[4,"Device Slides",24],[5,"Comparison Slide",13],[6,"Recommendation Slide",3],[7,"Overall Structure",4]],"v":[[2,2,5,12,0,2,4],[0,0,0,0,0,0,1],[2,2,5,0,0,0,2],[2,2,5,12,0,2,4],[null,null,null,null,null,null,null],[1,2,5,14,0,0,2],[0,0,0,3,0,0,0]],"d":["ok","empty","ok","ok","none","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false,false,false,false],[false,false,false,false,false,false,false],[false,false,false,false,false,false,false],[false,false,false,false,false,false,false],[],[false,false,false,false,false,false,false],[false,false,false,false,false,false,false]]}]},{"t":"Slides-51","f":"slides","i":[{"n":1,"s":[[1,"Header & Subheader",65],[2,"Logo",20],[3,"Central Body \u2014 Topic Background",30],[4,"Right Sidebar \u2014 Speaker Bio",30],[5,"Footer",15],[6,"Citations",15],[7,"Overall Structure",10]],"v":[[0,0,0,0,0,5,0],[45,15,0,30,10,0,5],[65,0,20,30,10,0,7],[45,15,5,30,10,0,7],[null,null,null,null,null,null,null],[60,20,5,0,0,0,10],[65,15,0,25,10,10,3]],"d":["empty","ok","ok","ok","none","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false,false,false,false],[false,false,false,false,false,false,false],[false,false,false,false,false,false,false],[false,false,false,false,false,false,false],[],[false,false,false,false,false,false,false],[false,false,false,false,false,false,false]]},{"n":2,"s":[[1,"Header & Subheader",65],[2,"Logo",20],[3,"Central Body \u2014 Topic Background",30],[4,"Right Sidebar \u2014 Speaker Bio",30],[5,"Footer",15],[6,"Citations & Callouts",20],[7,"Overall Structure",10]],"v":[[30,0,25,30,0,5,5],[50,20,10,5,0,5,4],[45,0,25,20,0,0,7],[45,0,25,25,15,0,8],[null,null,null,null,null,null,null],[60,20,25,30,10,5,9],[40,0,15,30,0,0,4]],"d":["ok","ok","ok","ok","none","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false,false,false,false],[false,false,false,false,false,false,false],[false,false,false,false,false,false,false],[false,false,false,false,false,false,false],[],[false,false,false,false,false,false,false],[false,false,false,false,false,false,false]]},{"n":3,"s":[[1,"Header & Subheader",65],[2,"Logo",20],[3,"Central Body \u2014 Topic Background",30],[4,"Right Sidebar \u2014 Speaker Bio",30],[5,"Footer",15],[6,"Citations",15],[7,"Overall Structure",10]],"v":[[0,10,0,0,0,0,10],[40,20,25,0,0,0,7],[60,0,20,15,5,0,7],[65,0,15,0,0,0,10],[null,null,null,null,null,null,null],[65,15,20,25,15,0,7],[null,null,null,null,null,null,null]],"d":["ok","unknown","ok","ok","none","ok","none"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false,false,false,false],[false,false,false,false,false,false,false],[false,false,false,false,false,false,false],[false,false,false,false,false,false,false],[],[false,false,false,false,false,false,false],[]]},{"n":4,"s":[[1,"Header & Subheader",65],[2,"Logo",20],[3,"Central Body \u2014 Topic Background",30],[4,"Right Sidebar \u2014 Speaker Bio",30],[5,"Footer",15],[6,"Visual Styling and Layout",15],[7,"Citations and Speaker Notes",15]],"v":[[60,0,0,25,0,7,10],[0,0,0,0,0,0,0],[45,0,20,15,0,6,0],[65,20,25,0,0,10,0],[null,null,null,null,null,null,null],[65,15,0,15,10,6,10],[30,0,25,25,10,6,0]],"d":["ok","unknown","ok","ok","none","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false,false,false,false],[false,false,false,false,false,false,false],[false,false,false,false,false,false,false],[false,false,false,false,false,false,false],[],[false,false,false,false,false,false,false],[false,false,false,false,false,false,false]]},{"n":5,"s":[[1,"Header & Subheader",65],[2,"Logo",20],[3,"Central Body \u2014 Topic Background",30],[4,"Right Sidebar \u2014 Speaker Bio",30],[5,"Footer",15],[6,"Citations & Speaker Notes",15],[7,"Overall Structure",10]],"v":[[10,0,0,0,0,5,4],[0,0,0,0,0,0,0],[35,10,20,0,0,0,6],[0,10,0,0,0,15,10],[null,null,null,null,null,null,null],[45,0,25,30,10,0,9],[35,0,20,0,0,0,5]],"d":["ok","unknown","ok","ok","none","ok","ok"],"m":[false,false,false,false,false,false,false],"nh":[[false,false,false,false,false,false,false],[false,false,false,false,false,false,false],[false,false,false,false,false,false,false],[false,false,false,false,false,false,false],[],[false,false,false,false,false,false,false],[false,false,false,false,false,false,false]]}]}],"rows":[["final_axt","gpt","AXT","GPT-5.5"],["final_axt","deepseek","AXT","DeepSeek"],["final_axt","claude","AXT","Opus-4.7"],["final_axt_ss","gpt","AXT + SS","GPT-5.5"],["final_axt_ss","claude","AXT + SS","Opus-4.7"],["comet","comet","AI Browser","Comet"],["atlas","atlas","AI Browser","Atlas"]],"meta":{"commit":"2dc17b2 Split slides_26 'Bullet Points and No Overflow' into two steps (#253) (#258)","n_ok":459,"n_fail":10,"n_empty":59,"n_multi":17,"n_switched":8,"n_manifest":469}}</script>
+<script id="app">
+(function(){
+"use strict";
+var S = JSON.parse(document.getElementById('state').textContent);
+var FAM = {docs:'Docs', sheets:'Sheets', slides:'Slides'};
+var MARK = {empty:'∗', missing:'†', none:''};
+var WHY = {empty:'the document exists but is completely empty — no text, images, cells or slide content',
+           missing:'no document was ever created; the episode failed before the agent produced one',
+           none:'no run exists for this cell'};
+var dirty = false, canWrite = null, artifactNs = null;
+
+function esc(s){ return String(s).replace(/[&<>"]/g, function(c){
+  return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+function slug(s){ return String(s).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''); }
+function bucket(fr){ if(fr===null||fr===undefined) return 'na';
+  if(fr<=0) return 'z'; return 's'+Math.min(7, Math.floor(fr*6.999)+1); }
+
+function rowTotals(inst, ri){
+  var v = inst.v[ri], s = inst.s, got=0, max=0, any=false;
+  for (var i=0;i<s.length;i++){ max += s[i][2]; if (v[i]!==null&&v[i]!==undefined){ got+=v[i]; any=true; } }
+  return {got:any?got:null, max:max};
+}
+
+function render(){
+  var nav = '', secs = '', groups = {docs:[], sheets:[], slides:[]};
+  S.tasks.forEach(function(t){ (groups[t.f]||(groups[t.f]=[])).push(t); });
+  ['docs','sheets','slides'].forEach(function(f){
+    if(!groups[f]||!groups[f].length) return;
+    nav += '<div class="navgroup"><p class="navhead">'+FAM[f]+'</p><div class="navlinks">' +
+      groups[f].map(function(t){ return '<a href="#'+slug(t.t)+'">'+esc(t.t)+'</a>'; }).join('') +
+      '</div></div>';
+  });
+  S.tasks.forEach(function(t){
+    var tables = t.i.map(function(inst){
+      var head = inst.s.map(function(c){ return '<th class="cp" title="'+esc(c[1])+'">CP'+c[0]+'</th>'; }).join('');
+      var mx = inst.s.map(function(c){ return '<td class="mx">'+c[2]+'</td>'; }).join('');
+      var body = '', last = null;
+      S.rows.forEach(function(r, ri){
+        var oc = '';
+        if (r[2] !== last){
+          var span = S.rows.filter(function(x){ return x[2]===r[2]; }).length;
+          oc = '<th rowspan="'+span+'" class="obs">'+esc(r[2])+'</th>';
+          last = r[2];
+        }
+        var ds = inst.d[ri], mark = MARK[ds]||'', nh = inst.nh[ri]||[];
+        var cells = inst.s.map(function(c, ci){
+          var val = inst.v[ri][ci];
+          var cls = 'c', txt, title = esc(c[1]);
+          if (nh[ci] && val===0){ cls+=' flag'; txt='‡';
+            title += ': scored only from browsing history, which a documents-only grade (Atlas, re-graded Comet) cannot supply'; }
+          else if (val===null||val===undefined){
+            if (mark){ cls+=' flag'; txt=mark; title += ' — '+WHY[ds]; }
+            else { cls+=' na'; txt='–'; title += ' — no value yet'; }
+          } else if (mark && val===0){ cls+=' flag'; txt=mark; title += ' — '+WHY[ds]; }
+          else { cls+=' '+bucket(c[2]?val/c[2]:null); txt=val; title += ': '+val+'/'+c[2]; }
+
+          return '<td class="'+cls+'" title="'+title+'" data-t="'+esc(t.t)+'" data-i="'+inst.n+
+                 '" data-r="'+ri+'" data-c="'+ci+'" data-max="'+c[2]+
+                 '" contenteditable="true" inputmode="numeric">'+txt+'</td>';
+        }).join('');
+        var tt = rowTotals(inst, ri), tcls='tot', ttxt;
+        if (tt.got===null){ tcls+= mark?' flag':' na'; ttxt = mark||'n/a'; }
+        else if (mark && tt.got===0){ tcls+=' flag'; ttxt=mark; }
+        else { tcls+=' '+bucket(tt.max?tt.got/tt.max:null); ttxt=tt.got; }
+        // Comet: instances re-graded from the finished document carry doc state 'ok'
+        // (merge_atlas_into_page.py --agent comet); the rest still show the old-evaluator
+        // score. A hand-entered row gets only its 'prev run' tag.
+        var tag = r[1]==='comet' ? (inst.m[ri] || ds==='none' ? '' : ds==='ok' ? ' <span class="tag">docs only</span>'
+                                                                              : ' <span class="tag">old eval</span>')
+                : r[1]==='atlas' ? ' <span class="tag">docs only</span>' : '';
+        var rm = mark ? '<span class="rowmark" title="'+WHY[ds]+'">'+mark+'</span>' : '';
+        var ed = inst.m[ri] ? ' <span class="tag prev" title="entered from an earlier run; not re-graded by this pipeline">prev run</span>' : '';
+        body += '<tr>'+oc+'<th class="mdl">'+esc(r[3])+rm+tag+ed+'</th>'+cells+
+                '<td class="'+tcls+'" data-total="1">'+ttxt+'</td></tr>';
+      });
+      return '<figure class="inst"><figcaption>Instance '+inst.n+'</figcaption><div class="scroll">'+
+        '<table><thead><tr><th class="obs"></th><th class="mdl"></th>'+head+'<th class="tot">Total</th></tr>'+
+        '<tr class="maxrow"><th colspan="2">Max points</th>'+mx+'<td class="mx">'+
+        inst.s.reduce(function(a,c){return a+c[2];},0)+'</td></tr></thead><tbody>'+body+'</tbody></table></div></figure>';
+    }).join('');
+    var legend = {};
+    t.i.forEach(function(inst){ inst.s.forEach(function(c){
+      (legend[c[0]]||(legend[c[0]]=[])).indexOf(c[1])<0 && legend[c[0]].push(c[1]); }); });
+    var leg = Object.keys(legend).sort(function(a,b){return a-b;}).map(function(k){
+      return '<li><span class="cpkey">CP'+k+'</span>'+esc(legend[k].join(' / '))+'</li>'; }).join('');
+    secs += '<section class="task" id="'+slug(t.t)+'"><header class="taskhead"><h3>'+esc(t.t)+
+      '</h3><p class="fam">'+(FAM[t.f]||'')+'</p></header>'+
+      '<details class="legend"><summary>Checkpoint names</summary><ul>'+leg+'</ul></details>'+
+      '<div class="insts">'+tables+'</div></section>';
+  });
+
+  var m = S.meta;
+  var sw = ['z','s1','s2','s3','s4','s5','s6','s7'].map(function(k){
+    return '<span class="sw" style="background:var(--'+k+')"></span>'; }).join('');
+  document.getElementById('app-root').innerHTML =
+    '<div class="wrap"><header class="mast"><p class="eyebrow">Knows benchmark · evaluator regrade</p>'+
+    '<h1>Knows Regrade Scorecard</h1><p class="lede">Every stored agent trajectory re-scored against the '+
+    'current evaluators, reported down to the individual checkpoint for each task, instance, model and '+
+    'observation mode. Checkpoint cells are editable: type results from an earlier run and save — '+
+    'those rows are tagged <b>prev run</b> to separate them from what this pipeline re-graded.</p>'+
+    '<ul class="meta"><li><b>'+m.n_ok+'</b> trajectories re-graded</li><li><b>'+m.n_fail+
+    '</b> ungradable</li><li>best of <b>'+m.n_multi+'</b> repeated runs</li>'+
+    '<li>evaluators <b>'+esc(m.commit.split(' ')[0])+'</b></li></ul></header>'+
+    '<div class="layout"><nav class="rail" aria-label="Tasks">'+nav+'</nav><main>'+
+    '<div class="bar-save" id="savebar"><span class="msg" id="savemsg">Click any checkpoint cell to edit it.</span>'+
+    '<button class="act ghost" id="revert" disabled>Revert</button>'+
+    '<button class="act" id="save" disabled>Save</button></div>'+
+    '<section class="block"><p class="scale"><span>Checkpoint fill = share of that checkpoint’s points earned</span>'+
+    '<span class="swatches">'+sw+'</span><span>0 → 100%.</span></p>'+
+    '<p class="scale"><span class="flagkey">∗</span><span>empty document</span>'+
+    '<span class="flagkey">†</span><span>no document was ever created</span>'+
+    '<span class="flagkey">‡</span><span>docs-only rows (Atlas, re-graded Comet): scored purely from browsing history</span></p>'+
+    '<p class="scale"><span class="tag prev">prev run</span><span>score carried over from an earlier run '+
+    'whose trajectory files are not in this repo, not re-graded here</span></p>'+
+    '<p class="scale"><span class="tag">old eval</span><span>Comet: score from the previous evaluators '+
+    '(comet_results/), document not available for re-grading</span>'+
+    '<span class="tag">docs only</span><span>graded from the finished document only, no trajectory</span></p>'+
+    secs+'</section></main></div></div>';
+  wire();
+}
+
+function setDirty(v, msg){
+  dirty = v;
+  var s=document.getElementById('save'), r=document.getElementById('revert');
+  if(s) s.disabled = !v || canWrite===false;
+  if(r) r.disabled = !v;
+  var el=document.getElementById('savemsg');
+  if(el && msg) el.innerHTML = msg;
+}
+
+function wire(){
+  document.querySelectorAll('td[contenteditable]').forEach(function(td){
+    td.addEventListener('focus', function(){
+      if (td.textContent.trim().length && !/^-?\d+$/.test(td.textContent.trim())) td.textContent='';
+    });
+    td.addEventListener('keydown', function(e){
+      if(e.key==='Enter'){ e.preventDefault(); td.blur(); }
+      if(e.key==='Escape'){ e.preventDefault(); render(); }
+    });
+    td.addEventListener('blur', function(){ commit(td); });
+  });
+  var s=document.getElementById('save'), r=document.getElementById('revert');
+  if(s) s.addEventListener('click', save);
+  if(r) r.addEventListener('click', function(){ location.reload(); });
+  if (canWrite===false) readOnly();
+}
+
+function commit(td){
+  var raw = td.textContent.trim();
+  var t=td.dataset.t, inum=+td.dataset.i, ri=+td.dataset.r, ci=+td.dataset.c, max=+td.dataset.max;
+  var task = S.tasks.filter(function(x){return x.t===t;})[0];
+  var inst = task.i.filter(function(x){return x.n===inum;})[0];
+  var prev = inst.v[ri][ci];
+  var val;
+  if (raw==='' || raw==='–' || raw===MARK.empty || raw===MARK.missing || raw==='‡') val = null;
+  else {
+    var n = parseInt(raw,10);
+    if (isNaN(n) || n<0 || n>max){ td.classList.add('bad');
+      setDirty(dirty, 'Value must be a whole number from <b>0</b> to <b>'+max+'</b>.'); return; }
+    val = n;
+  }
+  td.classList.remove('bad');
+  if (val===prev) return;
+  inst.v[ri][ci] = val;
+  inst.m[ri] = true;
+  // the empty/missing-document findings describe the run stored in this repo;
+  // a value carried over from an earlier run is not that run, so retire them
+  if (inst.d[ri] !== 'ok') inst.d[ri] = 'ok';
+  render();
+  setDirty(true, 'Unsaved changes — edited rows are tagged <b>prev run</b>. '+
+    '<b>Save</b> writes a new version everyone sees.');
+}
+
+function pageHtml(){
+  var css = document.getElementById('css').textContent;
+  var app = document.getElementById('app').textContent;
+  var close = '</scr'+'ipt>';
+  return '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'+
+    '<meta name="viewport" content="width=device-width,initial-scale=1">\n'+
+    '<title>Knows Regrade Scorecard</title>\n'+
+    '<link rel="preconnect" href="https://fonts.googleapis.com">\n'+
+    '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'+
+    '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500'+
+    '&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@600&display=swap">\n'+
+    '<style id="css">'+css+'</style>\n</head>\n<body>\n<div id="app-root"></div>\n'+
+    '<script id="state" type="application/json">'+JSON.stringify(S)+close+'\n'+
+    '<script id="app">'+app+close+'\n</body>\n</html>';
+}
+
+function save(){
+  if (!artifactNs){ setDirty(true, 'Saving is not available in this view.'); return; }
+  var btn=document.getElementById('save'); btn.disabled=true;
+  setDirty(dirty, 'Saving…');
+  artifactNs.publish(pageHtml()).then(function(){
+    setDirty(false, 'Saved. Every open view reloads to this version.');
+  })['catch'](function(e){
+    var c = e && e.code;
+    if (c==='conflict'){ setDirty(false, 'Someone else saved first — reloading to their version.'); return; }
+    if (c==='not_writer' || c==='not_granted' || c==='not_declared'){ canWrite=false; readOnly(); return; }
+    if (c==='too_large'){ setDirty(true, 'Too large to save.'); }
+    else if (c==='rate_limited'){ setDirty(true, 'Saving too often — wait a moment and try again.'); }
+    else setDirty(true, 'Could not save. Your edits are still here — try again.');
+    btn.disabled=false;
+  });
+}
+
+function readOnly(){
+  document.querySelectorAll('td[contenteditable]').forEach(function(td){
+    td.removeAttribute('contenteditable'); });
+  var b=document.getElementById('savebar');
+  if(b) b.innerHTML = '<span class="msg ro-note">This is a read-only view — scores can be read but not edited.</span>';
+}
+
+render();
+if (window.claude && window.claude.use){
+  window.claude.use('artifact').then(function(ns){
+    artifactNs = ns; canWrite = !!ns;
+    if (!ns) readOnly();
+  })['catch'](function(){ canWrite=false; readOnly(); });
+} else { canWrite=false; readOnly(); }
+})();
+</script>

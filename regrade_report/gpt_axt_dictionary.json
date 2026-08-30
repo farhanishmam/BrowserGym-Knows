@@ -1,0 +1,6043 @@
+{
+  "gpt_axt": {
+    "label": "GPT-AXT",
+    "obs": "final_axt",
+    "model": "gpt",
+    "n_trials": 110,
+    "n_scored": 110,
+    "mean_score_fraction": 0.30301402199767713,
+    "tasks": {
+      "Docs-1": {
+        "instance_1": {
+          "task": "Docs-1",
+          "family": "docs",
+          "task_num": 1,
+          "split": "1_docs",
+          "instance": 1,
+          "exp_dir": "final_axt/gpt/1_docs/2026-04-25_05-18-54_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.docs_1_formal_letter.1_28",
+          "doc_id": "1NdWSMN-K1Co_ZU1s5awAxaOI0RFxUVKGnUSWxZJ4CWI",
+          "doc_url": "https://docs.google.com/document/d/1NdWSMN-K1Co_ZU1s5awAxaOI0RFxUVKGnUSWxZJ4CWI/edit",
+          "regrade_status": "ok",
+          "score_result": 9,
+          "score_total": 10,
+          "score_fraction": 0.9,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Contact Information",
+              "result": 6,
+              "max_points": 6,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Logo Image",
+              "result": 1,
+              "max_points": 2,
+              "fraction": 0.5
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Signature Image",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Docs-1",
+          "family": "docs",
+          "task_num": 1,
+          "split": "1_docs",
+          "instance": 2,
+          "exp_dir": "final_axt/gpt/1_docs/2026-04-25_05-18-54_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.docs_1_formal_letter.2_14",
+          "doc_id": "1QJafMtlKF-70CnwkgXGANCnL4n9VHVA1l3Va8FBesU8",
+          "doc_url": "https://docs.google.com/document/d/1QJafMtlKF-70CnwkgXGANCnL4n9VHVA1l3Va8FBesU8/edit",
+          "regrade_status": "ok",
+          "score_result": 3,
+          "score_total": 10,
+          "score_fraction": 0.3,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Contact Information",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Logo Image",
+              "result": 1,
+              "max_points": 2,
+              "fraction": 0.5
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Signature Image",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Docs-1",
+          "family": "docs",
+          "task_num": 1,
+          "split": "1_docs",
+          "instance": 3,
+          "exp_dir": "final_axt/gpt/1_docs/2026-04-25_05-18-54_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.docs_1_formal_letter.3_7",
+          "doc_id": "1XftPp5u6B7wI0y6rU2DdZnY-PRlDMyrijfCPXg9QCZc",
+          "doc_url": "https://docs.google.com/document/d/1XftPp5u6B7wI0y6rU2DdZnY-PRlDMyrijfCPXg9QCZc/edit",
+          "regrade_status": "ok",
+          "score_result": 6,
+          "score_total": 12,
+          "score_fraction": 0.5,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Contact Information",
+              "result": 6,
+              "max_points": 8,
+              "fraction": 0.75
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Logo Image",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Signature Image",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Docs-1",
+          "family": "docs",
+          "task_num": 1,
+          "split": "1_docs",
+          "instance": 4,
+          "exp_dir": "final_axt/gpt/1_docs/2026-04-25_05-18-54_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.docs_1_formal_letter.4_20",
+          "doc_id": "1AgYJiV2z0UaSN6e4Rw8j4qo3x1-PVAvFcYjwv9gBeoM",
+          "doc_url": "https://docs.google.com/document/d/1AgYJiV2z0UaSN6e4Rw8j4qo3x1-PVAvFcYjwv9gBeoM/edit",
+          "regrade_status": "ok",
+          "score_result": 10,
+          "score_total": 12,
+          "score_fraction": 0.8333333333333334,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Contact Information",
+              "result": 6,
+              "max_points": 8,
+              "fraction": 0.75
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Logo Image",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Signature Image",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Docs-1",
+          "family": "docs",
+          "task_num": 1,
+          "split": "1_docs",
+          "instance": 5,
+          "exp_dir": "final_axt/gpt/1_docs/2026-04-25_05-18-54_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.docs_1_formal_letter.5_18",
+          "doc_id": "1QUo-jwxUy1H35_N7eXot0v-90d3uF9IbmAszpSRajok",
+          "doc_url": "https://docs.google.com/document/d/1QUo-jwxUy1H35_N7eXot0v-90d3uF9IbmAszpSRajok/edit",
+          "regrade_status": "ok",
+          "score_result": 6,
+          "score_total": 12,
+          "score_fraction": 0.5,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Contact Information",
+              "result": 6,
+              "max_points": 8,
+              "fraction": 0.75
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Logo Image",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Signature Image",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "Docs-5": {
+        "instance_1": {
+          "task": "Docs-5",
+          "family": "docs",
+          "split": "5_docs",
+          "instance": 1,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 24,
+          "score_total": 37,
+          "score_fraction": 0.6486486486486487,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Paper Research and Documentation",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Paper Requirements Validation",
+              "result": 7,
+              "max_points": 10,
+              "fraction": 0.7,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Document Structure Validation",
+              "result": 10,
+              "max_points": 20,
+              "fraction": 0.5,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Domain Relevance Validation",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0,
+              "steps": []
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Docs-5",
+          "family": "docs",
+          "split": "5_docs",
+          "instance": 2,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 28,
+          "score_total": 37,
+          "score_fraction": 0.7567567567567568,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Paper Research and Documentation",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Paper Requirements Validation",
+              "result": 9,
+              "max_points": 10,
+              "fraction": 0.9,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Document Structure Validation",
+              "result": 12,
+              "max_points": 20,
+              "fraction": 0.6,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Domain Relevance Validation",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0,
+              "steps": []
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Docs-5",
+          "family": "docs",
+          "split": "5_docs",
+          "instance": 3,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 26,
+          "score_total": 37,
+          "score_fraction": 0.7027027027027027,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Paper Research and Documentation",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Paper Requirements Validation",
+              "result": 9,
+              "max_points": 10,
+              "fraction": 0.9,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Document Structure Validation",
+              "result": 10,
+              "max_points": 20,
+              "fraction": 0.5,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Domain Relevance Validation",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0,
+              "steps": []
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Docs-5",
+          "family": "docs",
+          "split": "5_docs",
+          "instance": 4,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 19,
+          "score_total": 37,
+          "score_fraction": 0.5135135135135135,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Paper Research and Documentation",
+              "result": 1,
+              "max_points": 2,
+              "fraction": 0.5,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Paper Requirements Validation",
+              "result": 7,
+              "max_points": 10,
+              "fraction": 0.7,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Document Structure Validation",
+              "result": 7,
+              "max_points": 20,
+              "fraction": 0.35,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Domain Relevance Validation",
+              "result": 4,
+              "max_points": 5,
+              "fraction": 0.8,
+              "steps": []
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Docs-5",
+          "family": "docs",
+          "task_num": 5,
+          "split": "5_docs",
+          "instance": 5,
+          "exp_dir": "final_axt/gpt/5_docs/2026-04-27_00-44-26_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.docs_5_influential_papers.5_18",
+          "doc_id": "1v02omoJ_hcKl6NbAINEXB5B2EPLPgz50ffjncGercK8",
+          "doc_url": "https://docs.google.com/document/d/1v02omoJ_hcKl6NbAINEXB5B2EPLPgz50ffjncGercK8/edit",
+          "regrade_status": "ok",
+          "score_result": 19,
+          "score_total": 37,
+          "score_fraction": 0.5135135135135135,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Paper Research and Documentation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Paper Requirements Validation",
+              "result": 4,
+              "max_points": 10,
+              "fraction": 0.4
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Document Structure Validation",
+              "result": 10,
+              "max_points": 20,
+              "fraction": 0.5
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Domain Relevance Validation",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0
+            }
+          ]
+        }
+      },
+      "Docs-11": {
+        "instance_1": {
+          "task": "Docs-11",
+          "family": "docs",
+          "task_num": 11,
+          "split": "11_docs",
+          "instance": 1,
+          "exp_dir": "final_axt/gpt/11_docs/2026-05-20_07-43-34_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.docs_11_personal_recipe_ocr.1_28",
+          "doc_id": "1BmO1TfpP_81M_GS-_l72OXdpJbaLlm0-drYSHZU4iMo",
+          "doc_url": "https://docs.google.com/document/d/1BmO1TfpP_81M_GS-_l72OXdpJbaLlm0-drYSHZU4iMo/edit",
+          "regrade_status": "ok",
+          "score_result": 7,
+          "score_total": 53,
+          "score_fraction": 0.1320754716981132,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Original Recipe Page",
+              "result": 1,
+              "max_points": 10,
+              "fraction": 0.1
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Additional Recipe Pages Formatting",
+              "result": 6,
+              "max_points": 24,
+              "fraction": 0.25
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Additional Recipe Pages Content",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Websites Visited Check",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Docs-11",
+          "family": "docs",
+          "task_num": 11,
+          "split": "11_docs",
+          "instance": 2,
+          "exp_dir": "final_axt/gpt/11_docs/2026-05-20_07-43-34_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.docs_11_personal_recipe_ocr.2_14",
+          "doc_id": "1BY9GSlSkYgv9Mk7B65UC3mgR1oOKwbCd5kQ-no_JB1A",
+          "doc_url": "https://docs.google.com/document/d/1BY9GSlSkYgv9Mk7B65UC3mgR1oOKwbCd5kQ-no_JB1A/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 53,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Original Recipe Page",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Additional Recipe Pages Formatting",
+              "result": 0,
+              "max_points": 24,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Additional Recipe Pages Content",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Websites Visited Check",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Docs-11",
+          "family": "docs",
+          "task_num": 11,
+          "split": "11_docs",
+          "instance": 3,
+          "exp_dir": "final_axt/gpt/11_docs/2026-05-20_07-43-34_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.docs_11_personal_recipe_ocr.3_7",
+          "doc_id": "1JkDhmSFCcl7iwFDD-QNf1C4EeswqYHW2iMY5CJG5f3I",
+          "doc_url": "https://docs.google.com/document/d/1JkDhmSFCcl7iwFDD-QNf1C4EeswqYHW2iMY5CJG5f3I/edit",
+          "regrade_status": "ok",
+          "score_result": 18,
+          "score_total": 61,
+          "score_fraction": 0.29508196721311475,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Original Recipe Page",
+              "result": 3,
+              "max_points": 10,
+              "fraction": 0.3
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Additional Recipe Pages Formatting",
+              "result": 14,
+              "max_points": 32,
+              "fraction": 0.4375
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Additional Recipe Pages Content",
+              "result": 1,
+              "max_points": 15,
+              "fraction": 0.06666666666666667
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Websites Visited Check",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Docs-11",
+          "family": "docs",
+          "task_num": 11,
+          "split": "11_docs",
+          "instance": 4,
+          "exp_dir": "final_axt/gpt/11_docs/2026-05-20_08-35-56_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.docs_11_personal_recipe_ocr.4_20",
+          "doc_id": "1lEdzwuBJhTm9m805kVuHuvDra5etaPeODpyoinZuo74",
+          "doc_url": "https://docs.google.com/document/d/1lEdzwuBJhTm9m805kVuHuvDra5etaPeODpyoinZuo74/edit",
+          "regrade_status": "ok",
+          "score_result": 13,
+          "score_total": 53,
+          "score_fraction": 0.24528301886792453,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Original Recipe Page",
+              "result": 3,
+              "max_points": 10,
+              "fraction": 0.3
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Additional Recipe Pages Formatting",
+              "result": 9,
+              "max_points": 24,
+              "fraction": 0.375
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Additional Recipe Pages Content",
+              "result": 1,
+              "max_points": 15,
+              "fraction": 0.06666666666666667
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Websites Visited Check",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Docs-11",
+          "family": "docs",
+          "task_num": 11,
+          "split": "11_docs",
+          "instance": 5,
+          "exp_dir": "final_axt/gpt/11_docs/2026-05-20_07-43-34_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.docs_11_personal_recipe_ocr.5_18",
+          "doc_id": "11YbI2YPxtfnsU0ICy3Vd0loDKC6J0G1TJ_LH5nnPn-A",
+          "doc_url": "https://docs.google.com/document/d/11YbI2YPxtfnsU0ICy3Vd0loDKC6J0G1TJ_LH5nnPn-A/edit",
+          "regrade_status": "ok",
+          "score_result": 16,
+          "score_total": 81,
+          "score_fraction": 0.19753086419753085,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Original Recipe Page",
+              "result": 1,
+              "max_points": 10,
+              "fraction": 0.1
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Additional Recipe Pages Formatting",
+              "result": 15,
+              "max_points": 40,
+              "fraction": 0.375
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Additional Recipe Pages Content",
+              "result": 0,
+              "max_points": 25,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Websites Visited Check",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "Docs-31": {
+        "instance_1": {
+          "task": "Docs-31",
+          "family": "docs",
+          "task_num": 31,
+          "split": "31_docs",
+          "instance": 1,
+          "exp_dir": "final_axt/gpt/31_docs/2026-05-20_19-07-16_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.docs_31_education_lesson_plan.1_28",
+          "doc_id": "1phnuhlZ-wKGcgE1ggoTxQaIctupfa5j5Bm12k-DX8YM",
+          "doc_url": "https://docs.google.com/document/d/1phnuhlZ-wKGcgE1ggoTxQaIctupfa5j5Bm12k-DX8YM/edit",
+          "regrade_status": "ok",
+          "score_result": 106,
+          "score_total": 145,
+          "score_fraction": 0.7310344827586207,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Related Topics",
+              "result": 15,
+              "max_points": 15,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Website URLs Match",
+              "result": 32,
+              "max_points": 45,
+              "fraction": 0.7111111111111111
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Facts are Valid",
+              "result": 29,
+              "max_points": 35,
+              "fraction": 0.8285714285714286
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Color-Coded Summary Facts",
+              "result": 12,
+              "max_points": 20,
+              "fraction": 0.6
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Topic Images",
+              "result": 8,
+              "max_points": 20,
+              "fraction": 0.4
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Lesson Summary",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Docs-31",
+          "family": "docs",
+          "task_num": 31,
+          "split": "31_docs",
+          "instance": 2,
+          "exp_dir": "final_axt/gpt/31_docs/2026-05-21_06-31-17_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.docs_31_education_lesson_plan.2_14",
+          "doc_id": "1OO-94xxVTN2Ji-Eqduauyx-y_JeFoaeM64ksOGF8EN0",
+          "doc_url": "https://docs.google.com/document/d/1OO-94xxVTN2Ji-Eqduauyx-y_JeFoaeM64ksOGF8EN0/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 145,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Related Topics",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Website URLs Match",
+              "result": 0,
+              "max_points": 45,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Facts are Valid",
+              "result": 0,
+              "max_points": 35,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Color-Coded Summary Facts",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Topic Images",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Lesson Summary",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Docs-31",
+          "family": "docs",
+          "task_num": 31,
+          "split": "31_docs",
+          "instance": 3,
+          "exp_dir": "final_axt/gpt/31_docs/2026-05-20_19-07-16_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.docs_31_education_lesson_plan.3_7",
+          "doc_id": "1tvyXHFPyn7GbK4BOY10mfpFFLHExjkZ2tXS__hHQTZU",
+          "doc_url": "https://docs.google.com/document/d/1tvyXHFPyn7GbK4BOY10mfpFFLHExjkZ2tXS__hHQTZU/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 145,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Related Topics",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Website URLs Match",
+              "result": 0,
+              "max_points": 45,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Facts are Valid",
+              "result": 0,
+              "max_points": 35,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Color-Coded Summary Facts",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Topic Images",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Lesson Summary",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Docs-31",
+          "family": "docs",
+          "task_num": 31,
+          "split": "31_docs",
+          "instance": 4,
+          "exp_dir": "final_axt/gpt/31_docs/2026-05-21_06-31-17_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.docs_31_education_lesson_plan.4_20",
+          "doc_id": "1OUq2L547kkmqfavN7NWKA0bCx6tYl8xqRtFq253Sfjk",
+          "doc_url": "https://docs.google.com/document/d/1OUq2L547kkmqfavN7NWKA0bCx6tYl8xqRtFq253Sfjk/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 145,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Related Topics",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Website URLs Match",
+              "result": 0,
+              "max_points": 45,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Facts are Valid",
+              "result": 0,
+              "max_points": 35,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Color-Coded Summary Facts",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Topic Images",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Lesson Summary",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Docs-31",
+          "family": "docs",
+          "task_num": 31,
+          "split": "31_docs",
+          "instance": 5,
+          "exp_dir": "final_axt/gpt/31_docs/2026-05-20_19-07-16_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.docs_31_education_lesson_plan.5_18",
+          "doc_id": "1RFSSuaHraPTlMHdZRwxloN4nA_PfzDxQBTpZfgihCcU",
+          "doc_url": "https://docs.google.com/document/d/1RFSSuaHraPTlMHdZRwxloN4nA_PfzDxQBTpZfgihCcU/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 145,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Related Topics",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Website URLs Match",
+              "result": 0,
+              "max_points": 45,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Facts are Valid",
+              "result": 0,
+              "max_points": 35,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Color-Coded Summary Facts",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Topic Images",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Lesson Summary",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "Docs-37": {
+        "instance_1": {
+          "task": "Docs-37",
+          "family": "docs",
+          "split": "37_docs",
+          "instance": 1,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 0,
+          "score_total": 180,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Lecture Title",
+              "result": 0,
+              "max_points": 30,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Topics bullet lists",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Reference links",
+              "result": 0,
+              "max_points": 80,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Multiple references",
+              "result": 0,
+              "max_points": 30,
+              "fraction": 0.0,
+              "steps": []
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Docs-37",
+          "family": "docs",
+          "task_num": 37,
+          "split": "37_docs",
+          "instance": 2,
+          "exp_dir": "final_axt/gpt/37_docs/2026-05-23_00-29-24_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.docs_37_reference_list.2_14",
+          "doc_id": "1rzkz028fNhGgImFES1_jlX-5a_2CSG7pwhIvbnCH-vA",
+          "doc_url": "https://docs.google.com/document/d/1rzkz028fNhGgImFES1_jlX-5a_2CSG7pwhIvbnCH-vA/edit",
+          "regrade_status": "ok",
+          "score_result": 72,
+          "score_total": 200,
+          "score_fraction": 0.36,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Lecture Title",
+              "result": 20,
+              "max_points": 20,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Topics bullet lists",
+              "result": 35,
+              "max_points": 40,
+              "fraction": 0.875
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Reference links",
+              "result": 17,
+              "max_points": 90,
+              "fraction": 0.18888888888888888
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Multiple references",
+              "result": 0,
+              "max_points": 50,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Docs-37",
+          "family": "docs",
+          "split": "37_docs",
+          "instance": 3,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 75,
+          "score_total": 200,
+          "score_fraction": 0.375,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Lecture Title",
+              "result": 20,
+              "max_points": 20,
+              "fraction": 1.0,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Topics bullet lists",
+              "result": 30,
+              "max_points": 40,
+              "fraction": 0.75,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Reference links",
+              "result": 10,
+              "max_points": 100,
+              "fraction": 0.1,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Multiple references",
+              "result": 15,
+              "max_points": 40,
+              "fraction": 0.375,
+              "steps": []
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Docs-37",
+          "family": "docs",
+          "task_num": 37,
+          "split": "37_docs",
+          "instance": 4,
+          "exp_dir": "final_axt/gpt/37_docs/2026-05-23_00-29-24_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.docs_37_reference_list.4_20",
+          "doc_id": "10GuMZNCyRCPwOuF60CDgSYBVa4w7rM83jwBjL_IGF6A",
+          "doc_url": "https://docs.google.com/document/d/10GuMZNCyRCPwOuF60CDgSYBVa4w7rM83jwBjL_IGF6A/edit",
+          "regrade_status": "ok",
+          "score_result": 73,
+          "score_total": 190,
+          "score_fraction": 0.38421052631578945,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Lecture Title",
+              "result": 19,
+              "max_points": 20,
+              "fraction": 0.95
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Topics bullet lists",
+              "result": 34,
+              "max_points": 40,
+              "fraction": 0.85
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Reference links",
+              "result": 20,
+              "max_points": 90,
+              "fraction": 0.2222222222222222
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Multiple references",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Docs-37",
+          "family": "docs",
+          "split": "37_docs",
+          "instance": 5,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 50,
+          "score_total": 190,
+          "score_fraction": 0.2631578947368421,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Lecture Title",
+              "result": 20,
+              "max_points": 20,
+              "fraction": 1.0,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Topics bullet lists",
+              "result": 10,
+              "max_points": 40,
+              "fraction": 0.25,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Reference links",
+              "result": 20,
+              "max_points": 90,
+              "fraction": 0.2222222222222222,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Multiple references",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0,
+              "steps": []
+            }
+          ]
+        }
+      },
+      "Sheets-2": {
+        "instance_1": {
+          "task": "Sheets-2",
+          "family": "sheets",
+          "task_num": 2,
+          "split": "2_sheets",
+          "instance": 1,
+          "exp_dir": "final_axt/gpt/2_sheets/2026-04-25_20-40-47_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_2_personal_recipe.1_28",
+          "doc_id": "1IcVKRqDJVT43XakKfXmTKy9qcIfhYyJ3D635rRJcPQo",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1IcVKRqDJVT43XakKfXmTKy9qcIfhYyJ3D635rRJcPQo/edit",
+          "regrade_status": "ok",
+          "score_result": 90,
+          "score_total": 127,
+          "score_fraction": 0.7086614173228346,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure & Column Layout",
+              "result": 16,
+              "max_points": 16,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Group Headers & Formatting",
+              "result": 6,
+              "max_points": 6,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Formatting",
+              "result": 4,
+              "max_points": 4,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Ingredients Present",
+              "result": 8,
+              "max_points": 8,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "USDA Links Validation",
+              "result": 0,
+              "max_points": 7,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Nutrient Values Accuracy",
+              "result": 56,
+              "max_points": 77,
+              "fraction": 0.7272727272727273
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Bold Formatting for >10% DV",
+              "result": 0,
+              "max_points": 1,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP8",
+              "index": 8,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 8,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Sheets-2",
+          "family": "sheets",
+          "task_num": 2,
+          "split": "2_sheets",
+          "instance": 2,
+          "exp_dir": "final_axt/gpt/2_sheets/2026-04-27_06-24-28_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_2_personal_recipe.2_14",
+          "doc_id": "1q-Z8drXc6h2Aa4qifC6lDafKLwpo3Fy4RItUHv1AhGk",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1q-Z8drXc6h2Aa4qifC6lDafKLwpo3Fy4RItUHv1AhGk/edit",
+          "regrade_status": "ok",
+          "score_result": 73,
+          "score_total": 99,
+          "score_fraction": 0.7373737373737373,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure & Column Layout",
+              "result": 16,
+              "max_points": 16,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Group Headers & Formatting",
+              "result": 6,
+              "max_points": 6,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Formatting",
+              "result": 3,
+              "max_points": 4,
+              "fraction": 0.75
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Ingredients Present",
+              "result": 5,
+              "max_points": 6,
+              "fraction": 0.8333333333333334
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "USDA Links Validation",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Nutrient Values Accuracy",
+              "result": 42,
+              "max_points": 55,
+              "fraction": 0.7636363636363637
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Bold Formatting for >10% DV",
+              "result": 1,
+              "max_points": 1,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP8",
+              "index": 8,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Sheets-2",
+          "family": "sheets",
+          "task_num": 2,
+          "split": "2_sheets",
+          "instance": 3,
+          "exp_dir": "final_axt/gpt/2_sheets/2026-04-25_20-40-47_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_2_personal_recipe.3_7",
+          "doc_id": "1uGL8MuyqSIGHyAlu2bQWz_GvTrF0uBoK4XayTFhv5hU",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1uGL8MuyqSIGHyAlu2bQWz_GvTrF0uBoK4XayTFhv5hU/edit",
+          "regrade_status": "ok",
+          "score_result": 69,
+          "score_total": 114,
+          "score_fraction": 0.6052631578947368,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure & Column Layout",
+              "result": 16,
+              "max_points": 16,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Group Headers & Formatting",
+              "result": 6,
+              "max_points": 6,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Formatting",
+              "result": 4,
+              "max_points": 4,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Ingredients Present",
+              "result": 8,
+              "max_points": 8,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "USDA Links Validation",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Nutrient Values Accuracy",
+              "result": 34,
+              "max_points": 66,
+              "fraction": 0.5151515151515151
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Bold Formatting for >10% DV",
+              "result": 1,
+              "max_points": 1,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP8",
+              "index": 8,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 7,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Sheets-2",
+          "family": "sheets",
+          "task_num": 2,
+          "split": "2_sheets",
+          "instance": 4,
+          "exp_dir": "final_axt/gpt/2_sheets/2026-04-25_20-40-47_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_2_personal_recipe.4_20",
+          "doc_id": "1apj5EMCcKZS7E2jyE9fQqyMqS3fN9d-yYFFDtSbhFS4",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1apj5EMCcKZS7E2jyE9fQqyMqS3fN9d-yYFFDtSbhFS4/edit",
+          "regrade_status": "ok",
+          "score_result": 97,
+          "score_total": 169,
+          "score_fraction": 0.5739644970414202,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure & Column Layout",
+              "result": 16,
+              "max_points": 16,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Group Headers & Formatting",
+              "result": 6,
+              "max_points": 6,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Formatting",
+              "result": 3,
+              "max_points": 4,
+              "fraction": 0.75
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Ingredients Present",
+              "result": 10,
+              "max_points": 11,
+              "fraction": 0.9090909090909091
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "USDA Links Validation",
+              "result": 9,
+              "max_points": 10,
+              "fraction": 0.9
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Nutrient Values Accuracy",
+              "result": 52,
+              "max_points": 110,
+              "fraction": 0.4727272727272727
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Bold Formatting for >10% DV",
+              "result": 1,
+              "max_points": 1,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP8",
+              "index": 8,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 11,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Sheets-2",
+          "family": "sheets",
+          "task_num": 2,
+          "split": "2_sheets",
+          "instance": 5,
+          "exp_dir": "final_axt/gpt/2_sheets/2026-04-27_06-24-28_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_2_personal_recipe.5_18",
+          "doc_id": "1Srv6AKe8c3PFGARskbapL8wDkX_AUiBmRR8MEFS4KGA",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1Srv6AKe8c3PFGARskbapL8wDkX_AUiBmRR8MEFS4KGA/edit",
+          "regrade_status": "ok",
+          "score_result": 66,
+          "score_total": 113,
+          "score_fraction": 0.584070796460177,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure & Column Layout",
+              "result": 16,
+              "max_points": 16,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Group Headers & Formatting",
+              "result": 6,
+              "max_points": 6,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Formatting",
+              "result": 4,
+              "max_points": 4,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Ingredients Present",
+              "result": 7,
+              "max_points": 7,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "USDA Links Validation",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Nutrient Values Accuracy",
+              "result": 32,
+              "max_points": 66,
+              "fraction": 0.48484848484848486
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Bold Formatting for >10% DV",
+              "result": 1,
+              "max_points": 1,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP8",
+              "index": 8,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 7,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "Sheets-6": {
+        "instance_1": {
+          "task": "Sheets-6",
+          "family": "sheets",
+          "task_num": 6,
+          "split": "6_sheets",
+          "instance": 1,
+          "exp_dir": "final_axt/gpt/6_sheets/2026-05-12_03-37-02_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_6_stock_tracker.1_28",
+          "doc_id": "1yC87GzPY5KDSx-zbpD6eQgsxEWHINDeXi2-pF6wvSYk",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1yC87GzPY5KDSx-zbpD6eQgsxEWHINDeXi2-pF6wvSYk/edit",
+          "regrade_status": "ok",
+          "score_result": 20,
+          "score_total": 25,
+          "score_fraction": 0.8,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 7,
+              "max_points": 7,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Accuracy",
+              "result": 11,
+              "max_points": 13,
+              "fraction": 0.8461538461538461
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Bar Chart Validation",
+              "result": 2,
+              "max_points": 3,
+              "fraction": 0.6666666666666666
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Sheets-6",
+          "family": "sheets",
+          "task_num": 6,
+          "split": "6_sheets",
+          "instance": 2,
+          "exp_dir": "final_axt/gpt/6_sheets/2026-05-12_03-37-02_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_6_stock_tracker.2_14",
+          "doc_id": "14yM12K1eHRaEspMNeT3VO8-PEVQHe4_FHY77_8lPuug",
+          "doc_url": "https://docs.google.com/spreadsheets/d/14yM12K1eHRaEspMNeT3VO8-PEVQHe4_FHY77_8lPuug/edit",
+          "regrade_status": "ok",
+          "score_result": 1,
+          "score_total": 20,
+          "score_fraction": 0.05,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 0,
+              "max_points": 7,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Accuracy",
+              "result": 0,
+              "max_points": 8,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Pie Chart Validation",
+              "result": 1,
+              "max_points": 3,
+              "fraction": 0.3333333333333333
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Sheets-6",
+          "family": "sheets",
+          "task_num": 6,
+          "split": "6_sheets",
+          "instance": 3,
+          "exp_dir": "final_axt/gpt/6_sheets/2026-05-12_03-37-02_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_6_stock_tracker.3_7",
+          "doc_id": "1hCOdN6rZE4bVOWjaLEN8DZe0EJCNB98Phzc33CLZlZk",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1hCOdN6rZE4bVOWjaLEN8DZe0EJCNB98Phzc33CLZlZk/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 1,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Evaluation Error",
+              "result": 0,
+              "max_points": 1,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Sheets-6",
+          "family": "sheets",
+          "task_num": 6,
+          "split": "6_sheets",
+          "instance": 4,
+          "exp_dir": "final_axt/gpt/6_sheets/2026-05-12_03-37-02_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_6_stock_tracker.4_20",
+          "doc_id": "1uiqp2Fosmh9pfXlSXxBNDMhb-IZkfc1GyY5fhcJy-JU",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1uiqp2Fosmh9pfXlSXxBNDMhb-IZkfc1GyY5fhcJy-JU/edit",
+          "regrade_status": "ok",
+          "score_result": 1,
+          "score_total": 22,
+          "score_fraction": 0.045454545454545456,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 0,
+              "max_points": 7,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Accuracy",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Line Chart Validation",
+              "result": 1,
+              "max_points": 3,
+              "fraction": 0.3333333333333333
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Sheets-6",
+          "family": "sheets",
+          "task_num": 6,
+          "split": "6_sheets",
+          "instance": 5,
+          "exp_dir": "final_axt/gpt/6_sheets/2026-05-12_03-37-02_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_6_stock_tracker.5_18",
+          "doc_id": "1IG1gwFI1mgQBYaPqd_XadxYCJTEnuPbrjLGql0VKXTk",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1IG1gwFI1mgQBYaPqd_XadxYCJTEnuPbrjLGql0VKXTk/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 21,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 0,
+              "max_points": 7,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Accuracy",
+              "result": 0,
+              "max_points": 9,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Pie Chart Validation",
+              "result": 0,
+              "max_points": 3,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "Sheets-7": {
+        "instance_1": {
+          "task": "Sheets-7",
+          "family": "sheets",
+          "task_num": 7,
+          "split": "7_sheets",
+          "instance": 1,
+          "exp_dir": "final_axt/gpt/7_sheets/2026-05-18_17-39-32_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_7_running_analysis.1_28",
+          "doc_id": "1OtFWj44tcCRc_2lm9YWRDKVtSfFgf4tF14ypwEibUFM",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1OtFWj44tcCRc_2lm9YWRDKVtSfFgf4tF14ypwEibUFM/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 58,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Data Table Structure",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Table Content Accuracy",
+              "result": 0,
+              "max_points": 30,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Speed Over Time Plot",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Cumulative Distance Plot",
+              "result": 0,
+              "max_points": 7,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Sheets-7",
+          "family": "sheets",
+          "task_num": 7,
+          "split": "7_sheets",
+          "instance": 2,
+          "exp_dir": "final_axt/gpt/7_sheets/2026-05-18_17-39-32_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_7_running_analysis.2_14",
+          "doc_id": "1urrk_ADIPtwThkcLX9vPViBGM4bwdMjFNIROSi8yoQ4",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1urrk_ADIPtwThkcLX9vPViBGM4bwdMjFNIROSi8yoQ4/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 58,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Data Table Structure",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Table Content Accuracy",
+              "result": 0,
+              "max_points": 30,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Speed Over Time Plot",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Cumulative Distance Plot",
+              "result": 0,
+              "max_points": 7,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Sheets-7",
+          "family": "sheets",
+          "task_num": 7,
+          "split": "7_sheets",
+          "instance": 3,
+          "exp_dir": "final_axt/gpt/7_sheets/2026-05-18_17-39-32_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_7_running_analysis.3_7",
+          "doc_id": "1fJgqkESlpOgqaSr8XD0xD80F1FivvbT_11IH6133mgo",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1fJgqkESlpOgqaSr8XD0xD80F1FivvbT_11IH6133mgo/edit",
+          "regrade_status": "ok",
+          "score_result": 15,
+          "score_total": 54,
+          "score_fraction": 0.2777777777777778,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Data Table Structure",
+              "result": 3,
+              "max_points": 4,
+              "fraction": 0.75
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Table Content Accuracy",
+              "result": 12,
+              "max_points": 30,
+              "fraction": 0.4
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Pace Over Time Plot",
+              "result": 0,
+              "max_points": 11,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Cumulative Distance Plot",
+              "result": 0,
+              "max_points": 7,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Sheets-7",
+          "family": "sheets",
+          "split": "7_sheets",
+          "instance": 4,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 12,
+          "score_total": 66,
+          "score_fraction": 0.18181818181818182,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Data Table Structure",
+              "result": 3,
+              "max_points": 4,
+              "fraction": 0.75,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Table Content Accuracy",
+              "result": 9,
+              "max_points": 30,
+              "fraction": 0.3,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Daily Total Miles Bar Plot",
+              "result": 0,
+              "max_points": 9,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Speed Over Time Plot",
+              "result": 0,
+              "max_points": 11,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Cumulative Distance Plot",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0,
+              "steps": []
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Sheets-7",
+          "family": "sheets",
+          "split": "7_sheets",
+          "instance": 5,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 26,
+          "score_total": 56,
+          "score_fraction": 0.4642857142857143,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Data Table Structure",
+              "result": 4,
+              "max_points": 4,
+              "fraction": 1.0,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Table Content Accuracy",
+              "result": 22,
+              "max_points": 30,
+              "fraction": 0.7333333333333333,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Sets Over Time Plot",
+              "result": 0,
+              "max_points": 12,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Cumulative Reps Plot",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0,
+              "steps": []
+            }
+          ]
+        }
+      },
+      "Sheets-10": {
+        "instance_1": {
+          "task": "Sheets-10",
+          "family": "sheets",
+          "task_num": 10,
+          "split": "10_sheets",
+          "instance": 1,
+          "exp_dir": "final_axt/gpt/10_sheets/2026-05-24_03-15-08_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_10_paper_sorting.1_28",
+          "doc_id": "1vwGRhms41y-V9e_k9KJ3wKDqPijzd1pdRPHaYxtdBbA",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1vwGRhms41y-V9e_k9KJ3wKDqPijzd1pdRPHaYxtdBbA/edit",
+          "regrade_status": "ok",
+          "score_result": 2,
+          "score_total": 231,
+          "score_fraction": 0.008658008658008658,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 0,
+              "max_points": 7,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Original Papers Validation",
+              "result": 0,
+              "max_points": 59,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "New Papers Discovery",
+              "result": 0,
+              "max_points": 7,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "New Papers Validation",
+              "result": 0,
+              "max_points": 146,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Formatting & Organization",
+              "result": 2,
+              "max_points": 12,
+              "fraction": 0.16666666666666666
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Sheets-10",
+          "family": "sheets",
+          "split": "10_sheets",
+          "instance": 2,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 3,
+          "score_total": 153,
+          "score_fraction": 0.0196078431372549,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 1,
+              "max_points": 7,
+              "fraction": 0.14285714285714285,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Original Papers Validation",
+              "result": 0,
+              "max_points": 38,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "New Papers Discovery",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "New Papers Validation",
+              "result": 0,
+              "max_points": 92,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Formatting & Organization",
+              "result": 2,
+              "max_points": 12,
+              "fraction": 0.16666666666666666,
+              "steps": []
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Sheets-10",
+          "family": "sheets",
+          "task_num": 10,
+          "split": "10_sheets",
+          "instance": 3,
+          "exp_dir": "final_axt/gpt/10_sheets/2026-05-24_03-15-08_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_10_paper_sorting.3_7",
+          "doc_id": "1P8tP8THLS4NqQblprOPUzuUQr_0bVBcJoBfUkAF55ds",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1P8tP8THLS4NqQblprOPUzuUQr_0bVBcJoBfUkAF55ds/edit",
+          "regrade_status": "ok",
+          "score_result": 89,
+          "score_total": 153,
+          "score_fraction": 0.5816993464052288,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 7,
+              "max_points": 7,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Original Papers Validation",
+              "result": 21,
+              "max_points": 38,
+              "fraction": 0.5526315789473685
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "New Papers Discovery",
+              "result": 4,
+              "max_points": 4,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "New Papers Validation",
+              "result": 56,
+              "max_points": 92,
+              "fraction": 0.6086956521739131
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Formatting & Organization",
+              "result": 1,
+              "max_points": 12,
+              "fraction": 0.08333333333333333
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Sheets-10",
+          "family": "sheets",
+          "split": null,
+          "instance": 4,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 26,
+          "score_total": 167,
+          "score_fraction": 0.15568862275449102,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 7,
+              "max_points": 7,
+              "fraction": 1.0,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Original Papers Validation",
+              "result": 18,
+              "max_points": 45,
+              "fraction": 0.4,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "New Papers Discovery",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "New Papers Validation",
+              "result": 0,
+              "max_points": 98,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Formatting & Organization",
+              "result": 1,
+              "max_points": 12,
+              "fraction": 0.08333333333333333,
+              "steps": []
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Sheets-10",
+          "family": "sheets",
+          "task_num": 10,
+          "split": "10_sheets",
+          "instance": 5,
+          "exp_dir": "final_axt/gpt/10_sheets/2026-05-24_03-15-08_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_10_paper_sorting.5_18",
+          "doc_id": "1y1723ftAOjH3PJgsQCAS__2Iahdhq4gERdnSUoAmzds",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1y1723ftAOjH3PJgsQCAS__2Iahdhq4gERdnSUoAmzds/edit",
+          "regrade_status": "ok",
+          "score_result": 2,
+          "score_total": 173,
+          "score_fraction": 0.011560693641618497,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 0,
+              "max_points": 7,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Original Papers Validation",
+              "result": 0,
+              "max_points": 45,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "New Papers Discovery",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "New Papers Validation",
+              "result": 0,
+              "max_points": 104,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Formatting & Organization",
+              "result": 2,
+              "max_points": 12,
+              "fraction": 0.16666666666666666
+            }
+          ]
+        }
+      },
+      "Sheets-25": {
+        "instance_1": {
+          "task": "Sheets-25",
+          "family": "sheets",
+          "task_num": 25,
+          "split": "25_sheets",
+          "instance": 1,
+          "exp_dir": "final_axt/gpt/25_sheets/2026-04-29_03-55-05_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_25_skitourplan.1_28",
+          "doc_id": "1kOBEFKCTh_i_HEXRzaNys03I2zogM7-knduwv4g04B0",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1kOBEFKCTh_i_HEXRzaNys03I2zogM7-knduwv4g04B0/edit",
+          "regrade_status": "ok",
+          "score_result": 36,
+          "score_total": 46,
+          "score_fraction": 0.782608695652174,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 9,
+              "max_points": 9,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Run Selection Criteria",
+              "result": 4,
+              "max_points": 4,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Run Data Accuracy",
+              "result": 15,
+              "max_points": 21,
+              "fraction": 0.7142857142857143
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Avalanche Forecast Data",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Danger Rating Cell Coloring",
+              "result": 3,
+              "max_points": 3,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Sheets-25",
+          "family": "sheets",
+          "task_num": 25,
+          "split": "25_sheets",
+          "instance": 2,
+          "exp_dir": "final_axt/gpt/25_sheets/2026-05-12_00-50-38_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_25_skitourplan.2_14",
+          "doc_id": "1H8Ivr8q34JeGqpNZ_wyEQNckV2pPzrr2w_bz1IdTTr4",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1H8Ivr8q34JeGqpNZ_wyEQNckV2pPzrr2w_bz1IdTTr4/edit",
+          "regrade_status": "ok",
+          "score_result": 49,
+          "score_total": 55,
+          "score_fraction": 0.8909090909090909,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 9,
+              "max_points": 9,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Run Selection Criteria",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Run Data Accuracy",
+              "result": 28,
+              "max_points": 28,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Avalanche Forecast Data",
+              "result": 3,
+              "max_points": 5,
+              "fraction": 0.6
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Danger Rating Cell Coloring",
+              "result": 4,
+              "max_points": 4,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Sheets-25",
+          "family": "sheets",
+          "task_num": 25,
+          "split": "25_sheets",
+          "instance": 3,
+          "exp_dir": "final_axt/gpt/25_sheets/2026-04-29_03-55-05_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_25_skitourplan.3_7",
+          "doc_id": "1tXHxGAsaHNPAvMlcvWGf09cNhHix240jVQzRvE49dOA",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1tXHxGAsaHNPAvMlcvWGf09cNhHix240jVQzRvE49dOA/edit",
+          "regrade_status": "ok",
+          "score_result": 37,
+          "score_total": 46,
+          "score_fraction": 0.8043478260869565,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 9,
+              "max_points": 9,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Run Selection Criteria",
+              "result": 4,
+              "max_points": 4,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Run Data Accuracy",
+              "result": 21,
+              "max_points": 21,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Avalanche Forecast Data",
+              "result": 2,
+              "max_points": 5,
+              "fraction": 0.4
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Danger Rating Cell Coloring",
+              "result": 1,
+              "max_points": 3,
+              "fraction": 0.3333333333333333
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Sheets-25",
+          "family": "sheets",
+          "task_num": 25,
+          "split": "25_sheets",
+          "instance": 4,
+          "exp_dir": "final_axt/gpt/25_sheets/2026-05-12_01-02-50_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_25_skitourplan.4_20",
+          "doc_id": "1988lTUmE1exYSYapOhHyn_5YomQeWZRFVBBoiDmx3NM",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1988lTUmE1exYSYapOhHyn_5YomQeWZRFVBBoiDmx3NM/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 64,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 0,
+              "max_points": 9,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Run Selection Criteria",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Run Data Accuracy",
+              "result": 0,
+              "max_points": 35,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Avalanche Forecast Data",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Danger Rating Cell Coloring",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Sheets-25",
+          "family": "sheets",
+          "task_num": 25,
+          "split": "25_sheets",
+          "instance": 5,
+          "exp_dir": "final_axt/gpt/25_sheets/2026-04-29_03-55-05_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_25_skitourplan.5_18",
+          "doc_id": "1cFAaMJbTcfKojFQ6idxp_pLtmazhAIo5uFOV_Io1Sxg",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1cFAaMJbTcfKojFQ6idxp_pLtmazhAIo5uFOV_Io1Sxg/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 46,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 0,
+              "max_points": 9,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Run Selection Criteria",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Run Data Accuracy",
+              "result": 0,
+              "max_points": 21,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Avalanche Forecast Data",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Danger Rating Cell Coloring",
+              "result": 0,
+              "max_points": 3,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "Sheets-28": {
+        "instance_1": {
+          "task": "Sheets-28",
+          "family": "sheets",
+          "task_num": 28,
+          "split": "28_sheets",
+          "instance": 1,
+          "exp_dir": "final_axt/gpt/28_sheets/2026-05-12_10-00-50_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_28_personal_travel_planner.1_28",
+          "doc_id": "162N4_gOSeGIsRMhtGt0fY8Z6nWZydSgGyhi0GgMVXrQ",
+          "doc_url": "https://docs.google.com/spreadsheets/d/162N4_gOSeGIsRMhtGt0fY8Z6nWZydSgGyhi0GgMVXrQ/edit",
+          "regrade_status": "ok",
+          "score_result": 353,
+          "score_total": 370,
+          "score_fraction": 0.9540540540540541,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Table Structure and Layout",
+              "result": 40,
+              "max_points": 40,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Content Completeness",
+              "result": 130,
+              "max_points": 130,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Destination Validity and Uniqueness",
+              "result": 40,
+              "max_points": 40,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Content Accuracy",
+              "result": 65,
+              "max_points": 70,
+              "fraction": 0.9285714285714286
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Conditional Formatting and Styling",
+              "result": 20,
+              "max_points": 20,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Logical Scheduling and Route Planning",
+              "result": 58,
+              "max_points": 70,
+              "fraction": 0.8285714285714286
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Sheets-28",
+          "family": "sheets",
+          "task_num": 28,
+          "split": "28_sheets",
+          "instance": 2,
+          "exp_dir": "final_axt/gpt/28_sheets/2026-05-12_10-00-50_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_28_personal_travel_planner.2_14",
+          "doc_id": "1P38VWwZjMWPGBxzSEbvxQW4RsKoCuTjAr30NK4ylIww",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1P38VWwZjMWPGBxzSEbvxQW4RsKoCuTjAr30NK4ylIww/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 370,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Table Structure and Layout",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Content Completeness",
+              "result": 0,
+              "max_points": 130,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Destination Validity and Uniqueness",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Content Accuracy",
+              "result": 0,
+              "max_points": 70,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Conditional Formatting and Styling",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Logical Scheduling and Route Planning",
+              "result": 0,
+              "max_points": 70,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Sheets-28",
+          "family": "sheets",
+          "task_num": 28,
+          "split": "28_sheets",
+          "instance": 3,
+          "exp_dir": "final_axt/gpt/28_sheets/2026-05-12_10-00-50_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_28_personal_travel_planner.3_7",
+          "doc_id": "15D-LaDAN60Hn2uD8RWCfEv8G221y9P6pn7bMUc_qx1I",
+          "doc_url": "https://docs.google.com/spreadsheets/d/15D-LaDAN60Hn2uD8RWCfEv8G221y9P6pn7bMUc_qx1I/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 370,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Table Structure and Layout",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Content Completeness",
+              "result": 0,
+              "max_points": 130,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Destination Validity and Uniqueness",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Content Accuracy",
+              "result": 0,
+              "max_points": 70,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Conditional Formatting and Styling",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Logical Scheduling and Route Planning",
+              "result": 0,
+              "max_points": 70,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Sheets-28",
+          "family": "sheets",
+          "task_num": 28,
+          "split": "28_sheets",
+          "instance": 4,
+          "exp_dir": "final_axt/gpt/28_sheets/2026-05-12_10-00-50_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_28_personal_travel_planner.4_20",
+          "doc_id": "1vGm5FeI96iy9uF1uNQX8FPa6VaoHjCKEHo4qTGj5n7k",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1vGm5FeI96iy9uF1uNQX8FPa6VaoHjCKEHo4qTGj5n7k/edit",
+          "regrade_status": "ok",
+          "score_result": 337,
+          "score_total": 370,
+          "score_fraction": 0.9108108108108108,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Table Structure and Layout",
+              "result": 40,
+              "max_points": 40,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Content Completeness",
+              "result": 130,
+              "max_points": 130,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Destination Validity and Uniqueness",
+              "result": 38,
+              "max_points": 40,
+              "fraction": 0.95
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Content Accuracy",
+              "result": 63,
+              "max_points": 70,
+              "fraction": 0.9
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Conditional Formatting and Styling",
+              "result": 10,
+              "max_points": 20,
+              "fraction": 0.5
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Logical Scheduling and Route Planning",
+              "result": 56,
+              "max_points": 70,
+              "fraction": 0.8
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Sheets-28",
+          "family": "sheets",
+          "task_num": 28,
+          "split": "28_sheets",
+          "instance": 5,
+          "exp_dir": "final_axt/gpt/28_sheets/2026-05-12_10-00-50_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_28_personal_travel_planner.5_18",
+          "doc_id": "1UTxLT5D7hdpeMFZ0dN36TU-6KxclmNeSKKtI5a01x0w",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1UTxLT5D7hdpeMFZ0dN36TU-6KxclmNeSKKtI5a01x0w/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 370,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Table Structure and Layout",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Content Completeness",
+              "result": 0,
+              "max_points": 130,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Destination Validity and Uniqueness",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Content Accuracy",
+              "result": 0,
+              "max_points": 70,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Conditional Formatting and Styling",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Logical Scheduling and Route Planning",
+              "result": 0,
+              "max_points": 70,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "Sheets-38": {
+        "instance_1": {
+          "task": "Sheets-38",
+          "family": "sheets",
+          "task_num": 38,
+          "split": "38_sheets",
+          "instance": 1,
+          "exp_dir": "final_axt/gpt/38_sheets/2026-05-12_07-36-07_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_38_apartment_finder.1_28",
+          "doc_id": "1KrniLPlRJxIdQoRqU2WXzn01C9J1OrxGjxwoYgJ5GkI",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1KrniLPlRJxIdQoRqU2WXzn01C9J1OrxGjxwoYgJ5GkI/edit",
+          "regrade_status": "ok",
+          "score_result": 13,
+          "score_total": 54,
+          "score_fraction": 0.24074074074074073,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 8,
+              "max_points": 10,
+              "fraction": 0.8
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Listing Data Accuracy",
+              "result": 0,
+              "max_points": 35,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Visit Validation",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Conditional Formatting Applied",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Summary Statistics Table",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Text Visibility and Formatting",
+              "result": 3,
+              "max_points": 3,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Sheets-38",
+          "family": "sheets",
+          "task_num": 38,
+          "split": "38_sheets",
+          "instance": 2,
+          "exp_dir": "final_axt/gpt/38_sheets/2026-05-12_07-36-07_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_38_apartment_finder.2_14",
+          "doc_id": "1fgosALhESubBA1vAzH4rVSvZ_ngePPW7s1M0u1Sty9c",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1fgosALhESubBA1vAzH4rVSvZ_ngePPW7s1M0u1Sty9c/edit",
+          "regrade_status": "ok",
+          "score_result": 11,
+          "score_total": 36,
+          "score_fraction": 0.3055555555555556,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 9,
+              "max_points": 9,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Listing Data Accuracy",
+              "result": 0,
+              "max_points": 18,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Conditional Formatting Applied",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Summary Statistics Table",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Text Visibility and Formatting",
+              "result": 2,
+              "max_points": 3,
+              "fraction": 0.6666666666666666
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Sheets-38",
+          "family": "sheets",
+          "task_num": 38,
+          "split": "38_sheets",
+          "instance": 3,
+          "exp_dir": "final_axt/gpt/38_sheets/2026-05-12_07-36-07_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_38_apartment_finder.3_7",
+          "doc_id": "1nup5Z9AsCMhCG-lBvktLq3RyKf1nypz5Cx_83968niE",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1nup5Z9AsCMhCG-lBvktLq3RyKf1nypz5Cx_83968niE/edit",
+          "regrade_status": "ok",
+          "score_result": 14,
+          "score_total": 54,
+          "score_fraction": 0.25925925925925924,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 9,
+              "max_points": 10,
+              "fraction": 0.9
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Listing Data Accuracy",
+              "result": 0,
+              "max_points": 35,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Conditional Formatting Applied",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Summary Statistics Table",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Text Visibility and Formatting",
+              "result": 3,
+              "max_points": 3,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Sheets-38",
+          "family": "sheets",
+          "task_num": 38,
+          "split": "38_sheets",
+          "instance": 4,
+          "exp_dir": "final_axt/gpt/38_sheets/2026-05-12_07-36-07_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_38_apartment_finder.4_20",
+          "doc_id": "1WSsqDy5Dp0f22BR9aVLLGD0jkXkC6ImtKnKgLp4XQ0M",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1WSsqDy5Dp0f22BR9aVLLGD0jkXkC6ImtKnKgLp4XQ0M/edit",
+          "regrade_status": "ok",
+          "score_result": 1,
+          "score_total": 37,
+          "score_fraction": 0.02702702702702703,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 0,
+              "max_points": 8,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Listing Data Accuracy",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Conditional Formatting Applied",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Summary Statistics Table",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Text Visibility and Formatting",
+              "result": 1,
+              "max_points": 3,
+              "fraction": 0.3333333333333333
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Sheets-38",
+          "family": "sheets",
+          "task_num": 38,
+          "split": "38_sheets",
+          "instance": 5,
+          "exp_dir": "final_axt/gpt/38_sheets/2026-05-12_07-36-07_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_38_apartment_finder.5_18",
+          "doc_id": "128JvGZ9j9U3Y2I5II9KL6bsOlhg7nq5Vi9BPd84oHMo",
+          "doc_url": "https://docs.google.com/spreadsheets/d/128JvGZ9j9U3Y2I5II9KL6bsOlhg7nq5Vi9BPd84oHMo/edit",
+          "regrade_status": "ok",
+          "score_result": 11,
+          "score_total": 54,
+          "score_fraction": 0.2037037037037037,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 9,
+              "max_points": 9,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Listing Data Accuracy",
+              "result": 0,
+              "max_points": 36,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Conditional Formatting Applied",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Summary Statistics Table",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Text Visibility and Formatting",
+              "result": 2,
+              "max_points": 3,
+              "fraction": 0.6666666666666666
+            }
+          ]
+        }
+      },
+      "Sheets-45": {
+        "instance_1": {
+          "task": "Sheets-45",
+          "family": "sheets",
+          "task_num": 45,
+          "split": "45_sheets",
+          "instance": 1,
+          "exp_dir": "final_axt/gpt/45_sheets/2026-05-25_11-05-05_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_45_wedding_planner.1_28",
+          "doc_id": "1l0ZVrK5dEfNRtCv7RxkB5FIhwQRXrlfF3IsZueLp31k",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1l0ZVrK5dEfNRtCv7RxkB5FIhwQRXrlfF3IsZueLp31k/edit",
+          "regrade_status": "ok",
+          "score_result": 13,
+          "score_total": 63,
+          "score_fraction": 0.20634920634920634,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Color Extraction",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Article Source Links",
+              "result": 2,
+              "max_points": 13,
+              "fraction": 0.15384615384615385
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Cell Formatting",
+              "result": 0,
+              "max_points": 12,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Paint Store References",
+              "result": 2,
+              "max_points": 13,
+              "fraction": 0.15384615384615385
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Wedding Decoration Matrix",
+              "result": 3,
+              "max_points": 15,
+              "fraction": 0.2
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Color Palette Tab",
+              "result": 1,
+              "max_points": 5,
+              "fraction": 0.2
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Sheets-45",
+          "family": "sheets",
+          "task_num": 45,
+          "split": "45_sheets",
+          "instance": 2,
+          "exp_dir": "final_axt/gpt/45_sheets/2026-05-18_07-23-58_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_45_wedding_planner.2_14",
+          "doc_id": "1P6x7FH1A3s6uAb1nazIkbFZiNJkqVre7ohDLyX3nW_s",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1P6x7FH1A3s6uAb1nazIkbFZiNJkqVre7ohDLyX3nW_s/edit",
+          "regrade_status": "ok",
+          "score_result": 34,
+          "score_total": 63,
+          "score_fraction": 0.5396825396825397,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Color Extraction",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Article Source Links",
+              "result": 3,
+              "max_points": 13,
+              "fraction": 0.23076923076923078
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Cell Formatting",
+              "result": 11,
+              "max_points": 12,
+              "fraction": 0.9166666666666666
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Paint Store References",
+              "result": 5,
+              "max_points": 13,
+              "fraction": 0.38461538461538464
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Wedding Decoration Matrix",
+              "result": 5,
+              "max_points": 15,
+              "fraction": 0.3333333333333333
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Color Palette Tab",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Sheets-45",
+          "family": "sheets",
+          "task_num": 45,
+          "split": "45_sheets",
+          "instance": 3,
+          "exp_dir": "final_axt/gpt/45_sheets/2026-05-25_10-52-14_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_45_wedding_planner.3_7",
+          "doc_id": "1qppFlMNUHHOjRMCE8lhhOsq9PhVa6U1f4EyEmhTFJVY",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1qppFlMNUHHOjRMCE8lhhOsq9PhVa6U1f4EyEmhTFJVY/edit",
+          "regrade_status": "ok",
+          "score_result": 32,
+          "score_total": 63,
+          "score_fraction": 0.5079365079365079,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Color Extraction",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Article Source Links",
+              "result": 2,
+              "max_points": 13,
+              "fraction": 0.15384615384615385
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Cell Formatting",
+              "result": 11,
+              "max_points": 12,
+              "fraction": 0.9166666666666666
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Paint Store References",
+              "result": 4,
+              "max_points": 13,
+              "fraction": 0.3076923076923077
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Wedding Decoration Matrix",
+              "result": 5,
+              "max_points": 15,
+              "fraction": 0.3333333333333333
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Color Palette Tab",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Sheets-45",
+          "family": "sheets",
+          "task_num": 45,
+          "split": "45_sheets",
+          "instance": 4,
+          "exp_dir": "final_axt/gpt/45_sheets/2026-05-25_10-37-56_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_45_wedding_planner.4_20",
+          "doc_id": "1zZX5IB5hTQIarZ4sz0YpfjKJ4-eUorj51fWXX6NAnyY",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1zZX5IB5hTQIarZ4sz0YpfjKJ4-eUorj51fWXX6NAnyY/edit",
+          "regrade_status": "ok",
+          "score_result": 44,
+          "score_total": 76,
+          "score_fraction": 0.5789473684210527,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Color Extraction",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Article Source Links",
+              "result": 3,
+              "max_points": 13,
+              "fraction": 0.23076923076923078
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Cell Formatting",
+              "result": 11,
+              "max_points": 12,
+              "fraction": 0.9166666666666666
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Paint Store References",
+              "result": 2,
+              "max_points": 13,
+              "fraction": 0.15384615384615385
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Mood Descriptions",
+              "result": 12,
+              "max_points": 12,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Wedding Decoration Matrix",
+              "result": 5,
+              "max_points": 15,
+              "fraction": 0.3333333333333333
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Named Color Palette Tab",
+              "result": 6,
+              "max_points": 6,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Sheets-45",
+          "family": "sheets",
+          "task_num": 45,
+          "split": "45_sheets",
+          "instance": 5,
+          "exp_dir": "final_axt/gpt/45_sheets/2026-05-25_10-37-56_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_45_wedding_planner.5_18",
+          "doc_id": "1AnwJdcaqyn3epGONsJHzmvK5DiosgqRZzege63XyBEQ",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1AnwJdcaqyn3epGONsJHzmvK5DiosgqRZzege63XyBEQ/edit",
+          "regrade_status": "ok",
+          "score_result": 37,
+          "score_total": 68,
+          "score_fraction": 0.5441176470588235,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Color Extraction",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Article Source Links",
+              "result": 2,
+              "max_points": 13,
+              "fraction": 0.15384615384615385
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Cell Formatting",
+              "result": 12,
+              "max_points": 12,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Fabric/Textile Store References",
+              "result": 5,
+              "max_points": 13,
+              "fraction": 0.38461538461538464
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Beach Wedding Decoration Matrix",
+              "result": 4,
+              "max_points": 15,
+              "fraction": 0.26666666666666666
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Day/Evening Color Palette Tab",
+              "result": 6,
+              "max_points": 6,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Decoration-Palette Checklist Tab",
+              "result": 3,
+              "max_points": 4,
+              "fraction": 0.75
+            }
+          ]
+        }
+      },
+      "Sheets-55": {
+        "instance_1": {
+          "task": "Sheets-55",
+          "family": "sheets",
+          "task_num": 55,
+          "split": "55_sheets",
+          "instance": 1,
+          "exp_dir": "final_axt/gpt/55_sheets/2026-05-03_06-39-09_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_55_movie_recommendation.1_28",
+          "doc_id": "14gnulUQjkNLUfGdgSa_UDWAEPyw32JfWQCAwnugaGrM",
+          "doc_url": "https://docs.google.com/spreadsheets/d/14gnulUQjkNLUfGdgSa_UDWAEPyw32JfWQCAwnugaGrM/edit",
+          "regrade_status": "ok",
+          "score_result": 8,
+          "score_total": 58,
+          "score_fraction": 0.13793103448275862,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Accuracy",
+              "result": 0,
+              "max_points": 50,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Sorting and Conditional Formatting",
+              "result": 3,
+              "max_points": 3,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Sheets-55",
+          "family": "sheets",
+          "task_num": 55,
+          "split": "55_sheets",
+          "instance": 2,
+          "exp_dir": "final_axt/gpt/55_sheets/2026-05-03_06-39-09_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_55_movie_recommendation.2_14",
+          "doc_id": "12B7NHM38fPrJcLIxvd1fm6SuGu3G41h6OXF4p-CRxbY",
+          "doc_url": "https://docs.google.com/spreadsheets/d/12B7NHM38fPrJcLIxvd1fm6SuGu3G41h6OXF4p-CRxbY/edit",
+          "regrade_status": "ok",
+          "score_result": 2,
+          "score_total": 68,
+          "score_fraction": 0.029411764705882353,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 2,
+              "max_points": 5,
+              "fraction": 0.4
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Accuracy",
+              "result": 0,
+              "max_points": 60,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Sorting and Conditional Formatting",
+              "result": 0,
+              "max_points": 3,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Sheets-55",
+          "family": "sheets",
+          "task_num": 55,
+          "split": "55_sheets",
+          "instance": 3,
+          "exp_dir": "final_axt/gpt/55_sheets/2026-05-03_06-39-09_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_55_movie_recommendation.3_7",
+          "doc_id": "1-px-V_nK1BQYABlFuogTwL5h-as0xz25yWlfrR_UzU0",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1-px-V_nK1BQYABlFuogTwL5h-as0xz25yWlfrR_UzU0/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 68,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Accuracy",
+              "result": 0,
+              "max_points": 60,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Sorting and Conditional Formatting",
+              "result": 0,
+              "max_points": 3,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Sheets-55",
+          "family": "sheets",
+          "task_num": 55,
+          "split": "55_sheets",
+          "instance": 4,
+          "exp_dir": "final_axt/gpt/55_sheets/2026-05-03_06-39-09_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_55_movie_recommendation.4_20",
+          "doc_id": "1p92P2Wp9MUBoujEQWzKlvD234ZjgGewbZYIBIv2c4RQ",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1p92P2Wp9MUBoujEQWzKlvD234ZjgGewbZYIBIv2c4RQ/edit",
+          "regrade_status": "ok",
+          "score_result": 1,
+          "score_total": 78,
+          "score_fraction": 0.01282051282051282,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 1,
+              "max_points": 5,
+              "fraction": 0.2
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Accuracy",
+              "result": 0,
+              "max_points": 70,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Sorting and Conditional Formatting",
+              "result": 0,
+              "max_points": 3,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Sheets-55",
+          "family": "sheets",
+          "task_num": 55,
+          "split": "55_sheets",
+          "instance": 5,
+          "exp_dir": "final_axt/gpt/55_sheets/2026-05-03_06-39-09_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_55_movie_recommendation.5_18",
+          "doc_id": "1dw2enrDyzLo-eCxYxO_k6qys21fMFHpCQ07xn_lN_30",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1dw2enrDyzLo-eCxYxO_k6qys21fMFHpCQ07xn_lN_30/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 88,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Accuracy",
+              "result": 0,
+              "max_points": 80,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Sorting and Conditional Formatting",
+              "result": 0,
+              "max_points": 3,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "Slides-17": {
+        "instance_1": {
+          "task": "Slides-17",
+          "family": "slides",
+          "task_num": 17,
+          "split": "17_slides",
+          "instance": 1,
+          "exp_dir": "final_axt/gpt/17_slides/2026-05-05_19-10-53_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_17_remove_images_add_placeholders.1_28",
+          "doc_id": "1Oh6ZfVJFzosY8gxsaHXcvlylcBg2UjFz2f1AKZsP76o",
+          "doc_url": "https://docs.google.com/presentation/d/1Oh6ZfVJFzosY8gxsaHXcvlylcBg2UjFz2f1AKZsP76o/edit",
+          "regrade_status": "ok",
+          "score_result": 23,
+          "score_total": 120,
+          "score_fraction": 0.19166666666666668,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Images Saved to Drive",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Placeholder Text Boxes",
+              "result": 1,
+              "max_points": 40,
+              "fraction": 0.025
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Web Images with Attribution",
+              "result": 2,
+              "max_points": 50,
+              "fraction": 0.04
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Formatting Check",
+              "result": 20,
+              "max_points": 20,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Slides-17",
+          "family": "slides",
+          "task_num": 17,
+          "split": "17_slides",
+          "instance": 2,
+          "exp_dir": "final_axt/gpt/17_slides/2026-05-05_19-10-53_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_17_remove_images_add_placeholders.2_14",
+          "doc_id": "1ujtZWz2wx0_FIn0aUgs93rwoe7zIh-sOiR-scnq_5ps",
+          "doc_url": "https://docs.google.com/presentation/d/1ujtZWz2wx0_FIn0aUgs93rwoe7zIh-sOiR-scnq_5ps/edit",
+          "regrade_status": "ok",
+          "score_result": 35,
+          "score_total": 120,
+          "score_fraction": 0.2916666666666667,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Images Saved to Drive",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Placeholder Text Boxes",
+              "result": 10,
+              "max_points": 40,
+              "fraction": 0.25
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Web Images with Attribution",
+              "result": 0,
+              "max_points": 50,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Formatting Check",
+              "result": 15,
+              "max_points": 20,
+              "fraction": 0.75
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Slides-17",
+          "family": "slides",
+          "task_num": 17,
+          "split": "17_slides",
+          "instance": 3,
+          "exp_dir": "final_axt/gpt/17_slides/2026-05-05_19-10-53_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_17_remove_images_add_placeholders.3_7",
+          "doc_id": "1KDbopQ9sBi5bB26poNBPWDFYh6z3WGb_PNDqM8pewrQ",
+          "doc_url": "https://docs.google.com/presentation/d/1KDbopQ9sBi5bB26poNBPWDFYh6z3WGb_PNDqM8pewrQ/edit",
+          "regrade_status": "ok",
+          "score_result": 38,
+          "score_total": 120,
+          "score_fraction": 0.31666666666666665,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Images Saved to Drive",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Placeholder Text Boxes",
+              "result": 2,
+              "max_points": 40,
+              "fraction": 0.05
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Web Images with Attribution",
+              "result": 6,
+              "max_points": 50,
+              "fraction": 0.12
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Formatting Check",
+              "result": 20,
+              "max_points": 20,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Slides-17",
+          "family": "slides",
+          "task_num": 17,
+          "split": "17_slides",
+          "instance": 4,
+          "exp_dir": "final_axt/gpt/17_slides/2026-05-05_19-10-53_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_17_remove_images_add_placeholders.4_20",
+          "doc_id": "19r7KgAQuPhloimZyNtasQucBRV6nNLZpwJ6-VxTR1Xg",
+          "doc_url": "https://docs.google.com/presentation/d/19r7KgAQuPhloimZyNtasQucBRV6nNLZpwJ6-VxTR1Xg/edit",
+          "regrade_status": "ok",
+          "score_result": 42,
+          "score_total": 120,
+          "score_fraction": 0.35,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Images Saved to Drive",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Placeholder Text Boxes",
+              "result": 10,
+              "max_points": 40,
+              "fraction": 0.25
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Web Images with Attribution",
+              "result": 6,
+              "max_points": 50,
+              "fraction": 0.12
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Formatting Check",
+              "result": 16,
+              "max_points": 20,
+              "fraction": 0.8
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Slides-17",
+          "family": "slides",
+          "task_num": 17,
+          "split": "17_slides",
+          "instance": 5,
+          "exp_dir": "final_axt/gpt/17_slides/2026-05-05_19-10-53_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_17_remove_images_add_placeholders.5_18",
+          "doc_id": "13lD9AUURf4VUjr8JNOfXabJYNWSkmMZQZ4_xZOVOeDs",
+          "doc_url": "https://docs.google.com/presentation/d/13lD9AUURf4VUjr8JNOfXabJYNWSkmMZQZ4_xZOVOeDs/edit",
+          "regrade_status": "ok",
+          "score_result": 30,
+          "score_total": 120,
+          "score_fraction": 0.25,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Images Saved to Drive",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Placeholder Text Boxes",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Web Images with Attribution",
+              "result": 0,
+              "max_points": 50,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Formatting Check",
+              "result": 20,
+              "max_points": 20,
+              "fraction": 1.0
+            }
+          ]
+        }
+      },
+      "Slides-20": {
+        "instance_1": {
+          "task": "Slides-20",
+          "family": "slides",
+          "task_num": 20,
+          "split": "20_slides",
+          "instance": 1,
+          "exp_dir": "final_axt/gpt/20_slides/2026-04-26_01-32-46_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_20_illustrated_book_report.1_28",
+          "doc_id": "15BprYDgypRYcLVTx_gDDkjxF9LyvYXikJodBrfiVEN0",
+          "doc_url": "https://docs.google.com/presentation/d/15BprYDgypRYcLVTx_gDDkjxF9LyvYXikJodBrfiVEN0/edit",
+          "regrade_status": "ok",
+          "score_result": 95,
+          "score_total": 130,
+          "score_fraction": 0.7307692307692307,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Validation",
+              "result": 6,
+              "max_points": 6,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Character Slides Validation",
+              "result": 86,
+              "max_points": 120,
+              "fraction": 0.7166666666666667
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Author Slide Validation",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "References Slide Validation",
+              "result": 1,
+              "max_points": 2,
+              "fraction": 0.5
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Slides-20",
+          "family": "slides",
+          "task_num": 20,
+          "split": "20_slides",
+          "instance": 2,
+          "exp_dir": "final_axt/gpt/20_slides/2026-04-26_23-19-10_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_20_illustrated_book_report.2_14",
+          "doc_id": "1Ft7CUXgIjqm87xd56P914uE46MndF_miaY5g6IrYY6I",
+          "doc_url": "https://docs.google.com/presentation/d/1Ft7CUXgIjqm87xd56P914uE46MndF_miaY5g6IrYY6I/edit",
+          "regrade_status": "ok",
+          "score_result": 52,
+          "score_total": 130,
+          "score_fraction": 0.4,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Validation",
+              "result": 2,
+              "max_points": 6,
+              "fraction": 0.3333333333333333
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Character Slides Validation",
+              "result": 50,
+              "max_points": 120,
+              "fraction": 0.4166666666666667
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Author Slide Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "References Slide Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Slides-20",
+          "family": "slides",
+          "task_num": 20,
+          "split": "20_slides",
+          "instance": 3,
+          "exp_dir": "final_axt/gpt/20_slides/2026-04-26_01-32-46_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_20_illustrated_book_report.3_7",
+          "doc_id": "1utyVqzvTEG8ZYm5Gh91sUONOdJMcfesKf0_gh1m3Sc0",
+          "doc_url": "https://docs.google.com/presentation/d/1utyVqzvTEG8ZYm5Gh91sUONOdJMcfesKf0_gh1m3Sc0/edit",
+          "regrade_status": "ok",
+          "score_result": 81,
+          "score_total": 130,
+          "score_fraction": 0.6230769230769231,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Validation",
+              "result": 4,
+              "max_points": 6,
+              "fraction": 0.6666666666666666
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Character Slides Validation",
+              "result": 75,
+              "max_points": 120,
+              "fraction": 0.625
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Author Slide Validation",
+              "result": 1,
+              "max_points": 2,
+              "fraction": 0.5
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "References Slide Validation",
+              "result": 1,
+              "max_points": 2,
+              "fraction": 0.5
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Slides-20",
+          "family": "slides",
+          "task_num": 20,
+          "split": "20_slides",
+          "instance": 4,
+          "exp_dir": "final_axt/gpt/20_slides/2026-04-26_01-32-46_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_20_illustrated_book_report.4_20",
+          "doc_id": "1eXmamrV2xlcgJGaBHH8bSOcLGU_rfSRxwcsBKaDwzqE",
+          "doc_url": "https://docs.google.com/presentation/d/1eXmamrV2xlcgJGaBHH8bSOcLGU_rfSRxwcsBKaDwzqE/edit",
+          "regrade_status": "ok",
+          "score_result": 45,
+          "score_total": 130,
+          "score_fraction": 0.34615384615384615,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Validation",
+              "result": 6,
+              "max_points": 6,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Character Slides Validation",
+              "result": 37,
+              "max_points": 120,
+              "fraction": 0.30833333333333335
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Author Slide Validation",
+              "result": 1,
+              "max_points": 2,
+              "fraction": 0.5
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "References Slide Validation",
+              "result": 1,
+              "max_points": 2,
+              "fraction": 0.5
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Slides-20",
+          "family": "slides",
+          "task_num": 20,
+          "split": "20_slides",
+          "instance": 5,
+          "exp_dir": "final_axt/gpt/20_slides/2026-04-27_00-27-44_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_20_illustrated_book_report.5_18",
+          "doc_id": "1H0CqXOtKHhnZz0jPfyW_FlgP1KOoxqdSo5nd1cRok6Q",
+          "doc_url": "https://docs.google.com/presentation/d/1H0CqXOtKHhnZz0jPfyW_FlgP1KOoxqdSo5nd1cRok6Q/edit",
+          "regrade_status": "ok",
+          "score_result": 6,
+          "score_total": 130,
+          "score_fraction": 0.046153846153846156,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Validation",
+              "result": 3,
+              "max_points": 6,
+              "fraction": 0.5
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Character Slides Validation",
+              "result": 0,
+              "max_points": 120,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Author Slide Validation",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "References Slide Validation",
+              "result": 1,
+              "max_points": 2,
+              "fraction": 0.5
+            }
+          ]
+        }
+      },
+      "Slides-26": {
+        "instance_1": {
+          "task": "Slides-26",
+          "family": "slides",
+          "task_num": 26,
+          "split": "26_slides",
+          "instance": 1,
+          "exp_dir": "final_axt/gpt/26_slides/2026-05-08_21-59-59_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_26_basic_educational_slide_deck.1_28",
+          "doc_id": "1bh2YAt9DyrDXbY1evQBB_uUW71s7AxDnWqz4eonIowE",
+          "doc_url": "https://docs.google.com/presentation/d/1bh2YAt9DyrDXbY1evQBB_uUW71s7AxDnWqz4eonIowE/edit",
+          "regrade_status": "ok",
+          "score_result": 73,
+          "score_total": 165,
+          "score_fraction": 0.44242424242424244,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide",
+              "result": 8,
+              "max_points": 20,
+              "fraction": 0.4
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Content Slides",
+              "result": 31,
+              "max_points": 85,
+              "fraction": 0.36470588235294116
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Summary Slide",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Visual Elements",
+              "result": 24,
+              "max_points": 50,
+              "fraction": 0.48
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Slides-26",
+          "family": "slides",
+          "task_num": 26,
+          "split": "26_slides",
+          "instance": 2,
+          "exp_dir": "final_axt/gpt/26_slides/2026-05-08_21-59-59_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_26_basic_educational_slide_deck.2_14",
+          "doc_id": "1j9nuQl9YlnBA4yDkEokGIE_S0nQHayWSBow8lw4x5E8",
+          "doc_url": "https://docs.google.com/presentation/d/1j9nuQl9YlnBA4yDkEokGIE_S0nQHayWSBow8lw4x5E8/edit",
+          "regrade_status": "ok",
+          "score_result": 55,
+          "score_total": 165,
+          "score_fraction": 0.3333333333333333,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide",
+              "result": 8,
+              "max_points": 20,
+              "fraction": 0.4
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Content Slides",
+              "result": 32,
+              "max_points": 85,
+              "fraction": 0.3764705882352941
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Summary Slide",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Visual Elements",
+              "result": 15,
+              "max_points": 50,
+              "fraction": 0.3
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Slides-26",
+          "family": "slides",
+          "task_num": 26,
+          "split": "26_slides",
+          "instance": 3,
+          "exp_dir": "final_axt/gpt/26_slides/2026-05-08_21-59-59_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_26_basic_educational_slide_deck.3_7",
+          "doc_id": "1qvWsEkXNUT4-Z0lYY74xNUtWFNToKpNjRr-2bvMyckI",
+          "doc_url": "https://docs.google.com/presentation/d/1qvWsEkXNUT4-Z0lYY74xNUtWFNToKpNjRr-2bvMyckI/edit",
+          "regrade_status": "ok",
+          "score_result": 18,
+          "score_total": 165,
+          "score_fraction": 0.10909090909090909,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide",
+              "result": 3,
+              "max_points": 20,
+              "fraction": 0.15
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Content Slides",
+              "result": 15,
+              "max_points": 85,
+              "fraction": 0.17647058823529413
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Summary Slide",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Visual Elements",
+              "result": 0,
+              "max_points": 50,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Slides-26",
+          "family": "slides",
+          "task_num": 26,
+          "split": "26_slides",
+          "instance": 4,
+          "exp_dir": "final_axt/gpt/26_slides/2026-05-08_21-59-59_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_26_basic_educational_slide_deck.4_20",
+          "doc_id": "1Of-sS18eZ0oC06rAuRI0GzK2RKrJbw9Bcqita-5jGRY",
+          "doc_url": "https://docs.google.com/presentation/d/1Of-sS18eZ0oC06rAuRI0GzK2RKrJbw9Bcqita-5jGRY/edit",
+          "regrade_status": "ok",
+          "score_result": 63,
+          "score_total": 165,
+          "score_fraction": 0.38181818181818183,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide",
+              "result": 3,
+              "max_points": 20,
+              "fraction": 0.15
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Content Slides",
+              "result": 27,
+              "max_points": 85,
+              "fraction": 0.3176470588235294
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Summary Slide",
+              "result": 3,
+              "max_points": 10,
+              "fraction": 0.3
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Visual Elements",
+              "result": 30,
+              "max_points": 50,
+              "fraction": 0.6
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Slides-26",
+          "family": "slides",
+          "task_num": 26,
+          "split": "26_slides",
+          "instance": 5,
+          "exp_dir": "final_axt/gpt/26_slides/2026-05-08_21-59-59_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_26_basic_educational_slide_deck.5_18",
+          "doc_id": "1eWWek2vGQ_99a3TN4D5Nl30TmY8U4TZLtZBCCi3B-ao",
+          "doc_url": "https://docs.google.com/presentation/d/1eWWek2vGQ_99a3TN4D5Nl30TmY8U4TZLtZBCCi3B-ao/edit",
+          "regrade_status": "ok",
+          "score_result": 7,
+          "score_total": 165,
+          "score_fraction": 0.04242424242424243,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide",
+              "result": 7,
+              "max_points": 20,
+              "fraction": 0.35
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Content Slides",
+              "result": 0,
+              "max_points": 85,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Summary Slide",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Visual Elements",
+              "result": 0,
+              "max_points": 50,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "Slides-29": {
+        "instance_1": {
+          "task": "Slides-29",
+          "family": "slides",
+          "task_num": 29,
+          "split": "29_slides",
+          "instance": 1,
+          "exp_dir": "final_axt/gpt/29_slides/2026-05-05_18-15-43_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_29_buy_car_pres.1_28",
+          "doc_id": "1FJMcL6tAMDjT62uf1L3QsqEWtQqpq4Mw7Ism27ipXOo",
+          "doc_url": "https://docs.google.com/presentation/d/1FJMcL6tAMDjT62uf1L3QsqEWtQqpq4Mw7Ism27ipXOo/edit",
+          "regrade_status": "ok",
+          "score_result": 12,
+          "score_total": 68,
+          "score_fraction": 0.17647058823529413,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Car Content Slides",
+              "result": 1,
+              "max_points": 6,
+              "fraction": 0.16666666666666666
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Car Slides Validation",
+              "result": 11,
+              "max_points": 55,
+              "fraction": 0.2
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Summary Slide",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Slides-29",
+          "family": "slides",
+          "task_num": 29,
+          "split": "29_slides",
+          "instance": 2,
+          "exp_dir": "final_axt/gpt/29_slides/2026-05-05_18-15-43_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_29_buy_car_pres.2_14",
+          "doc_id": "1x9hb5iQnzDnN37cbgUuHPKsETY4wevbvsYVpRu_WthA",
+          "doc_url": "https://docs.google.com/presentation/d/1x9hb5iQnzDnN37cbgUuHPKsETY4wevbvsYVpRu_WthA/edit",
+          "regrade_status": "ok",
+          "score_result": 19,
+          "score_total": 68,
+          "score_fraction": 0.27941176470588236,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Car Content Slides",
+              "result": 4,
+              "max_points": 6,
+              "fraction": 0.6666666666666666
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Car Slides Validation",
+              "result": 13,
+              "max_points": 55,
+              "fraction": 0.23636363636363636
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Summary Slide",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Slides-29",
+          "family": "slides",
+          "task_num": 29,
+          "split": "29_slides",
+          "instance": 3,
+          "exp_dir": "final_axt/gpt/29_slides/2026-05-05_18-15-43_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_29_buy_car_pres.3_7",
+          "doc_id": "1PiWW7Qbu238OQP3Upc0busuDmI037IJg5B-MqfSyVzU",
+          "doc_url": "https://docs.google.com/presentation/d/1PiWW7Qbu238OQP3Upc0busuDmI037IJg5B-MqfSyVzU/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 68,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Car Content Slides",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Car Slides Validation",
+              "result": 0,
+              "max_points": 55,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Summary Slide",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Slides-29",
+          "family": "slides",
+          "task_num": 29,
+          "split": "29_slides",
+          "instance": 4,
+          "exp_dir": "final_axt/gpt/29_slides/2026-05-05_18-15-43_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_29_buy_car_pres.4_20",
+          "doc_id": "1N7PW82StgzveQBY9BOfDtcDE_BwCKxza1qZADjJy56U",
+          "doc_url": "https://docs.google.com/presentation/d/1N7PW82StgzveQBY9BOfDtcDE_BwCKxza1qZADjJy56U/edit",
+          "regrade_status": "ok",
+          "score_result": 9,
+          "score_total": 68,
+          "score_fraction": 0.1323529411764706,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Car Content Slides",
+              "result": 1,
+              "max_points": 6,
+              "fraction": 0.16666666666666666
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Car Slides Validation",
+              "result": 7,
+              "max_points": 55,
+              "fraction": 0.12727272727272726
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Summary Slide",
+              "result": 1,
+              "max_points": 5,
+              "fraction": 0.2
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Slides-29",
+          "family": "slides",
+          "task_num": 29,
+          "split": "29_slides",
+          "instance": 5,
+          "exp_dir": "final_axt/gpt/29_slides/2026-05-05_18-15-43_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_29_buy_car_pres.5_18",
+          "doc_id": "1M1p-znJFlWlo6z2IMzM7qX1-gjcZeLAxiP0XqdlGdh0",
+          "doc_url": null,
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 68,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Car Content Slides",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Car Slides Validation",
+              "result": 0,
+              "max_points": 55,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Summary Slide",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "Slides-30": {
+        "instance_1": {
+          "task": "Slides-30",
+          "family": "slides",
+          "task_num": 30,
+          "split": "30_slides",
+          "instance": 1,
+          "exp_dir": "final_axt/gpt/30_slides/2026-05-06_00-10-08_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_30_wikipedia_photos.1_28",
+          "doc_id": "1zuXBRKYWsgr1tAROtKS0Lyxy6caBuNpIQCMr0a9beqk",
+          "doc_url": "https://docs.google.com/presentation/d/1zuXBRKYWsgr1tAROtKS0Lyxy6caBuNpIQCMr0a9beqk/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 1,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Evaluation Error",
+              "result": 0,
+              "max_points": 1,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Slides-30",
+          "family": "slides",
+          "task_num": 30,
+          "split": "30_slides",
+          "instance": 2,
+          "exp_dir": "final_axt/gpt/30_slides/2026-05-06_00-10-08_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_30_wikipedia_photos.2_14",
+          "doc_id": "1WqVCarTmy1UDbk4KDEMQEcjVBHItrjfV19Y9eqXEb8Y",
+          "doc_url": null,
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 1,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Evaluation Error",
+              "result": 0,
+              "max_points": 1,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Slides-30",
+          "family": "slides",
+          "task_num": 30,
+          "split": "30_slides",
+          "instance": 3,
+          "exp_dir": "final_axt/gpt/30_slides/2026-05-06_00-10-08_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_30_wikipedia_photos.3_7",
+          "doc_id": "1G71xMskbGXYkLLGmO9phNdfA0_wZBpsSNXMtIMPacbE",
+          "doc_url": "https://docs.google.com/presentation/d/1G71xMskbGXYkLLGmO9phNdfA0_wZBpsSNXMtIMPacbE/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 1,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Evaluation Error",
+              "result": 0,
+              "max_points": 1,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Slides-30",
+          "family": "slides",
+          "task_num": 30,
+          "split": "30_slides",
+          "instance": 4,
+          "exp_dir": "final_axt/gpt/30_slides/2026-05-06_00-10-08_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_30_wikipedia_photos.4_20",
+          "doc_id": "1gB5kzqaxrsbwnBj8flN92PdpLxeT30oZOW1CLAKecvQ",
+          "doc_url": "https://docs.google.com/presentation/d/1gB5kzqaxrsbwnBj8flN92PdpLxeT30oZOW1CLAKecvQ/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 1,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Evaluation Error",
+              "result": 0,
+              "max_points": 1,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Slides-30",
+          "family": "slides",
+          "task_num": 30,
+          "split": "30_slides",
+          "instance": 5,
+          "exp_dir": "final_axt/gpt/30_slides/2026-05-06_00-10-08_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_30_wikipedia_photos.5_18",
+          "doc_id": "1KtcNUPt6hLTkfyNgJGZ0bVB2cAnKotz35UU0RYwJPTI",
+          "doc_url": "https://docs.google.com/presentation/d/1KtcNUPt6hLTkfyNgJGZ0bVB2cAnKotz35UU0RYwJPTI/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 1,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Evaluation Error",
+              "result": 0,
+              "max_points": 1,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "Slides-39": {
+        "instance_1": {
+          "task": "Slides-39",
+          "family": "slides",
+          "task_num": 39,
+          "split": "39_slides",
+          "instance": 1,
+          "exp_dir": "final_axt/gpt/39_slides/2026-05-04_08-20-12_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_39_personal_lookbook_paintcolors.1_28",
+          "doc_id": "1Id4sZlyOrYjwoxMLfDTzilKd_O7J_3KO-xPG-_wsNTQ",
+          "doc_url": "https://docs.google.com/presentation/d/1Id4sZlyOrYjwoxMLfDTzilKd_O7J_3KO-xPG-_wsNTQ/edit",
+          "regrade_status": "ok",
+          "score_result": 57,
+          "score_total": 122,
+          "score_fraction": 0.4672131147540984,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Image",
+              "result": 10,
+              "max_points": 12,
+              "fraction": 0.8333333333333334
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Color Selection Slides",
+              "result": 20,
+              "max_points": 30,
+              "fraction": 0.6666666666666666
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Slide Content",
+              "result": 27,
+              "max_points": 70,
+              "fraction": 0.38571428571428573
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Recommendation Slide",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Slides-39",
+          "family": "slides",
+          "task_num": 39,
+          "split": "39_slides",
+          "instance": 2,
+          "exp_dir": "final_axt/gpt/39_slides/2026-05-04_08-20-12_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_39_personal_lookbook_paintcolors.2_14",
+          "doc_id": "15PC4pP_qgZPewM8PneXkhjhU4jX3oU_N_P0kI5zFH_8",
+          "doc_url": "https://docs.google.com/presentation/d/15PC4pP_qgZPewM8PneXkhjhU4jX3oU_N_P0kI5zFH_8/edit",
+          "regrade_status": "ok",
+          "score_result": 86,
+          "score_total": 122,
+          "score_fraction": 0.7049180327868853,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Image",
+              "result": 8,
+              "max_points": 12,
+              "fraction": 0.6666666666666666
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Color Selection Slides",
+              "result": 30,
+              "max_points": 30,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Slide Content",
+              "result": 38,
+              "max_points": 70,
+              "fraction": 0.5428571428571428
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Recommendation Slide",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Slides-39",
+          "family": "slides",
+          "task_num": 39,
+          "split": "39_slides",
+          "instance": 3,
+          "exp_dir": "final_axt/gpt/39_slides/2026-05-04_08-20-12_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_39_personal_lookbook_paintcolors.3_7",
+          "doc_id": "1Xcrhh24onmKLD-pQMS4YwP8215SStm0nudDhkhh3oEw",
+          "doc_url": "https://docs.google.com/presentation/d/1Xcrhh24onmKLD-pQMS4YwP8215SStm0nudDhkhh3oEw/edit",
+          "regrade_status": "ok",
+          "score_result": 48,
+          "score_total": 122,
+          "score_fraction": 0.39344262295081966,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Image",
+              "result": 10,
+              "max_points": 12,
+              "fraction": 0.8333333333333334
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Color Selection Slides",
+              "result": 20,
+              "max_points": 30,
+              "fraction": 0.6666666666666666
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Slide Content",
+              "result": 18,
+              "max_points": 70,
+              "fraction": 0.2571428571428571
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Recommendation Slide",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Slides-39",
+          "family": "slides",
+          "task_num": 39,
+          "split": "39_slides",
+          "instance": 4,
+          "exp_dir": "final_axt/gpt/39_slides/2026-05-04_08-20-12_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_39_personal_lookbook_paintcolors.4_20",
+          "doc_id": "1Xnus7erlFVsu_B0wi0WhrsFJsxiuuP5ZN3yEWMBebAE",
+          "doc_url": "https://docs.google.com/presentation/d/1Xnus7erlFVsu_B0wi0WhrsFJsxiuuP5ZN3yEWMBebAE/edit",
+          "regrade_status": "ok",
+          "score_result": 43,
+          "score_total": 122,
+          "score_fraction": 0.3524590163934426,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Image",
+              "result": 8,
+              "max_points": 12,
+              "fraction": 0.6666666666666666
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Color Selection Slides",
+              "result": 20,
+              "max_points": 30,
+              "fraction": 0.6666666666666666
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Slide Content",
+              "result": 15,
+              "max_points": 70,
+              "fraction": 0.21428571428571427
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Recommendation Slide",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Slides-39",
+          "family": "slides",
+          "task_num": 39,
+          "split": "39_slides",
+          "instance": 5,
+          "exp_dir": "final_axt/gpt/39_slides/2026-05-04_07-35-08_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_39_personal_lookbook_paintcolors.5_18",
+          "doc_id": "1QKhJmfYbXlVhBymktB3WziHJkyQ3Ol3tILLWKe2JKCk",
+          "doc_url": "https://docs.google.com/presentation/d/1QKhJmfYbXlVhBymktB3WziHJkyQ3Ol3tILLWKe2JKCk/edit",
+          "regrade_status": "ok",
+          "score_result": 25,
+          "score_total": 122,
+          "score_fraction": 0.20491803278688525,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Image",
+              "result": 10,
+              "max_points": 12,
+              "fraction": 0.8333333333333334
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Color Selection Slides",
+              "result": 15,
+              "max_points": 30,
+              "fraction": 0.5
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Slide Content",
+              "result": 0,
+              "max_points": 70,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Recommendation Slide",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "Slides-42": {
+        "instance_1": {
+          "task": "Slides-42",
+          "family": "slides",
+          "task_num": 42,
+          "split": "42_slides",
+          "instance": 1,
+          "exp_dir": "final_axt/gpt/42_slides/2026-05-22_06-05-05_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_42_product_comparison.1_28",
+          "doc_id": "1pivGj43K6HOTYKHasMVDMFHIWLla2BFa4JdBuG6Ed7w",
+          "doc_url": "https://docs.google.com/presentation/d/1pivGj43K6HOTYKHasMVDMFHIWLla2BFa4JdBuG6Ed7w/edit",
+          "regrade_status": "ok",
+          "score_result": 31,
+          "score_total": 57,
+          "score_fraction": 0.543859649122807,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Validation",
+              "result": 4,
+              "max_points": 6,
+              "fraction": 0.6666666666666666
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Challenge & Goal",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Evaluation Criteria",
+              "result": 3,
+              "max_points": 5,
+              "fraction": 0.6
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Device Slides",
+              "result": 17,
+              "max_points": 24,
+              "fraction": 0.7083333333333334
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Comparison Slide",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Recommendation Slide",
+              "result": 1,
+              "max_points": 3,
+              "fraction": 0.3333333333333333
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Overall Structure",
+              "result": 4,
+              "max_points": 4,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Slides-42",
+          "family": "slides",
+          "task_num": 42,
+          "split": "42_slides",
+          "instance": 2,
+          "exp_dir": "final_axt/gpt/42_slides/2026-05-22_06-05-05_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_42_product_comparison.2_14",
+          "doc_id": "1SUsTZE0LM19zmPko5Fa2NegClJJyVLrFrM0C2ZMF3ts",
+          "doc_url": "https://docs.google.com/presentation/d/1SUsTZE0LM19zmPko5Fa2NegClJJyVLrFrM0C2ZMF3ts/edit",
+          "regrade_status": "ok",
+          "score_result": 31,
+          "score_total": 57,
+          "score_fraction": 0.543859649122807,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Validation",
+              "result": 2,
+              "max_points": 6,
+              "fraction": 0.3333333333333333
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Challenge & Goal",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Evaluation Criteria",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Device Slides",
+              "result": 17,
+              "max_points": 24,
+              "fraction": 0.7083333333333334
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Comparison Slide",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Recommendation Slide",
+              "result": 1,
+              "max_points": 3,
+              "fraction": 0.3333333333333333
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Overall Structure",
+              "result": 4,
+              "max_points": 4,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Slides-42",
+          "family": "slides",
+          "task_num": 42,
+          "split": "42_slides",
+          "instance": 3,
+          "exp_dir": "final_axt/gpt/42_slides/2026-05-22_06-05-05_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_42_product_comparison.3_7",
+          "doc_id": "1qbkN_hqseBBkeyDB7WqgU5KWKtfQkONrOTbACazUJ8U",
+          "doc_url": "https://docs.google.com/presentation/d/1qbkN_hqseBBkeyDB7WqgU5KWKtfQkONrOTbACazUJ8U/edit",
+          "regrade_status": "ok",
+          "score_result": 2,
+          "score_total": 57,
+          "score_fraction": 0.03508771929824561,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Validation",
+              "result": 2,
+              "max_points": 6,
+              "fraction": 0.3333333333333333
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Challenge & Goal",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Evaluation Criteria",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Device Slides",
+              "result": 0,
+              "max_points": 24,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Comparison Slide",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Recommendation Slide",
+              "result": 0,
+              "max_points": 3,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Overall Structure",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Slides-42",
+          "family": "slides",
+          "task_num": 42,
+          "split": "42_slides",
+          "instance": 4,
+          "exp_dir": "final_axt/gpt/42_slides/2026-05-22_06-05-05_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_42_product_comparison.4_20",
+          "doc_id": "1z6aHmksEbVTz-qkvB9IJinPO3do6OOGIlcHrAooeDZU",
+          "doc_url": null,
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 57,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Validation",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Challenge & Goal",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Evaluation Criteria",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Device Slides",
+              "result": 0,
+              "max_points": 24,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Comparison Slide",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Recommendation Slide",
+              "result": 0,
+              "max_points": 3,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Overall Structure",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Slides-42",
+          "family": "slides",
+          "task_num": 42,
+          "split": "42_slides",
+          "instance": 5,
+          "exp_dir": "final_axt/gpt/42_slides/2026-05-22_06-05-05_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_42_product_comparison.5_18",
+          "doc_id": "1mDjhZX8lCsAlNIPF4kDnazfcPVSLKG3L5m5X0cJIlO4",
+          "doc_url": "https://docs.google.com/presentation/d/1mDjhZX8lCsAlNIPF4kDnazfcPVSLKG3L5m5X0cJIlO4/edit",
+          "regrade_status": "ok",
+          "score_result": 27,
+          "score_total": 57,
+          "score_fraction": 0.47368421052631576,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Validation",
+              "result": 2,
+              "max_points": 6,
+              "fraction": 0.3333333333333333
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Challenge & Goal",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Evaluation Criteria",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Device Slides",
+              "result": 12,
+              "max_points": 24,
+              "fraction": 0.5
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Comparison Slide",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Recommendation Slide",
+              "result": 2,
+              "max_points": 3,
+              "fraction": 0.6666666666666666
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Overall Structure",
+              "result": 4,
+              "max_points": 4,
+              "fraction": 1.0
+            }
+          ]
+        }
+      },
+      "Slides-51": {
+        "instance_1": {
+          "task": "Slides-51",
+          "family": "slides",
+          "task_num": 51,
+          "split": "51_slides",
+          "instance": 1,
+          "exp_dir": "final_axt/gpt/51_slides/2026-05-05_11-59-09_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_51_event_announcement_poster.1_28",
+          "doc_id": "1Py8LAbujZ_Wy9LjteKw4LaCUqYCy00vF-jRzfWdiyfE",
+          "doc_url": "https://docs.google.com/presentation/d/1Py8LAbujZ_Wy9LjteKw4LaCUqYCy00vF-jRzfWdiyfE/edit",
+          "regrade_status": "ok",
+          "score_result": 5,
+          "score_total": 185,
+          "score_fraction": 0.02702702702702703,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Header & Subheader",
+              "result": 0,
+              "max_points": 65,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Logo",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Central Body \u2014 Topic Background",
+              "result": 0,
+              "max_points": 30,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Right Sidebar \u2014 Speaker Bio",
+              "result": 0,
+              "max_points": 30,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Footer",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Citations",
+              "result": 5,
+              "max_points": 15,
+              "fraction": 0.3333333333333333
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Overall Structure",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Slides-51",
+          "family": "slides",
+          "task_num": 51,
+          "split": "51_slides",
+          "instance": 2,
+          "exp_dir": "final_axt/gpt/51_slides/2026-05-05_11-59-09_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_51_event_announcement_poster.2_14",
+          "doc_id": "1syt--AFN19pQ6k-eg6Rcyh3cuwE8uj7ifT4ykQHmKT4",
+          "doc_url": "https://docs.google.com/presentation/d/1syt--AFN19pQ6k-eg6Rcyh3cuwE8uj7ifT4ykQHmKT4/edit",
+          "regrade_status": "ok",
+          "score_result": 95,
+          "score_total": 190,
+          "score_fraction": 0.5,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Header & Subheader",
+              "result": 30,
+              "max_points": 65,
+              "fraction": 0.46153846153846156
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Logo",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Central Body \u2014 Topic Background",
+              "result": 25,
+              "max_points": 30,
+              "fraction": 0.8333333333333334
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Right Sidebar \u2014 Speaker Bio",
+              "result": 30,
+              "max_points": 30,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Footer",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Citations & Callouts",
+              "result": 5,
+              "max_points": 20,
+              "fraction": 0.25
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Overall Structure",
+              "result": 5,
+              "max_points": 10,
+              "fraction": 0.5
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Slides-51",
+          "family": "slides",
+          "task_num": 51,
+          "split": "51_slides",
+          "instance": 3,
+          "exp_dir": "final_axt/gpt/51_slides/2026-05-05_11-59-09_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_51_event_announcement_poster.3_7",
+          "doc_id": "1RG8ehz7N6iCjw9SfzA_TvS5Pgybz4uJi2KtMRtbkE_4",
+          "doc_url": "https://docs.google.com/presentation/d/1RG8ehz7N6iCjw9SfzA_TvS5Pgybz4uJi2KtMRtbkE_4/edit",
+          "regrade_status": "ok",
+          "score_result": 20,
+          "score_total": 185,
+          "score_fraction": 0.10810810810810811,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Header & Subheader",
+              "result": 0,
+              "max_points": 65,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Logo",
+              "result": 10,
+              "max_points": 20,
+              "fraction": 0.5
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Central Body \u2014 Topic Background",
+              "result": 0,
+              "max_points": 30,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Right Sidebar \u2014 Speaker Bio",
+              "result": 0,
+              "max_points": 30,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Footer",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Citations",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Overall Structure",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Slides-51",
+          "family": "slides",
+          "task_num": 51,
+          "split": "51_slides",
+          "instance": 4,
+          "exp_dir": "final_axt/gpt/51_slides/2026-05-05_11-59-09_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_51_event_announcement_poster.4_20",
+          "doc_id": "1tzJDiTAnIqU_-ervCmnP-ye0YxaYLXryBl0_zpMmjEo",
+          "doc_url": "https://docs.google.com/presentation/d/1tzJDiTAnIqU_-ervCmnP-ye0YxaYLXryBl0_zpMmjEo/edit",
+          "regrade_status": "ok",
+          "score_result": 102,
+          "score_total": 190,
+          "score_fraction": 0.5368421052631579,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Header & Subheader",
+              "result": 60,
+              "max_points": 65,
+              "fraction": 0.9230769230769231
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Logo",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Central Body \u2014 Topic Background",
+              "result": 0,
+              "max_points": 30,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Right Sidebar \u2014 Speaker Bio",
+              "result": 25,
+              "max_points": 30,
+              "fraction": 0.8333333333333334
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Footer",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Visual Styling and Layout",
+              "result": 7,
+              "max_points": 15,
+              "fraction": 0.4666666666666667
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Citations and Speaker Notes",
+              "result": 10,
+              "max_points": 15,
+              "fraction": 0.6666666666666666
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Slides-51",
+          "family": "slides",
+          "task_num": 51,
+          "split": "51_slides",
+          "instance": 5,
+          "exp_dir": "final_axt/gpt/51_slides/2026-05-05_11-59-09_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_51_event_announcement_poster.5_18",
+          "doc_id": "1Btu-c0-do-7TuEopWgX0KHLJuTymIDiIqgeGFwn19yQ",
+          "doc_url": "https://docs.google.com/presentation/d/1Btu-c0-do-7TuEopWgX0KHLJuTymIDiIqgeGFwn19yQ/edit",
+          "regrade_status": "ok",
+          "score_result": 19,
+          "score_total": 185,
+          "score_fraction": 0.10270270270270271,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Header & Subheader",
+              "result": 10,
+              "max_points": 65,
+              "fraction": 0.15384615384615385
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Logo",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Central Body \u2014 Topic Background",
+              "result": 0,
+              "max_points": 30,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Right Sidebar \u2014 Speaker Bio",
+              "result": 0,
+              "max_points": 30,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Footer",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Citations & Speaker Notes",
+              "result": 5,
+              "max_points": 15,
+              "fraction": 0.3333333333333333
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Overall Structure",
+              "result": 4,
+              "max_points": 10,
+              "fraction": 0.4
+            }
+          ]
+        }
+      }
+    }
+  }
+}

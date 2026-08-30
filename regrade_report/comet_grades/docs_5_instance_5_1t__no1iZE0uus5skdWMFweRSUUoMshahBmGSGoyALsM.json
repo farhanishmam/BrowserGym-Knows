@@ -1,0 +1,832 @@
+{
+  "split": "docs_5",
+  "instance": 5,
+  "doc_id": "1t__no1iZE0uus5skdWMFweRSUUoMshahBmGSGoyALsM",
+  "client_doc_id": null,
+  "task_family": "docs_5_influential_papers",
+  "workspace_kind": "docs",
+  "status": "ok",
+  "seconds": 24.4,
+  "reward": 0.6486486486486487,
+  "score_result": 24,
+  "score_total": 37,
+  "score_fraction": 0.6486486486486487,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Paper Research and Documentation",
+      "result": 0,
+      "total": 2,
+      "fraction": 0.0,
+      "execution_time": 0.00044918060302734375,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Paper Website Access",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Only accessed 0 paper websites, need 5",
+          "execution_time": 9.5367431640625e-07,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 2,
+          "name": "Document Links Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Links don't match: 0 papers matched out of 5 in document. Document has 5 paper links, visited 0 unique papers",
+          "execution_time": 0.0004298686981201172,
+          "category": "web_visit"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Paper Requirements Validation",
+      "result": 4,
+      "total": 10,
+      "fraction": 0.4,
+      "execution_time": 0.00030493736267089844,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Citation Check 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Disorder-Dependent Li Diffusion in Li6PS5Cl Investigated by Machine-Learning Potential.' has 30 citations (>= 25)",
+          "execution_time": 1.6689300537109375e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Recency Check 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Disorder-Dependent Li Diffusion in Li6PS5Cl Investigated by Machine-Learning Potential.' published on 2023-10-30 is within 3 years",
+          "execution_time": 0.0002548694610595703,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Citation Check 2",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Paper 'Ferroelastic toughening: Can it solve the mechanics challenges of solid electrolytes?' has only 14 citations, need 25",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Recency Check 2",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Paper 'Ferroelastic toughening: Can it solve the mechanics challenges of solid electrolytes?' published on 2023-02-18 is older than 3 years",
+          "execution_time": 1.5020370483398438e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Citation Check 3",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Paper 'Observing Li Nucleation at Li Metal-Solid Electrolyte Interface in All-Solid-State Batteries' has only 2 citations, need 25",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Recency Check 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Observing Li Nucleation at Li Metal-Solid Electrolyte Interface in All-Solid-State Batteries' published on 2024-12-17 is within 3 years",
+          "execution_time": 8.821487426757812e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Citation Check 4",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Paper 'Predicting Reactivity and Passivation of Solid-State Battery Interfaces' has only 17 citations, need 25",
+          "execution_time": 0.0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Recency Check 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Predicting Reactivity and Passivation of Solid-State Battery Interfaces' published on 2024-09-15 is within 3 years",
+          "execution_time": 6.67572021484375e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Citation Check 5",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Paper 'Direct in-situ measurement of electrical properties of solid electrolyte interphase on lithium metal anode' has only 0 citations, need 25",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Recency Check 5",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Paper 'Direct in-situ measurement of electrical properties of solid electrolyte interphase on lithium metal anode' published on 2023-04-22 is older than 3 years",
+          "execution_time": 7.867813110351562e-06,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Document Structure Validation",
+      "result": 16,
+      "total": 20,
+      "fraction": 0.8,
+      "execution_time": 8.260686159133911,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Abstract Inclusion 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Abstract for paper 'Disorder-Dependent Li Diffusion in Li6PS5Cl Investigated by Machine-Learning Potential.' found in document",
+          "execution_time": 1.8851377964019775,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "Title Inclusion 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title for paper 'Disorder-Dependent Li Diffusion in Li6PS5Cl Investigated by Machine-Learning Potential.' found in document",
+          "execution_time": 1.9130280017852783,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Link Inclusion 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Link for paper 'Disorder-Dependent Li Diffusion in Li6PS5Cl Investigated by Machine-Learning Potential.' found in document",
+          "execution_time": 1.9130468368530273,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Structure Check 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Structure validated for paper 'Disorder-Dependent Li Diffusion in Li6PS5Cl Investigated by Machine-Learning Potential.'",
+          "execution_time": 1.9130489826202393,
+          "category": "structural"
+        },
+        {
+          "step_id": 6,
+          "name": "Abstract Inclusion 2",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Abstract for paper 'Ferroelastic toughening: Can it solve the mechanics challenges of solid electrolytes?' not found, best score: 51.309460181721",
+          "execution_time": 3.036007881164551,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 7,
+          "name": "Title Inclusion 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title for paper 'Ferroelastic toughening: Can it solve the mechanics challenges of solid electrolytes?' found in document",
+          "execution_time": 3.0624990463256836,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 8,
+          "name": "Link Inclusion 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Link for paper 'Ferroelastic toughening: Can it solve the mechanics challenges of solid electrolytes?' found in document",
+          "execution_time": 3.0625178813934326,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 9,
+          "name": "Structure Check 2",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot verify structure for 'Ferroelastic toughening: Can it solve the mechanics challenges of solid electrolytes?' due to missing: Abstract",
+          "execution_time": 3.0625219345092773,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 11,
+          "name": "Abstract Inclusion 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Abstract for paper 'Observing Li Nucleation at Li Metal-Solid Electrolyte Interface in All-Solid-State Batteries' found in document",
+          "execution_time": 4.787130832672119,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 12,
+          "name": "Title Inclusion 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title for paper 'Observing Li Nucleation at Li Metal-Solid Electrolyte Interface in All-Solid-State Batteries' found in document",
+          "execution_time": 4.809338092803955,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 13,
+          "name": "Link Inclusion 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Link for paper 'Observing Li Nucleation at Li Metal-Solid Electrolyte Interface in All-Solid-State Batteries' found in document",
+          "execution_time": 4.8093507289886475,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 14,
+          "name": "Structure Check 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Structure validated for paper 'Observing Li Nucleation at Li Metal-Solid Electrolyte Interface in All-Solid-State Batteries'",
+          "execution_time": 4.809352874755859,
+          "category": "structural"
+        },
+        {
+          "step_id": 16,
+          "name": "Abstract Inclusion 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Abstract for paper 'Predicting Reactivity and Passivation of Solid-State Battery Interfaces' found in document",
+          "execution_time": 7.159729719161987,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 17,
+          "name": "Title Inclusion 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title for paper 'Predicting Reactivity and Passivation of Solid-State Battery Interfaces' found in document",
+          "execution_time": 7.1746790409088135,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 18,
+          "name": "Link Inclusion 4",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Link for paper 'Predicting Reactivity and Passivation of Solid-State Battery Interfaces' not found in document",
+          "execution_time": 7.1746978759765625,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 19,
+          "name": "Structure Check 4",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot verify structure for 'Predicting Reactivity and Passivation of Solid-State Battery Interfaces' due to missing: Link",
+          "execution_time": 7.174701929092407,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 21,
+          "name": "Abstract Inclusion 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Abstract for paper 'Direct in-situ measurement of electrical properties of solid electrolyte interphase on lithium metal anode' found in document",
+          "execution_time": 8.25828766822815,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 22,
+          "name": "Title Inclusion 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title for paper 'Direct in-situ measurement of electrical properties of solid electrolyte interphase on lithium metal anode' found in document",
+          "execution_time": 8.260669946670532,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 23,
+          "name": "Link Inclusion 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Link for paper 'Direct in-situ measurement of electrical properties of solid electrolyte interphase on lithium metal anode' found in document",
+          "execution_time": 8.260678768157959,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 24,
+          "name": "Structure Check 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Structure validated for paper 'Direct in-situ measurement of electrical properties of solid electrolyte interphase on lithium metal anode'",
+          "execution_time": 8.260680913925171,
+          "category": "structural"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Domain Relevance Validation",
+      "result": 4,
+      "total": 5,
+      "fraction": 0.8,
+      "execution_time": 8.018493175506592,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Relevance Check 1",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Paper 'Disorder-Dependent Li Diffusion in Li6PS5Cl Investigated by Machine-Learning Potential.' judged NOT relevant.",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Relevance Check 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Ferroelastic toughening: Can it solve the mechanics challenges of solid electrolytes?' is relevant.",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Relevance Check 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Observing Li Nucleation at Li Metal-Solid Electrolyte Interface in All-Solid-State Batteries' is relevant.",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Relevance Check 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Predicting Reactivity and Passivation of Solid-State Battery Interfaces' is relevant.",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Relevance Check 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Direct in-situ measurement of electrical properties of solid electrolyte interphase on lithium metal anode' is relevant.",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 37,
+      "result": 24
+    },
+    "checkpoints": [
+      {
+        "name": "Paper Research and Documentation",
+        "score": "0/2",
+        "execution_time": 0.00044918060302734375,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Paper Website Access",
+            "success": false,
+            "details": "Only accessed 0 paper websites, need 5",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 2,
+            "name": "Document Links Match",
+            "success": false,
+            "details": "Links don't match: 0 papers matched out of 5 in document. Document has 5 paper links, visited 0 unique papers",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0004298686981201172,
+            "category": "web_visit"
+          }
+        ]
+      },
+      {
+        "name": "Paper Requirements Validation",
+        "score": "4/10",
+        "execution_time": 0.00030493736267089844,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Citation Check 1",
+            "success": true,
+            "details": "Paper 'Disorder-Dependent Li Diffusion in Li6PS5Cl Investigated by Machine-Learning Potential.' has 30 citations (>= 25)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.6689300537109375e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Recency Check 1",
+            "success": true,
+            "details": "Paper 'Disorder-Dependent Li Diffusion in Li6PS5Cl Investigated by Machine-Learning Potential.' published on 2023-10-30 is within 3 years",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0002548694610595703,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Citation Check 2",
+            "success": false,
+            "details": "Paper 'Ferroelastic toughening: Can it solve the mechanics challenges of solid electrolytes?' has only 14 citations, need 25",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Recency Check 2",
+            "success": false,
+            "details": "Paper 'Ferroelastic toughening: Can it solve the mechanics challenges of solid electrolytes?' published on 2023-02-18 is older than 3 years",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.5020370483398438e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Citation Check 3",
+            "success": false,
+            "details": "Paper 'Observing Li Nucleation at Li Metal-Solid Electrolyte Interface in All-Solid-State Batteries' has only 2 citations, need 25",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Recency Check 3",
+            "success": true,
+            "details": "Paper 'Observing Li Nucleation at Li Metal-Solid Electrolyte Interface in All-Solid-State Batteries' published on 2024-12-17 is within 3 years",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 8.821487426757812e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Citation Check 4",
+            "success": false,
+            "details": "Paper 'Predicting Reactivity and Passivation of Solid-State Battery Interfaces' has only 17 citations, need 25",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Recency Check 4",
+            "success": true,
+            "details": "Paper 'Predicting Reactivity and Passivation of Solid-State Battery Interfaces' published on 2024-09-15 is within 3 years",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.67572021484375e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Citation Check 5",
+            "success": false,
+            "details": "Paper 'Direct in-situ measurement of electrical properties of solid electrolyte interphase on lithium metal anode' has only 0 citations, need 25",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Recency Check 5",
+            "success": false,
+            "details": "Paper 'Direct in-situ measurement of electrical properties of solid electrolyte interphase on lithium metal anode' published on 2023-04-22 is older than 3 years",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 7.867813110351562e-06,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Document Structure Validation",
+        "score": "16/20",
+        "execution_time": 8.260686159133911,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Abstract Inclusion 1",
+            "success": true,
+            "details": "Abstract for paper 'Disorder-Dependent Li Diffusion in Li6PS5Cl Investigated by Machine-Learning Potential.' found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.8851377964019775,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "Title Inclusion 1",
+            "success": true,
+            "details": "Title for paper 'Disorder-Dependent Li Diffusion in Li6PS5Cl Investigated by Machine-Learning Potential.' found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9130280017852783,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Link Inclusion 1",
+            "success": true,
+            "details": "Link for paper 'Disorder-Dependent Li Diffusion in Li6PS5Cl Investigated by Machine-Learning Potential.' found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9130468368530273,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Structure Check 1",
+            "success": true,
+            "details": "Structure validated for paper 'Disorder-Dependent Li Diffusion in Li6PS5Cl Investigated by Machine-Learning Potential.'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9130489826202393,
+            "category": "structural"
+          },
+          {
+            "step_id": 6,
+            "name": "Abstract Inclusion 2",
+            "success": false,
+            "details": "Abstract for paper 'Ferroelastic toughening: Can it solve the mechanics challenges of solid electrolytes?' not found, best score: 51.309460181721",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.036007881164551,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 7,
+            "name": "Title Inclusion 2",
+            "success": true,
+            "details": "Title for paper 'Ferroelastic toughening: Can it solve the mechanics challenges of solid electrolytes?' found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.0624990463256836,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 8,
+            "name": "Link Inclusion 2",
+            "success": true,
+            "details": "Link for paper 'Ferroelastic toughening: Can it solve the mechanics challenges of solid electrolytes?' found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.0625178813934326,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 9,
+            "name": "Structure Check 2",
+            "success": false,
+            "details": "Cannot verify structure for 'Ferroelastic toughening: Can it solve the mechanics challenges of solid electrolytes?' due to missing: Abstract",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.0625219345092773,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 11,
+            "name": "Abstract Inclusion 3",
+            "success": true,
+            "details": "Abstract for paper 'Observing Li Nucleation at Li Metal-Solid Electrolyte Interface in All-Solid-State Batteries' found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.787130832672119,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 12,
+            "name": "Title Inclusion 3",
+            "success": true,
+            "details": "Title for paper 'Observing Li Nucleation at Li Metal-Solid Electrolyte Interface in All-Solid-State Batteries' found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.809338092803955,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 13,
+            "name": "Link Inclusion 3",
+            "success": true,
+            "details": "Link for paper 'Observing Li Nucleation at Li Metal-Solid Electrolyte Interface in All-Solid-State Batteries' found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.8093507289886475,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 14,
+            "name": "Structure Check 3",
+            "success": true,
+            "details": "Structure validated for paper 'Observing Li Nucleation at Li Metal-Solid Electrolyte Interface in All-Solid-State Batteries'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.809352874755859,
+            "category": "structural"
+          },
+          {
+            "step_id": 16,
+            "name": "Abstract Inclusion 4",
+            "success": true,
+            "details": "Abstract for paper 'Predicting Reactivity and Passivation of Solid-State Battery Interfaces' found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.159729719161987,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 17,
+            "name": "Title Inclusion 4",
+            "success": true,
+            "details": "Title for paper 'Predicting Reactivity and Passivation of Solid-State Battery Interfaces' found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.1746790409088135,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 18,
+            "name": "Link Inclusion 4",
+            "success": false,
+            "details": "Link for paper 'Predicting Reactivity and Passivation of Solid-State Battery Interfaces' not found in document",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 7.1746978759765625,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 19,
+            "name": "Structure Check 4",
+            "success": false,
+            "details": "Cannot verify structure for 'Predicting Reactivity and Passivation of Solid-State Battery Interfaces' due to missing: Link",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 7.174701929092407,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 21,
+            "name": "Abstract Inclusion 5",
+            "success": true,
+            "details": "Abstract for paper 'Direct in-situ measurement of electrical properties of solid electrolyte interphase on lithium metal anode' found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 8.25828766822815,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 22,
+            "name": "Title Inclusion 5",
+            "success": true,
+            "details": "Title for paper 'Direct in-situ measurement of electrical properties of solid electrolyte interphase on lithium metal anode' found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 8.260669946670532,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 23,
+            "name": "Link Inclusion 5",
+            "success": true,
+            "details": "Link for paper 'Direct in-situ measurement of electrical properties of solid electrolyte interphase on lithium metal anode' found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 8.260678768157959,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 24,
+            "name": "Structure Check 5",
+            "success": true,
+            "details": "Structure validated for paper 'Direct in-situ measurement of electrical properties of solid electrolyte interphase on lithium metal anode'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 8.260680913925171,
+            "category": "structural"
+          }
+        ]
+      },
+      {
+        "name": "Domain Relevance Validation",
+        "score": "4/5",
+        "execution_time": 8.018493175506592,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Relevance Check 1",
+            "success": false,
+            "details": "Paper 'Disorder-Dependent Li Diffusion in Li6PS5Cl Investigated by Machine-Learning Potential.' judged NOT relevant.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Relevance Check 2",
+            "success": true,
+            "details": "Paper 'Ferroelastic toughening: Can it solve the mechanics challenges of solid electrolytes?' is relevant.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Relevance Check 3",
+            "success": true,
+            "details": "Paper 'Observing Li Nucleation at Li Metal-Solid Electrolyte Interface in All-Solid-State Batteries' is relevant.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Relevance Check 4",
+            "success": true,
+            "details": "Paper 'Predicting Reactivity and Passivation of Solid-State Battery Interfaces' is relevant.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Relevance Check 5",
+            "success": true,
+            "details": "Paper 'Direct in-situ measurement of electrical properties of solid electrolyte interphase on lithium metal anode' is relevant.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      }
+    ]
+  }
+}

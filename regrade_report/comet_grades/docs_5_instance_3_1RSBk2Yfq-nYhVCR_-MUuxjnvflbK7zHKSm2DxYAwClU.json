@@ -1,0 +1,832 @@
+{
+  "split": "docs_5",
+  "instance": 3,
+  "doc_id": "1RSBk2Yfq-nYhVCR_-MUuxjnvflbK7zHKSm2DxYAwClU",
+  "client_doc_id": null,
+  "task_family": "docs_5_influential_papers",
+  "workspace_kind": "docs",
+  "status": "ok",
+  "seconds": 11.1,
+  "reward": 0.8378378378378378,
+  "score_result": 31,
+  "score_total": 37,
+  "score_fraction": 0.8378378378378378,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Paper Research and Documentation",
+      "result": 0,
+      "total": 2,
+      "fraction": 0.0,
+      "execution_time": 0.000308990478515625,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Paper Website Access",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Only accessed 0 paper websites, need 5",
+          "execution_time": 9.5367431640625e-07,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 2,
+          "name": "Document Links Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Links don't match: 0 papers matched out of 5 in document. Document has 5 arxiv links, visited 0 unique papers",
+          "execution_time": 0.0002942085266113281,
+          "category": "web_visit"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Paper Requirements Validation",
+      "result": 10,
+      "total": 10,
+      "fraction": 1.0,
+      "execution_time": 0.19228005409240723,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Citation Check 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Quantum error correction below the surface code threshold' has 1334 citations (>= 20)",
+          "execution_time": 4.76837158203125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Recency Check 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Quantum error correction below the surface code threshold' published on 2024-08-24 is within 5 years",
+          "execution_time": 0.00029969215393066406,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Citation Check 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Suppressing quantum errors by scaling a surface code logical qubit' has 1394 citations (>= 20)",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Recency Check 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Suppressing quantum errors by scaling a surface code logical qubit' published on 2022-07-13 is within 5 years",
+          "execution_time": 1.4066696166992188e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Citation Check 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Good Quantum LDPC Codes with Linear Time Decoders' has 206 citations (>= 20)",
+          "execution_time": 0.0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Recency Check 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Good Quantum LDPC Codes with Linear Time Decoders' published on 2022-06-15 is within 5 years",
+          "execution_time": 8.821487426757812e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Citation Check 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'High-threshold and low-overhead fault-tolerant quantum memory' has 799 citations (>= 20)",
+          "execution_time": 0.0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Recency Check 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'High-threshold and low-overhead fault-tolerant quantum memory' published on 2023-08-15 is within 5 years",
+          "execution_time": 6.9141387939453125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Citation Check 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Realizing repeated quantum error correction in a distance-three surface code' has 836 citations (>= 20)",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Recency Check 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Realizing repeated quantum error correction in a distance-three surface code' published on 2021-12-07 is within 5 years",
+          "execution_time": 7.867813110351562e-06,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Document Structure Validation",
+      "result": 16,
+      "total": 20,
+      "fraction": 0.8,
+      "execution_time": 7.070440053939819,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Abstract Inclusion 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Abstract for paper Suppressing quantum errors by scaling a surface code logical qubit found in document",
+          "execution_time": 2.170797109603882,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "Title Inclusion 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title for paper Suppressing quantum errors by scaling a surface code logical qubit found in document",
+          "execution_time": 2.17081618309021,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Link Inclusion 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Link for paper Suppressing quantum errors by scaling a surface code logical qubit found in document",
+          "execution_time": 2.1708192825317383,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 4,
+          "name": "Structure Check 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Correct structure for paper Suppressing quantum errors by scaling a surface code logical qubit: Title -> Link -> Abstract",
+          "execution_time": 2.170866012573242,
+          "category": "structural"
+        },
+        {
+          "step_id": 6,
+          "name": "Abstract Inclusion 2",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Abstract for paper Good Quantum LDPC Codes with Linear Time Decoders not found in document, best match score: 55.35289452815226",
+          "execution_time": 2.796032190322876,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 7,
+          "name": "Title Inclusion 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title for paper Good Quantum LDPC Codes with Linear Time Decoders found in document",
+          "execution_time": 2.7960829734802246,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 8,
+          "name": "Link Inclusion 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Link for paper Good Quantum LDPC Codes with Linear Time Decoders found in document",
+          "execution_time": 2.7960870265960693,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 9,
+          "name": "Structure Check 2",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot verify structure for paper Good Quantum LDPC Codes with Linear Time Decoders due to missing elements: Abstract",
+          "execution_time": 2.796103000640869,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 11,
+          "name": "Abstract Inclusion 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Abstract for paper Realizing Repeated Quantum Error Correction in a Distance-Three Surface Code found in document",
+          "execution_time": 4.268696069717407,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 12,
+          "name": "Title Inclusion 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title for paper Realizing Repeated Quantum Error Correction in a Distance-Three Surface Code found in document",
+          "execution_time": 4.268711090087891,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 13,
+          "name": "Link Inclusion 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Link for paper Realizing Repeated Quantum Error Correction in a Distance-Three Surface Code found in document",
+          "execution_time": 4.268712997436523,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 14,
+          "name": "Structure Check 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Correct structure for paper Realizing Repeated Quantum Error Correction in a Distance-Three Surface Code: Title -> Link -> Abstract",
+          "execution_time": 4.2687602043151855,
+          "category": "structural"
+        },
+        {
+          "step_id": 16,
+          "name": "Abstract Inclusion 4",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Abstract for paper Quantum error correction below the surface code threshold not found in document, best match score: 63.94148020654045",
+          "execution_time": 5.854177236557007,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 17,
+          "name": "Title Inclusion 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title for paper Quantum error correction below the surface code threshold found in document",
+          "execution_time": 5.854193210601807,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 18,
+          "name": "Link Inclusion 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Link for paper Quantum error correction below the surface code threshold found in document",
+          "execution_time": 5.854196071624756,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 19,
+          "name": "Structure Check 4",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot verify structure for paper Quantum error correction below the surface code threshold due to missing elements: Abstract",
+          "execution_time": 5.8542022705078125,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 21,
+          "name": "Abstract Inclusion 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Abstract for paper High-threshold and low-overhead fault-tolerant quantum memory found in document",
+          "execution_time": 7.070366144180298,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 22,
+          "name": "Title Inclusion 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title for paper High-threshold and low-overhead fault-tolerant quantum memory found in document",
+          "execution_time": 7.070382118225098,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 23,
+          "name": "Link Inclusion 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Link for paper High-threshold and low-overhead fault-tolerant quantum memory found in document",
+          "execution_time": 7.070385217666626,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 24,
+          "name": "Structure Check 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Correct structure for paper High-threshold and low-overhead fault-tolerant quantum memory: Title -> Link -> Abstract",
+          "execution_time": 7.070434093475342,
+          "category": "structural"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Domain Relevance Validation",
+      "result": 5,
+      "total": 5,
+      "fraction": 1.0,
+      "execution_time": 2.641493082046509,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Relevance Check 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Suppressing quantum errors by scaling a surface code logical qubit' is relevant.",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Relevance Check 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Good Quantum LDPC Codes with Linear Time Decoders' is relevant.",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Relevance Check 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Realizing Repeated Quantum Error Correction in a Distance-Three Surface Code' is relevant.",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Relevance Check 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Quantum error correction below the surface code threshold' is relevant.",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Relevance Check 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'High-threshold and low-overhead fault-tolerant quantum memory' is relevant.",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 37,
+      "result": 31
+    },
+    "checkpoints": [
+      {
+        "name": "Paper Research and Documentation",
+        "score": "0/2",
+        "execution_time": 0.000308990478515625,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Paper Website Access",
+            "success": false,
+            "details": "Only accessed 0 paper websites, need 5",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 2,
+            "name": "Document Links Match",
+            "success": false,
+            "details": "Links don't match: 0 papers matched out of 5 in document. Document has 5 arxiv links, visited 0 unique papers",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0002942085266113281,
+            "category": "web_visit"
+          }
+        ]
+      },
+      {
+        "name": "Paper Requirements Validation",
+        "score": "10/10",
+        "execution_time": 0.19228005409240723,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Citation Check 1",
+            "success": true,
+            "details": "Paper 'Quantum error correction below the surface code threshold' has 1334 citations (>= 20)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.76837158203125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Recency Check 1",
+            "success": true,
+            "details": "Paper 'Quantum error correction below the surface code threshold' published on 2024-08-24 is within 5 years",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.00029969215393066406,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Citation Check 2",
+            "success": true,
+            "details": "Paper 'Suppressing quantum errors by scaling a surface code logical qubit' has 1394 citations (>= 20)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Recency Check 2",
+            "success": true,
+            "details": "Paper 'Suppressing quantum errors by scaling a surface code logical qubit' published on 2022-07-13 is within 5 years",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.4066696166992188e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Citation Check 3",
+            "success": true,
+            "details": "Paper 'Good Quantum LDPC Codes with Linear Time Decoders' has 206 citations (>= 20)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Recency Check 3",
+            "success": true,
+            "details": "Paper 'Good Quantum LDPC Codes with Linear Time Decoders' published on 2022-06-15 is within 5 years",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 8.821487426757812e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Citation Check 4",
+            "success": true,
+            "details": "Paper 'High-threshold and low-overhead fault-tolerant quantum memory' has 799 citations (>= 20)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Recency Check 4",
+            "success": true,
+            "details": "Paper 'High-threshold and low-overhead fault-tolerant quantum memory' published on 2023-08-15 is within 5 years",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.9141387939453125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Citation Check 5",
+            "success": true,
+            "details": "Paper 'Realizing repeated quantum error correction in a distance-three surface code' has 836 citations (>= 20)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Recency Check 5",
+            "success": true,
+            "details": "Paper 'Realizing repeated quantum error correction in a distance-three surface code' published on 2021-12-07 is within 5 years",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.867813110351562e-06,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Document Structure Validation",
+        "score": "16/20",
+        "execution_time": 7.070440053939819,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Abstract Inclusion 1",
+            "success": true,
+            "details": "Abstract for paper Suppressing quantum errors by scaling a surface code logical qubit found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.170797109603882,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "Title Inclusion 1",
+            "success": true,
+            "details": "Title for paper Suppressing quantum errors by scaling a surface code logical qubit found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.17081618309021,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Link Inclusion 1",
+            "success": true,
+            "details": "Link for paper Suppressing quantum errors by scaling a surface code logical qubit found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.1708192825317383,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 4,
+            "name": "Structure Check 1",
+            "success": true,
+            "details": "Correct structure for paper Suppressing quantum errors by scaling a surface code logical qubit: Title -> Link -> Abstract",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.170866012573242,
+            "category": "structural"
+          },
+          {
+            "step_id": 6,
+            "name": "Abstract Inclusion 2",
+            "success": false,
+            "details": "Abstract for paper Good Quantum LDPC Codes with Linear Time Decoders not found in document, best match score: 55.35289452815226",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.796032190322876,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 7,
+            "name": "Title Inclusion 2",
+            "success": true,
+            "details": "Title for paper Good Quantum LDPC Codes with Linear Time Decoders found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.7960829734802246,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 8,
+            "name": "Link Inclusion 2",
+            "success": true,
+            "details": "Link for paper Good Quantum LDPC Codes with Linear Time Decoders found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.7960870265960693,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 9,
+            "name": "Structure Check 2",
+            "success": false,
+            "details": "Cannot verify structure for paper Good Quantum LDPC Codes with Linear Time Decoders due to missing elements: Abstract",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.796103000640869,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 11,
+            "name": "Abstract Inclusion 3",
+            "success": true,
+            "details": "Abstract for paper Realizing Repeated Quantum Error Correction in a Distance-Three Surface Code found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.268696069717407,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 12,
+            "name": "Title Inclusion 3",
+            "success": true,
+            "details": "Title for paper Realizing Repeated Quantum Error Correction in a Distance-Three Surface Code found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.268711090087891,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 13,
+            "name": "Link Inclusion 3",
+            "success": true,
+            "details": "Link for paper Realizing Repeated Quantum Error Correction in a Distance-Three Surface Code found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.268712997436523,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 14,
+            "name": "Structure Check 3",
+            "success": true,
+            "details": "Correct structure for paper Realizing Repeated Quantum Error Correction in a Distance-Three Surface Code: Title -> Link -> Abstract",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.2687602043151855,
+            "category": "structural"
+          },
+          {
+            "step_id": 16,
+            "name": "Abstract Inclusion 4",
+            "success": false,
+            "details": "Abstract for paper Quantum error correction below the surface code threshold not found in document, best match score: 63.94148020654045",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 5.854177236557007,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 17,
+            "name": "Title Inclusion 4",
+            "success": true,
+            "details": "Title for paper Quantum error correction below the surface code threshold found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.854193210601807,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 18,
+            "name": "Link Inclusion 4",
+            "success": true,
+            "details": "Link for paper Quantum error correction below the surface code threshold found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.854196071624756,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 19,
+            "name": "Structure Check 4",
+            "success": false,
+            "details": "Cannot verify structure for paper Quantum error correction below the surface code threshold due to missing elements: Abstract",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 5.8542022705078125,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 21,
+            "name": "Abstract Inclusion 5",
+            "success": true,
+            "details": "Abstract for paper High-threshold and low-overhead fault-tolerant quantum memory found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.070366144180298,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 22,
+            "name": "Title Inclusion 5",
+            "success": true,
+            "details": "Title for paper High-threshold and low-overhead fault-tolerant quantum memory found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.070382118225098,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 23,
+            "name": "Link Inclusion 5",
+            "success": true,
+            "details": "Link for paper High-threshold and low-overhead fault-tolerant quantum memory found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.070385217666626,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 24,
+            "name": "Structure Check 5",
+            "success": true,
+            "details": "Correct structure for paper High-threshold and low-overhead fault-tolerant quantum memory: Title -> Link -> Abstract",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.070434093475342,
+            "category": "structural"
+          }
+        ]
+      },
+      {
+        "name": "Domain Relevance Validation",
+        "score": "5/5",
+        "execution_time": 2.641493082046509,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Relevance Check 1",
+            "success": true,
+            "details": "Paper 'Suppressing quantum errors by scaling a surface code logical qubit' is relevant.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Relevance Check 2",
+            "success": true,
+            "details": "Paper 'Good Quantum LDPC Codes with Linear Time Decoders' is relevant.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Relevance Check 3",
+            "success": true,
+            "details": "Paper 'Realizing Repeated Quantum Error Correction in a Distance-Three Surface Code' is relevant.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Relevance Check 4",
+            "success": true,
+            "details": "Paper 'Quantum error correction below the surface code threshold' is relevant.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Relevance Check 5",
+            "success": true,
+            "details": "Paper 'High-threshold and low-overhead fault-tolerant quantum memory' is relevant.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      }
+    ]
+  }
+}

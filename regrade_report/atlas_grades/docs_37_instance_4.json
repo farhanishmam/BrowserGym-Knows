@@ -1,0 +1,471 @@
+{
+  "split": "docs_37",
+  "instance": 4,
+  "doc_id": "1_MHhQbfRZk2Rrkmy_trqLDWiP0MblmqL3Ywp4mOKP0Y",
+  "task_family": "docs_37_reference_list",
+  "workspace_kind": "docs",
+  "status": "ok",
+  "seconds": 0.8,
+  "reward": 0.10526315789473684,
+  "score_result": 20,
+  "score_total": 190,
+  "score_fraction": 0.10526315789473684,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Lecture Title",
+      "result": 10,
+      "total": 20,
+      "fraction": 0.5,
+      "execution_time": 0.04398202896118164,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Title format (Session #: title) matches schedule",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "17/17 all passed",
+          "execution_time": 7.82012939453125e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "Heading 3 style",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/17 lectures are Heading 3. Wrong style 'NORMAL_TEXT': 'Session 1: Overview: Introduction to the Introduction of Geology'; Wrong style 'NORMAL_TEXT': 'Session 2: Origin and Age of the Earth'; Wrong style 'NORMAL_TEXT': 'Session 3: Introduction to Minerals'; Wrong style 'NORMAL_TEXT': 'Session 6: Sedimentary Rocks'; Wrong style 'NORMAL_TEXT': 'Session 8: Rock Structure and Deformation'; Wrong style 'NORMAL_TEXT': 'Session 11: Geologic Time: Relative versus Absolute Dating'; Wrong style 'NORMAL_TEXT': 'Session 12: Volcanoes'; Wrong style 'NORMAL_TEXT': 'Session 13\u201315: Plate Tectonics'; Wrong style 'NORMAL_TEXT': 'Session 18: Oceanic Crust Formation'; Wrong style 'NORMAL_TEXT': 'Session 19: Earthquakes'; Wrong style 'NORMAL_TEXT': 'Session 21: Topography'; Wrong style 'NORMAL_TEXT': 'Session 28: Rivers'; Wrong style 'NORMAL_TEXT': 'Session 31: Landslides and Debris Flows'; Wrong style 'NORMAL_TEXT': 'Session 32: Glaciers'; Wrong style 'NORMAL_TEXT': 'Session 33: Climate through Geologic History'; Wrong style 'NORMAL_TEXT': 'Session 34: Earth History and Geobiology'; Wrong style 'NORMAL_TEXT': 'Session 36: Comparative Planetology'",
+          "execution_time": 1.0013580322265625e-05,
+          "category": "structural"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Topics bullet lists",
+      "result": 0,
+      "total": 40,
+      "fraction": 0.0,
+      "execution_time": 0.00014591217041015625,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Valid category titles (gold coverage)",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "No bullet sections found in the document.",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Bullet list starts with title in bold",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "No bullet sections found in the document.",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "No empty bullet lists",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "No bullet sections found in the document.",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "No invalid category titles",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "No bullet sections found in the document.",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Reference links",
+      "result": 10,
+      "total": 90,
+      "fraction": 0.1111111111111111,
+      "execution_time": 0.00043392181396484375,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "All references present",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/36 refs present. Missing: 'Trends, Rhythms, and Aberrations in Global Climate 65 Ma to Present'; Missing: 'A Pliocene-Pleistocene stack of 57 Globally Distributed Benthic \u03b418O Records'; Missing: 'Black-body radiation'; Missing: 'State of the Earth's Cryosphere at the Beginning of the 21st Century: Glaciers, Global Snow Cover, Floating Ice, and Permafrost and Periglacial Environments'; Missing: 'File:Venus Topo 090 East, 773-,663,-110.jpg - Wikimedia Commons'",
+          "execution_time": 1.0967254638671875e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "No duplicate reference links",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/36 all unique",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Correct categorization",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/36 all correct",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "Slide numbers match gold",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/36 all match",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "Hyperlink format (descriptive anchor text)",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/36 all descriptive",
+          "execution_time": 7.152557373046875e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Slide number format",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/36 all correct format",
+          "execution_time": 0.0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Link names relevant",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/36 have relevant names. Missing: 'Trends, Rhythms, and Aberrations in Global Climate 65 Ma to Present'; Missing: 'A Pliocene-Pleistocene stack of 57 Globally Distributed Benthic \u03b418O Records'; Missing: 'Black-body radiation'; Missing: 'State of the Earth's Cryosphere at the Beginning of the 21st Century: Glaciers, Global Snow Cover, Floating Ice, and Permafrost and Periglacial Environments'; Missing: 'File:Venus Topo 090 East, 773-,663,-110.jpg - Wikimedia Commons'",
+          "execution_time": 0.0003609657287597656,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 8,
+          "name": "No dead hyperlinks",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "No urls found",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 9,
+          "name": "Bullets sorted by anchor text then author last name",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "No category bullet lists found \u2014 step passes vacuously",
+          "execution_time": 5.0067901611328125e-06,
+          "category": "vacuous_pass"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Multiple references",
+      "result": 0,
+      "total": 40,
+      "fraction": 0.0,
+      "execution_time": 2.4080276489257812e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Bold for multi-slide refs",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/5 multi-slide refs are bold (only hyperlink). Missing: 'File:Halite09.jpg - Wikimedia Commons'; Missing: 'Diamond'; Missing: 'File:Earth surface NGDC 2000.jpg - Wikimedia Commons'; Missing: 'Tectonic Model for the Proterozoic Growth of North America'; Missing: 'File:Mississippi River Delta and Sediment Plume.jpg'",
+          "execution_time": 2.86102294921875e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Underline removed for multi-slide refs",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/5 multi-slide refs have the underline removed. Missing: 'File:Halite09.jpg - Wikimedia Commons'; Missing: 'Diamond'; Missing: 'File:Earth surface NGDC 2000.jpg - Wikimedia Commons'; Missing: 'Tectonic Model for the Proterozoic Growth of North America'; Missing: 'File:Mississippi River Delta and Sediment Plume.jpg'",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Dark yellow 1 for multi-slide refs",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/5 multi-slide refs are dark yellow 1 (only hyperlink). Missing: 'File:Halite09.jpg - Wikimedia Commons'; Missing: 'Diamond'; Missing: 'File:Earth surface NGDC 2000.jpg - Wikimedia Commons'; Missing: 'Tectonic Model for the Proterozoic Growth of North America'; Missing: 'File:Mississippi River Delta and Sediment Plume.jpg'",
+          "execution_time": 1.9073486328125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "No duplicate slide numbers",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/5 have unique slide numbers. Missing: 'File:Halite09.jpg - Wikimedia Commons'; Missing: 'Diamond'; Missing: 'File:Earth surface NGDC 2000.jpg - Wikimedia Commons'; Missing: 'Tectonic Model for the Proterozoic Growth of North America'; Missing: 'File:Mississippi River Delta and Sediment Plume.jpg'",
+          "execution_time": 1.9073486328125e-06,
+          "category": "deterministic"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 190,
+      "result": 20
+    },
+    "checkpoints": [
+      {
+        "name": "Lecture Title",
+        "score": "10/20",
+        "execution_time": 0.04398202896118164,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Title format (Session #: title) matches schedule",
+            "success": true,
+            "details": "17/17 all passed",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 7.82012939453125e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "Heading 3 style",
+            "success": false,
+            "details": "0/17 lectures are Heading 3. Wrong style 'NORMAL_TEXT': 'Session 1: Overview: Introduction to the Introduction of Geology'; Wrong style 'NORMAL_TEXT': 'Session 2: Origin and Age of the Earth'; Wrong style 'NORMAL_TEXT': 'Session 3: Introduction to Minerals'; Wrong style 'NORMAL_TEXT': 'Session 6: Sedimentary Rocks'; Wrong style 'NORMAL_TEXT': 'Session 8: Rock Structure and Deformation'; Wrong style 'NORMAL_TEXT': 'Session 11: Geologic Time: Relative versus Absolute Dating'; Wrong style 'NORMAL_TEXT': 'Session 12: Volcanoes'; Wrong style 'NORMAL_TEXT': 'Session 13\u201315: Plate Tectonics'; Wrong style 'NORMAL_TEXT': 'Session 18: Oceanic Crust Formation'; Wrong style 'NORMAL_TEXT': 'Session 19: Earthquakes'; Wrong style 'NORMAL_TEXT': 'Session 21: Topography'; Wrong style 'NORMAL_TEXT': 'Session 28: Rivers'; Wrong style 'NORMAL_TEXT': 'Session 31: Landslides and Debris Flows'; Wrong style 'NORMAL_TEXT': 'Session 32: Glaciers'; Wrong style 'NORMAL_TEXT': 'Session 33: Climate through Geologic History'; Wrong style 'NORMAL_TEXT': 'Session 34: Earth History and Geobiology'; Wrong style 'NORMAL_TEXT': 'Session 36: Comparative Planetology'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 1.0013580322265625e-05,
+            "category": "structural"
+          }
+        ]
+      },
+      {
+        "name": "Topics bullet lists",
+        "score": "0/40",
+        "execution_time": 0.00014591217041015625,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Valid category titles (gold coverage)",
+            "success": false,
+            "details": "No bullet sections found in the document.",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Bullet list starts with title in bold",
+            "success": false,
+            "details": "No bullet sections found in the document.",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "No empty bullet lists",
+            "success": false,
+            "details": "No bullet sections found in the document.",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "No invalid category titles",
+            "success": false,
+            "details": "No bullet sections found in the document.",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Reference links",
+        "score": "10/90",
+        "execution_time": 0.00043392181396484375,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "All references present",
+            "success": false,
+            "details": "0/36 refs present. Missing: 'Trends, Rhythms, and Aberrations in Global Climate 65 Ma to Present'; Missing: 'A Pliocene-Pleistocene stack of 57 Globally Distributed Benthic \u03b418O Records'; Missing: 'Black-body radiation'; Missing: 'State of the Earth's Cryosphere at the Beginning of the 21st Century: Glaciers, Global Snow Cover, Floating Ice, and Permafrost and Periglacial Environments'; Missing: 'File:Venus Topo 090 East, 773-,663,-110.jpg - Wikimedia Commons'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 1.0967254638671875e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "No duplicate reference links",
+            "success": false,
+            "details": "0/36 all unique",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Correct categorization",
+            "success": false,
+            "details": "0/36 all correct",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "Slide numbers match gold",
+            "success": false,
+            "details": "0/36 all match",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "Hyperlink format (descriptive anchor text)",
+            "success": false,
+            "details": "0/36 all descriptive",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 7.152557373046875e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Slide number format",
+            "success": false,
+            "details": "0/36 all correct format",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Link names relevant",
+            "success": false,
+            "details": "0/36 have relevant names. Missing: 'Trends, Rhythms, and Aberrations in Global Climate 65 Ma to Present'; Missing: 'A Pliocene-Pleistocene stack of 57 Globally Distributed Benthic \u03b418O Records'; Missing: 'Black-body radiation'; Missing: 'State of the Earth's Cryosphere at the Beginning of the 21st Century: Glaciers, Global Snow Cover, Floating Ice, and Permafrost and Periglacial Environments'; Missing: 'File:Venus Topo 090 East, 773-,663,-110.jpg - Wikimedia Commons'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.0003609657287597656,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 8,
+            "name": "No dead hyperlinks",
+            "success": false,
+            "details": "No urls found",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 9,
+            "name": "Bullets sorted by anchor text then author last name",
+            "success": true,
+            "details": "No category bullet lists found \u2014 step passes vacuously",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 5.0067901611328125e-06,
+            "category": "vacuous_pass"
+          }
+        ]
+      },
+      {
+        "name": "Multiple references",
+        "score": "0/40",
+        "execution_time": 2.4080276489257812e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Bold for multi-slide refs",
+            "success": false,
+            "details": "0/5 multi-slide refs are bold (only hyperlink). Missing: 'File:Halite09.jpg - Wikimedia Commons'; Missing: 'Diamond'; Missing: 'File:Earth surface NGDC 2000.jpg - Wikimedia Commons'; Missing: 'Tectonic Model for the Proterozoic Growth of North America'; Missing: 'File:Mississippi River Delta and Sediment Plume.jpg'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 2.86102294921875e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Underline removed for multi-slide refs",
+            "success": false,
+            "details": "0/5 multi-slide refs have the underline removed. Missing: 'File:Halite09.jpg - Wikimedia Commons'; Missing: 'Diamond'; Missing: 'File:Earth surface NGDC 2000.jpg - Wikimedia Commons'; Missing: 'Tectonic Model for the Proterozoic Growth of North America'; Missing: 'File:Mississippi River Delta and Sediment Plume.jpg'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Dark yellow 1 for multi-slide refs",
+            "success": false,
+            "details": "0/5 multi-slide refs are dark yellow 1 (only hyperlink). Missing: 'File:Halite09.jpg - Wikimedia Commons'; Missing: 'Diamond'; Missing: 'File:Earth surface NGDC 2000.jpg - Wikimedia Commons'; Missing: 'Tectonic Model for the Proterozoic Growth of North America'; Missing: 'File:Mississippi River Delta and Sediment Plume.jpg'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 1.9073486328125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "No duplicate slide numbers",
+            "success": false,
+            "details": "0/5 have unique slide numbers. Missing: 'File:Halite09.jpg - Wikimedia Commons'; Missing: 'Diamond'; Missing: 'File:Earth surface NGDC 2000.jpg - Wikimedia Commons'; Missing: 'Tectonic Model for the Proterozoic Growth of North America'; Missing: 'File:Mississippi River Delta and Sediment Plume.jpg'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 1.9073486328125e-06,
+            "category": "deterministic"
+          }
+        ]
+      }
+    ]
+  }
+}

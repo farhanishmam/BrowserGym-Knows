@@ -1,0 +1,355 @@
+{
+  "split": "sheets_55",
+  "instance": 3,
+  "doc_id": "111oM4j2mQzLW7P4hw6prv-Z7pmclCpqwPOfB5fvAyjw",
+  "client_doc_id": null,
+  "task_family": "sheets_55_Movie_Recommendation",
+  "workspace_kind": "sheets",
+  "status": "ok",
+  "seconds": 1.3,
+  "reward": 0.0,
+  "score_result": 0,
+  "score_total": 68,
+  "score_fraction": 0.0,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Spreadsheet Structure",
+      "result": 0,
+      "total": 5,
+      "fraction": 0.0,
+      "execution_time": 1.5974044799804688e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Required Columns",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No data found in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Columns In Order",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No data found in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "At Least 5 Movies",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No data found in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "Unique Movies",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No data found in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 5,
+          "name": "No Blank Cells",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No data found in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Data Accuracy",
+      "result": 0,
+      "total": 60,
+      "fraction": 0.0,
+      "execution_time": 7.152557373046875e-06,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "IMDb Page Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "No data available",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Genre Verification",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "No data available",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "Release Year In Range",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "No data available",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "Oscar Verification",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "No data available",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 5,
+          "name": "IMDb Score Verification",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "No data available",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 6,
+          "name": "MPA Rating Verification",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "No data available",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Sorting and Conditional Formatting",
+      "result": 0,
+      "total": 3,
+      "fraction": 0.0,
+      "execution_time": 2.86102294921875e-06,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Sorted by Duration",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No data available",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Highest Score Green + Bold",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No data available",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "Lowest Score Red + Bold",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No data available",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 68,
+      "result": 0
+    },
+    "checkpoints": [
+      {
+        "name": "Spreadsheet Structure",
+        "score": "0/5",
+        "execution_time": 1.5974044799804688e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Required Columns",
+            "success": false,
+            "details": "No data found in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Columns In Order",
+            "success": false,
+            "details": "No data found in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "At Least 5 Movies",
+            "success": false,
+            "details": "No data found in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "Unique Movies",
+            "success": false,
+            "details": "No data found in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 5,
+            "name": "No Blank Cells",
+            "success": false,
+            "details": "No data found in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Data Accuracy",
+        "score": "0/60",
+        "execution_time": 7.152557373046875e-06,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "IMDb Page Visited",
+            "success": false,
+            "details": "No data available",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Genre Verification",
+            "success": false,
+            "details": "No data available",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "Release Year In Range",
+            "success": false,
+            "details": "No data available",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "Oscar Verification",
+            "success": false,
+            "details": "No data available",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 5,
+            "name": "IMDb Score Verification",
+            "success": false,
+            "details": "No data available",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 6,
+            "name": "MPA Rating Verification",
+            "success": false,
+            "details": "No data available",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Sorting and Conditional Formatting",
+        "score": "0/3",
+        "execution_time": 2.86102294921875e-06,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Sorted by Duration",
+            "success": false,
+            "details": "No data available",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Highest Score Green + Bold",
+            "success": false,
+            "details": "No data available",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "Lowest Score Red + Bold",
+            "success": false,
+            "details": "No data available",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,783 @@
+{
+  "split": "sheets_45",
+  "instance": 4,
+  "doc_id": "1xOYI6tPGd9y3-bZO2Ll01ZAs5kHQRn97WtFy68CWLyU",
+  "client_doc_id": null,
+  "task_family": "sheets_45_Personal_WeddingPlanner_weddingcolorpallette",
+  "workspace_kind": "sheets",
+  "status": "ok",
+  "seconds": 2.6,
+  "reward": 0.013157894736842105,
+  "score_result": 1,
+  "score_total": 76,
+  "score_fraction": 0.013157894736842105,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Color Extraction",
+      "result": 0,
+      "total": 5,
+      "fraction": 0.0,
+      "execution_time": 3.504753112792969e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Vertical Color List",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No contiguous colour-name block found in columns A or B.",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Top-Left Placement",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No contiguous colour-name block found in columns A or B.",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 3,
+          "name": "Minimum Unique Colors",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No contiguous colour-name block found in columns A or B.",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 4,
+          "name": "Article Research",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No contiguous colour-name block found in columns A or B.",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 5,
+          "name": "Color Category Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No contiguous colour-name block found in columns A or B.",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Article Source Links",
+      "result": 0,
+      "total": 13,
+      "fraction": 0.0,
+      "execution_time": 8.821487426757812e-06,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "URL Column Type",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No colour region available.",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 2,
+          "name": "Per-Row Link Presence",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No colour region available.",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 3,
+          "name": "Links Functional",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No colour region available.",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 4,
+          "name": "Content Relevance",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No colour region available.",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Color Cell Formatting",
+      "result": 0,
+      "total": 12,
+      "fraction": 0.0,
+      "execution_time": 7.867813110351562e-06,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Fill Column Type",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No color region available.",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 2,
+          "name": "Visual Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No color region available.",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 3,
+          "name": "Hex Matches colorhexa",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No color region available.",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 4,
+          "name": "Full Coverage",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No color region available.",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Paint Store References",
+      "result": 0,
+      "total": 13,
+      "fraction": 0.0,
+      "execution_time": 7.867813110351562e-06,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "URL Column Type",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No colour region available.",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 2,
+          "name": "Per-Color Link Presence",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No colour region available.",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 3,
+          "name": "Links Functional",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No colour region available.",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 4,
+          "name": "Content Relevance",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No colour region available.",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Mood Descriptions",
+      "result": 0,
+      "total": 12,
+      "fraction": 0.0,
+      "execution_time": 7.867813110351562e-06,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Per-Color Mood Presence",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No color region available.",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 2,
+          "name": "Single Sentence",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No color region available.",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 3,
+          "name": "Mood Content",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No color region available.",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 4,
+          "name": "Distinct Mood Variety",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No color region available.",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Wedding Decoration Matrix",
+      "result": 0,
+      "total": 15,
+      "fraction": 0.0,
+      "execution_time": 8.821487426757812e-06,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Decoration Types",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not find colour list - matrix search aborted.",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 2,
+          "name": "Header Color Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not find colour list - matrix search aborted.",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 3,
+          "name": "Header Color Order",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not find colour list - matrix search aborted.",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 4,
+          "name": "Image Coverage",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not find colour list - matrix search aborted.",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 5,
+          "name": "VLM Image Verification",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not find colour list - matrix search aborted.",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "name": "Named Color Palette Tab",
+      "result": 1,
+      "total": 6,
+      "fraction": 0.16666666666666666,
+      "execution_time": 0.0009059906005859375,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Palette Tab Exists",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Palette tab found: 'Palettes'.",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Minimum Palette Rows",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Only 0 palette row(s) found (expected >= 15).",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Creative Palette Name",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No palette rows to check for creative names.",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 4,
+          "name": "Exactly N Cells Per Row",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No palette rows found to check width.",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 5,
+          "name": "Background Fills Not Text",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No palette colour cells found.",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 6,
+          "name": "Colors From Original List",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No reference colours available from main sheet.",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 76,
+      "result": 1
+    },
+    "checkpoints": [
+      {
+        "name": "Color Extraction",
+        "score": "0/5",
+        "execution_time": 3.504753112792969e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Vertical Color List",
+            "success": false,
+            "details": "No contiguous colour-name block found in columns A or B.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Top-Left Placement",
+            "success": false,
+            "details": "No contiguous colour-name block found in columns A or B.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 3,
+            "name": "Minimum Unique Colors",
+            "success": false,
+            "details": "No contiguous colour-name block found in columns A or B.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 4,
+            "name": "Article Research",
+            "success": false,
+            "details": "No contiguous colour-name block found in columns A or B.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 5,
+            "name": "Color Category Match",
+            "success": false,
+            "details": "No contiguous colour-name block found in columns A or B.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Article Source Links",
+        "score": "0/13",
+        "execution_time": 8.821487426757812e-06,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "URL Column Type",
+            "success": false,
+            "details": "No colour region available.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 2,
+            "name": "Per-Row Link Presence",
+            "success": false,
+            "details": "No colour region available.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 3,
+            "name": "Links Functional",
+            "success": false,
+            "details": "No colour region available.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 4,
+            "name": "Content Relevance",
+            "success": false,
+            "details": "No colour region available.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Color Cell Formatting",
+        "score": "0/12",
+        "execution_time": 7.867813110351562e-06,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Fill Column Type",
+            "success": false,
+            "details": "No color region available.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 2,
+            "name": "Visual Match",
+            "success": false,
+            "details": "No color region available.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 3,
+            "name": "Hex Matches colorhexa",
+            "success": false,
+            "details": "No color region available.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 4,
+            "name": "Full Coverage",
+            "success": false,
+            "details": "No color region available.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Paint Store References",
+        "score": "0/13",
+        "execution_time": 7.867813110351562e-06,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "URL Column Type",
+            "success": false,
+            "details": "No colour region available.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 2,
+            "name": "Per-Color Link Presence",
+            "success": false,
+            "details": "No colour region available.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 3,
+            "name": "Links Functional",
+            "success": false,
+            "details": "No colour region available.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 4,
+            "name": "Content Relevance",
+            "success": false,
+            "details": "No colour region available.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Mood Descriptions",
+        "score": "0/12",
+        "execution_time": 7.867813110351562e-06,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Per-Color Mood Presence",
+            "success": false,
+            "details": "No color region available.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 2,
+            "name": "Single Sentence",
+            "success": false,
+            "details": "No color region available.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 3,
+            "name": "Mood Content",
+            "success": false,
+            "details": "No color region available.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 4,
+            "name": "Distinct Mood Variety",
+            "success": false,
+            "details": "No color region available.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Wedding Decoration Matrix",
+        "score": "0/15",
+        "execution_time": 8.821487426757812e-06,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Decoration Types",
+            "success": false,
+            "details": "Could not find colour list - matrix search aborted.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 2,
+            "name": "Header Color Match",
+            "success": false,
+            "details": "Could not find colour list - matrix search aborted.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 3,
+            "name": "Header Color Order",
+            "success": false,
+            "details": "Could not find colour list - matrix search aborted.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 4,
+            "name": "Image Coverage",
+            "success": false,
+            "details": "Could not find colour list - matrix search aborted.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 5,
+            "name": "VLM Image Verification",
+            "success": false,
+            "details": "Could not find colour list - matrix search aborted.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Named Color Palette Tab",
+        "score": "1/6",
+        "execution_time": 0.0009059906005859375,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Palette Tab Exists",
+            "success": true,
+            "details": "Palette tab found: 'Palettes'.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Minimum Palette Rows",
+            "success": false,
+            "details": "Only 0 palette row(s) found (expected >= 15).",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Creative Palette Name",
+            "success": false,
+            "details": "No palette rows to check for creative names.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 4,
+            "name": "Exactly N Cells Per Row",
+            "success": false,
+            "details": "No palette rows found to check width.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 5,
+            "name": "Background Fills Not Text",
+            "success": false,
+            "details": "No palette colour cells found.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 6,
+            "name": "Colors From Original List",
+            "success": false,
+            "details": "No reference colours available from main sheet.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      }
+    ]
+  }
+}

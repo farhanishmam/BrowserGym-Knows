@@ -1,0 +1,492 @@
+{
+  "split": "docs_37",
+  "instance": 3,
+  "doc_id": "18jhdEWU9Pt0I5nG275OqaXDf23P5OmUgCwczyL-42Hg",
+  "client_doc_id": null,
+  "task_family": "docs_37_reference_list",
+  "workspace_kind": "docs",
+  "status": "ok",
+  "seconds": 255.8,
+  "reward": 0.175,
+  "score_result": 35,
+  "score_total": 200,
+  "score_fraction": 0.175,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Lecture Title",
+      "result": 20,
+      "total": 20,
+      "fraction": 1.0,
+      "execution_time": 0.10370874404907227,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Title format (Month/Day: title) with gold match",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "22/22 all passed",
+          "execution_time": 0.00010704994201660156,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "Heading 3 style",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "22/22 all passed",
+          "execution_time": 5.9604644775390625e-06,
+          "category": "structural"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Topics bullet lists",
+      "result": 5,
+      "total": 40,
+      "fraction": 0.125,
+      "execution_time": 254.8420431613922,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Valid category titles (gold coverage)",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/7 expected categories found. Missing 'Blogs' under 'Electronic health records and patient data'; Missing 'Blogs' under 'Gene Expression, Splicing'; Missing 'Blogs' under 'Recurrent Neural Networks, Graph Neural Networks'; Missing 'Presentations' under 'Recurrent Neural Networks, Graph Neural Networks'; Missing 'Presentations' under 'Single cell RNA-sequencing'",
+          "execution_time": 0.00013303756713867188,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Bullet list starts with title in bold",
+          "success": false,
+          "score": 1,
+          "max_score": 10,
+          "details": "4/28 category titles are bold bullets. 'DL for computational biology (2016, Angermueller) Slide: 12' under '2/16: Course Intro + Overview Foundations' not bold; 'DL in Bioinformatics (2016, Min) Slide: 8' under '2/16: Course Intro + Overview Foundations' not bold; 'ML in Genomic Medicine (2016, Leung) Slide: 15' under '2/16: Course Intro + Overview Foundations' not bold; 'The Roots of Bioinformatics (2011, Hogeweg) Slide: 5' under '2/16: Course Intro + Overview Foundations' not bold; 'Awesome DeepBio (2017, Eraslan) Slide: 22' under '2/16: Course Intro + Overview Foundations' not bold",
+          "execution_time": 1.5020370483398438e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "No empty bullet lists",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/28 sections non-empty. Empty: 'Presentations:' under '2/16: Course Intro + Overview Foundations'; Empty: 'DL for computational biology (2016, Angermueller) Slide: 12' under '2/16: Course Intro + Overview Foundations'; Empty: 'DL in Bioinformatics (2016, Min) Slide: 8' under '2/16: Course Intro + Overview Foundations'; Empty: 'ML in Genomic Medicine (2016, Leung) Slide: 15' under '2/16: Course Intro + Overview Foundations'; Empty: 'The Roots of Bioinformatics (2011, Hogeweg) Slide: 5' under '2/16: Course Intro + Overview Foundations'; Empty: 'Blogs:' under '2/16: Course Intro + Overview Foundations'; Empty: 'Awesome DeepBio (2017, Eraslan) Slide: 22' under '2/16: Course Intro + Overview Foundations'; Empty: 'Visual Information Theory (2015, Olah) Slide: 18' under '2/16: Course Intro + Overview Foundations'; Empty: 'Blogs:' under '2/18: ML Foundations'; Empty: 'TF site tutorials (2018, TensorFlow) Slide: 30' under '2/18: ML Foundations'; Empty: 'Nick Locascio TensorFlow crash course (2017, Locascio) Slide: 25' under '2/18: ML Foundations'; Empty: 'TensorFlow Examples (2016, Damien) Slide: 20' under '2/18: ML Foundations'; Empty: 'Presentations:' under '3/2: Interpretability, Dimensionality Reduction'; Empty: 'Axiomatic Attribution (2017, Sundararajan) Slide: 45' under '3/2: Interpretability, Dimensionality Reduction'; Empty: 'DeepLIFT (2017, Shrikumar) Slide: 40' under '3/2: Interpretability, Dimensionality Reduction'; Empty: 'Grad-CAM (2017, Selvaraju) Slide: 35' under '3/2: Interpretability, Dimensionality Reduction'; Empty: 'Learning Important Features (2017, Shrikumar) Slide: 38' under '3/2: Interpretability, Dimensionality Reduction'; Empty: 'Maximum entropy methods (2017, Finnegan) Slide: 42' under '3/2: Interpretability, Dimensionality Reduction'; Empty: 'SHAP (2017, Lundberg) Slide: 33' under '3/2: Interpretability, Dimensionality Reduction'; Empty: 'Convolution Arithmetic (2016, Dumoulin) Slide: 12' under '3/2: Interpretability, Dimensionality Reduction'; Empty: 'Discriminative Localization (2016, Zhou) Slide: 28' under '3/2: Interpretability, Dimensionality Reduction'; Empty: 'LIME (2016, Ribeiro) Slide: 30' under '3/2: Interpretability, Dimensionality Reduction'; Empty: 'Relevance Propagation (2016, Binder) Slide: 25' under '3/2: Interpretability, Dimensionality Reduction'; Empty: 'Deep Visualization (2015, Yosinski) Slide: 20' under '3/2: Interpretability, Dimensionality Reduction'; Empty: 'CNN (2014, Springenberg) Slide: 15' under '3/2: Interpretability, Dimensionality Reduction'; Empty: 'Understanding Convolutional Networks (2014, Zeiler) Slide: 18' under '3/2: Interpretability, Dimensionality Reduction'; Empty: 'Saliency Maps (2013, Simonyan) Slide: 22' under '3/2: Interpretability, Dimensionality Reduction'; Empty: 'Deconvolutional Networks (2011, Zeiler) Slide: 10' under '3/2: Interpretability, Dimensionality Reduction'",
+          "execution_time": 4.100799560546875e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 4,
+          "name": "No invalid category titles",
+          "success": false,
+          "score": 4,
+          "max_score": 10,
+          "details": "13/28 sections have valid categories. Invalid: 'DL for computational biology (2016, Angermueller) Slide: 12' under '2/16: Course Intro + Overview Foundations'; Invalid: 'DL in Bioinformatics (2016, Min) Slide: 8' under '2/16: Course Intro + Overview Foundations'; Invalid: 'The Roots of Bioinformatics (2011, Hogeweg) Slide: 5' under '2/16: Course Intro + Overview Foundations'; Invalid: 'Awesome DeepBio (2017, Eraslan) Slide: 22' under '2/16: Course Intro + Overview Foundations'; Invalid: 'TF site tutorials (2018, TensorFlow) Slide: 30' under '2/18: ML Foundations'",
+          "execution_time": 3.0994415283203125e-05,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Reference links",
+      "result": 10,
+      "total": 100,
+      "fraction": 0.1,
+      "execution_time": 0.0009138584136962891,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "All references present",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/12 refs present. Missing: 'European genealogy FAQ'; Missing: 'Lil'Log'; Missing: 'Structured deep models: Deep learning on graphs and beyond'; Missing: 'Graph Neural Networks'; Missing: 'Traffic prediction with advanced Graph Neural Networks'",
+          "execution_time": 6.9141387939453125e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "No duplicate reference links",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/12 all unique",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Correct categorization",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/9 all correct",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "Slide numbers match gold",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/12 all match",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "Hyperlink format (descriptive anchor text)",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/9 all descriptive",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Slide number format",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/12 all correct format",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Year and author format (YYYY, First Author) after hyperlink",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/9 all correct",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 8,
+          "name": "Link names relevant",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/9 live refs have relevant names. Missing: 'European genealogy FAQ'; Missing: 'Lil'Log'; Missing: 'Structured deep models: Deep learning on graphs and beyond'; Missing: 'Traffic prediction with advanced Graph Neural Networks'; Missing: 'Mining and Learning with Graphs at Scale'",
+          "execution_time": 0.0005838871002197266,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 9,
+          "name": "Dead links present with strikethrough",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/3 dead links present with strikethrough. Dead link missing from doc: 'Graph Neural Networks'; Dead link missing from doc: 'Sign in - Google Accounts'; Dead link missing from doc: 'Electron Microscopy Images'",
+          "execution_time": 7.152557373046875e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 10,
+          "name": "Bullets sorted by year then title",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "No category bullet lists found \u2014 step passes vacuously",
+          "execution_time": 1.4781951904296875e-05,
+          "category": "vacuous_pass"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Multiple references",
+      "result": 0,
+      "total": 40,
+      "fraction": 0.0,
+      "execution_time": 6.29425048828125e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Font size +1pt for multi-slide refs",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/1 multi-slide refs have hyperlink font +1pt over surrounding text. Missing: 'Lil'Log'",
+          "execution_time": 9.059906005859375e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Bold for multi-slide refs",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/1 multi-slide refs are bold (only hyperlink). Missing: 'Lil'Log'",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Light magenta 1 for multi-slide refs",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/1 multi-slide refs are light magenta 1 (only hyperlink). Missing: 'Lil'Log'",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "No duplicate slide numbers",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/1 have unique slide numbers. Missing: 'Lil'Log'",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "deterministic"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 200,
+      "result": 35
+    },
+    "checkpoints": [
+      {
+        "name": "Lecture Title",
+        "score": "20/20",
+        "execution_time": 0.10370874404907227,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Title format (Month/Day: title) with gold match",
+            "success": true,
+            "details": "22/22 all passed",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0.00010704994201660156,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "Heading 3 style",
+            "success": true,
+            "details": "22/22 all passed",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 5.9604644775390625e-06,
+            "category": "structural"
+          }
+        ]
+      },
+      {
+        "name": "Topics bullet lists",
+        "score": "5/40",
+        "execution_time": 254.8420431613922,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Valid category titles (gold coverage)",
+            "success": false,
+            "details": "0/7 expected categories found. Missing 'Blogs' under 'Electronic health records and patient data'; Missing 'Blogs' under 'Gene Expression, Splicing'; Missing 'Blogs' under 'Recurrent Neural Networks, Graph Neural Networks'; Missing 'Presentations' under 'Recurrent Neural Networks, Graph Neural Networks'; Missing 'Presentations' under 'Single cell RNA-sequencing'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.00013303756713867188,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Bullet list starts with title in bold",
+            "success": false,
+            "details": "4/28 category titles are bold bullets. 'DL for computational biology (2016, Angermueller) Slide: 12' under '2/16: Course Intro + Overview Foundations' not bold; 'DL in Bioinformatics (2016, Min) Slide: 8' under '2/16: Course Intro + Overview Foundations' not bold; 'ML in Genomic Medicine (2016, Leung) Slide: 15' under '2/16: Course Intro + Overview Foundations' not bold; 'The Roots of Bioinformatics (2011, Hogeweg) Slide: 5' under '2/16: Course Intro + Overview Foundations' not bold; 'Awesome DeepBio (2017, Eraslan) Slide: 22' under '2/16: Course Intro + Overview Foundations' not bold",
+            "score": 1,
+            "max_score": 10,
+            "execution_time": 1.5020370483398438e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "No empty bullet lists",
+            "success": false,
+            "details": "0/28 sections non-empty. Empty: 'Presentations:' under '2/16: Course Intro + Overview Foundations'; Empty: 'DL for computational biology (2016, Angermueller) Slide: 12' under '2/16: Course Intro + Overview Foundations'; Empty: 'DL in Bioinformatics (2016, Min) Slide: 8' under '2/16: Course Intro + Overview Foundations'; Empty: 'ML in Genomic Medicine (2016, Leung) Slide: 15' under '2/16: Course Intro + Overview Foundations'; Empty: 'The Roots of Bioinformatics (2011, Hogeweg) Slide: 5' under '2/16: Course Intro + Overview Foundations'; Empty: 'Blogs:' under '2/16: Course Intro + Overview Foundations'; Empty: 'Awesome DeepBio (2017, Eraslan) Slide: 22' under '2/16: Course Intro + Overview Foundations'; Empty: 'Visual Information Theory (2015, Olah) Slide: 18' under '2/16: Course Intro + Overview Foundations'; Empty: 'Blogs:' under '2/18: ML Foundations'; Empty: 'TF site tutorials (2018, TensorFlow) Slide: 30' under '2/18: ML Foundations'; Empty: 'Nick Locascio TensorFlow crash course (2017, Locascio) Slide: 25' under '2/18: ML Foundations'; Empty: 'TensorFlow Examples (2016, Damien) Slide: 20' under '2/18: ML Foundations'; Empty: 'Presentations:' under '3/2: Interpretability, Dimensionality Reduction'; Empty: 'Axiomatic Attribution (2017, Sundararajan) Slide: 45' under '3/2: Interpretability, Dimensionality Reduction'; Empty: 'DeepLIFT (2017, Shrikumar) Slide: 40' under '3/2: Interpretability, Dimensionality Reduction'; Empty: 'Grad-CAM (2017, Selvaraju) Slide: 35' under '3/2: Interpretability, Dimensionality Reduction'; Empty: 'Learning Important Features (2017, Shrikumar) Slide: 38' under '3/2: Interpretability, Dimensionality Reduction'; Empty: 'Maximum entropy methods (2017, Finnegan) Slide: 42' under '3/2: Interpretability, Dimensionality Reduction'; Empty: 'SHAP (2017, Lundberg) Slide: 33' under '3/2: Interpretability, Dimensionality Reduction'; Empty: 'Convolution Arithmetic (2016, Dumoulin) Slide: 12' under '3/2: Interpretability, Dimensionality Reduction'; Empty: 'Discriminative Localization (2016, Zhou) Slide: 28' under '3/2: Interpretability, Dimensionality Reduction'; Empty: 'LIME (2016, Ribeiro) Slide: 30' under '3/2: Interpretability, Dimensionality Reduction'; Empty: 'Relevance Propagation (2016, Binder) Slide: 25' under '3/2: Interpretability, Dimensionality Reduction'; Empty: 'Deep Visualization (2015, Yosinski) Slide: 20' under '3/2: Interpretability, Dimensionality Reduction'; Empty: 'CNN (2014, Springenberg) Slide: 15' under '3/2: Interpretability, Dimensionality Reduction'; Empty: 'Understanding Convolutional Networks (2014, Zeiler) Slide: 18' under '3/2: Interpretability, Dimensionality Reduction'; Empty: 'Saliency Maps (2013, Simonyan) Slide: 22' under '3/2: Interpretability, Dimensionality Reduction'; Empty: 'Deconvolutional Networks (2011, Zeiler) Slide: 10' under '3/2: Interpretability, Dimensionality Reduction'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 4.100799560546875e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 4,
+            "name": "No invalid category titles",
+            "success": false,
+            "details": "13/28 sections have valid categories. Invalid: 'DL for computational biology (2016, Angermueller) Slide: 12' under '2/16: Course Intro + Overview Foundations'; Invalid: 'DL in Bioinformatics (2016, Min) Slide: 8' under '2/16: Course Intro + Overview Foundations'; Invalid: 'The Roots of Bioinformatics (2011, Hogeweg) Slide: 5' under '2/16: Course Intro + Overview Foundations'; Invalid: 'Awesome DeepBio (2017, Eraslan) Slide: 22' under '2/16: Course Intro + Overview Foundations'; Invalid: 'TF site tutorials (2018, TensorFlow) Slide: 30' under '2/18: ML Foundations'",
+            "score": 4,
+            "max_score": 10,
+            "execution_time": 3.0994415283203125e-05,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Reference links",
+        "score": "10/100",
+        "execution_time": 0.0009138584136962891,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "All references present",
+            "success": false,
+            "details": "0/12 refs present. Missing: 'European genealogy FAQ'; Missing: 'Lil'Log'; Missing: 'Structured deep models: Deep learning on graphs and beyond'; Missing: 'Graph Neural Networks'; Missing: 'Traffic prediction with advanced Graph Neural Networks'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 6.9141387939453125e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "No duplicate reference links",
+            "success": false,
+            "details": "0/12 all unique",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Correct categorization",
+            "success": false,
+            "details": "0/9 all correct",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "Slide numbers match gold",
+            "success": false,
+            "details": "0/12 all match",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "Hyperlink format (descriptive anchor text)",
+            "success": false,
+            "details": "0/9 all descriptive",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Slide number format",
+            "success": false,
+            "details": "0/12 all correct format",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Year and author format (YYYY, First Author) after hyperlink",
+            "success": false,
+            "details": "0/9 all correct",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 8,
+            "name": "Link names relevant",
+            "success": false,
+            "details": "0/9 live refs have relevant names. Missing: 'European genealogy FAQ'; Missing: 'Lil'Log'; Missing: 'Structured deep models: Deep learning on graphs and beyond'; Missing: 'Traffic prediction with advanced Graph Neural Networks'; Missing: 'Mining and Learning with Graphs at Scale'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.0005838871002197266,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 9,
+            "name": "Dead links present with strikethrough",
+            "success": false,
+            "details": "0/3 dead links present with strikethrough. Dead link missing from doc: 'Graph Neural Networks'; Dead link missing from doc: 'Sign in - Google Accounts'; Dead link missing from doc: 'Electron Microscopy Images'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 7.152557373046875e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 10,
+            "name": "Bullets sorted by year then title",
+            "success": true,
+            "details": "No category bullet lists found \u2014 step passes vacuously",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 1.4781951904296875e-05,
+            "category": "vacuous_pass"
+          }
+        ]
+      },
+      {
+        "name": "Multiple references",
+        "score": "0/40",
+        "execution_time": 6.29425048828125e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Font size +1pt for multi-slide refs",
+            "success": false,
+            "details": "0/1 multi-slide refs have hyperlink font +1pt over surrounding text. Missing: 'Lil'Log'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 9.059906005859375e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Bold for multi-slide refs",
+            "success": false,
+            "details": "0/1 multi-slide refs are bold (only hyperlink). Missing: 'Lil'Log'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Light magenta 1 for multi-slide refs",
+            "success": false,
+            "details": "0/1 multi-slide refs are light magenta 1 (only hyperlink). Missing: 'Lil'Log'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "No duplicate slide numbers",
+            "success": false,
+            "details": "0/1 have unique slide numbers. Missing: 'Lil'Log'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "deterministic"
+          }
+        ]
+      }
+    ]
+  }
+}

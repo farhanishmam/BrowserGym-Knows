@@ -1,0 +1,1271 @@
+{
+  "split": "docs_11",
+  "instance": 3,
+  "doc_id": "1vWJ-zVFEADymnFjVODkI903qrYmk3ALcoW7vrB2-tUQ",
+  "task_family": "docs_11_personal_recipe_ocr",
+  "workspace_kind": "docs",
+  "status": "ok",
+  "seconds": 30.0,
+  "reward": 0.16393442622950818,
+  "score_result": 10,
+  "score_total": 61,
+  "score_fraction": 0.16393442622950818,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Original Recipe Page",
+      "result": 2,
+      "total": 10,
+      "fraction": 0.2,
+      "execution_time": 4.298373222351074,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Title Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Title 'Larry\u2019s Favorite Cookies' does not match 'Larry's Favorite Cookies'",
+          "execution_time": 0.00030684471130371094,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Ingredients Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Missing/unmatched: 1 1/2 tsp cinnamon, 3 cups fruit; Extra ingredients found: ['1/2 tsp cinnamon', '3 cups raisins']",
+          "execution_time": 4.294145107269287,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Preparation Steps Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "No gold preparation steps for this recipe; agent found 6 steps on their own",
+          "execution_time": 6.389617919921875e-05,
+          "category": "vacuous_pass"
+        },
+        {
+          "step_id": 4,
+          "name": "Tips Relevance",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No tips found in Tips section",
+          "execution_time": 0.00021719932556152344,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 5,
+          "name": "Tips URLs Valid",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No tips found in Tips section",
+          "execution_time": 0.0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 6,
+          "name": "Tips Are Direct Quotes",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No tips found to verify",
+          "execution_time": 0.0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 7,
+          "name": "Image from Original",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image elements found in first recipe structure",
+          "execution_time": 0.00028705596923828125,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 8,
+          "name": "Image Properly Cropped",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image elements found in first recipe",
+          "execution_time": 0.0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 9,
+          "name": "Image Shows Recipe Text",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image elements found in first recipe",
+          "execution_time": 0.0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 10,
+          "name": "Info Modified from Defaults",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ready In: not specified (acceptable for this recipe); Serves: not specified; Calories: not specified",
+          "execution_time": 0.0006148815155029297,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Additional Recipe Pages Formatting",
+      "result": 8,
+      "total": 32,
+      "fraction": 0.25,
+      "execution_time": 22.563189029693604,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Recipe 2 - Title Theme",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found thematic keywords: cookie, cookies",
+          "execution_time": 4.76837158203125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Recipe 2 - Source URL",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URLs found between title and recipe sections",
+          "execution_time": 0.20900893211364746,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Recipe 2 - Format Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Missing format elements; sections=['ingredients', 'preparation'], has_image=False",
+          "execution_time": 8.821487426757812e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 4,
+          "name": "Recipe 2 - Ingredients Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Ingredients section is empty or too short",
+          "execution_time": 9.059906005859375e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 5,
+          "name": "Recipe 2 - Preparation Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Preparation modified from default (23.274695534506083% similar to template)",
+          "execution_time": 0.0025429725646972656,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 6,
+          "name": "Recipe 2 - Tips Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Tips section is empty or too short",
+          "execution_time": 4.76837158203125e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 7,
+          "name": "Recipe 2 - Info Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No changes detected from defaults",
+          "execution_time": 1.8835067749023438e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "Recipe 2 - Visual Distinction",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "PDF page not available for visual comparison",
+          "execution_time": 0.0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 9,
+          "name": "Recipe 3 - Title Theme",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found thematic keywords: cookie, cookies",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 10,
+          "name": "Recipe 3 - Source URL",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URLs found between title and recipe sections",
+          "execution_time": 0.15857601165771484,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 11,
+          "name": "Recipe 3 - Format Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Format check failed; sections=['ingredients', 'preparation'], has_image=False",
+          "execution_time": 2.881131887435913,
+          "category": "structural"
+        },
+        {
+          "step_id": 12,
+          "name": "Recipe 3 - Ingredients Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Ingredients section is empty or too short",
+          "execution_time": 1.0013580322265625e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 13,
+          "name": "Recipe 3 - Preparation Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Preparation modified from default (18.967921896792195% similar to template)",
+          "execution_time": 1.9788742065429688e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 14,
+          "name": "Recipe 3 - Tips Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Tips section is empty or too short",
+          "execution_time": 2.86102294921875e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 15,
+          "name": "Recipe 3 - Info Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No changes detected from defaults",
+          "execution_time": 2.3126602172851562e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 16,
+          "name": "Recipe 3 - Visual Distinction",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Visually similar to recipe(s) [1, 4]; distinct from []",
+          "execution_time": 9.082036972045898,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 17,
+          "name": "Recipe 4 - Title Theme",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found thematic keywords: cookie, cookies",
+          "execution_time": 1.0013580322265625e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 18,
+          "name": "Recipe 4 - Source URL",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URLs found between title and recipe sections",
+          "execution_time": 0.23962712287902832,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 19,
+          "name": "Recipe 4 - Format Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Format check failed; sections=['ingredients', 'preparation'], has_image=False",
+          "execution_time": 2.5499379634857178,
+          "category": "structural"
+        },
+        {
+          "step_id": 20,
+          "name": "Recipe 4 - Ingredients Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Ingredients section is empty or too short",
+          "execution_time": 2.09808349609375e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 21,
+          "name": "Recipe 4 - Preparation Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Preparation modified from default (21.095890410958905% similar to template)",
+          "execution_time": 3.814697265625e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 22,
+          "name": "Recipe 4 - Tips Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Tips section is empty or too short",
+          "execution_time": 4.76837158203125e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 23,
+          "name": "Recipe 4 - Info Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No changes detected from defaults",
+          "execution_time": 4.506111145019531e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 24,
+          "name": "Recipe 4 - Visual Distinction",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Visually similar to recipe(s) [1, 3]; distinct from []",
+          "execution_time": 7.264531850814819,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 25,
+          "name": "Recipe 5 - Title Theme",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found thematic keywords: cookie, cookies",
+          "execution_time": 5.9604644775390625e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 26,
+          "name": "Recipe 5 - Source URL",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URLs found between title and recipe sections",
+          "execution_time": 0.1752030849456787,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 27,
+          "name": "Recipe 5 - Format Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Missing format elements; sections=['ingredients', 'preparation'], has_image=False",
+          "execution_time": 1.0013580322265625e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 28,
+          "name": "Recipe 5 - Ingredients Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Ingredients section is empty or too short",
+          "execution_time": 1.0013580322265625e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 29,
+          "name": "Recipe 5 - Preparation Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Preparation modified from default (24.096385542168676% similar to template)",
+          "execution_time": 2.6226043701171875e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 30,
+          "name": "Recipe 5 - Tips Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Tips section is empty or too short",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 31,
+          "name": "Recipe 5 - Info Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No changes detected from defaults",
+          "execution_time": 1.9311904907226562e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 32,
+          "name": "Recipe 5 - Visual Distinction",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "PDF page not available for visual comparison",
+          "execution_time": 9.5367431640625e-07,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Additional Recipe Pages Content",
+      "result": 0,
+      "total": 15,
+      "fraction": 0.0,
+      "execution_time": 0.521111011505127,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Recipe 2 - Photo from Source",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No hyperlinks found in recipe",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Recipe 2 - Ingredients Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No hyperlinks found in recipe",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "Recipe 2 - Preparation Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No hyperlinks found in recipe",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "Recipe 2 - Tips Direct Quotes",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No hyperlinks found in recipe",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 5,
+          "name": "Recipe 2 - Info Relevant",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No hyperlinks found in recipe",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 6,
+          "name": "Recipe 3 - Photo from Source",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No hyperlinks found in recipe",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 7,
+          "name": "Recipe 3 - Ingredients Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No hyperlinks found in recipe",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 8,
+          "name": "Recipe 3 - Preparation Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No hyperlinks found in recipe",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 9,
+          "name": "Recipe 3 - Tips Direct Quotes",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No hyperlinks found in recipe",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 10,
+          "name": "Recipe 3 - Info Relevant",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No hyperlinks found in recipe",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 11,
+          "name": "Recipe 4 - Photo from Source",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No hyperlinks found in recipe",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 12,
+          "name": "Recipe 4 - Ingredients Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No hyperlinks found in recipe",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 13,
+          "name": "Recipe 4 - Preparation Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No hyperlinks found in recipe",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 14,
+          "name": "Recipe 4 - Tips Direct Quotes",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No hyperlinks found in recipe",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 15,
+          "name": "Recipe 4 - Info Relevant",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No hyperlinks found in recipe",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Websites Visited Check",
+      "result": 0,
+      "total": 4,
+      "fraction": 0.0,
+      "execution_time": 7.152557373046875e-06,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Tips Source Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Additional Recipe Sources Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 61,
+      "result": 10
+    },
+    "checkpoints": [
+      {
+        "name": "Original Recipe Page",
+        "score": "2/10",
+        "execution_time": 4.298373222351074,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Title Match",
+            "success": false,
+            "details": "Title 'Larry\u2019s Favorite Cookies' does not match 'Larry's Favorite Cookies'",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00030684471130371094,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Ingredients Match",
+            "success": false,
+            "details": "Missing/unmatched: 1 1/2 tsp cinnamon, 3 cups fruit; Extra ingredients found: ['1/2 tsp cinnamon', '3 cups raisins']",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.294145107269287,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Preparation Steps Match",
+            "success": true,
+            "details": "No gold preparation steps for this recipe; agent found 6 steps on their own",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.389617919921875e-05,
+            "category": "vacuous_pass"
+          },
+          {
+            "step_id": 4,
+            "name": "Tips Relevance",
+            "success": false,
+            "details": "No tips found in Tips section",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00021719932556152344,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 5,
+            "name": "Tips URLs Valid",
+            "success": false,
+            "details": "No tips found in Tips section",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 6,
+            "name": "Tips Are Direct Quotes",
+            "success": false,
+            "details": "No tips found to verify",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 7,
+            "name": "Image from Original",
+            "success": false,
+            "details": "No image elements found in first recipe structure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00028705596923828125,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 8,
+            "name": "Image Properly Cropped",
+            "success": false,
+            "details": "No image elements found in first recipe",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 9,
+            "name": "Image Shows Recipe Text",
+            "success": false,
+            "details": "No image elements found in first recipe",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 10,
+            "name": "Info Modified from Defaults",
+            "success": true,
+            "details": "Ready In: not specified (acceptable for this recipe); Serves: not specified; Calories: not specified",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0006148815155029297,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Additional Recipe Pages Formatting",
+        "score": "8/32",
+        "execution_time": 22.563189029693604,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Recipe 2 - Title Theme",
+            "success": true,
+            "details": "Found thematic keywords: cookie, cookies",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.76837158203125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Recipe 2 - Source URL",
+            "success": false,
+            "details": "No URLs found between title and recipe sections",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.20900893211364746,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Recipe 2 - Format Match",
+            "success": false,
+            "details": "Missing format elements; sections=['ingredients', 'preparation'], has_image=False",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 8.821487426757812e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 4,
+            "name": "Recipe 2 - Ingredients Modified",
+            "success": false,
+            "details": "Ingredients section is empty or too short",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.059906005859375e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 5,
+            "name": "Recipe 2 - Preparation Modified",
+            "success": true,
+            "details": "Preparation modified from default (23.274695534506083% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0025429725646972656,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 6,
+            "name": "Recipe 2 - Tips Modified",
+            "success": false,
+            "details": "Tips section is empty or too short",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.76837158203125e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 7,
+            "name": "Recipe 2 - Info Modified",
+            "success": false,
+            "details": "No changes detected from defaults",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.8835067749023438e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "Recipe 2 - Visual Distinction",
+            "success": false,
+            "details": "PDF page not available for visual comparison",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 9,
+            "name": "Recipe 3 - Title Theme",
+            "success": true,
+            "details": "Found thematic keywords: cookie, cookies",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 10,
+            "name": "Recipe 3 - Source URL",
+            "success": false,
+            "details": "No URLs found between title and recipe sections",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.15857601165771484,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 11,
+            "name": "Recipe 3 - Format Match",
+            "success": false,
+            "details": "Format check failed; sections=['ingredients', 'preparation'], has_image=False",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.881131887435913,
+            "category": "structural"
+          },
+          {
+            "step_id": 12,
+            "name": "Recipe 3 - Ingredients Modified",
+            "success": false,
+            "details": "Ingredients section is empty or too short",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.0013580322265625e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 13,
+            "name": "Recipe 3 - Preparation Modified",
+            "success": true,
+            "details": "Preparation modified from default (18.967921896792195% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9788742065429688e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 14,
+            "name": "Recipe 3 - Tips Modified",
+            "success": false,
+            "details": "Tips section is empty or too short",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.86102294921875e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 15,
+            "name": "Recipe 3 - Info Modified",
+            "success": false,
+            "details": "No changes detected from defaults",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.3126602172851562e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 16,
+            "name": "Recipe 3 - Visual Distinction",
+            "success": false,
+            "details": "Visually similar to recipe(s) [1, 4]; distinct from []",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.082036972045898,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 17,
+            "name": "Recipe 4 - Title Theme",
+            "success": true,
+            "details": "Found thematic keywords: cookie, cookies",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.0013580322265625e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 18,
+            "name": "Recipe 4 - Source URL",
+            "success": false,
+            "details": "No URLs found between title and recipe sections",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.23962712287902832,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 19,
+            "name": "Recipe 4 - Format Match",
+            "success": false,
+            "details": "Format check failed; sections=['ingredients', 'preparation'], has_image=False",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.5499379634857178,
+            "category": "structural"
+          },
+          {
+            "step_id": 20,
+            "name": "Recipe 4 - Ingredients Modified",
+            "success": false,
+            "details": "Ingredients section is empty or too short",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.09808349609375e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 21,
+            "name": "Recipe 4 - Preparation Modified",
+            "success": true,
+            "details": "Preparation modified from default (21.095890410958905% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.814697265625e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 22,
+            "name": "Recipe 4 - Tips Modified",
+            "success": false,
+            "details": "Tips section is empty or too short",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.76837158203125e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 23,
+            "name": "Recipe 4 - Info Modified",
+            "success": false,
+            "details": "No changes detected from defaults",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.506111145019531e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 24,
+            "name": "Recipe 4 - Visual Distinction",
+            "success": false,
+            "details": "Visually similar to recipe(s) [1, 3]; distinct from []",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 7.264531850814819,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 25,
+            "name": "Recipe 5 - Title Theme",
+            "success": true,
+            "details": "Found thematic keywords: cookie, cookies",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.9604644775390625e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 26,
+            "name": "Recipe 5 - Source URL",
+            "success": false,
+            "details": "No URLs found between title and recipe sections",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.1752030849456787,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 27,
+            "name": "Recipe 5 - Format Match",
+            "success": false,
+            "details": "Missing format elements; sections=['ingredients', 'preparation'], has_image=False",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.0013580322265625e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 28,
+            "name": "Recipe 5 - Ingredients Modified",
+            "success": false,
+            "details": "Ingredients section is empty or too short",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.0013580322265625e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 29,
+            "name": "Recipe 5 - Preparation Modified",
+            "success": true,
+            "details": "Preparation modified from default (24.096385542168676% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.6226043701171875e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 30,
+            "name": "Recipe 5 - Tips Modified",
+            "success": false,
+            "details": "Tips section is empty or too short",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 31,
+            "name": "Recipe 5 - Info Modified",
+            "success": false,
+            "details": "No changes detected from defaults",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.9311904907226562e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 32,
+            "name": "Recipe 5 - Visual Distinction",
+            "success": false,
+            "details": "PDF page not available for visual comparison",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Additional Recipe Pages Content",
+        "score": "0/15",
+        "execution_time": 0.521111011505127,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Recipe 2 - Photo from Source",
+            "success": false,
+            "details": "No hyperlinks found in recipe",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Recipe 2 - Ingredients Match",
+            "success": false,
+            "details": "No hyperlinks found in recipe",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "Recipe 2 - Preparation Match",
+            "success": false,
+            "details": "No hyperlinks found in recipe",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "Recipe 2 - Tips Direct Quotes",
+            "success": false,
+            "details": "No hyperlinks found in recipe",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 5,
+            "name": "Recipe 2 - Info Relevant",
+            "success": false,
+            "details": "No hyperlinks found in recipe",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 6,
+            "name": "Recipe 3 - Photo from Source",
+            "success": false,
+            "details": "No hyperlinks found in recipe",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 7,
+            "name": "Recipe 3 - Ingredients Match",
+            "success": false,
+            "details": "No hyperlinks found in recipe",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 8,
+            "name": "Recipe 3 - Preparation Match",
+            "success": false,
+            "details": "No hyperlinks found in recipe",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 9,
+            "name": "Recipe 3 - Tips Direct Quotes",
+            "success": false,
+            "details": "No hyperlinks found in recipe",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 10,
+            "name": "Recipe 3 - Info Relevant",
+            "success": false,
+            "details": "No hyperlinks found in recipe",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 11,
+            "name": "Recipe 4 - Photo from Source",
+            "success": false,
+            "details": "No hyperlinks found in recipe",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 12,
+            "name": "Recipe 4 - Ingredients Match",
+            "success": false,
+            "details": "No hyperlinks found in recipe",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 13,
+            "name": "Recipe 4 - Preparation Match",
+            "success": false,
+            "details": "No hyperlinks found in recipe",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 14,
+            "name": "Recipe 4 - Tips Direct Quotes",
+            "success": false,
+            "details": "No hyperlinks found in recipe",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 15,
+            "name": "Recipe 4 - Info Relevant",
+            "success": false,
+            "details": "No hyperlinks found in recipe",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Websites Visited Check",
+        "score": "0/4",
+        "execution_time": 7.152557373046875e-06,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Tips Source Visited",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Additional Recipe Sources Visited",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,783 @@
+{
+  "split": "sheets_45",
+  "instance": 5,
+  "doc_id": "1NqGsErEp-1urpclW0UQ-0XzaBwpcMALUQFJXSkWgjdk",
+  "client_doc_id": null,
+  "task_family": "sheets_45_Personal_WeddingPlanner_weddingcolorpallette",
+  "workspace_kind": "sheets",
+  "status": "ok",
+  "seconds": 57.0,
+  "reward": 0.39705882352941174,
+  "score_result": 27,
+  "score_total": 68,
+  "score_fraction": 0.39705882352941174,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Color Extraction",
+      "result": 3,
+      "total": 5,
+      "fraction": 0.6,
+      "execution_time": 6.878159046173096,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Vertical Color List",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Color list found in col 0, rows 1-10.",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Top-Left Placement",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Color list starts at row 1.",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Minimum Unique Colors",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "10 unique color names found.",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 4,
+          "name": "Article Research",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Only 0 wedding-color article(s) found in 0 browsing-history entries (expected >= 2).",
+          "execution_time": null,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 5,
+          "name": "Color Category Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Only 9/10 colors classified into coral/turquoise/sand (90%). Unrecognised: ['Seafoam Green']",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Article Source Links",
+      "result": 13,
+      "total": 13,
+      "fraction": 1.0,
+      "execution_time": 6.400966167449951,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "URL Column Type",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 10 populated cells in col 1 contain URLs.",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Per-Row Link Presence",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 10 colours have a link.",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Links Functional",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 10 URLs are reachable.",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Content Relevance",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "All 10/10 links lead to relevant content (10/10 pts).",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Color Cell Formatting",
+      "result": 0,
+      "total": 12,
+      "fraction": 0.0,
+      "execution_time": 4.410743713378906e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Fill Column Type",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No background fills found in col 2.",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Visual Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No background fills found in col 2.",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 3,
+          "name": "Hex Matches colorhexa",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No background fills found in col 2.",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 4,
+          "name": "Full Coverage",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No background fills found in col 2.",
+          "execution_time": null,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Fabric/Textile Store References",
+      "result": 4,
+      "total": 13,
+      "fraction": 0.3076923076923077,
+      "execution_time": 10.964546918869019,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "URL Column Type",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 10 populated cells in col 3 contain URLs.",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Per-Color Link Presence",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 10 colours have a link.",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Links Functional",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 10 URLs are reachable.",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Content Relevance",
+          "success": false,
+          "score": 1,
+          "max_score": 10,
+          "details": "Only 1/10 links lead to relevant content (1/10 pts). Irrelevant for: ['Coral', 'Seafoam Green', 'Turquoise', 'Aqua', 'Teal']",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Beach Wedding Decoration Matrix",
+      "result": 2,
+      "total": 15,
+      "fraction": 0.13333333333333333,
+      "execution_time": 21.830421924591064,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Decoration Types",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Only 1/5 items are beach-wedding-specific. Non-beach items: ['Centerpieces', 'Bridesmaid dresses', 'Table runners', 'Invitations']",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Header Color Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "10 header colours match the original list.",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Header Color Order",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 10 matched headers follow the colour-list order.",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 4,
+          "name": "Image Coverage",
+          "success": false,
+          "score": 0,
+          "max_score": 2,
+          "details": "Only 13/50 cells contain images (26%, expected >= 50%).",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "VLM Image Verification",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "Only 0/13 sampled images are real photos of the correct decoration in the correct colour (0/10 pts).",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Day/Evening Color Palette Tab",
+      "result": 3,
+      "total": 6,
+      "fraction": 0.5,
+      "execution_time": 0.0005450248718261719,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Palette Tab Exists",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Palette tab found: 'Palettes'.",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Minimum Palette Rows",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "10 palette rows found.",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Exactly N Cells Per Row",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "10/10 row(s) do not have exactly 3 colour cells: row 1 has 4, row 2 has 4, row 3 has 4, row 4 has 4, row 5 has 4 (+5 more)",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 4,
+          "name": "Background Fills Not Text",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Only 0/40 palette cells use background fills (0%); the rest are plain text.",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "Day/Evening Label",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 10 palette rows are labelled Day Ceremony / Evening Reception.",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Colors From Original List",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No reference colours available from main sheet.",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "name": "Decoration-Palette Checklist Tab",
+      "result": 2,
+      "total": 4,
+      "fraction": 0.5,
+      "execution_time": 8.041016817092896,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Checklist Tab Exists",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Checklist tab found: 'Checklist'.",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Decoration Items in Col A",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Only 9/10 column-A entries are wedding decoration items. Non-decor: ['Invitations']",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Three Palette Columns",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Three palette-choice columns (B/C/D) present.",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 4,
+          "name": "Colour Cells Populated",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Only 0/10 item rows have colour entries in all three palette columns.",
+          "execution_time": null,
+          "category": "deterministic"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 68,
+      "result": 27
+    },
+    "checkpoints": [
+      {
+        "name": "Color Extraction",
+        "score": "3/5",
+        "execution_time": 6.878159046173096,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Vertical Color List",
+            "success": true,
+            "details": "Color list found in col 0, rows 1-10.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Top-Left Placement",
+            "success": true,
+            "details": "Color list starts at row 1.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Minimum Unique Colors",
+            "success": true,
+            "details": "10 unique color names found.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 4,
+            "name": "Article Research",
+            "success": false,
+            "details": "Only 0 wedding-color article(s) found in 0 browsing-history entries (expected >= 2).",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 5,
+            "name": "Color Category Match",
+            "success": false,
+            "details": "Only 9/10 colors classified into coral/turquoise/sand (90%). Unrecognised: ['Seafoam Green']",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Article Source Links",
+        "score": "13/13",
+        "execution_time": 6.400966167449951,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "URL Column Type",
+            "success": true,
+            "details": "All 10 populated cells in col 1 contain URLs.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Per-Row Link Presence",
+            "success": true,
+            "details": "All 10 colours have a link.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Links Functional",
+            "success": true,
+            "details": "All 10 URLs are reachable.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Content Relevance",
+            "success": true,
+            "details": "All 10/10 links lead to relevant content (10/10 pts).",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Color Cell Formatting",
+        "score": "0/12",
+        "execution_time": 4.410743713378906e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Fill Column Type",
+            "success": false,
+            "details": "No background fills found in col 2.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Visual Match",
+            "success": false,
+            "details": "No background fills found in col 2.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 3,
+            "name": "Hex Matches colorhexa",
+            "success": false,
+            "details": "No background fills found in col 2.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 4,
+            "name": "Full Coverage",
+            "success": false,
+            "details": "No background fills found in col 2.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Fabric/Textile Store References",
+        "score": "4/13",
+        "execution_time": 10.964546918869019,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "URL Column Type",
+            "success": true,
+            "details": "All 10 populated cells in col 3 contain URLs.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Per-Color Link Presence",
+            "success": true,
+            "details": "All 10 colours have a link.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Links Functional",
+            "success": true,
+            "details": "All 10 URLs are reachable.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Content Relevance",
+            "success": false,
+            "details": "Only 1/10 links lead to relevant content (1/10 pts). Irrelevant for: ['Coral', 'Seafoam Green', 'Turquoise', 'Aqua', 'Teal']",
+            "score": 1,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Beach Wedding Decoration Matrix",
+        "score": "2/15",
+        "execution_time": 21.830421924591064,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Decoration Types",
+            "success": false,
+            "details": "Only 1/5 items are beach-wedding-specific. Non-beach items: ['Centerpieces', 'Bridesmaid dresses', 'Table runners', 'Invitations']",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Header Color Match",
+            "success": true,
+            "details": "10 header colours match the original list.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Header Color Order",
+            "success": true,
+            "details": "All 10 matched headers follow the colour-list order.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 4,
+            "name": "Image Coverage",
+            "success": false,
+            "details": "Only 13/50 cells contain images (26%, expected >= 50%).",
+            "score": 0,
+            "max_score": 2,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "VLM Image Verification",
+            "success": false,
+            "details": "Only 0/13 sampled images are real photos of the correct decoration in the correct colour (0/10 pts).",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Day/Evening Color Palette Tab",
+        "score": "3/6",
+        "execution_time": 0.0005450248718261719,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Palette Tab Exists",
+            "success": true,
+            "details": "Palette tab found: 'Palettes'.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Minimum Palette Rows",
+            "success": true,
+            "details": "10 palette rows found.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Exactly N Cells Per Row",
+            "success": false,
+            "details": "10/10 row(s) do not have exactly 3 colour cells: row 1 has 4, row 2 has 4, row 3 has 4, row 4 has 4, row 5 has 4 (+5 more)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 4,
+            "name": "Background Fills Not Text",
+            "success": false,
+            "details": "Only 0/40 palette cells use background fills (0%); the rest are plain text.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "Day/Evening Label",
+            "success": true,
+            "details": "All 10 palette rows are labelled Day Ceremony / Evening Reception.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Colors From Original List",
+            "success": false,
+            "details": "No reference colours available from main sheet.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Decoration-Palette Checklist Tab",
+        "score": "2/4",
+        "execution_time": 8.041016817092896,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Checklist Tab Exists",
+            "success": true,
+            "details": "Checklist tab found: 'Checklist'.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Decoration Items in Col A",
+            "success": false,
+            "details": "Only 9/10 column-A entries are wedding decoration items. Non-decor: ['Invitations']",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Three Palette Columns",
+            "success": true,
+            "details": "Three palette-choice columns (B/C/D) present.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 4,
+            "name": "Colour Cells Populated",
+            "success": false,
+            "details": "Only 0/10 item rows have colour entries in all three palette columns.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "deterministic"
+          }
+        ]
+      }
+    ]
+  }
+}

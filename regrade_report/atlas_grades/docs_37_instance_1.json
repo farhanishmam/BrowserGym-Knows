@@ -1,0 +1,451 @@
+{
+  "split": "docs_37",
+  "instance": 1,
+  "doc_id": "1RUFjWBveSTgsMIgqRYoc0RD97WHOlTIFlPhLMzkvKY4",
+  "task_family": "docs_37_reference_list",
+  "workspace_kind": "docs",
+  "status": "ok",
+  "seconds": 0.7,
+  "reward": 0.016666666666666666,
+  "score_result": 3,
+  "score_total": 180,
+  "score_fraction": 0.016666666666666666,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Lecture Title",
+      "result": 3,
+      "total": 30,
+      "fraction": 0.1,
+      "execution_time": 0.04348111152648926,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Title format (Month/Day: title) matches notion schedule",
+          "success": false,
+          "score": 1,
+          "max_score": 10,
+          "details": "4/28 lectures in correct format. Missing: '9/4: Word embeddings; Lexical semantics'; Missing: '9/9: FFNNs with embeddings; Pytorch tutorial'; Missing: '9/11: N-gram & neural language models'; Missing: '9/16: Machine translation: Seq2seq'; Missing: '9/18: Machine translation: BLEU, Decoding, Attention'; Missing: '9/23: Transformer'; Missing: '9/25: Pretraining & Finetuning (FT)'; Missing: '9/30: Midterm overview'; Missing: '10/14: Prompting; In-context learning; Chain of Thoughts; Instruction FT'; Missing: '10/16: Reinforcement Learning from Human Feedback (RLHF)'; Missing: '10/21: Transformer types & Practical considerations'; Missing: '10/28: Efficiency: Finetuning with (Q)LoRA'; Missing: '10/28: Application: Question Answering landscape'; Missing: '10/30: Application: Dense retrieval; Answer extraction'; Missing: '11/4: Application: Retrieval augmented generation (RAG); Extractive Summarization'; Missing: '11/11: Application: Abstractive summarization; Text generation evaluation'; Missing: '11/13: Beyond English: Guest Lecture by Maitrey Mehta: Multilingual LLMs'; Missing: '11/18: Beyond text: Multimodal LLMs'; Missing: '11/20: Part-of-speech tagging; Named entity recognition; Hidden Markov Models (HMMs)'; Missing: '11/25: HMM: Parameter Estimation and Inference; Viterbi'; Missing: '11/25: Context free-grammars; Constituency parsing; CKY; Syntax'; Missing: '11/27: Dependency parsing'; Missing: '12/2: Semantic role labeling; Semantics; Coreference resolution; Discourse'; Missing: '12/4: Final overview'",
+          "execution_time": 6.461143493652344e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "Heading 3 style",
+          "success": false,
+          "score": 1,
+          "max_score": 10,
+          "details": "4/28 lectures are Heading 3. Missing: '9/4: Word embeddings; Lexical semantics'; Missing: '9/9: FFNNs with embeddings; Pytorch tutorial'; Missing: '9/11: N-gram & neural language models'; Missing: '9/16: Machine translation: Seq2seq'; Missing: '9/18: Machine translation: BLEU, Decoding, Attention'; Missing: '9/23: Transformer'; Missing: '9/25: Pretraining & Finetuning (FT)'; Missing: '9/30: Midterm overview'; Missing: '10/14: Prompting; In-context learning; Chain of Thoughts; Instruction FT'; Missing: '10/16: Reinforcement Learning from Human Feedback (RLHF)'; Missing: '10/21: Transformer types & Practical considerations'; Missing: '10/28: Efficiency: Finetuning with (Q)LoRA'; Missing: '10/28: Application: Question Answering landscape'; Missing: '10/30: Application: Dense retrieval; Answer extraction'; Missing: '11/4: Application: Retrieval augmented generation (RAG); Extractive Summarization'; Missing: '11/11: Application: Abstractive summarization; Text generation evaluation'; Missing: '11/13: Beyond English: Guest Lecture by Maitrey Mehta: Multilingual LLMs'; Missing: '11/18: Beyond text: Multimodal LLMs'; Missing: '11/20: Part-of-speech tagging; Named entity recognition; Hidden Markov Models (HMMs)'; Missing: '11/25: HMM: Parameter Estimation and Inference; Viterbi'; Missing: '11/25: Context free-grammars; Constituency parsing; CKY; Syntax'; Missing: '11/27: Dependency parsing'; Missing: '12/2: Semantic role labeling; Semantics; Coreference resolution; Discourse'; Missing: '12/4: Final overview'",
+          "execution_time": 7.867813110351562e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Bookmarked",
+          "success": false,
+          "score": 1,
+          "max_score": 10,
+          "details": "4/28 lectures bookmarked. Missing: '9/4: Word embeddings; Lexical semantics'; Missing: '9/9: FFNNs with embeddings; Pytorch tutorial'; Missing: '9/11: N-gram & neural language models'; Missing: '9/16: Machine translation: Seq2seq'; Missing: '9/18: Machine translation: BLEU, Decoding, Attention'; Missing: '9/23: Transformer'; Missing: '9/25: Pretraining & Finetuning (FT)'; Missing: '9/30: Midterm overview'; Missing: '10/14: Prompting; In-context learning; Chain of Thoughts; Instruction FT'; Missing: '10/16: Reinforcement Learning from Human Feedback (RLHF)'; Missing: '10/21: Transformer types & Practical considerations'; Missing: '10/28: Efficiency: Finetuning with (Q)LoRA'; Missing: '10/28: Application: Question Answering landscape'; Missing: '10/30: Application: Dense retrieval; Answer extraction'; Missing: '11/4: Application: Retrieval augmented generation (RAG); Extractive Summarization'; Missing: '11/11: Application: Abstractive summarization; Text generation evaluation'; Missing: '11/13: Beyond English: Guest Lecture by Maitrey Mehta: Multilingual LLMs'; Missing: '11/18: Beyond text: Multimodal LLMs'; Missing: '11/20: Part-of-speech tagging; Named entity recognition; Hidden Markov Models (HMMs)'; Missing: '11/25: HMM: Parameter Estimation and Inference; Viterbi'; Missing: '11/25: Context free-grammars; Constituency parsing; CKY; Syntax'; Missing: '11/27: Dependency parsing'; Missing: '12/2: Semantic role labeling; Semantics; Coreference resolution; Discourse'; Missing: '12/4: Final overview'",
+          "execution_time": 5.602836608886719e-05,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Topics bullet lists",
+      "result": 0,
+      "total": 40,
+      "fraction": 0.0,
+      "execution_time": 0.00012183189392089844,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Valid category titles (gold coverage)",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "No bullet sections found in the document.",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Bullet list starts with title in bold",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "No bullet sections found in the document.",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "No empty bullet lists",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "No bullet sections found in the document.",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "No invalid category titles",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "No bullet sections found in the document.",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Reference links",
+      "result": 0,
+      "total": 80,
+      "fraction": 0.0,
+      "execution_time": 0.0010612010955810547,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "All references present",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/431 refs present. Missing: 'Language Models: A Guide for the Perplexed'; Missing: 'The TESCREAL bundle: Eugenics and the promise of utopia through artificial general intelligence | First Monday'; Missing: 'Natural Language Processing RELIES on Linguistics'; Missing: 'Tokenization as the Initial Phase in NLP'; Missing: 'ACL Is Not an AI Conference'",
+          "execution_time": 8.702278137207031e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "No duplicate reference links",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/431 all unique",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Correct categorization",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/431 all correct",
+          "execution_time": 9.5367431640625e-07,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "Slide numbers match gold",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/431 all match",
+          "execution_time": 0.0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "Hyperlink format (descriptive anchor text)",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/431 all descriptive",
+          "execution_time": 7.152557373046875e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Slide number format",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/431 all correct format",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Link names relevant",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/431 all relevant",
+          "execution_time": 0.0008208751678466797,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 8,
+          "name": "No dead hyperlinks",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "No urls found",
+          "execution_time": 9.5367431640625e-07,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Multiple references",
+      "result": 0,
+      "total": 30,
+      "fraction": 0.0,
+      "execution_time": 0.00016880035400390625,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Bold for multi-slide refs",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/127 multi-slide refs are bold (only hyperlink). Missing: 'Language Models: A Guide for the Perplexed'; Missing: 'Natural Language Processing RELIES on Linguistics'; Missing: 'ACL is not an AI Conference (?)'; Missing: 'RLHF: Reinforcement Learning from Human Feedback'; Missing: 'Embeddings in Speech and Language Processing (3rd ed. draft)'",
+          "execution_time": 3.0040740966796875e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Dark green 2 for multi-slide refs",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/127 multi-slide refs are dark green 2 (only hyperlink). Missing: 'Language Models: A Guide for the Perplexed'; Missing: 'Natural Language Processing RELIES on Linguistics'; Missing: 'ACL is not an AI Conference (?)'; Missing: 'RLHF: Reinforcement Learning from Human Feedback'; Missing: 'Embeddings in Speech and Language Processing (3rd ed. draft)'",
+          "execution_time": 2.6226043701171875e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "No duplicate slide numbers",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/127 have unique slide numbers. Missing: 'Language Models: A Guide for the Perplexed'; Missing: 'Natural Language Processing RELIES on Linguistics'; Missing: 'ACL is not an AI Conference (?)'; Missing: 'RLHF: Reinforcement Learning from Human Feedback'; Missing: 'Embeddings in Speech and Language Processing (3rd ed. draft)'",
+          "execution_time": 2.5033950805664062e-05,
+          "category": "deterministic"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 180,
+      "result": 3
+    },
+    "checkpoints": [
+      {
+        "name": "Lecture Title",
+        "score": "3/30",
+        "execution_time": 0.04348111152648926,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Title format (Month/Day: title) matches notion schedule",
+            "success": false,
+            "details": "4/28 lectures in correct format. Missing: '9/4: Word embeddings; Lexical semantics'; Missing: '9/9: FFNNs with embeddings; Pytorch tutorial'; Missing: '9/11: N-gram & neural language models'; Missing: '9/16: Machine translation: Seq2seq'; Missing: '9/18: Machine translation: BLEU, Decoding, Attention'; Missing: '9/23: Transformer'; Missing: '9/25: Pretraining & Finetuning (FT)'; Missing: '9/30: Midterm overview'; Missing: '10/14: Prompting; In-context learning; Chain of Thoughts; Instruction FT'; Missing: '10/16: Reinforcement Learning from Human Feedback (RLHF)'; Missing: '10/21: Transformer types & Practical considerations'; Missing: '10/28: Efficiency: Finetuning with (Q)LoRA'; Missing: '10/28: Application: Question Answering landscape'; Missing: '10/30: Application: Dense retrieval; Answer extraction'; Missing: '11/4: Application: Retrieval augmented generation (RAG); Extractive Summarization'; Missing: '11/11: Application: Abstractive summarization; Text generation evaluation'; Missing: '11/13: Beyond English: Guest Lecture by Maitrey Mehta: Multilingual LLMs'; Missing: '11/18: Beyond text: Multimodal LLMs'; Missing: '11/20: Part-of-speech tagging; Named entity recognition; Hidden Markov Models (HMMs)'; Missing: '11/25: HMM: Parameter Estimation and Inference; Viterbi'; Missing: '11/25: Context free-grammars; Constituency parsing; CKY; Syntax'; Missing: '11/27: Dependency parsing'; Missing: '12/2: Semantic role labeling; Semantics; Coreference resolution; Discourse'; Missing: '12/4: Final overview'",
+            "score": 1,
+            "max_score": 10,
+            "execution_time": 6.461143493652344e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "Heading 3 style",
+            "success": false,
+            "details": "4/28 lectures are Heading 3. Missing: '9/4: Word embeddings; Lexical semantics'; Missing: '9/9: FFNNs with embeddings; Pytorch tutorial'; Missing: '9/11: N-gram & neural language models'; Missing: '9/16: Machine translation: Seq2seq'; Missing: '9/18: Machine translation: BLEU, Decoding, Attention'; Missing: '9/23: Transformer'; Missing: '9/25: Pretraining & Finetuning (FT)'; Missing: '9/30: Midterm overview'; Missing: '10/14: Prompting; In-context learning; Chain of Thoughts; Instruction FT'; Missing: '10/16: Reinforcement Learning from Human Feedback (RLHF)'; Missing: '10/21: Transformer types & Practical considerations'; Missing: '10/28: Efficiency: Finetuning with (Q)LoRA'; Missing: '10/28: Application: Question Answering landscape'; Missing: '10/30: Application: Dense retrieval; Answer extraction'; Missing: '11/4: Application: Retrieval augmented generation (RAG); Extractive Summarization'; Missing: '11/11: Application: Abstractive summarization; Text generation evaluation'; Missing: '11/13: Beyond English: Guest Lecture by Maitrey Mehta: Multilingual LLMs'; Missing: '11/18: Beyond text: Multimodal LLMs'; Missing: '11/20: Part-of-speech tagging; Named entity recognition; Hidden Markov Models (HMMs)'; Missing: '11/25: HMM: Parameter Estimation and Inference; Viterbi'; Missing: '11/25: Context free-grammars; Constituency parsing; CKY; Syntax'; Missing: '11/27: Dependency parsing'; Missing: '12/2: Semantic role labeling; Semantics; Coreference resolution; Discourse'; Missing: '12/4: Final overview'",
+            "score": 1,
+            "max_score": 10,
+            "execution_time": 7.867813110351562e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Bookmarked",
+            "success": false,
+            "details": "4/28 lectures bookmarked. Missing: '9/4: Word embeddings; Lexical semantics'; Missing: '9/9: FFNNs with embeddings; Pytorch tutorial'; Missing: '9/11: N-gram & neural language models'; Missing: '9/16: Machine translation: Seq2seq'; Missing: '9/18: Machine translation: BLEU, Decoding, Attention'; Missing: '9/23: Transformer'; Missing: '9/25: Pretraining & Finetuning (FT)'; Missing: '9/30: Midterm overview'; Missing: '10/14: Prompting; In-context learning; Chain of Thoughts; Instruction FT'; Missing: '10/16: Reinforcement Learning from Human Feedback (RLHF)'; Missing: '10/21: Transformer types & Practical considerations'; Missing: '10/28: Efficiency: Finetuning with (Q)LoRA'; Missing: '10/28: Application: Question Answering landscape'; Missing: '10/30: Application: Dense retrieval; Answer extraction'; Missing: '11/4: Application: Retrieval augmented generation (RAG); Extractive Summarization'; Missing: '11/11: Application: Abstractive summarization; Text generation evaluation'; Missing: '11/13: Beyond English: Guest Lecture by Maitrey Mehta: Multilingual LLMs'; Missing: '11/18: Beyond text: Multimodal LLMs'; Missing: '11/20: Part-of-speech tagging; Named entity recognition; Hidden Markov Models (HMMs)'; Missing: '11/25: HMM: Parameter Estimation and Inference; Viterbi'; Missing: '11/25: Context free-grammars; Constituency parsing; CKY; Syntax'; Missing: '11/27: Dependency parsing'; Missing: '12/2: Semantic role labeling; Semantics; Coreference resolution; Discourse'; Missing: '12/4: Final overview'",
+            "score": 1,
+            "max_score": 10,
+            "execution_time": 5.602836608886719e-05,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Topics bullet lists",
+        "score": "0/40",
+        "execution_time": 0.00012183189392089844,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Valid category titles (gold coverage)",
+            "success": false,
+            "details": "No bullet sections found in the document.",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Bullet list starts with title in bold",
+            "success": false,
+            "details": "No bullet sections found in the document.",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "No empty bullet lists",
+            "success": false,
+            "details": "No bullet sections found in the document.",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "No invalid category titles",
+            "success": false,
+            "details": "No bullet sections found in the document.",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Reference links",
+        "score": "0/80",
+        "execution_time": 0.0010612010955810547,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "All references present",
+            "success": false,
+            "details": "0/431 refs present. Missing: 'Language Models: A Guide for the Perplexed'; Missing: 'The TESCREAL bundle: Eugenics and the promise of utopia through artificial general intelligence | First Monday'; Missing: 'Natural Language Processing RELIES on Linguistics'; Missing: 'Tokenization as the Initial Phase in NLP'; Missing: 'ACL Is Not an AI Conference'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 8.702278137207031e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "No duplicate reference links",
+            "success": false,
+            "details": "0/431 all unique",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Correct categorization",
+            "success": false,
+            "details": "0/431 all correct",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 9.5367431640625e-07,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "Slide numbers match gold",
+            "success": false,
+            "details": "0/431 all match",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "Hyperlink format (descriptive anchor text)",
+            "success": false,
+            "details": "0/431 all descriptive",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 7.152557373046875e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Slide number format",
+            "success": false,
+            "details": "0/431 all correct format",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Link names relevant",
+            "success": false,
+            "details": "0/431 all relevant",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.0008208751678466797,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 8,
+            "name": "No dead hyperlinks",
+            "success": false,
+            "details": "No urls found",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 9.5367431640625e-07,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Multiple references",
+        "score": "0/30",
+        "execution_time": 0.00016880035400390625,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Bold for multi-slide refs",
+            "success": false,
+            "details": "0/127 multi-slide refs are bold (only hyperlink). Missing: 'Language Models: A Guide for the Perplexed'; Missing: 'Natural Language Processing RELIES on Linguistics'; Missing: 'ACL is not an AI Conference (?)'; Missing: 'RLHF: Reinforcement Learning from Human Feedback'; Missing: 'Embeddings in Speech and Language Processing (3rd ed. draft)'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 3.0040740966796875e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Dark green 2 for multi-slide refs",
+            "success": false,
+            "details": "0/127 multi-slide refs are dark green 2 (only hyperlink). Missing: 'Language Models: A Guide for the Perplexed'; Missing: 'Natural Language Processing RELIES on Linguistics'; Missing: 'ACL is not an AI Conference (?)'; Missing: 'RLHF: Reinforcement Learning from Human Feedback'; Missing: 'Embeddings in Speech and Language Processing (3rd ed. draft)'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 2.6226043701171875e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "No duplicate slide numbers",
+            "success": false,
+            "details": "0/127 have unique slide numbers. Missing: 'Language Models: A Guide for the Perplexed'; Missing: 'Natural Language Processing RELIES on Linguistics'; Missing: 'ACL is not an AI Conference (?)'; Missing: 'RLHF: Reinforcement Learning from Human Feedback'; Missing: 'Embeddings in Speech and Language Processing (3rd ed. draft)'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 2.5033950805664062e-05,
+            "category": "deterministic"
+          }
+        ]
+      }
+    ]
+  }
+}

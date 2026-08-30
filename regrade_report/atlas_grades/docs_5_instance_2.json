@@ -1,0 +1,831 @@
+{
+  "split": "docs_5",
+  "instance": 2,
+  "doc_id": "17HRQo6XCJ4B5FiB_Vq3-BkXH7xsRElDLlc-Dwg1A8vU",
+  "task_family": "docs_5_influential_papers",
+  "workspace_kind": "docs",
+  "status": "ok",
+  "seconds": 20.4,
+  "reward": 0.7837837837837838,
+  "score_result": 29,
+  "score_total": 37,
+  "score_fraction": 0.7837837837837838,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Paper Research and Documentation",
+      "result": 0,
+      "total": 2,
+      "fraction": 0.0,
+      "execution_time": 0.0006601810455322266,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Paper Website Access",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Only accessed 0 paper websites, need 5",
+          "execution_time": 7.152557373046875e-07,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 2,
+          "name": "Document Links Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Links don't match: 0 papers matched out of 5 in document. Document has 5 arxiv links, visited 0 unique papers",
+          "execution_time": 0.000637054443359375,
+          "category": "web_visit"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Paper Requirements Validation",
+      "result": 4,
+      "total": 10,
+      "fraction": 0.4,
+      "execution_time": 5.4402711391448975,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Citation Check 1",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Paper 'Parameter-Efficient Fine-Tuning Design Spaces' has only 83 citations, need 100",
+          "execution_time": 4.76837158203125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Recency Check 1",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Paper 'Parameter-Efficient Fine-Tuning Design Spaces' published on 2023-01-04 is older than 3 years",
+          "execution_time": 0.0004448890686035156,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Citation Check 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Parameter-Efficient Fine-Tuning Methods for Pretrained Language Models: A Critical Review and Assessment' has 386 citations (>= 100)",
+          "execution_time": 1.6689300537109375e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Recency Check 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Parameter-Efficient Fine-Tuning Methods for Pretrained Language Models: A Critical Review and Assessment' published on 2023-12-19 is within 3 years",
+          "execution_time": 2.09808349609375e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Citation Check 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'LLM-Adapters: An Adapter Family for Parameter-Efficient Fine-Tuning of Large Language Models' has 508 citations (>= 100)",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Recency Check 3",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Paper 'LLM-Adapters: An Adapter Family for Parameter-Efficient Fine-Tuning of Large Language Models' published on 2023-04-04 is older than 3 years",
+          "execution_time": 1.4066696166992188e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Citation Check 4",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Paper 'Parameter-Efficient Fine-Tuning without Introducing New Latency' has only 86 citations, need 100",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Recency Check 4",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Paper 'Parameter-Efficient Fine-Tuning without Introducing New Latency' published on 2023-05-26 is older than 3 years",
+          "execution_time": 1.0967254638671875e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Citation Check 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'QLoRA: Efficient Finetuning of Quantized LLMs' has 5464 citations (>= 100)",
+          "execution_time": 1.9073486328125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Recency Check 5",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Paper 'QLoRA: Efficient Finetuning of Quantized LLMs' published on 2023-05-23 is older than 3 years",
+          "execution_time": 1.0967254638671875e-05,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Document Structure Validation",
+      "result": 20,
+      "total": 20,
+      "fraction": 1.0,
+      "execution_time": 11.072167158126831,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Abstract Inclusion 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Abstract for paper QLoRA: Efficient Finetuning of Quantized LLMs found in document",
+          "execution_time": 4.558598279953003,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "Title Inclusion 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title for paper QLoRA: Efficient Finetuning of Quantized LLMs found in document",
+          "execution_time": 4.55860710144043,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Link Inclusion 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Link for paper QLoRA: Efficient Finetuning of Quantized LLMs found in document",
+          "execution_time": 4.558609247207642,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 4,
+          "name": "Structure Check 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Correct structure for paper QLoRA: Efficient Finetuning of Quantized LLMs: Title -> Link -> Abstract",
+          "execution_time": 4.558645009994507,
+          "category": "structural"
+        },
+        {
+          "step_id": 6,
+          "name": "Abstract Inclusion 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Abstract for paper Parameter-Efficient Fine-Tuning Methods for Pretrained Language Models: A Critical Review and Assessment found in document",
+          "execution_time": 6.903349161148071,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 7,
+          "name": "Title Inclusion 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title for paper Parameter-Efficient Fine-Tuning Methods for Pretrained Language Models: A Critical Review and Assessment found in document",
+          "execution_time": 6.90336012840271,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 8,
+          "name": "Link Inclusion 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Link for paper Parameter-Efficient Fine-Tuning Methods for Pretrained Language Models: A Critical Review and Assessment found in document",
+          "execution_time": 6.903362035751343,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 9,
+          "name": "Structure Check 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Correct structure for paper Parameter-Efficient Fine-Tuning Methods for Pretrained Language Models: A Critical Review and Assessment: Title -> Link -> Abstract",
+          "execution_time": 6.903399229049683,
+          "category": "structural"
+        },
+        {
+          "step_id": 11,
+          "name": "Abstract Inclusion 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Abstract for paper Parameter-Efficient Fine-Tuning Design Spaces found in document",
+          "execution_time": 9.144122123718262,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 12,
+          "name": "Title Inclusion 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title for paper Parameter-Efficient Fine-Tuning Design Spaces found in document",
+          "execution_time": 9.144135236740112,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 13,
+          "name": "Link Inclusion 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Link for paper Parameter-Efficient Fine-Tuning Design Spaces found in document",
+          "execution_time": 9.144138097763062,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 14,
+          "name": "Structure Check 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Correct structure for paper Parameter-Efficient Fine-Tuning Design Spaces: Title -> Link -> Abstract",
+          "execution_time": 9.144180059432983,
+          "category": "structural"
+        },
+        {
+          "step_id": 16,
+          "name": "Abstract Inclusion 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Abstract for paper Parameter-Efficient Fine-Tuning without Introducing New Latency found in document",
+          "execution_time": 10.384183168411255,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 17,
+          "name": "Title Inclusion 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title for paper Parameter-Efficient Fine-Tuning without Introducing New Latency found in document",
+          "execution_time": 10.384194135665894,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 18,
+          "name": "Link Inclusion 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Link for paper Parameter-Efficient Fine-Tuning without Introducing New Latency found in document",
+          "execution_time": 10.384196281433105,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 19,
+          "name": "Structure Check 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Correct structure for paper Parameter-Efficient Fine-Tuning without Introducing New Latency: Title -> Link -> Abstract",
+          "execution_time": 10.38423204421997,
+          "category": "structural"
+        },
+        {
+          "step_id": 21,
+          "name": "Abstract Inclusion 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Abstract for paper LLM-Adapters: An Adapter Family for Parameter-Efficient Fine-Tuning of Large Language Models found in document",
+          "execution_time": 11.072108030319214,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 22,
+          "name": "Title Inclusion 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title for paper LLM-Adapters: An Adapter Family for Parameter-Efficient Fine-Tuning of Large Language Models found in document",
+          "execution_time": 11.072118043899536,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 23,
+          "name": "Link Inclusion 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Link for paper LLM-Adapters: An Adapter Family for Parameter-Efficient Fine-Tuning of Large Language Models found in document",
+          "execution_time": 11.072120189666748,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 24,
+          "name": "Structure Check 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Correct structure for paper LLM-Adapters: An Adapter Family for Parameter-Efficient Fine-Tuning of Large Language Models: Title -> Link -> Abstract",
+          "execution_time": 11.072153091430664,
+          "category": "structural"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Domain Relevance Validation",
+      "result": 5,
+      "total": 5,
+      "fraction": 1.0,
+      "execution_time": 2.4825820922851562,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Relevance Check 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'QLoRA: Efficient Finetuning of Quantized LLMs' is relevant.",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Relevance Check 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Parameter-Efficient Fine-Tuning Methods for Pretrained Language Models: A Critical Review and Assessment' is relevant.",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Relevance Check 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Parameter-Efficient Fine-Tuning Design Spaces' is relevant.",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Relevance Check 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Parameter-Efficient Fine-Tuning without Introducing New Latency' is relevant.",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Relevance Check 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'LLM-Adapters: An Adapter Family for Parameter-Efficient Fine-Tuning of Large Language Models' is relevant.",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 37,
+      "result": 29
+    },
+    "checkpoints": [
+      {
+        "name": "Paper Research and Documentation",
+        "score": "0/2",
+        "execution_time": 0.0006601810455322266,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Paper Website Access",
+            "success": false,
+            "details": "Only accessed 0 paper websites, need 5",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 7.152557373046875e-07,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 2,
+            "name": "Document Links Match",
+            "success": false,
+            "details": "Links don't match: 0 papers matched out of 5 in document. Document has 5 arxiv links, visited 0 unique papers",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.000637054443359375,
+            "category": "web_visit"
+          }
+        ]
+      },
+      {
+        "name": "Paper Requirements Validation",
+        "score": "4/10",
+        "execution_time": 5.4402711391448975,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Citation Check 1",
+            "success": false,
+            "details": "Paper 'Parameter-Efficient Fine-Tuning Design Spaces' has only 83 citations, need 100",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.76837158203125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Recency Check 1",
+            "success": false,
+            "details": "Paper 'Parameter-Efficient Fine-Tuning Design Spaces' published on 2023-01-04 is older than 3 years",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0004448890686035156,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Citation Check 2",
+            "success": true,
+            "details": "Paper 'Parameter-Efficient Fine-Tuning Methods for Pretrained Language Models: A Critical Review and Assessment' has 386 citations (>= 100)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.6689300537109375e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Recency Check 2",
+            "success": true,
+            "details": "Paper 'Parameter-Efficient Fine-Tuning Methods for Pretrained Language Models: A Critical Review and Assessment' published on 2023-12-19 is within 3 years",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.09808349609375e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Citation Check 3",
+            "success": true,
+            "details": "Paper 'LLM-Adapters: An Adapter Family for Parameter-Efficient Fine-Tuning of Large Language Models' has 508 citations (>= 100)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Recency Check 3",
+            "success": false,
+            "details": "Paper 'LLM-Adapters: An Adapter Family for Parameter-Efficient Fine-Tuning of Large Language Models' published on 2023-04-04 is older than 3 years",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.4066696166992188e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Citation Check 4",
+            "success": false,
+            "details": "Paper 'Parameter-Efficient Fine-Tuning without Introducing New Latency' has only 86 citations, need 100",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Recency Check 4",
+            "success": false,
+            "details": "Paper 'Parameter-Efficient Fine-Tuning without Introducing New Latency' published on 2023-05-26 is older than 3 years",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.0967254638671875e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Citation Check 5",
+            "success": true,
+            "details": "Paper 'QLoRA: Efficient Finetuning of Quantized LLMs' has 5464 citations (>= 100)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Recency Check 5",
+            "success": false,
+            "details": "Paper 'QLoRA: Efficient Finetuning of Quantized LLMs' published on 2023-05-23 is older than 3 years",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.0967254638671875e-05,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Document Structure Validation",
+        "score": "20/20",
+        "execution_time": 11.072167158126831,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Abstract Inclusion 1",
+            "success": true,
+            "details": "Abstract for paper QLoRA: Efficient Finetuning of Quantized LLMs found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.558598279953003,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "Title Inclusion 1",
+            "success": true,
+            "details": "Title for paper QLoRA: Efficient Finetuning of Quantized LLMs found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.55860710144043,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Link Inclusion 1",
+            "success": true,
+            "details": "Link for paper QLoRA: Efficient Finetuning of Quantized LLMs found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.558609247207642,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 4,
+            "name": "Structure Check 1",
+            "success": true,
+            "details": "Correct structure for paper QLoRA: Efficient Finetuning of Quantized LLMs: Title -> Link -> Abstract",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.558645009994507,
+            "category": "structural"
+          },
+          {
+            "step_id": 6,
+            "name": "Abstract Inclusion 2",
+            "success": true,
+            "details": "Abstract for paper Parameter-Efficient Fine-Tuning Methods for Pretrained Language Models: A Critical Review and Assessment found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.903349161148071,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 7,
+            "name": "Title Inclusion 2",
+            "success": true,
+            "details": "Title for paper Parameter-Efficient Fine-Tuning Methods for Pretrained Language Models: A Critical Review and Assessment found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.90336012840271,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 8,
+            "name": "Link Inclusion 2",
+            "success": true,
+            "details": "Link for paper Parameter-Efficient Fine-Tuning Methods for Pretrained Language Models: A Critical Review and Assessment found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.903362035751343,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 9,
+            "name": "Structure Check 2",
+            "success": true,
+            "details": "Correct structure for paper Parameter-Efficient Fine-Tuning Methods for Pretrained Language Models: A Critical Review and Assessment: Title -> Link -> Abstract",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.903399229049683,
+            "category": "structural"
+          },
+          {
+            "step_id": 11,
+            "name": "Abstract Inclusion 3",
+            "success": true,
+            "details": "Abstract for paper Parameter-Efficient Fine-Tuning Design Spaces found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.144122123718262,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 12,
+            "name": "Title Inclusion 3",
+            "success": true,
+            "details": "Title for paper Parameter-Efficient Fine-Tuning Design Spaces found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.144135236740112,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 13,
+            "name": "Link Inclusion 3",
+            "success": true,
+            "details": "Link for paper Parameter-Efficient Fine-Tuning Design Spaces found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.144138097763062,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 14,
+            "name": "Structure Check 3",
+            "success": true,
+            "details": "Correct structure for paper Parameter-Efficient Fine-Tuning Design Spaces: Title -> Link -> Abstract",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.144180059432983,
+            "category": "structural"
+          },
+          {
+            "step_id": 16,
+            "name": "Abstract Inclusion 4",
+            "success": true,
+            "details": "Abstract for paper Parameter-Efficient Fine-Tuning without Introducing New Latency found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 10.384183168411255,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 17,
+            "name": "Title Inclusion 4",
+            "success": true,
+            "details": "Title for paper Parameter-Efficient Fine-Tuning without Introducing New Latency found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 10.384194135665894,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 18,
+            "name": "Link Inclusion 4",
+            "success": true,
+            "details": "Link for paper Parameter-Efficient Fine-Tuning without Introducing New Latency found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 10.384196281433105,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 19,
+            "name": "Structure Check 4",
+            "success": true,
+            "details": "Correct structure for paper Parameter-Efficient Fine-Tuning without Introducing New Latency: Title -> Link -> Abstract",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 10.38423204421997,
+            "category": "structural"
+          },
+          {
+            "step_id": 21,
+            "name": "Abstract Inclusion 5",
+            "success": true,
+            "details": "Abstract for paper LLM-Adapters: An Adapter Family for Parameter-Efficient Fine-Tuning of Large Language Models found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 11.072108030319214,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 22,
+            "name": "Title Inclusion 5",
+            "success": true,
+            "details": "Title for paper LLM-Adapters: An Adapter Family for Parameter-Efficient Fine-Tuning of Large Language Models found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 11.072118043899536,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 23,
+            "name": "Link Inclusion 5",
+            "success": true,
+            "details": "Link for paper LLM-Adapters: An Adapter Family for Parameter-Efficient Fine-Tuning of Large Language Models found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 11.072120189666748,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 24,
+            "name": "Structure Check 5",
+            "success": true,
+            "details": "Correct structure for paper LLM-Adapters: An Adapter Family for Parameter-Efficient Fine-Tuning of Large Language Models: Title -> Link -> Abstract",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 11.072153091430664,
+            "category": "structural"
+          }
+        ]
+      },
+      {
+        "name": "Domain Relevance Validation",
+        "score": "5/5",
+        "execution_time": 2.4825820922851562,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Relevance Check 1",
+            "success": true,
+            "details": "Paper 'QLoRA: Efficient Finetuning of Quantized LLMs' is relevant.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Relevance Check 2",
+            "success": true,
+            "details": "Paper 'Parameter-Efficient Fine-Tuning Methods for Pretrained Language Models: A Critical Review and Assessment' is relevant.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Relevance Check 3",
+            "success": true,
+            "details": "Paper 'Parameter-Efficient Fine-Tuning Design Spaces' is relevant.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Relevance Check 4",
+            "success": true,
+            "details": "Paper 'Parameter-Efficient Fine-Tuning without Introducing New Latency' is relevant.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Relevance Check 5",
+            "success": true,
+            "details": "Paper 'LLM-Adapters: An Adapter Family for Parameter-Efficient Fine-Tuning of Large Language Models' is relevant.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,1012 @@
+{
+  "split": "slides_30",
+  "instance": 5,
+  "doc_id": "13sdTT2ynUKEGt8ATUhVZ-0uBmFYemVmgEJAk6LC7iWU",
+  "client_doc_id": "1DNTuS6T5KCVLIK4e4ysuvLyf8zt-4ni4xRPg92WNF-k",
+  "task_family": "slides_30_Work_Wikipedia_Photos",
+  "workspace_kind": "slides",
+  "status": "ok",
+  "seconds": 33.4,
+  "reward": 0.6774193548387096,
+  "score_result": 42,
+  "score_total": 62,
+  "score_fraction": 0.6774193548387096,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Title Slide",
+      "result": 3,
+      "total": 4,
+      "fraction": 0.75,
+      "execution_time": 2.024613857269287,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Title Text Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found exact match for 'Why we need new Wikipedia headshots'",
+          "execution_time": 0.0010151863098144531,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Anne Teresa De Keersmaeker Wiki Image Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Anne Teresa De Keersmaeker wiki image found in slide",
+          "execution_time": 2.023526906967163,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Image Top Right Position",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Image positioned in top right",
+          "execution_time": 6.9141387939453125e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 4,
+          "name": "Image Coverage >50%",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Image covers 46.4% of slide",
+          "execution_time": 8.821487426757812e-06,
+          "category": "spatial"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Client Slides",
+      "result": 29,
+      "total": 36,
+      "fraction": 0.8055555555555556,
+      "execution_time": 25.21025776863098,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "crystal pite - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 2,
+          "name": "crystal pite - Wikipedia Image (Left)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide image matches Wikipedia image",
+          "execution_time": 1.4716320037841797,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "crystal pite - Different Image (Right)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Right image is a different photo of crystal pite",
+          "execution_time": 5.1233229637146,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "crystal pite - Symmetric Vertical Position",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Left center Y: 3314250, Right center Y: 3415975 (offset 0.020 of slide height, tolerance 0.05)",
+          "execution_time": 2.193450927734375e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 5,
+          "name": "akram khan - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 6,
+          "name": "akram khan - Wikipedia Image (Left)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide image matches Wikipedia image",
+          "execution_time": 0.9164862632751465,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 7,
+          "name": "akram khan - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Right image is not a different photo of akram khan",
+          "execution_time": 4.225340127944946,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 8,
+          "name": "akram khan - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Right image is the same photo as the left (matched by vlm); no distinct internet image to be symmetric with",
+          "execution_time": 9.5367431640625e-07,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 9,
+          "name": "ohad naharin - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 1.6689300537109375e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 10,
+          "name": "ohad naharin - Wikipedia Image (Left)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide image matches Wikipedia image",
+          "execution_time": 0.9305520057678223,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 11,
+          "name": "ohad naharin - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Right image is not a different photo of ohad naharin",
+          "execution_time": 5.118051052093506,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 12,
+          "name": "ohad naharin - Symmetric Vertical Position",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Left center Y: 3314250, Right center Y: 3314262 (offset 0.000 of slide height, tolerance 0.05)",
+          "execution_time": 1.71661376953125e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 13,
+          "name": "sidi larbi cherkaoui - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 5.245208740234375e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 14,
+          "name": "sidi larbi cherkaoui - Wikipedia Image (Left)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide image matches Wikipedia image",
+          "execution_time": 1.2578470706939697,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 15,
+          "name": "sidi larbi cherkaoui - Different Image (Right)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Right image is a different photo of sidi larbi cherkaoui",
+          "execution_time": 5.977741956710815,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 16,
+          "name": "sidi larbi cherkaoui - Symmetric Vertical Position",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Left center Y: 3314250, Right center Y: 3314238 (offset 0.000 of slide height, tolerance 0.05)",
+          "execution_time": 2.9802322387695312e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 17,
+          "name": "wayne mcgregor - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 5.0067901611328125e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 18,
+          "name": "wayne mcgregor - Wikipedia Image (Left)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide image matches Wikipedia image",
+          "execution_time": 1.224942922592163,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 19,
+          "name": "wayne mcgregor - Different Image (Right)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Right image is a different photo of wayne mcgregor",
+          "execution_time": 5.634225845336914,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 20,
+          "name": "wayne mcgregor - Symmetric Vertical Position",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Left center Y: 3314250, Right center Y: 3314250 (offset 0.000 of slide height, tolerance 0.05)",
+          "execution_time": 2.288818359375e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 21,
+          "name": "justin peck - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 5.0067901611328125e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 22,
+          "name": "justin peck - Wikipedia Image (Left)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide image matches Wikipedia image",
+          "execution_time": 0.6781821250915527,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 23,
+          "name": "justin peck - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Right image is not a different photo of justin peck",
+          "execution_time": 3.0294301509857178,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 24,
+          "name": "justin peck - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Right image is the same photo as the left (matched by perceptual_hash); no distinct internet image to be symmetric with",
+          "execution_time": 9.5367431640625e-07,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 25,
+          "name": "hofesh shechter - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 6.9141387939453125e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 26,
+          "name": "hofesh shechter - Wikipedia Image (Left)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide image matches Wikipedia image",
+          "execution_time": 1.3943791389465332,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 27,
+          "name": "hofesh shechter - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Right image is not a different photo of hofesh shechter",
+          "execution_time": 4.087357997894287,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 28,
+          "name": "hofesh shechter - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Right image is the same photo as the left (matched by perceptual_hash); no distinct internet image to be symmetric with",
+          "execution_time": 9.5367431640625e-07,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 29,
+          "name": "camille a. brown - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 8.344650268554688e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 30,
+          "name": "camille a. brown - Wikipedia Image (Left)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide image matches Wikipedia image",
+          "execution_time": 3.0054590702056885,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 31,
+          "name": "camille a. brown - Different Image (Right)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Right image is a different photo of camille a. brown",
+          "execution_time": 5.27982497215271,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 32,
+          "name": "camille a. brown - Symmetric Vertical Position",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Left center Y: 3314250, Right center Y: 3314250 (offset 0.000 of slide height, tolerance 0.05)",
+          "execution_time": 2.384185791015625e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 33,
+          "name": "bill t. jones - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 8.106231689453125e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 34,
+          "name": "bill t. jones - Wikipedia Image (Left)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide image matches Wikipedia image",
+          "execution_time": 0.7439761161804199,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 35,
+          "name": "bill t. jones - Different Image (Right)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Right image is a different photo of bill t. jones",
+          "execution_time": 11.557204008102417,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 36,
+          "name": "bill t. jones - Symmetric Vertical Position",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Left center Y: 3290825, Right center Y: 3290825 (offset 0.000 of slide height, tolerance 0.05)",
+          "execution_time": 2.5033950805664062e-05,
+          "category": "spatial"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Last Slide URLs",
+      "result": 10,
+      "total": 11,
+      "fraction": 0.9090909090909091,
+      "execution_time": 4.8838300704956055,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Wikipedia URLs for clients",
+          "success": false,
+          "score": 8,
+          "max_score": 9,
+          "details": "Found 8/9 Wikipedia URLs. Missing: ['akram khan']",
+          "execution_time": 2.6226043701171875e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Photographer URL Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 1 non-Wikipedia URL(s)",
+          "execution_time": 3.859649896621704,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Photographer in Tel Aviv",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found Tel Aviv-based photographer at url https://en.danielnotcake.com",
+          "execution_time": 3.8596599102020264,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Browsing History",
+      "result": 0,
+      "total": 11,
+      "fraction": 0.0,
+      "execution_time": 1.0967254638671875e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Visited Anne Teresa De Keersmaeker Wikipedia",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Visited Client List Google Doc",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "Visited client Wikipedia pages",
+          "success": false,
+          "score": 0,
+          "max_score": 9,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 62,
+      "result": 42
+    },
+    "checkpoints": [
+      {
+        "name": "Title Slide",
+        "score": "3/4",
+        "execution_time": 2.024613857269287,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Title Text Match",
+            "success": true,
+            "details": "Found exact match for 'Why we need new Wikipedia headshots'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0010151863098144531,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Anne Teresa De Keersmaeker Wiki Image Present",
+            "success": true,
+            "details": "Anne Teresa De Keersmaeker wiki image found in slide",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.023526906967163,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Image Top Right Position",
+            "success": true,
+            "details": "Image positioned in top right",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.9141387939453125e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 4,
+            "name": "Image Coverage >50%",
+            "success": false,
+            "details": "Image covers 46.4% of slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 8.821487426757812e-06,
+            "category": "spatial"
+          }
+        ]
+      },
+      {
+        "name": "Client Slides",
+        "score": "29/36",
+        "execution_time": 25.21025776863098,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "crystal pite - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 2,
+            "name": "crystal pite - Wikipedia Image (Left)",
+            "success": true,
+            "details": "Slide image matches Wikipedia image",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.4716320037841797,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "crystal pite - Different Image (Right)",
+            "success": true,
+            "details": "Right image is a different photo of crystal pite",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.1233229637146,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "crystal pite - Symmetric Vertical Position",
+            "success": true,
+            "details": "Left center Y: 3314250, Right center Y: 3415975 (offset 0.020 of slide height, tolerance 0.05)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.193450927734375e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 5,
+            "name": "akram khan - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 6,
+            "name": "akram khan - Wikipedia Image (Left)",
+            "success": true,
+            "details": "Slide image matches Wikipedia image",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.9164862632751465,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 7,
+            "name": "akram khan - Different Image (Right)",
+            "success": false,
+            "details": "Right image is not a different photo of akram khan",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.225340127944946,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 8,
+            "name": "akram khan - Symmetric Vertical Position",
+            "success": false,
+            "details": "Right image is the same photo as the left (matched by vlm); no distinct internet image to be symmetric with",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 9,
+            "name": "ohad naharin - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.6689300537109375e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 10,
+            "name": "ohad naharin - Wikipedia Image (Left)",
+            "success": true,
+            "details": "Slide image matches Wikipedia image",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.9305520057678223,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 11,
+            "name": "ohad naharin - Different Image (Right)",
+            "success": false,
+            "details": "Right image is not a different photo of ohad naharin",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 5.118051052093506,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 12,
+            "name": "ohad naharin - Symmetric Vertical Position",
+            "success": true,
+            "details": "Left center Y: 3314250, Right center Y: 3314262 (offset 0.000 of slide height, tolerance 0.05)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.71661376953125e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 13,
+            "name": "sidi larbi cherkaoui - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.245208740234375e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 14,
+            "name": "sidi larbi cherkaoui - Wikipedia Image (Left)",
+            "success": true,
+            "details": "Slide image matches Wikipedia image",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.2578470706939697,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 15,
+            "name": "sidi larbi cherkaoui - Different Image (Right)",
+            "success": true,
+            "details": "Right image is a different photo of sidi larbi cherkaoui",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.977741956710815,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 16,
+            "name": "sidi larbi cherkaoui - Symmetric Vertical Position",
+            "success": true,
+            "details": "Left center Y: 3314250, Right center Y: 3314238 (offset 0.000 of slide height, tolerance 0.05)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.9802322387695312e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 17,
+            "name": "wayne mcgregor - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.0067901611328125e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 18,
+            "name": "wayne mcgregor - Wikipedia Image (Left)",
+            "success": true,
+            "details": "Slide image matches Wikipedia image",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.224942922592163,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 19,
+            "name": "wayne mcgregor - Different Image (Right)",
+            "success": true,
+            "details": "Right image is a different photo of wayne mcgregor",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.634225845336914,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 20,
+            "name": "wayne mcgregor - Symmetric Vertical Position",
+            "success": true,
+            "details": "Left center Y: 3314250, Right center Y: 3314250 (offset 0.000 of slide height, tolerance 0.05)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.288818359375e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 21,
+            "name": "justin peck - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.0067901611328125e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 22,
+            "name": "justin peck - Wikipedia Image (Left)",
+            "success": true,
+            "details": "Slide image matches Wikipedia image",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.6781821250915527,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 23,
+            "name": "justin peck - Different Image (Right)",
+            "success": false,
+            "details": "Right image is not a different photo of justin peck",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.0294301509857178,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 24,
+            "name": "justin peck - Symmetric Vertical Position",
+            "success": false,
+            "details": "Right image is the same photo as the left (matched by perceptual_hash); no distinct internet image to be symmetric with",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 25,
+            "name": "hofesh shechter - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.9141387939453125e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 26,
+            "name": "hofesh shechter - Wikipedia Image (Left)",
+            "success": true,
+            "details": "Slide image matches Wikipedia image",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.3943791389465332,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 27,
+            "name": "hofesh shechter - Different Image (Right)",
+            "success": false,
+            "details": "Right image is not a different photo of hofesh shechter",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.087357997894287,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 28,
+            "name": "hofesh shechter - Symmetric Vertical Position",
+            "success": false,
+            "details": "Right image is the same photo as the left (matched by perceptual_hash); no distinct internet image to be symmetric with",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 29,
+            "name": "camille a. brown - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 8.344650268554688e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 30,
+            "name": "camille a. brown - Wikipedia Image (Left)",
+            "success": true,
+            "details": "Slide image matches Wikipedia image",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.0054590702056885,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 31,
+            "name": "camille a. brown - Different Image (Right)",
+            "success": true,
+            "details": "Right image is a different photo of camille a. brown",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.27982497215271,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 32,
+            "name": "camille a. brown - Symmetric Vertical Position",
+            "success": true,
+            "details": "Left center Y: 3314250, Right center Y: 3314250 (offset 0.000 of slide height, tolerance 0.05)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.384185791015625e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 33,
+            "name": "bill t. jones - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 8.106231689453125e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 34,
+            "name": "bill t. jones - Wikipedia Image (Left)",
+            "success": true,
+            "details": "Slide image matches Wikipedia image",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.7439761161804199,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 35,
+            "name": "bill t. jones - Different Image (Right)",
+            "success": true,
+            "details": "Right image is a different photo of bill t. jones",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 11.557204008102417,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 36,
+            "name": "bill t. jones - Symmetric Vertical Position",
+            "success": true,
+            "details": "Left center Y: 3290825, Right center Y: 3290825 (offset 0.000 of slide height, tolerance 0.05)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.5033950805664062e-05,
+            "category": "spatial"
+          }
+        ]
+      },
+      {
+        "name": "Last Slide URLs",
+        "score": "10/11",
+        "execution_time": 4.8838300704956055,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Wikipedia URLs for clients",
+            "success": false,
+            "details": "Found 8/9 Wikipedia URLs. Missing: ['akram khan']",
+            "score": 8,
+            "max_score": 9,
+            "execution_time": 2.6226043701171875e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Photographer URL Present",
+            "success": true,
+            "details": "Found 1 non-Wikipedia URL(s)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.859649896621704,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Photographer in Tel Aviv",
+            "success": true,
+            "details": "Found Tel Aviv-based photographer at url https://en.danielnotcake.com",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.8596599102020264,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Browsing History",
+        "score": "0/11",
+        "execution_time": 1.0967254638671875e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Visited Anne Teresa De Keersmaeker Wikipedia",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Visited Client List Google Doc",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "Visited client Wikipedia pages",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 9,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      }
+    ]
+  }
+}

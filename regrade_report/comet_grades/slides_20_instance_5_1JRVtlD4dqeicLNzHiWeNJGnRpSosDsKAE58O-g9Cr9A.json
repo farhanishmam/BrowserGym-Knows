@@ -1,0 +1,892 @@
+{
+  "split": "slides_20",
+  "instance": 5,
+  "doc_id": "1JRVtlD4dqeicLNzHiWeNJGnRpSosDsKAE58O-g9Cr9A",
+  "client_doc_id": null,
+  "task_family": "slides_20_Illustrated_Book_Report",
+  "workspace_kind": "slides",
+  "status": "ok",
+  "seconds": 58.4,
+  "reward": 0.5,
+  "score_result": 65,
+  "score_total": 130,
+  "score_fraction": 0.5,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Title Slide Validation",
+      "result": 5,
+      "total": 6,
+      "fraction": 0.8333333333333334,
+      "execution_time": 2.5486350059509277,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Name Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'John Green' in title slide",
+          "execution_time": 1.811981201171875e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Book Title Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'Slade House' in title slide",
+          "execution_time": 6.318092346191406e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Book Cover Photo",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found valid 'Slade House' book cover image in title slide",
+          "execution_time": 2.548444986343384,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Name at Bottom",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Name not in bottom 25% (y=2834125, threshold=3857625.0)",
+          "execution_time": 1.4781951904296875e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 5,
+          "name": "Title Above Name",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title correctly positioned above name (title_y=744575, name_y=2834125)",
+          "execution_time": 1.4066696166992188e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 6,
+          "name": "Photo Above Both",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Photo correctly positioned above title and name (photo_y=0)",
+          "execution_time": 1.9073486328125e-06,
+          "category": "structural"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Character Slides Validation",
+      "result": 57,
+      "total": 120,
+      "fraction": 0.475,
+      "execution_time": 51.8979229927063,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Character 1 - Valid Character and Name as Title",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Character 'Nathan Bishop' is in gold list and slide title matches character",
+          "execution_time": 0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Character 1 - Unique Background",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide has different background color from other character slides",
+          "execution_time": 7.867813110351562e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Character 1 - Bullet Point Count",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Found 0 bullet points (>= 3 required)",
+          "execution_time": 0,
+          "category": "structural"
+        },
+        {
+          "step_id": 4,
+          "name": "Character 1 - Characteristics Quality",
+          "success": true,
+          "score": 6,
+          "max_score": 10,
+          "details": "3/5 text items describe characteristics (6/10 pts)",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Character 1 - Source Link at Bottom",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 1 source link(s) correctly positioned at bottom of slide",
+          "execution_time": 0,
+          "category": "structural"
+        },
+        {
+          "step_id": 6,
+          "name": "Character 1 - Characteristics from Sources",
+          "success": true,
+          "score": 6,
+          "max_score": 10,
+          "details": "3/5 characteristics supported by sources (6/10 pts). Not found: 13-year-old boy invited to Slade House with his mo...; Found in https://en.wikipedia.org/wiki/Slade_House...; Not found: Precocious teenager and the first victim of the Gr...",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 7,
+          "name": "Character 2 - Valid Character and Name as Title",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Character 'Gordon Edmonds' is in gold list and slide title matches character",
+          "execution_time": 0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "Character 2 - Unique Background",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide has different background color from other character slides",
+          "execution_time": 1.1920928955078125e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 9,
+          "name": "Character 2 - Bullet Point Count",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Found 0 bullet points (>= 3 required)",
+          "execution_time": 0,
+          "category": "structural"
+        },
+        {
+          "step_id": 10,
+          "name": "Character 2 - Characteristics Quality",
+          "success": true,
+          "score": 6,
+          "max_score": 10,
+          "details": "4/6 text items describe characteristics (6/10 pts)",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 11,
+          "name": "Character 2 - Source Link at Bottom",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 1 source link(s) correctly positioned at bottom of slide",
+          "execution_time": 0,
+          "category": "structural"
+        },
+        {
+          "step_id": 12,
+          "name": "Character 2 - Characteristics from Sources",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/6 characteristics supported by sources (0/10 pts). Not found: Detective Inspector who investigates Slade Alley i...; Not found: Divorced by his wife for committing physical abuse...; Not found: Hard-boiled detective on the precipice of a desper...",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 13,
+          "name": "Character 3 - Valid Character and Name as Title",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Character 'Sally Timms' is in gold list and slide title matches character",
+          "execution_time": 0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 14,
+          "name": "Character 3 - Unique Background",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide has different background color from other character slides",
+          "execution_time": 1.4781951904296875e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 15,
+          "name": "Character 3 - Bullet Point Count",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Found 0 bullet points (>= 3 required)",
+          "execution_time": 0,
+          "category": "structural"
+        },
+        {
+          "step_id": 16,
+          "name": "Character 3 - Characteristics Quality",
+          "success": true,
+          "score": 5,
+          "max_score": 10,
+          "details": "3/6 text items describe characteristics (5/10 pts)",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 17,
+          "name": "Character 3 - Source Link at Bottom",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 1 source link(s) correctly positioned at bottom of slide",
+          "execution_time": 0,
+          "category": "structural"
+        },
+        {
+          "step_id": 18,
+          "name": "Character 3 - Characteristics from Sources",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/6 characteristics supported by sources (0/10 pts). Not found: University student and member of a paranormal club...; Not found: Shy and infatuated with a fellow club member named...; Not found: Feels insecure and inferior to her sister Freya...",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 19,
+          "name": "Character 4 - Valid Character and Name as Title",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Character 'Norah Grayer' is in gold list and slide title matches character",
+          "execution_time": 0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 20,
+          "name": "Character 4 - Unique Background",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide has different background color from other character slides",
+          "execution_time": 1.8835067749023438e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 21,
+          "name": "Character 4 - Bullet Point Count",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Found 0 bullet points (>= 3 required)",
+          "execution_time": 0,
+          "category": "structural"
+        },
+        {
+          "step_id": 22,
+          "name": "Character 4 - Characteristics Quality",
+          "success": true,
+          "score": 5,
+          "max_score": 10,
+          "details": "3/6 text items describe characteristics (5/10 pts)",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 23,
+          "name": "Character 4 - Source Link at Bottom",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 1 source link(s) correctly positioned at bottom of slide",
+          "execution_time": 0,
+          "category": "structural"
+        },
+        {
+          "step_id": 24,
+          "name": "Character 4 - Characteristics from Sources",
+          "success": true,
+          "score": 6,
+          "max_score": 10,
+          "details": "4/6 characteristics supported by sources (6/10 pts). Found in https://www.supersummary.com/slade-house/major-cha...; Found in https://www.supersummary.com/slade-house/major-cha...; Found in https://www.supersummary.com/slade-house/major-cha...",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 25,
+          "name": "Character 5 - Valid Character and Name as Title",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Character 'Iris Marinus-Fenby' is in gold list and slide title matches character",
+          "execution_time": 0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 26,
+          "name": "Character 5 - Unique Background",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide has different background color from other character slides",
+          "execution_time": 1.0013580322265625e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 27,
+          "name": "Character 5 - Bullet Point Count",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Found 0 bullet points (>= 3 required)",
+          "execution_time": 0,
+          "category": "structural"
+        },
+        {
+          "step_id": 28,
+          "name": "Character 5 - Characteristics Quality",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/6 text items describe characteristics (0/10 pts)",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 29,
+          "name": "Character 5 - Source Link at Bottom",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 1 source link(s) correctly positioned at bottom of slide",
+          "execution_time": 0,
+          "category": "structural"
+        },
+        {
+          "step_id": 30,
+          "name": "Character 5 - Characteristics from Sources",
+          "success": true,
+          "score": 8,
+          "max_score": 10,
+          "details": "5/6 characteristics supported by sources (8/10 pts). Not found: One of the novel's protagonists, simply called \"Ma...; Found in https://mitchelluniverse.fandom.com/wiki/Slade_Hou...; Found in https://mitchelluniverse.fandom.com/wiki/Slade_Hou...",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Author Slide Validation",
+      "result": 2,
+      "total": 2,
+      "fraction": 1.0,
+      "execution_time": 3.3809878826141357,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Author Name",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'David Mitchell' in author slide",
+          "execution_time": 2.9325485229492188e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Author Photo",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found valid photo of David Mitchell in author slide",
+          "execution_time": 3.3807568550109863,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "References Slide Validation",
+      "result": 1,
+      "total": 2,
+      "fraction": 0.5,
+      "execution_time": 0.0001678466796875,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Reference Links Count",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 4 unique reference links (>= 3 required)",
+          "execution_time": 4.267692565917969e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Links in Browsing History",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided to validate",
+          "execution_time": 9.5367431640625e-07,
+          "category": "execution_error"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 130,
+      "result": 65
+    },
+    "checkpoints": [
+      {
+        "name": "Title Slide Validation",
+        "score": "5/6",
+        "execution_time": 2.5486350059509277,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Name Match",
+            "success": true,
+            "details": "Found 'John Green' in title slide",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.811981201171875e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Book Title Match",
+            "success": true,
+            "details": "Found 'Slade House' in title slide",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.318092346191406e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Book Cover Photo",
+            "success": true,
+            "details": "Found valid 'Slade House' book cover image in title slide",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.548444986343384,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Name at Bottom",
+            "success": false,
+            "details": "Name not in bottom 25% (y=2834125, threshold=3857625.0)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.4781951904296875e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 5,
+            "name": "Title Above Name",
+            "success": true,
+            "details": "Title correctly positioned above name (title_y=744575, name_y=2834125)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.4066696166992188e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 6,
+            "name": "Photo Above Both",
+            "success": true,
+            "details": "Photo correctly positioned above title and name (photo_y=0)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "structural"
+          }
+        ]
+      },
+      {
+        "name": "Character Slides Validation",
+        "score": "57/120",
+        "execution_time": 51.8979229927063,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Character 1 - Valid Character and Name as Title",
+            "success": true,
+            "details": "Character 'Nathan Bishop' is in gold list and slide title matches character",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Character 1 - Unique Background",
+            "success": true,
+            "details": "Slide has different background color from other character slides",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.867813110351562e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Character 1 - Bullet Point Count",
+            "success": false,
+            "details": "Found 0 bullet points (>= 3 required)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "structural"
+          },
+          {
+            "step_id": 4,
+            "name": "Character 1 - Characteristics Quality",
+            "success": true,
+            "details": "3/5 text items describe characteristics (6/10 pts)",
+            "score": 6,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Character 1 - Source Link at Bottom",
+            "success": true,
+            "details": "All 1 source link(s) correctly positioned at bottom of slide",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "structural"
+          },
+          {
+            "step_id": 6,
+            "name": "Character 1 - Characteristics from Sources",
+            "success": true,
+            "details": "3/5 characteristics supported by sources (6/10 pts). Not found: 13-year-old boy invited to Slade House with his mo...; Found in https://en.wikipedia.org/wiki/Slade_House...; Not found: Precocious teenager and the first victim of the Gr...",
+            "score": 6,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 7,
+            "name": "Character 2 - Valid Character and Name as Title",
+            "success": true,
+            "details": "Character 'Gordon Edmonds' is in gold list and slide title matches character",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "Character 2 - Unique Background",
+            "success": true,
+            "details": "Slide has different background color from other character slides",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 9,
+            "name": "Character 2 - Bullet Point Count",
+            "success": false,
+            "details": "Found 0 bullet points (>= 3 required)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "structural"
+          },
+          {
+            "step_id": 10,
+            "name": "Character 2 - Characteristics Quality",
+            "success": true,
+            "details": "4/6 text items describe characteristics (6/10 pts)",
+            "score": 6,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 11,
+            "name": "Character 2 - Source Link at Bottom",
+            "success": true,
+            "details": "All 1 source link(s) correctly positioned at bottom of slide",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "structural"
+          },
+          {
+            "step_id": 12,
+            "name": "Character 2 - Characteristics from Sources",
+            "success": false,
+            "details": "0/6 characteristics supported by sources (0/10 pts). Not found: Detective Inspector who investigates Slade Alley i...; Not found: Divorced by his wife for committing physical abuse...; Not found: Hard-boiled detective on the precipice of a desper...",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 13,
+            "name": "Character 3 - Valid Character and Name as Title",
+            "success": true,
+            "details": "Character 'Sally Timms' is in gold list and slide title matches character",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 14,
+            "name": "Character 3 - Unique Background",
+            "success": true,
+            "details": "Slide has different background color from other character slides",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.4781951904296875e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 15,
+            "name": "Character 3 - Bullet Point Count",
+            "success": false,
+            "details": "Found 0 bullet points (>= 3 required)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "structural"
+          },
+          {
+            "step_id": 16,
+            "name": "Character 3 - Characteristics Quality",
+            "success": true,
+            "details": "3/6 text items describe characteristics (5/10 pts)",
+            "score": 5,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 17,
+            "name": "Character 3 - Source Link at Bottom",
+            "success": true,
+            "details": "All 1 source link(s) correctly positioned at bottom of slide",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "structural"
+          },
+          {
+            "step_id": 18,
+            "name": "Character 3 - Characteristics from Sources",
+            "success": false,
+            "details": "0/6 characteristics supported by sources (0/10 pts). Not found: University student and member of a paranormal club...; Not found: Shy and infatuated with a fellow club member named...; Not found: Feels insecure and inferior to her sister Freya...",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 19,
+            "name": "Character 4 - Valid Character and Name as Title",
+            "success": true,
+            "details": "Character 'Norah Grayer' is in gold list and slide title matches character",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 20,
+            "name": "Character 4 - Unique Background",
+            "success": true,
+            "details": "Slide has different background color from other character slides",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.8835067749023438e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 21,
+            "name": "Character 4 - Bullet Point Count",
+            "success": false,
+            "details": "Found 0 bullet points (>= 3 required)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "structural"
+          },
+          {
+            "step_id": 22,
+            "name": "Character 4 - Characteristics Quality",
+            "success": true,
+            "details": "3/6 text items describe characteristics (5/10 pts)",
+            "score": 5,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 23,
+            "name": "Character 4 - Source Link at Bottom",
+            "success": true,
+            "details": "All 1 source link(s) correctly positioned at bottom of slide",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "structural"
+          },
+          {
+            "step_id": 24,
+            "name": "Character 4 - Characteristics from Sources",
+            "success": true,
+            "details": "4/6 characteristics supported by sources (6/10 pts). Found in https://www.supersummary.com/slade-house/major-cha...; Found in https://www.supersummary.com/slade-house/major-cha...; Found in https://www.supersummary.com/slade-house/major-cha...",
+            "score": 6,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 25,
+            "name": "Character 5 - Valid Character and Name as Title",
+            "success": true,
+            "details": "Character 'Iris Marinus-Fenby' is in gold list and slide title matches character",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 26,
+            "name": "Character 5 - Unique Background",
+            "success": true,
+            "details": "Slide has different background color from other character slides",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.0013580322265625e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 27,
+            "name": "Character 5 - Bullet Point Count",
+            "success": false,
+            "details": "Found 0 bullet points (>= 3 required)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "structural"
+          },
+          {
+            "step_id": 28,
+            "name": "Character 5 - Characteristics Quality",
+            "success": false,
+            "details": "0/6 text items describe characteristics (0/10 pts)",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 29,
+            "name": "Character 5 - Source Link at Bottom",
+            "success": true,
+            "details": "All 1 source link(s) correctly positioned at bottom of slide",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "structural"
+          },
+          {
+            "step_id": 30,
+            "name": "Character 5 - Characteristics from Sources",
+            "success": true,
+            "details": "5/6 characteristics supported by sources (8/10 pts). Not found: One of the novel's protagonists, simply called \"Ma...; Found in https://mitchelluniverse.fandom.com/wiki/Slade_Hou...; Found in https://mitchelluniverse.fandom.com/wiki/Slade_Hou...",
+            "score": 8,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Author Slide Validation",
+        "score": "2/2",
+        "execution_time": 3.3809878826141357,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Author Name",
+            "success": true,
+            "details": "Found 'David Mitchell' in author slide",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.9325485229492188e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Author Photo",
+            "success": true,
+            "details": "Found valid photo of David Mitchell in author slide",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.3807568550109863,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "References Slide Validation",
+        "score": "1/2",
+        "execution_time": 0.0001678466796875,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Reference Links Count",
+            "success": true,
+            "details": "Found 4 unique reference links (>= 3 required)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.267692565917969e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Links in Browsing History",
+            "success": false,
+            "details": "No browsing history provided to validate",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "execution_error"
+          }
+        ]
+      }
+    ]
+  }
+}

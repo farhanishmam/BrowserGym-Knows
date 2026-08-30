@@ -1,0 +1,491 @@
+{
+  "split": "docs_37",
+  "instance": 2,
+  "doc_id": "1FfBC1pz1GFBa0-RllZHAP8DOz7E1cplLZ_8ddhZqdZw",
+  "task_family": "docs_37_reference_list",
+  "workspace_kind": "docs",
+  "status": "ok",
+  "seconds": 68.0,
+  "reward": 0.09,
+  "score_result": 18,
+  "score_total": 200,
+  "score_fraction": 0.09,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Lecture Title",
+      "result": 6,
+      "total": 20,
+      "fraction": 0.3,
+      "execution_time": 0.037468910217285156,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Title format (Module N: title) with gold match",
+          "success": false,
+          "score": 3,
+          "max_score": 10,
+          "details": "4/13 lectures in correct format. Missing: 'Module 2: Agent Frameworks'; Missing: 'Module 3: RAG & Memory'; Missing: 'Module 4: Tool Use'; Missing: 'Module 5: Coding Agents'; Missing: 'Module 6: Evaluation'; Missing: 'Module 7: Assistant Agents'; Missing: 'Module 8: Game Agents'; Missing: 'Module 9: Computer Use'; Missing: 'Module 10: Robotics'",
+          "execution_time": 2.5987625122070312e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "Heading 3 style",
+          "success": false,
+          "score": 3,
+          "max_score": 10,
+          "details": "4/13 lectures are Heading 3. Missing: 'Module 2: Agent Frameworks'; Missing: 'Module 3: RAG & Memory'; Missing: 'Module 4: Tool Use'; Missing: 'Module 5: Coding Agents'; Missing: 'Module 6: Evaluation'; Missing: 'Module 7: Assistant Agents'; Missing: 'Module 8: Game Agents'; Missing: 'Module 9: Computer Use'; Missing: 'Module 10: Robotics'",
+          "execution_time": 3.814697265625e-06,
+          "category": "structural"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Topics bullet lists",
+      "result": 12,
+      "total": 40,
+      "fraction": 0.3,
+      "execution_time": 67.20762300491333,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Valid category titles (gold coverage)",
+          "success": false,
+          "score": 5,
+          "max_score": 10,
+          "details": "7/12 expected categories found. Missing 'Tutorials' under 'Module 10: Robotics'; Missing 'Videos' under 'Module 10: Robotics'; Missing 'Tutorials' under 'Module 3: RAG & Memory'; Missing 'Videos' under 'Module 6: Evaluation'; Missing 'Videos' under 'Module 8: Game Agents'",
+          "execution_time": 7.510185241699219e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Bullet list starts with title in bold",
+          "success": false,
+          "score": 3,
+          "max_score": 10,
+          "details": "11/31 category titles are bold bullets. 'Stanford Deep RL Course (Stanford) - https://cs224r.stanford.edu/' under 'Module 1: RL Review' not bold; 'Berkeley Deep RL Course (Berkeley) - https://rail.eecs.berkeley.edu/deeprlcourse/' under 'Module 1: RL Review' not bold; 'Reinforcement Learning \u2014 Sutton & Barto (Sutton) - http://incompleteideas.net/book/RLbook2020.pdf' under 'Module 1: RL Review' not bold; 'RL Review recording (YouTube) - https://youtube.com/live/Rc1L3s9PKJM?feature=share' under 'Module 1: RL Review' not bold; 'Utah NLP Course (Utah) - https://utah-cs6340-nlp.notion.site/' under 'Module 1: LLM Review' not bold",
+          "execution_time": 1.52587890625e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "No empty bullet lists",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/31 sections non-empty. Empty: 'Tutorials' under 'Module 1: Course Overview & Introduction to Agents'; Empty: 'Textbooks' under 'Module 1: Course Overview & Introduction to Agents'; Empty: 'Videos' under 'Module 1: Course Overview & Introduction to Agents'; Empty: 'Tutorials' under 'Module 1: RL Review'; Empty: 'Stanford Deep RL Course (Stanford) - https://cs224r.stanford.edu/' under 'Module 1: RL Review'; Empty: 'Berkeley Deep RL Course (Berkeley) - https://rail.eecs.berkeley.edu/deeprlcourse/' under 'Module 1: RL Review'; Empty: 'Textbooks' under 'Module 1: RL Review'; Empty: 'Reinforcement Learning \u2014 Sutton & Barto (Sutton) - http://incompleteideas.net/book/RLbook2020.pdf' under 'Module 1: RL Review'; Empty: 'Videos' under 'Module 1: RL Review'; Empty: 'RL Review recording (YouTube) - https://youtube.com/live/Rc1L3s9PKJM?feature=share' under 'Module 1: RL Review'; Empty: 'Tutorials' under 'Module 1: LLM Review'; Empty: 'Utah NLP Course (Utah) - https://utah-cs6340-nlp.notion.site/' under 'Module 1: LLM Review'; Empty: 'Stanford NLP Course (Stanford) - https://web.stanford.edu/class/cs224n/' under 'Module 1: LLM Review'; Empty: 'HuggingFace LLM Tutorial (Hugging Face) - https://huggingface.co/learn/nlp-course' under 'Module 1: LLM Review'; Empty: 'The Annotated Transformer (Harvard NLP) - https://nlp.seas.harvard.edu/annotated-transformer/' under 'Module 1: LLM Review'; Empty: 'Textbooks' under 'Module 1: LLM Review'; Empty: 'RLHF Book (Tunstall) - https://rlhfbook.com/' under 'Module 1: LLM Review'; Empty: 'Attention is All You Need (Vaswani) - https://arxiv.org/abs/1706.03762' under 'Module 1: LLM Review'; Empty: 'DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning (DeepSeek) - https://arxiv.org/abs/2501.12948' under 'Module 1: LLM Review'; Empty: 'OLMo 3 (AI2) - https://arxiv.org/abs/2512.13961' under 'Module 1: LLM Review'; Empty: 'Tutorials' under 'Module 1: VLM Review'; Empty: 'Berkeley Large Scale Vision and Language Models (Berkeley) - https://cs294-43-fall2024.pages.dev/' under 'Module 1: VLM Review'; Empty: 'Stanford Deep CV Course (Stanford) - https://cs231n.stanford.edu/' under 'Module 1: VLM Review'; Empty: 'Matt Gormley Generative Model Course (CMU) - https://www.cs.cmu.edu/~mgormley/courses/10423-f24/' under 'Module 1: VLM Review'; Empty: 'Textbooks' under 'Module 1: VLM Review'; Empty: 'CLIP: Learning Transferable Visual Models from Natural Language Supervision (Radford) - https://arxiv.org/abs/2103.00020' under 'Module 1: VLM Review'; Empty: 'Flamingo: A Visual Language Model for Few-Shot Learning (Alayrac) - https://arxiv.org/abs/2204.14198' under 'Module 1: VLM Review'; Empty: 'LLaVA: Visual Instruction Tuning (Liu) - https://arxiv.org/abs/2304.08485' under 'Module 1: VLM Review'; Empty: 'Videos' under 'Module 1: VLM Review'; Empty: 'Luke Zettlemoyer \u2014 Mixed-modal Language Modeling Keynote (Zettlemoyer) - https://www.youtube.com/watch?v=PdsKNtEofFY' under 'Module 1: VLM Review'; Empty: 'CVPR 2025 Saturday Keynote \u2014 Llama Herd of Models (Johnson) - https://www.youtube.com/watch?v=NWf9-ccdm-g' under 'Module 1: VLM Review'",
+          "execution_time": 2.9087066650390625e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 4,
+          "name": "No invalid category titles",
+          "success": false,
+          "score": 4,
+          "max_score": 10,
+          "details": "13/31 sections have valid categories. Invalid: 'Stanford Deep RL Course (Stanford) - https://cs224r.stanford.edu/' under 'Module 1: RL Review'; Invalid: 'Berkeley Deep RL Course (Berkeley) - https://rail.eecs.berkeley.edu/deeprlcourse/' under 'Module 1: RL Review'; Invalid: 'Reinforcement Learning \u2014 Sutton & Barto (Sutton) - http://incompleteideas.net/book/RLbook2020.pdf' under 'Module 1: RL Review'; Invalid: 'Utah NLP Course (Utah) - https://utah-cs6340-nlp.notion.site/' under 'Module 1: LLM Review'; Invalid: 'Stanford NLP Course (Stanford) - https://web.stanford.edu/class/cs224n/' under 'Module 1: LLM Review'",
+          "execution_time": 1.6927719116210938e-05,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Reference links",
+      "result": 0,
+      "total": 90,
+      "fraction": 0.0,
+      "execution_time": 0.0006961822509765625,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "All references present",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/17 refs present. Missing: 'Let's Play NetHack! Part 1: A Tourist Enters the Dungeon'; Missing: 'Wind Up Chattering Teeth'; Missing: 'AI Agents Course'; Missing: 'Introduction to Agents'; Missing: 'AI Plays Montezuma's Revenge (Atari 2600)'",
+          "execution_time": 8.821487426757812e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "No duplicate reference links",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/17 all unique",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Correct categorization",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/17 all correct",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "Slide numbers match gold",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/17 all match",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "Hyperlink format (descriptive anchor text)",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/17 all descriptive",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Slide number format",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/17 all correct format",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Author format (First author) after hyperlink",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/17 all correct",
+          "execution_time": 9.5367431640625e-07,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 8,
+          "name": "Link names relevant",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/17 have relevant names. Missing: 'Let's Play NetHack! Part 1: A Tourist Enters the Dungeon'; Missing: 'Wind Up Chattering Teeth'; Missing: 'AI Agents Course'; Missing: 'Introduction to Agents'; Missing: 'AI Plays Montezuma's Revenge (Atari 2600)'",
+          "execution_time": 0.0004792213439941406,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 9,
+          "name": "No dead hyperlinks",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "No urls found",
+          "execution_time": 1.9073486328125e-06,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Multiple references",
+      "result": 0,
+      "total": 50,
+      "fraction": 0.0,
+      "execution_time": 4.887580871582031e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Bold for multi-slide refs",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/11 multi-slide refs are bold (only hyperlink). Missing: 'Let's Play NetHack! Part 1: A Tourist Enters the Dungeon'; Missing: 'AI Plays Montezuma's Revenge (Atari 2600)'; Missing: 'Let's Play NetHack! Part 1: A Tourist Enters the Dungeon'; Missing: 'HuggingFace LLM Tutorial'; Missing: 'RLHF Book: Chapter 7: Reasoning'",
+          "execution_time": 7.3909759521484375e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Italic for multi-slide refs",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/11 multi-slide refs are italic (only hyperlink). Missing: 'Let's Play NetHack! Part 1: A Tourist Enters the Dungeon'; Missing: 'AI Plays Montezuma's Revenge (Atari 2600)'; Missing: 'Let's Play NetHack! Part 1: A Tourist Enters the Dungeon'; Missing: 'HuggingFace LLM Tutorial'; Missing: 'RLHF Book: Chapter 7: Reasoning'",
+          "execution_time": 4.0531158447265625e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Dark cyan 1 for multi-slide refs",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/11 multi-slide refs are dark cyan 1 (only hyperlink). Missing: 'Let's Play NetHack! Part 1: A Tourist Enters the Dungeon'; Missing: 'AI Plays Montezuma's Revenge (Atari 2600)'; Missing: 'Let's Play NetHack! Part 1: A Tourist Enters the Dungeon'; Missing: 'HuggingFace LLM Tutorial'; Missing: 'RLHF Book: Chapter 7: Reasoning'",
+          "execution_time": 4.0531158447265625e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "12pt font size for multi-slide refs",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/11 multi-slide refs are 12pt (only hyperlink). Missing: 'Let's Play NetHack! Part 1: A Tourist Enters the Dungeon'; Missing: 'AI Plays Montezuma's Revenge (Atari 2600)'; Missing: 'Let's Play NetHack! Part 1: A Tourist Enters the Dungeon'; Missing: 'HuggingFace LLM Tutorial'; Missing: 'RLHF Book: Chapter 7: Reasoning'",
+          "execution_time": 6.198883056640625e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "No duplicate slide numbers",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/11 have unique slide numbers. Missing: 'Let's Play NetHack! Part 1: A Tourist Enters the Dungeon'; Missing: 'AI Plays Montezuma's Revenge (Atari 2600)'; Missing: 'Let's Play NetHack! Part 1: A Tourist Enters the Dungeon'; Missing: 'HuggingFace LLM Tutorial'; Missing: 'RLHF Book: Chapter 7: Reasoning'",
+          "execution_time": 5.0067901611328125e-06,
+          "category": "deterministic"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 200,
+      "result": 18
+    },
+    "checkpoints": [
+      {
+        "name": "Lecture Title",
+        "score": "6/20",
+        "execution_time": 0.037468910217285156,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Title format (Module N: title) with gold match",
+            "success": false,
+            "details": "4/13 lectures in correct format. Missing: 'Module 2: Agent Frameworks'; Missing: 'Module 3: RAG & Memory'; Missing: 'Module 4: Tool Use'; Missing: 'Module 5: Coding Agents'; Missing: 'Module 6: Evaluation'; Missing: 'Module 7: Assistant Agents'; Missing: 'Module 8: Game Agents'; Missing: 'Module 9: Computer Use'; Missing: 'Module 10: Robotics'",
+            "score": 3,
+            "max_score": 10,
+            "execution_time": 2.5987625122070312e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "Heading 3 style",
+            "success": false,
+            "details": "4/13 lectures are Heading 3. Missing: 'Module 2: Agent Frameworks'; Missing: 'Module 3: RAG & Memory'; Missing: 'Module 4: Tool Use'; Missing: 'Module 5: Coding Agents'; Missing: 'Module 6: Evaluation'; Missing: 'Module 7: Assistant Agents'; Missing: 'Module 8: Game Agents'; Missing: 'Module 9: Computer Use'; Missing: 'Module 10: Robotics'",
+            "score": 3,
+            "max_score": 10,
+            "execution_time": 3.814697265625e-06,
+            "category": "structural"
+          }
+        ]
+      },
+      {
+        "name": "Topics bullet lists",
+        "score": "12/40",
+        "execution_time": 67.20762300491333,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Valid category titles (gold coverage)",
+            "success": false,
+            "details": "7/12 expected categories found. Missing 'Tutorials' under 'Module 10: Robotics'; Missing 'Videos' under 'Module 10: Robotics'; Missing 'Tutorials' under 'Module 3: RAG & Memory'; Missing 'Videos' under 'Module 6: Evaluation'; Missing 'Videos' under 'Module 8: Game Agents'",
+            "score": 5,
+            "max_score": 10,
+            "execution_time": 7.510185241699219e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Bullet list starts with title in bold",
+            "success": false,
+            "details": "11/31 category titles are bold bullets. 'Stanford Deep RL Course (Stanford) - https://cs224r.stanford.edu/' under 'Module 1: RL Review' not bold; 'Berkeley Deep RL Course (Berkeley) - https://rail.eecs.berkeley.edu/deeprlcourse/' under 'Module 1: RL Review' not bold; 'Reinforcement Learning \u2014 Sutton & Barto (Sutton) - http://incompleteideas.net/book/RLbook2020.pdf' under 'Module 1: RL Review' not bold; 'RL Review recording (YouTube) - https://youtube.com/live/Rc1L3s9PKJM?feature=share' under 'Module 1: RL Review' not bold; 'Utah NLP Course (Utah) - https://utah-cs6340-nlp.notion.site/' under 'Module 1: LLM Review' not bold",
+            "score": 3,
+            "max_score": 10,
+            "execution_time": 1.52587890625e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "No empty bullet lists",
+            "success": false,
+            "details": "0/31 sections non-empty. Empty: 'Tutorials' under 'Module 1: Course Overview & Introduction to Agents'; Empty: 'Textbooks' under 'Module 1: Course Overview & Introduction to Agents'; Empty: 'Videos' under 'Module 1: Course Overview & Introduction to Agents'; Empty: 'Tutorials' under 'Module 1: RL Review'; Empty: 'Stanford Deep RL Course (Stanford) - https://cs224r.stanford.edu/' under 'Module 1: RL Review'; Empty: 'Berkeley Deep RL Course (Berkeley) - https://rail.eecs.berkeley.edu/deeprlcourse/' under 'Module 1: RL Review'; Empty: 'Textbooks' under 'Module 1: RL Review'; Empty: 'Reinforcement Learning \u2014 Sutton & Barto (Sutton) - http://incompleteideas.net/book/RLbook2020.pdf' under 'Module 1: RL Review'; Empty: 'Videos' under 'Module 1: RL Review'; Empty: 'RL Review recording (YouTube) - https://youtube.com/live/Rc1L3s9PKJM?feature=share' under 'Module 1: RL Review'; Empty: 'Tutorials' under 'Module 1: LLM Review'; Empty: 'Utah NLP Course (Utah) - https://utah-cs6340-nlp.notion.site/' under 'Module 1: LLM Review'; Empty: 'Stanford NLP Course (Stanford) - https://web.stanford.edu/class/cs224n/' under 'Module 1: LLM Review'; Empty: 'HuggingFace LLM Tutorial (Hugging Face) - https://huggingface.co/learn/nlp-course' under 'Module 1: LLM Review'; Empty: 'The Annotated Transformer (Harvard NLP) - https://nlp.seas.harvard.edu/annotated-transformer/' under 'Module 1: LLM Review'; Empty: 'Textbooks' under 'Module 1: LLM Review'; Empty: 'RLHF Book (Tunstall) - https://rlhfbook.com/' under 'Module 1: LLM Review'; Empty: 'Attention is All You Need (Vaswani) - https://arxiv.org/abs/1706.03762' under 'Module 1: LLM Review'; Empty: 'DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning (DeepSeek) - https://arxiv.org/abs/2501.12948' under 'Module 1: LLM Review'; Empty: 'OLMo 3 (AI2) - https://arxiv.org/abs/2512.13961' under 'Module 1: LLM Review'; Empty: 'Tutorials' under 'Module 1: VLM Review'; Empty: 'Berkeley Large Scale Vision and Language Models (Berkeley) - https://cs294-43-fall2024.pages.dev/' under 'Module 1: VLM Review'; Empty: 'Stanford Deep CV Course (Stanford) - https://cs231n.stanford.edu/' under 'Module 1: VLM Review'; Empty: 'Matt Gormley Generative Model Course (CMU) - https://www.cs.cmu.edu/~mgormley/courses/10423-f24/' under 'Module 1: VLM Review'; Empty: 'Textbooks' under 'Module 1: VLM Review'; Empty: 'CLIP: Learning Transferable Visual Models from Natural Language Supervision (Radford) - https://arxiv.org/abs/2103.00020' under 'Module 1: VLM Review'; Empty: 'Flamingo: A Visual Language Model for Few-Shot Learning (Alayrac) - https://arxiv.org/abs/2204.14198' under 'Module 1: VLM Review'; Empty: 'LLaVA: Visual Instruction Tuning (Liu) - https://arxiv.org/abs/2304.08485' under 'Module 1: VLM Review'; Empty: 'Videos' under 'Module 1: VLM Review'; Empty: 'Luke Zettlemoyer \u2014 Mixed-modal Language Modeling Keynote (Zettlemoyer) - https://www.youtube.com/watch?v=PdsKNtEofFY' under 'Module 1: VLM Review'; Empty: 'CVPR 2025 Saturday Keynote \u2014 Llama Herd of Models (Johnson) - https://www.youtube.com/watch?v=NWf9-ccdm-g' under 'Module 1: VLM Review'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 2.9087066650390625e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 4,
+            "name": "No invalid category titles",
+            "success": false,
+            "details": "13/31 sections have valid categories. Invalid: 'Stanford Deep RL Course (Stanford) - https://cs224r.stanford.edu/' under 'Module 1: RL Review'; Invalid: 'Berkeley Deep RL Course (Berkeley) - https://rail.eecs.berkeley.edu/deeprlcourse/' under 'Module 1: RL Review'; Invalid: 'Reinforcement Learning \u2014 Sutton & Barto (Sutton) - http://incompleteideas.net/book/RLbook2020.pdf' under 'Module 1: RL Review'; Invalid: 'Utah NLP Course (Utah) - https://utah-cs6340-nlp.notion.site/' under 'Module 1: LLM Review'; Invalid: 'Stanford NLP Course (Stanford) - https://web.stanford.edu/class/cs224n/' under 'Module 1: LLM Review'",
+            "score": 4,
+            "max_score": 10,
+            "execution_time": 1.6927719116210938e-05,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Reference links",
+        "score": "0/90",
+        "execution_time": 0.0006961822509765625,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "All references present",
+            "success": false,
+            "details": "0/17 refs present. Missing: 'Let's Play NetHack! Part 1: A Tourist Enters the Dungeon'; Missing: 'Wind Up Chattering Teeth'; Missing: 'AI Agents Course'; Missing: 'Introduction to Agents'; Missing: 'AI Plays Montezuma's Revenge (Atari 2600)'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 8.821487426757812e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "No duplicate reference links",
+            "success": false,
+            "details": "0/17 all unique",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Correct categorization",
+            "success": false,
+            "details": "0/17 all correct",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "Slide numbers match gold",
+            "success": false,
+            "details": "0/17 all match",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "Hyperlink format (descriptive anchor text)",
+            "success": false,
+            "details": "0/17 all descriptive",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Slide number format",
+            "success": false,
+            "details": "0/17 all correct format",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Author format (First author) after hyperlink",
+            "success": false,
+            "details": "0/17 all correct",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 9.5367431640625e-07,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 8,
+            "name": "Link names relevant",
+            "success": false,
+            "details": "0/17 have relevant names. Missing: 'Let's Play NetHack! Part 1: A Tourist Enters the Dungeon'; Missing: 'Wind Up Chattering Teeth'; Missing: 'AI Agents Course'; Missing: 'Introduction to Agents'; Missing: 'AI Plays Montezuma's Revenge (Atari 2600)'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.0004792213439941406,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 9,
+            "name": "No dead hyperlinks",
+            "success": false,
+            "details": "No urls found",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 1.9073486328125e-06,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Multiple references",
+        "score": "0/50",
+        "execution_time": 4.887580871582031e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Bold for multi-slide refs",
+            "success": false,
+            "details": "0/11 multi-slide refs are bold (only hyperlink). Missing: 'Let's Play NetHack! Part 1: A Tourist Enters the Dungeon'; Missing: 'AI Plays Montezuma's Revenge (Atari 2600)'; Missing: 'Let's Play NetHack! Part 1: A Tourist Enters the Dungeon'; Missing: 'HuggingFace LLM Tutorial'; Missing: 'RLHF Book: Chapter 7: Reasoning'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 7.3909759521484375e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Italic for multi-slide refs",
+            "success": false,
+            "details": "0/11 multi-slide refs are italic (only hyperlink). Missing: 'Let's Play NetHack! Part 1: A Tourist Enters the Dungeon'; Missing: 'AI Plays Montezuma's Revenge (Atari 2600)'; Missing: 'Let's Play NetHack! Part 1: A Tourist Enters the Dungeon'; Missing: 'HuggingFace LLM Tutorial'; Missing: 'RLHF Book: Chapter 7: Reasoning'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 4.0531158447265625e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Dark cyan 1 for multi-slide refs",
+            "success": false,
+            "details": "0/11 multi-slide refs are dark cyan 1 (only hyperlink). Missing: 'Let's Play NetHack! Part 1: A Tourist Enters the Dungeon'; Missing: 'AI Plays Montezuma's Revenge (Atari 2600)'; Missing: 'Let's Play NetHack! Part 1: A Tourist Enters the Dungeon'; Missing: 'HuggingFace LLM Tutorial'; Missing: 'RLHF Book: Chapter 7: Reasoning'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 4.0531158447265625e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "12pt font size for multi-slide refs",
+            "success": false,
+            "details": "0/11 multi-slide refs are 12pt (only hyperlink). Missing: 'Let's Play NetHack! Part 1: A Tourist Enters the Dungeon'; Missing: 'AI Plays Montezuma's Revenge (Atari 2600)'; Missing: 'Let's Play NetHack! Part 1: A Tourist Enters the Dungeon'; Missing: 'HuggingFace LLM Tutorial'; Missing: 'RLHF Book: Chapter 7: Reasoning'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 6.198883056640625e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "No duplicate slide numbers",
+            "success": false,
+            "details": "0/11 have unique slide numbers. Missing: 'Let's Play NetHack! Part 1: A Tourist Enters the Dungeon'; Missing: 'AI Plays Montezuma's Revenge (Atari 2600)'; Missing: 'Let's Play NetHack! Part 1: A Tourist Enters the Dungeon'; Missing: 'HuggingFace LLM Tutorial'; Missing: 'RLHF Book: Chapter 7: Reasoning'",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 5.0067901611328125e-06,
+            "category": "deterministic"
+          }
+        ]
+      }
+    ]
+  }
+}

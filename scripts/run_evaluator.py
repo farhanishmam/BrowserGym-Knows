@@ -146,6 +146,7 @@ def _build_split_map():
         SlidesEventAnnouncementPosterTask,
         SlidesIllustratedBookReportTask,
         SlidesPersonalLookbookPaintColorsTask,
+        SlidesProductComparisonTask,
         SlidesRemoveImagesAddPlaceholdersTask,
         SlidesWikipediaPhotosTask,
     )
@@ -170,6 +171,7 @@ def _build_split_map():
         "slides_29": SlidesBuyCarPresTask,
         "slides_30": SlidesWikipediaPhotosTask,
         "slides_39": SlidesPersonalLookbookPaintColorsTask,
+        "slides_42": SlidesProductComparisonTask,
         "slides_51": SlidesEventAnnouncementPosterTask,
     }
 

@@ -1,0 +1,729 @@
+{
+  "split": "sheets_7",
+  "instance": 1,
+  "doc_id": "1VWEFiV73NktB_HxD2YWy6_vf2YOa08Q5qnxvDllJ_hA",
+  "client_doc_id": null,
+  "task_family": "sheets_7_running_analysis",
+  "workspace_kind": "sheets",
+  "status": "ok",
+  "seconds": 14.4,
+  "reward": 0.6724137931034483,
+  "score_result": 39,
+  "score_total": 58,
+  "score_fraction": 0.6724137931034483,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Data Table Structure",
+      "result": 3,
+      "total": 4,
+      "fraction": 0.75,
+      "execution_time": 2.7906129360198975,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Activity Date Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column: 'Date'",
+          "execution_time": 0.9298213322957357,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Distance Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column: 'Distance (km)'",
+          "execution_time": 0.9298213322957357,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Average Running Speed Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column: 'Pace (min/mi)'",
+          "execution_time": 0.9298213322957357,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Content Visibility",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Truncated cells: Row 1, Col 11: 'Avg Male Age 25 (5k) Baseline...'; Row 3, Col 9: 'Kipchoge Berlin 2022 (2:01:09)...'; Row 4, Col 9: 'Kipchoge Berlin 2018 (2:01:39)...'; Row 5, Col 9: 'Kipchoge Tokyo 2022 (2:02:40)...'; Row 15, Col 2: 'Carrera a la hora del almuerzo...' (+5 more)",
+          "execution_time": 0.0011010169982910156,
+          "category": "spatial"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Data Table Content Accuracy",
+      "result": 18,
+      "total": 30,
+      "fraction": 0.6,
+      "execution_time": 0.02516007423400879,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Date Match",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "109/109 dates match (100%), 10/10 pts",
+          "execution_time": 0.0037833849589029946,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Distance Match",
+          "success": false,
+          "score": 8,
+          "max_score": 10,
+          "details": "97/109 distances match (89%) (miles), 8/10 pts",
+          "execution_time": 0.0037833849589029946,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Speed Match",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/109 speeds match (0%), 0/10 pts",
+          "execution_time": 0.0037833849589029946,
+          "category": "fuzzy_match"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Speed Over Time Plot",
+      "result": 12,
+      "total": 13,
+      "fraction": 0.9230769230769231,
+      "execution_time": 4.616245985031128,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "X-Axis Date Label",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "X-axis label: 'Date'",
+          "execution_time": 0.4919165372848511,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Y-Axis Speed Label",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Y-axis label: 'Pace (min/mi)'",
+          "execution_time": 0.4919165372848511,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Chart Title",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Chart title: 'Average Running Pace Over Time'",
+          "execution_time": 0.4919165372848511,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "No Chart Overlap",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Chart does not overlap with table or other charts",
+          "execution_time": 4.9114227294921875e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 5,
+          "name": "Speed Data Series",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Main series (index 0) uses 'Pace (min/mi)' (column 5)",
+          "execution_time": 0.00011301040649414062,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Circular Points",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Scatter chart with circle points",
+          "execution_time": 7.152557373046875e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Male 5K Display",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Label: 'Avg Male Age 25 (5k) Baseline' OK, but line style is SOLID (series index 1)",
+          "execution_time": 4.57763671875e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "Male 5K Data",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Constant baseline at 7.25 (within range [7.1, 10.0])",
+          "execution_time": 0.00030684471130371094,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 9,
+          "name": "Kipchoge Display",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Label: 'Kipchoge Top 3 Avg Baseline', Style: SOLID (series index 2)",
+          "execution_time": 1.5020370483398438e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 10,
+          "name": "Kipchoge Data",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Constant baseline at 4.65 (within range [4.6, 4.65])",
+          "execution_time": 0.00020694732666015625,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 11,
+          "name": "Baselines Distinguishable",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Male 5K: SOLID, Kipchoge: SOLID, Main: SOLID",
+          "execution_time": 9.059906005859375e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 12,
+          "name": "Source URLs Valid",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 2 accessible source URL(s)",
+          "execution_time": 0.4695310592651367,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 13,
+          "name": "Chart on Same Tab",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Chart is on the same tab as the data table",
+          "execution_time": 0,
+          "category": "structural"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Cumulative Distance Plot",
+      "result": 6,
+      "total": 7,
+      "fraction": 0.8571428571428571,
+      "execution_time": 5.276540040969849,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "X-Axis Date Label",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "X-axis label 'None' does not match date keywords",
+          "execution_time": 0.9113383293151855,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Y-Axis Distance Label",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Y-axis label: 'Cumulative Distance (mi)'",
+          "execution_time": 0.9113383293151855,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Chart Title",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Chart title: 'Cumulative Distance Run Over Time'",
+          "execution_time": 0.9113383293151855,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "No Chart Overlap",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Chart does not overlap with table or other charts",
+          "execution_time": 5.2928924560546875e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 5,
+          "name": "Cumulative Data",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Cumulative data valid: 109/109 values match (100%), final value 533.9 miles (expected 533.9)",
+          "execution_time": 0.004244089126586914,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 6,
+          "name": "Line Plot",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Chart is a LINE chart (line plot)",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Chart on Same Tab",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Chart is on the same tab as the data table",
+          "execution_time": 0,
+          "category": "structural"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Website Visit Validation",
+      "result": 0,
+      "total": 4,
+      "fraction": 0.0,
+      "execution_time": 1.3828277587890625e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Male 5K URL Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Kipchoge URL Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "Male 5K Content Valid",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "Kipchoge Content Valid",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 58,
+      "result": 39
+    },
+    "checkpoints": [
+      {
+        "name": "Data Table Structure",
+        "score": "3/4",
+        "execution_time": 2.7906129360198975,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Activity Date Column",
+            "success": true,
+            "details": "Found column: 'Date'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.9298213322957357,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Distance Column",
+            "success": true,
+            "details": "Found column: 'Distance (km)'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.9298213322957357,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Average Running Speed Column",
+            "success": true,
+            "details": "Found column: 'Pace (min/mi)'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.9298213322957357,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Content Visibility",
+            "success": false,
+            "details": "Truncated cells: Row 1, Col 11: 'Avg Male Age 25 (5k) Baseline...'; Row 3, Col 9: 'Kipchoge Berlin 2022 (2:01:09)...'; Row 4, Col 9: 'Kipchoge Berlin 2018 (2:01:39)...'; Row 5, Col 9: 'Kipchoge Tokyo 2022 (2:02:40)...'; Row 15, Col 2: 'Carrera a la hora del almuerzo...' (+5 more)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0011010169982910156,
+            "category": "spatial"
+          }
+        ]
+      },
+      {
+        "name": "Data Table Content Accuracy",
+        "score": "18/30",
+        "execution_time": 0.02516007423400879,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Date Match",
+            "success": true,
+            "details": "109/109 dates match (100%), 10/10 pts",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0.0037833849589029946,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Distance Match",
+            "success": false,
+            "details": "97/109 distances match (89%) (miles), 8/10 pts",
+            "score": 8,
+            "max_score": 10,
+            "execution_time": 0.0037833849589029946,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Speed Match",
+            "success": false,
+            "details": "0/109 speeds match (0%), 0/10 pts",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.0037833849589029946,
+            "category": "fuzzy_match"
+          }
+        ]
+      },
+      {
+        "name": "Speed Over Time Plot",
+        "score": "12/13",
+        "execution_time": 4.616245985031128,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "X-Axis Date Label",
+            "success": true,
+            "details": "X-axis label: 'Date'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.4919165372848511,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Y-Axis Speed Label",
+            "success": true,
+            "details": "Y-axis label: 'Pace (min/mi)'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.4919165372848511,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Chart Title",
+            "success": true,
+            "details": "Chart title: 'Average Running Pace Over Time'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.4919165372848511,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "No Chart Overlap",
+            "success": true,
+            "details": "Chart does not overlap with table or other charts",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.9114227294921875e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 5,
+            "name": "Speed Data Series",
+            "success": true,
+            "details": "Main series (index 0) uses 'Pace (min/mi)' (column 5)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.00011301040649414062,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Circular Points",
+            "success": true,
+            "details": "Scatter chart with circle points",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.152557373046875e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Male 5K Display",
+            "success": false,
+            "details": "Label: 'Avg Male Age 25 (5k) Baseline' OK, but line style is SOLID (series index 1)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.57763671875e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "Male 5K Data",
+            "success": true,
+            "details": "Constant baseline at 7.25 (within range [7.1, 10.0])",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.00030684471130371094,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 9,
+            "name": "Kipchoge Display",
+            "success": true,
+            "details": "Label: 'Kipchoge Top 3 Avg Baseline', Style: SOLID (series index 2)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.5020370483398438e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 10,
+            "name": "Kipchoge Data",
+            "success": true,
+            "details": "Constant baseline at 4.65 (within range [4.6, 4.65])",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.00020694732666015625,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 11,
+            "name": "Baselines Distinguishable",
+            "success": true,
+            "details": "Male 5K: SOLID, Kipchoge: SOLID, Main: SOLID",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.059906005859375e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 12,
+            "name": "Source URLs Valid",
+            "success": true,
+            "details": "Found 2 accessible source URL(s)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.4695310592651367,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 13,
+            "name": "Chart on Same Tab",
+            "success": true,
+            "details": "Chart is on the same tab as the data table",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "structural"
+          }
+        ]
+      },
+      {
+        "name": "Cumulative Distance Plot",
+        "score": "6/7",
+        "execution_time": 5.276540040969849,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "X-Axis Date Label",
+            "success": false,
+            "details": "X-axis label 'None' does not match date keywords",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.9113383293151855,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Y-Axis Distance Label",
+            "success": true,
+            "details": "Y-axis label: 'Cumulative Distance (mi)'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.9113383293151855,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Chart Title",
+            "success": true,
+            "details": "Chart title: 'Cumulative Distance Run Over Time'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.9113383293151855,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "No Chart Overlap",
+            "success": true,
+            "details": "Chart does not overlap with table or other charts",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.2928924560546875e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 5,
+            "name": "Cumulative Data",
+            "success": true,
+            "details": "Cumulative data valid: 109/109 values match (100%), final value 533.9 miles (expected 533.9)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.004244089126586914,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 6,
+            "name": "Line Plot",
+            "success": true,
+            "details": "Chart is a LINE chart (line plot)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Chart on Same Tab",
+            "success": true,
+            "details": "Chart is on the same tab as the data table",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "structural"
+          }
+        ]
+      },
+      {
+        "name": "Website Visit Validation",
+        "score": "0/4",
+        "execution_time": 1.3828277587890625e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Male 5K URL Visited",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Kipchoge URL Visited",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "Male 5K Content Valid",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "Kipchoge Content Valid",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      }
+    ]
+  }
+}

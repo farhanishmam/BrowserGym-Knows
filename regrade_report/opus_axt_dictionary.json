@@ -1,0 +1,5432 @@
+{
+  "opus_axt": {
+    "label": "Opus-AXT",
+    "obs": "final_axt",
+    "model": "claude",
+    "n_trials": 99,
+    "n_scored": 98,
+    "mean_score_fraction": 0.200837732023728,
+    "tasks": {
+      "Docs-1": {
+        "instance_1": {
+          "task": "Docs-1",
+          "family": "docs",
+          "task_num": 1,
+          "split": "1_docs",
+          "instance": 1,
+          "exp_dir": "final_axt/claude/1_docs/2026-04-25_07-14-40_GenericAgent-claude-opus-4-7_axt_on_knows.docs_1_formal_letter.1_28",
+          "doc_id": "1HqSHll1nTKAmYYoWSt7M-lPkxTIcdMlWOecvryi7j9M",
+          "doc_url": "https://docs.google.com/document/d/1HqSHll1nTKAmYYoWSt7M-lPkxTIcdMlWOecvryi7j9M/edit",
+          "regrade_status": "ok",
+          "score_result": 6,
+          "score_total": 10,
+          "score_fraction": 0.6,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Contact Information",
+              "result": 3,
+              "max_points": 6,
+              "fraction": 0.5
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Logo Image",
+              "result": 1,
+              "max_points": 2,
+              "fraction": 0.5
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Signature Image",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Docs-1",
+          "family": "docs",
+          "task_num": 1,
+          "split": "1_docs",
+          "instance": 2,
+          "exp_dir": "final_axt/claude/1_docs/2026-04-25_07-14-40_GenericAgent-claude-opus-4-7_axt_on_knows.docs_1_formal_letter.2_14",
+          "doc_id": "1x2Q47g99KH3as24BMTHP2NgAfPZ9pFJlTw80Hpn8A20",
+          "doc_url": "https://docs.google.com/document/d/1x2Q47g99KH3as24BMTHP2NgAfPZ9pFJlTw80Hpn8A20/edit",
+          "regrade_status": "ok",
+          "score_result": 8,
+          "score_total": 10,
+          "score_fraction": 0.8,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Contact Information",
+              "result": 6,
+              "max_points": 6,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Logo Image",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Signature Image",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Docs-1",
+          "family": "docs",
+          "task_num": 1,
+          "split": "1_docs",
+          "instance": 3,
+          "exp_dir": "final_axt/claude/1_docs/2026-04-25_07-14-40_GenericAgent-claude-opus-4-7_axt_on_knows.docs_1_formal_letter.3_7",
+          "doc_id": "1fzi4tid6m__Rl0I0K3WSS9gWM6hudLLgy2xGuPpCcCA",
+          "doc_url": "https://docs.google.com/document/d/1fzi4tid6m__Rl0I0K3WSS9gWM6hudLLgy2xGuPpCcCA/edit",
+          "regrade_status": "ok",
+          "score_result": 6,
+          "score_total": 12,
+          "score_fraction": 0.5,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Contact Information",
+              "result": 6,
+              "max_points": 8,
+              "fraction": 0.75
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Logo Image",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Signature Image",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Docs-1",
+          "family": "docs",
+          "task_num": 1,
+          "split": "1_docs",
+          "instance": 4,
+          "exp_dir": "final_axt/claude/1_docs/2026-04-25_07-14-40_GenericAgent-claude-opus-4-7_axt_on_knows.docs_1_formal_letter.4_20",
+          "doc_id": "1V-vj3JdVciyQvDfyj47IDnZp2zZLD6H6snOtupBKhxQ",
+          "doc_url": "https://docs.google.com/document/d/1V-vj3JdVciyQvDfyj47IDnZp2zZLD6H6snOtupBKhxQ/edit",
+          "regrade_status": "ok",
+          "score_result": 2,
+          "score_total": 12,
+          "score_fraction": 0.16666666666666666,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Contact Information",
+              "result": 0,
+              "max_points": 8,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Logo Image",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Signature Image",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Docs-1",
+          "family": "docs",
+          "task_num": 1,
+          "split": "1_docs",
+          "instance": 5,
+          "exp_dir": "final_axt/claude/1_docs/2026-04-25_07-14-40_GenericAgent-claude-opus-4-7_axt_on_knows.docs_1_formal_letter.5_18",
+          "doc_id": "1iCixKI8Gf9F6jER0YqwoGUo5GwmvCnxnHnqvg7NPgSY",
+          "doc_url": "https://docs.google.com/document/d/1iCixKI8Gf9F6jER0YqwoGUo5GwmvCnxnHnqvg7NPgSY/edit",
+          "regrade_status": "ok",
+          "score_result": 8,
+          "score_total": 12,
+          "score_fraction": 0.6666666666666666,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Contact Information",
+              "result": 6,
+              "max_points": 8,
+              "fraction": 0.75
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Logo Image",
+              "result": 1,
+              "max_points": 2,
+              "fraction": 0.5
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Signature Image",
+              "result": 1,
+              "max_points": 2,
+              "fraction": 0.5
+            }
+          ]
+        }
+      },
+      "Docs-5": {
+        "instance_1": {
+          "task": "Docs-5",
+          "family": "docs",
+          "split": "5_docs",
+          "instance": 1,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 31,
+          "score_total": 37,
+          "score_fraction": 0.8378378378378378,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Paper Research and Documentation",
+              "result": 1,
+              "max_points": 2,
+              "fraction": 0.5,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Paper Requirements Validation",
+              "result": 6,
+              "max_points": 10,
+              "fraction": 0.6,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Document Structure Validation",
+              "result": 20,
+              "max_points": 20,
+              "fraction": 1.0,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Domain Relevance Validation",
+              "result": 4,
+              "max_points": 5,
+              "fraction": 0.8,
+              "steps": []
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Docs-5",
+          "family": "docs",
+          "split": "5_docs",
+          "instance": 2,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 32,
+          "score_total": 37,
+          "score_fraction": 0.8648648648648649,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Paper Research and Documentation",
+              "result": 1,
+              "max_points": 2,
+              "fraction": 0.5,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Paper Requirements Validation",
+              "result": 6,
+              "max_points": 10,
+              "fraction": 0.6,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Document Structure Validation",
+              "result": 20,
+              "max_points": 20,
+              "fraction": 1.0,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Domain Relevance Validation",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0,
+              "steps": []
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Docs-5",
+          "family": "docs",
+          "split": "5_docs",
+          "instance": 3,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 35,
+          "score_total": 37,
+          "score_fraction": 0.9459459459459459,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Paper Research and Documentation",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Paper Requirements Validation",
+              "result": 8,
+              "max_points": 10,
+              "fraction": 0.8,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Document Structure Validation",
+              "result": 20,
+              "max_points": 20,
+              "fraction": 1.0,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Domain Relevance Validation",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0,
+              "steps": []
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Docs-5",
+          "family": "docs",
+          "split": "5_docs",
+          "instance": 4,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 18,
+          "score_total": 37,
+          "score_fraction": 0.4864864864864865,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Paper Research and Documentation",
+              "result": 1,
+              "max_points": 2,
+              "fraction": 0.5,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Paper Requirements Validation",
+              "result": 5,
+              "max_points": 10,
+              "fraction": 0.5,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Document Structure Validation",
+              "result": 9,
+              "max_points": 20,
+              "fraction": 0.45,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Domain Relevance Validation",
+              "result": 3,
+              "max_points": 5,
+              "fraction": 0.6,
+              "steps": []
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Docs-5",
+          "family": "docs",
+          "split": null,
+          "instance": 5,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 31,
+          "score_total": 37,
+          "score_fraction": 0.8378378378378378,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Paper Research and Documentation",
+              "result": 1,
+              "max_points": 2,
+              "fraction": 0.5,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Paper Requirements Validation",
+              "result": 5,
+              "max_points": 10,
+              "fraction": 0.5,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Document Structure Validation",
+              "result": 20,
+              "max_points": 20,
+              "fraction": 1.0,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Domain Relevance Validation",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0,
+              "steps": []
+            }
+          ]
+        }
+      },
+      "Docs-11": {
+        "instance_1": {
+          "task": "Docs-11",
+          "family": "docs",
+          "task_num": 11,
+          "split": "11_docs",
+          "instance": 1,
+          "exp_dir": "final_axt/claude/11_docs/2026-05-21_17-08-48_GenericAgent-claude-opus-4-7_axt_on_knows.docs_11_personal_recipe_ocr.1_28",
+          "doc_id": "1SYMYxpTtOMdIUjeYityFpyIIlFY796YHhtm3sLWQ7wc",
+          "doc_url": "https://docs.google.com/document/d/1SYMYxpTtOMdIUjeYityFpyIIlFY796YHhtm3sLWQ7wc/edit",
+          "regrade_status": "ok",
+          "score_result": 12,
+          "score_total": 53,
+          "score_fraction": 0.22641509433962265,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Original Recipe Page",
+              "result": 2,
+              "max_points": 10,
+              "fraction": 0.2
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Additional Recipe Pages Formatting",
+              "result": 10,
+              "max_points": 24,
+              "fraction": 0.4166666666666667
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Additional Recipe Pages Content",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Websites Visited Check",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Docs-11",
+          "family": "docs",
+          "task_num": 11,
+          "split": "11_docs",
+          "instance": 2,
+          "exp_dir": "final_axt/claude/11_docs/2026-05-21_17-08-48_GenericAgent-claude-opus-4-7_axt_on_knows.docs_11_personal_recipe_ocr.2_14",
+          "doc_id": "1HD3GNLRC4SMEbq06iIUMF-mCFQ5YHDS4j1WiyjoFzcU",
+          "doc_url": "https://docs.google.com/document/d/1HD3GNLRC4SMEbq06iIUMF-mCFQ5YHDS4j1WiyjoFzcU/edit",
+          "regrade_status": "ok",
+          "score_result": 2,
+          "score_total": 53,
+          "score_fraction": 0.03773584905660377,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Original Recipe Page",
+              "result": 2,
+              "max_points": 10,
+              "fraction": 0.2
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Additional Recipe Pages Formatting",
+              "result": 0,
+              "max_points": 24,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Additional Recipe Pages Content",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Websites Visited Check",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Docs-11",
+          "family": "docs",
+          "task_num": 11,
+          "split": "11_docs",
+          "instance": 3,
+          "exp_dir": "final_axt/claude/11_docs/2026-05-21_21-07-37_GenericAgent-claude-opus-4-7_axt_on_knows.docs_11_personal_recipe_ocr.3_7",
+          "doc_id": "1M-ipJCLLwlik3P_6m88lW9PFtqTpG8qqEIydblTSo5Y",
+          "doc_url": "https://docs.google.com/document/d/1M-ipJCLLwlik3P_6m88lW9PFtqTpG8qqEIydblTSo5Y/edit",
+          "regrade_status": "ok",
+          "score_result": 23,
+          "score_total": 61,
+          "score_fraction": 0.3770491803278688,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Original Recipe Page",
+              "result": 3,
+              "max_points": 10,
+              "fraction": 0.3
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Additional Recipe Pages Formatting",
+              "result": 19,
+              "max_points": 32,
+              "fraction": 0.59375
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Additional Recipe Pages Content",
+              "result": 1,
+              "max_points": 15,
+              "fraction": 0.06666666666666667
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Websites Visited Check",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Docs-11",
+          "family": "docs",
+          "task_num": 11,
+          "split": "11_docs",
+          "instance": 4,
+          "exp_dir": "final_axt/claude/11_docs/2026-05-21_21-07-37_GenericAgent-claude-opus-4-7_axt_on_knows.docs_11_personal_recipe_ocr.4_20",
+          "doc_id": "1tDaEyKbFs8Gy8R9CHuDnNL3FvJ7HIYbwEaQn7D0a1zU",
+          "doc_url": "https://docs.google.com/document/d/1tDaEyKbFs8Gy8R9CHuDnNL3FvJ7HIYbwEaQn7D0a1zU/edit",
+          "regrade_status": "ok",
+          "score_result": 16,
+          "score_total": 53,
+          "score_fraction": 0.3018867924528302,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Original Recipe Page",
+              "result": 4,
+              "max_points": 10,
+              "fraction": 0.4
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Additional Recipe Pages Formatting",
+              "result": 12,
+              "max_points": 24,
+              "fraction": 0.5
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Additional Recipe Pages Content",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Websites Visited Check",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Docs-11",
+          "family": "docs",
+          "task_num": 11,
+          "split": "11_docs",
+          "instance": 5,
+          "exp_dir": "final_axt/claude/11_docs/2026-05-21_17-08-48_GenericAgent-claude-opus-4-7_axt_on_knows.docs_11_personal_recipe_ocr.5_18",
+          "doc_id": "1CkD3HS4n8VCAXcfwbB3A8XOdc61hMHOxzY86gRfOZmc",
+          "doc_url": "https://docs.google.com/document/d/1CkD3HS4n8VCAXcfwbB3A8XOdc61hMHOxzY86gRfOZmc/edit",
+          "regrade_status": "ok",
+          "score_result": 30,
+          "score_total": 81,
+          "score_fraction": 0.37037037037037035,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Original Recipe Page",
+              "result": 4,
+              "max_points": 10,
+              "fraction": 0.4
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Additional Recipe Pages Formatting",
+              "result": 23,
+              "max_points": 40,
+              "fraction": 0.575
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Additional Recipe Pages Content",
+              "result": 3,
+              "max_points": 25,
+              "fraction": 0.12
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Websites Visited Check",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "Docs-31": {
+        "instance_1": {
+          "task": "Docs-31",
+          "family": "docs",
+          "task_num": 31,
+          "split": "31_docs",
+          "instance": 1,
+          "exp_dir": "final_axt/claude/31_docs/2026-05-24_00-25-45_GenericAgent-claude-opus-4-7_axt_on_knows.docs_31_education_lesson_plan.1_28",
+          "doc_id": "18oroGVFzoPl2R-80g-xpC4t95S-84a7LX_WWghJBaIs",
+          "doc_url": "https://docs.google.com/document/d/18oroGVFzoPl2R-80g-xpC4t95S-84a7LX_WWghJBaIs/edit",
+          "regrade_status": "ok",
+          "score_result": 32,
+          "score_total": 145,
+          "score_fraction": 0.2206896551724138,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Related Topics",
+              "result": 10,
+              "max_points": 15,
+              "fraction": 0.6666666666666666
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Website URLs Match",
+              "result": 5,
+              "max_points": 45,
+              "fraction": 0.1111111111111111
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Facts are Valid",
+              "result": 0,
+              "max_points": 35,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Color-Coded Summary Facts",
+              "result": 2,
+              "max_points": 20,
+              "fraction": 0.1
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Topic Images",
+              "result": 5,
+              "max_points": 20,
+              "fraction": 0.25
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Lesson Summary",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Docs-31",
+          "family": "docs",
+          "task_num": 31,
+          "split": "31_docs",
+          "instance": 2,
+          "exp_dir": "final_axt/claude/31_docs/2026-05-24_08-13-37_GenericAgent-claude-opus-4-7_axt_on_knows.docs_31_education_lesson_plan.2_14",
+          "doc_id": "1TSD7T8CIh8uEqj_OnuKofDdayFWSLzXoKrVcLWHMHxY",
+          "doc_url": "https://docs.google.com/document/d/1TSD7T8CIh8uEqj_OnuKofDdayFWSLzXoKrVcLWHMHxY/edit",
+          "regrade_status": "ok",
+          "score_result": 29,
+          "score_total": 145,
+          "score_fraction": 0.2,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Related Topics",
+              "result": 9,
+              "max_points": 15,
+              "fraction": 0.6
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Website URLs Match",
+              "result": 5,
+              "max_points": 45,
+              "fraction": 0.1111111111111111
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Facts are Valid",
+              "result": 0,
+              "max_points": 35,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Color-Coded Summary Facts",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Topic Images",
+              "result": 5,
+              "max_points": 20,
+              "fraction": 0.25
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Lesson Summary",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Docs-31",
+          "family": "docs",
+          "task_num": 31,
+          "split": "31_docs",
+          "instance": 3,
+          "exp_dir": "final_axt/claude/31_docs/2026-05-24_08-13-37_GenericAgent-claude-opus-4-7_axt_on_knows.docs_31_education_lesson_plan.3_7",
+          "doc_id": "1eJRpH_b8CC1FqC7BXszwncn5zHy-sgw9ThP8e-CM908",
+          "doc_url": "https://docs.google.com/document/d/1eJRpH_b8CC1FqC7BXszwncn5zHy-sgw9ThP8e-CM908/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 145,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Related Topics",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Website URLs Match",
+              "result": 0,
+              "max_points": 45,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Facts are Valid",
+              "result": 0,
+              "max_points": 35,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Color-Coded Summary Facts",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Topic Images",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Lesson Summary",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Docs-31",
+          "family": "docs",
+          "task_num": 31,
+          "split": "31_docs",
+          "instance": 4,
+          "exp_dir": "final_axt/claude/31_docs/2026-05-24_08-13-37_GenericAgent-claude-opus-4-7_axt_on_knows.docs_31_education_lesson_plan.4_20",
+          "doc_id": "1APCK8PN7DyXmwpRosocn8y55Gi7m_gAF9c5DeT4frUU",
+          "doc_url": "https://docs.google.com/document/d/1APCK8PN7DyXmwpRosocn8y55Gi7m_gAF9c5DeT4frUU/edit",
+          "regrade_status": "ok",
+          "score_result": 80,
+          "score_total": 145,
+          "score_fraction": 0.5517241379310345,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Related Topics",
+              "result": 15,
+              "max_points": 15,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Website URLs Match",
+              "result": 34,
+              "max_points": 45,
+              "fraction": 0.7555555555555555
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Facts are Valid",
+              "result": 30,
+              "max_points": 35,
+              "fraction": 0.8571428571428571
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Color-Coded Summary Facts",
+              "result": 1,
+              "max_points": 20,
+              "fraction": 0.05
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Topic Images",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Lesson Summary",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Docs-31",
+          "family": "docs",
+          "task_num": 31,
+          "split": "31_docs",
+          "instance": 5,
+          "exp_dir": "final_axt/claude/31_docs/2026-05-24_08-13-37_GenericAgent-claude-opus-4-7_axt_on_knows.docs_31_education_lesson_plan.5_18",
+          "doc_id": "1RkSzThhovYRQEixW-wNIkGvg1kNSJQVVgeZJhewMsdU",
+          "doc_url": "https://docs.google.com/document/d/1RkSzThhovYRQEixW-wNIkGvg1kNSJQVVgeZJhewMsdU/edit",
+          "regrade_status": "ok",
+          "score_result": 72,
+          "score_total": 145,
+          "score_fraction": 0.496551724137931,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Related Topics",
+              "result": 8,
+              "max_points": 15,
+              "fraction": 0.5333333333333333
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Website URLs Match",
+              "result": 29,
+              "max_points": 45,
+              "fraction": 0.6444444444444445
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Facts are Valid",
+              "result": 35,
+              "max_points": 35,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Color-Coded Summary Facts",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Topic Images",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Lesson Summary",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "Docs-37": {
+        "instance_1": {
+          "task": "Docs-37",
+          "family": "docs",
+          "split": "37_docs",
+          "instance": 1,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 0,
+          "score_total": 180,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Lecture Title",
+              "result": 0,
+              "max_points": 30,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Topics bullet lists",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Reference links",
+              "result": 0,
+              "max_points": 80,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Multiple references",
+              "result": 0,
+              "max_points": 30,
+              "fraction": 0.0,
+              "steps": []
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Docs-37",
+          "family": "docs",
+          "split": null,
+          "instance": 2,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 41,
+          "score_total": 200,
+          "score_fraction": 0.205,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Lecture Title",
+              "result": 19,
+              "max_points": 20,
+              "fraction": 0.95,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Topics bullet lists",
+              "result": 22,
+              "max_points": 40,
+              "fraction": 0.55,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Reference links",
+              "result": 0,
+              "max_points": 90,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Multiple references",
+              "result": 0,
+              "max_points": 50,
+              "fraction": 0.0,
+              "steps": []
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Docs-37",
+          "family": "docs",
+          "split": null,
+          "instance": 3,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 7,
+          "score_total": 200,
+          "score_fraction": 0.035,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Lecture Title",
+              "result": 2,
+              "max_points": 20,
+              "fraction": 0.1,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Topics bullet lists",
+              "result": 5,
+              "max_points": 40,
+              "fraction": 0.125,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Reference links",
+              "result": 0,
+              "max_points": 100,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Multiple references",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0,
+              "steps": []
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Docs-37",
+          "family": "docs",
+          "split": null,
+          "instance": 4,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 46,
+          "score_total": 190,
+          "score_fraction": 0.24210526315789474,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Lecture Title",
+              "result": 20,
+              "max_points": 20,
+              "fraction": 1.0,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Topics bullet lists",
+              "result": 17,
+              "max_points": 40,
+              "fraction": 0.425,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Reference links",
+              "result": 9,
+              "max_points": 90,
+              "fraction": 0.1,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Multiple references",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0,
+              "steps": []
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Docs-37",
+          "family": "docs",
+          "split": null,
+          "instance": 5,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 47,
+          "score_total": 190,
+          "score_fraction": 0.24736842105263157,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Lecture Title",
+              "result": 15,
+              "max_points": 20,
+              "fraction": 0.75,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Topics bullet lists",
+              "result": 12,
+              "max_points": 40,
+              "fraction": 0.3,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Reference links",
+              "result": 20,
+              "max_points": 90,
+              "fraction": 0.2222222222222222,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Multiple references",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0,
+              "steps": []
+            }
+          ]
+        }
+      },
+      "Sheets-2": {
+        "instance_1": {
+          "task": "Sheets-2",
+          "family": "sheets",
+          "task_num": 2,
+          "split": "2_sheets",
+          "instance": 1,
+          "exp_dir": "final_axt/claude/2_sheets/2026-04-26_22-44-13_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_2_personal_recipe.1_28",
+          "doc_id": "1MMDkdOm3E7hDxHtlwsJ7bM_89O9p9vgFuQqOd1KdCvo",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1MMDkdOm3E7hDxHtlwsJ7bM_89O9p9vgFuQqOd1KdCvo/edit",
+          "regrade_status": "ok",
+          "score_result": 2,
+          "score_total": 127,
+          "score_fraction": 0.015748031496062992,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure & Column Layout",
+              "result": 0,
+              "max_points": 16,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Group Headers & Formatting",
+              "result": 2,
+              "max_points": 6,
+              "fraction": 0.3333333333333333
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Formatting",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Ingredients Present",
+              "result": 0,
+              "max_points": 8,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "USDA Links Validation",
+              "result": 0,
+              "max_points": 7,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Nutrient Values Accuracy",
+              "result": 0,
+              "max_points": 77,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Bold Formatting for >10% DV",
+              "result": 0,
+              "max_points": 1,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP8",
+              "index": 8,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 8,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Sheets-2",
+          "family": "sheets",
+          "task_num": 2,
+          "split": "2_sheets",
+          "instance": 2,
+          "exp_dir": "final_axt/claude/2_sheets/2026-04-26_22-44-13_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_2_personal_recipe.2_14",
+          "doc_id": "1s-zIPTW597-L7FodfM5ci5di8lKDMV9pz1bnkx1YgZM",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1s-zIPTW597-L7FodfM5ci5di8lKDMV9pz1bnkx1YgZM/edit",
+          "regrade_status": "ok",
+          "score_result": 12,
+          "score_total": 99,
+          "score_fraction": 0.12121212121212122,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure & Column Layout",
+              "result": 0,
+              "max_points": 16,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Group Headers & Formatting",
+              "result": 6,
+              "max_points": 6,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Formatting",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Ingredients Present",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "USDA Links Validation",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Nutrient Values Accuracy",
+              "result": 0,
+              "max_points": 55,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Bold Formatting for >10% DV",
+              "result": 0,
+              "max_points": 1,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP8",
+              "index": 8,
+              "name": "Website Visit Validation",
+              "result": 6,
+              "max_points": 6,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Sheets-2",
+          "family": "sheets",
+          "task_num": 2,
+          "split": "2_sheets",
+          "instance": 3,
+          "exp_dir": "final_axt/claude/2_sheets/2026-04-26_22-44-13_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_2_personal_recipe.3_7",
+          "doc_id": "1fx-Ulp4LNKvV42enz8UJ63TByQKvYfOdwqPWzySTW4Y",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1fx-Ulp4LNKvV42enz8UJ63TByQKvYfOdwqPWzySTW4Y/edit",
+          "regrade_status": "ok",
+          "score_result": 23,
+          "score_total": 114,
+          "score_fraction": 0.20175438596491227,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure & Column Layout",
+              "result": 9,
+              "max_points": 16,
+              "fraction": 0.5625
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Group Headers & Formatting",
+              "result": 4,
+              "max_points": 6,
+              "fraction": 0.6666666666666666
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Formatting",
+              "result": 3,
+              "max_points": 4,
+              "fraction": 0.75
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Ingredients Present",
+              "result": 0,
+              "max_points": 8,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "USDA Links Validation",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Nutrient Values Accuracy",
+              "result": 0,
+              "max_points": 66,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Bold Formatting for >10% DV",
+              "result": 0,
+              "max_points": 1,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP8",
+              "index": 8,
+              "name": "Website Visit Validation",
+              "result": 7,
+              "max_points": 7,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Sheets-2",
+          "family": "sheets",
+          "task_num": 2,
+          "split": "2_sheets",
+          "instance": 4,
+          "exp_dir": "final_axt/claude/2_sheets/2026-04-29_03-10-35_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_2_personal_recipe.4_20",
+          "doc_id": null,
+          "doc_url": null,
+          "regrade_status": "fail",
+          "score_result": null,
+          "score_total": null,
+          "score_fraction": null,
+          "checkpoints": []
+        },
+        "instance_5": {
+          "task": "Sheets-2",
+          "family": "sheets",
+          "task_num": 2,
+          "split": "2_sheets",
+          "instance": 5,
+          "exp_dir": "final_axt/claude/2_sheets/2026-04-26_22-44-13_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_2_personal_recipe.5_18",
+          "doc_id": "1xDBt6ahsSDeNijiaPG2-AKdKQGJjkROFqKDtNSkhFr4",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1xDBt6ahsSDeNijiaPG2-AKdKQGJjkROFqKDtNSkhFr4/edit",
+          "regrade_status": "ok",
+          "score_result": 4,
+          "score_total": 113,
+          "score_fraction": 0.035398230088495575,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure & Column Layout",
+              "result": 0,
+              "max_points": 16,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Group Headers & Formatting",
+              "result": 4,
+              "max_points": 6,
+              "fraction": 0.6666666666666666
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Formatting",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Ingredients Present",
+              "result": 0,
+              "max_points": 7,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "USDA Links Validation",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Nutrient Values Accuracy",
+              "result": 0,
+              "max_points": 66,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Bold Formatting for >10% DV",
+              "result": 0,
+              "max_points": 1,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP8",
+              "index": 8,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 7,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "Sheets-6": {
+        "instance_1": {
+          "task": "Sheets-6",
+          "family": "sheets",
+          "task_num": 6,
+          "split": "6_sheets",
+          "instance": 1,
+          "exp_dir": "final_axt/claude/6_sheets/2026-05-05_21-55-39_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_6_stock_tracker.1_28",
+          "doc_id": "16Q9Xrr9OpgNdHl-40xEDb_MnddS-KS-6RQLbmhmOsoI",
+          "doc_url": "https://docs.google.com/spreadsheets/d/16Q9Xrr9OpgNdHl-40xEDb_MnddS-KS-6RQLbmhmOsoI/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 25,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 0,
+              "max_points": 7,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Accuracy",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Bar Chart Validation",
+              "result": 0,
+              "max_points": 3,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Sheets-6",
+          "family": "sheets",
+          "task_num": 6,
+          "split": "6_sheets",
+          "instance": 2,
+          "exp_dir": "final_axt/claude/6_sheets/2026-05-05_21-17-39_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_6_stock_tracker.2_14",
+          "doc_id": "1nv1rJvGjEWph0SenHKKyx4gexleamrgv2T20EzQ7yGc",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1nv1rJvGjEWph0SenHKKyx4gexleamrgv2T20EzQ7yGc/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 20,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 0,
+              "max_points": 7,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Accuracy",
+              "result": 0,
+              "max_points": 8,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Pie Chart Validation",
+              "result": 0,
+              "max_points": 3,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Sheets-6",
+          "family": "sheets",
+          "task_num": 6,
+          "split": "6_sheets",
+          "instance": 3,
+          "exp_dir": "final_axt/claude/6_sheets/2026-05-05_21-17-39_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_6_stock_tracker.3_7",
+          "doc_id": "1IKJmRhNk6mHSWq0r41ntANyOiS3cPPpKJu7e_L3vT7s",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1IKJmRhNk6mHSWq0r41ntANyOiS3cPPpKJu7e_L3vT7s/edit",
+          "regrade_status": "ok",
+          "score_result": 1,
+          "score_total": 23,
+          "score_fraction": 0.043478260869565216,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 0,
+              "max_points": 7,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Accuracy",
+              "result": 0,
+              "max_points": 11,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Bar Chart Validation",
+              "result": 1,
+              "max_points": 3,
+              "fraction": 0.3333333333333333
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Sheets-6",
+          "family": "sheets",
+          "task_num": 6,
+          "split": "6_sheets",
+          "instance": 4,
+          "exp_dir": "final_axt/claude/6_sheets/2026-05-05_21-17-39_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_6_stock_tracker.4_20",
+          "doc_id": "1lQG4tV-BUGgTuYs-7w63yG2S8kECCOs4zNXdNS-552k",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1lQG4tV-BUGgTuYs-7w63yG2S8kECCOs4zNXdNS-552k/edit",
+          "regrade_status": "ok",
+          "score_result": 2,
+          "score_total": 22,
+          "score_fraction": 0.09090909090909091,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 1,
+              "max_points": 7,
+              "fraction": 0.14285714285714285
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Accuracy",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Line Chart Validation",
+              "result": 1,
+              "max_points": 3,
+              "fraction": 0.3333333333333333
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Sheets-6",
+          "family": "sheets",
+          "task_num": 6,
+          "split": "6_sheets",
+          "instance": 5,
+          "exp_dir": "final_axt/claude/6_sheets/2026-05-05_21-17-39_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_6_stock_tracker.5_18",
+          "doc_id": "1MNIMjwx-9KDgLdzi-_QYYTSjc7yld65TTG4P2XtFlCs",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1MNIMjwx-9KDgLdzi-_QYYTSjc7yld65TTG4P2XtFlCs/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 21,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 0,
+              "max_points": 7,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Accuracy",
+              "result": 0,
+              "max_points": 9,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Pie Chart Validation",
+              "result": 0,
+              "max_points": 3,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "Sheets-7": {
+        "instance_1": {
+          "task": "Sheets-7",
+          "family": "sheets",
+          "task_num": 7,
+          "split": "7_sheets",
+          "instance": 1,
+          "exp_dir": "final_axt/claude/7_sheets/2026-05-21_23-23-28_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_7_running_analysis.1_28",
+          "doc_id": "1aER0SbpNUs9XvmTgUKAYRTlsUKC_HNmB3T6UZUCoAag",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1aER0SbpNUs9XvmTgUKAYRTlsUKC_HNmB3T6UZUCoAag/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 58,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Data Table Structure",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Table Content Accuracy",
+              "result": 0,
+              "max_points": 30,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Speed Over Time Plot",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Cumulative Distance Plot",
+              "result": 0,
+              "max_points": 7,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Sheets-7",
+          "family": "sheets",
+          "split": "7_sheets",
+          "instance": 2,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 0,
+          "score_total": 58,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Data Table Structure",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Table Content Accuracy",
+              "result": 0,
+              "max_points": 30,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Speed Over Time Plot",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Cumulative Distance Plot",
+              "result": 0,
+              "max_points": 7,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0,
+              "steps": []
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Sheets-7",
+          "family": "sheets",
+          "split": "7_sheets",
+          "instance": 3,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 0,
+          "score_total": 54,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Data Table Structure",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Table Content Accuracy",
+              "result": 0,
+              "max_points": 30,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Pace Over Time Plot",
+              "result": 0,
+              "max_points": 11,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Cumulative Distance Plot",
+              "result": 0,
+              "max_points": 7,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0,
+              "steps": []
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Sheets-7",
+          "family": "sheets",
+          "task_num": 7,
+          "split": "7_sheets",
+          "instance": 4,
+          "exp_dir": "final_axt/claude/7_sheets/2026-05-21_23-23-28_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_7_running_analysis.4_20",
+          "doc_id": "1FzcltyDyqd30B7N2fwWsHbEuwSEZlECOu6j_KhM2UrM",
+          "doc_url": null,
+          "regrade_status": "ok",
+          "score_result": 14,
+          "score_total": 66,
+          "score_fraction": 0.21212121212121213,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Data Table Structure",
+              "result": 3,
+              "max_points": 4,
+              "fraction": 0.75
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Table Content Accuracy",
+              "result": 11,
+              "max_points": 30,
+              "fraction": 0.36666666666666664
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Daily Total Miles Bar Plot",
+              "result": 0,
+              "max_points": 9,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Speed Over Time Plot",
+              "result": 0,
+              "max_points": 11,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Cumulative Distance Plot",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Sheets-7",
+          "family": "sheets",
+          "task_num": 7,
+          "split": "7_sheets",
+          "instance": 5,
+          "exp_dir": "final_axt/claude/7_sheets/2026-05-21_23-23-28_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_7_running_analysis.5_18",
+          "doc_id": "1qKBnRRbm5FUM0dhngx2iKBACBFbhR3rAoFuP2rULE1A",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1qKBnRRbm5FUM0dhngx2iKBACBFbhR3rAoFuP2rULE1A/edit",
+          "regrade_status": "ok",
+          "score_result": 32,
+          "score_total": 56,
+          "score_fraction": 0.5714285714285714,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Data Table Structure",
+              "result": 4,
+              "max_points": 4,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Table Content Accuracy",
+              "result": 28,
+              "max_points": 30,
+              "fraction": 0.9333333333333333
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Sets Over Time Plot",
+              "result": 0,
+              "max_points": 12,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Cumulative Reps Plot",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "Sheets-10": {
+        "instance_1": {
+          "task": "Sheets-10",
+          "family": "sheets",
+          "split": "10_sheets",
+          "instance": 1,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 2,
+          "score_total": 231,
+          "score_fraction": 0.008658008658008658,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 0,
+              "max_points": 7,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Original Papers Validation",
+              "result": 0,
+              "max_points": 59,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "New Papers Discovery",
+              "result": 0,
+              "max_points": 7,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "New Papers Validation",
+              "result": 0,
+              "max_points": 146,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Formatting & Organization",
+              "result": 2,
+              "max_points": 12,
+              "fraction": 0.16666666666666666,
+              "steps": []
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Sheets-10",
+          "family": "sheets",
+          "split": "10_sheets",
+          "instance": 2,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 17,
+          "score_total": 153,
+          "score_fraction": 0.1111111111111111,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 7,
+              "max_points": 7,
+              "fraction": 1.0,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Original Papers Validation",
+              "result": 8,
+              "max_points": 38,
+              "fraction": 0.21052631578947367,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "New Papers Discovery",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "New Papers Validation",
+              "result": 0,
+              "max_points": 92,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Formatting & Organization",
+              "result": 2,
+              "max_points": 12,
+              "fraction": 0.16666666666666666,
+              "steps": []
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Sheets-10",
+          "family": "sheets",
+          "task_num": 10,
+          "split": "10_sheets",
+          "instance": 3,
+          "exp_dir": "final_axt/claude/10_sheets/2026-05-24_08-41-35_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_10_paper_sorting.3_7",
+          "doc_id": "1T9kxFI7mzZUGGY8PiG7vCL3NCqxP9KvnnIwR_XE71YY",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1T9kxFI7mzZUGGY8PiG7vCL3NCqxP9KvnnIwR_XE71YY/edit",
+          "regrade_status": "ok",
+          "score_result": 15,
+          "score_total": 153,
+          "score_fraction": 0.09803921568627451,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 5,
+              "max_points": 7,
+              "fraction": 0.7142857142857143
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Original Papers Validation",
+              "result": 6,
+              "max_points": 38,
+              "fraction": 0.15789473684210525
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "New Papers Discovery",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "New Papers Validation",
+              "result": 0,
+              "max_points": 92,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Formatting & Organization",
+              "result": 4,
+              "max_points": 12,
+              "fraction": 0.3333333333333333
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Sheets-10",
+          "family": "sheets",
+          "task_num": 10,
+          "split": "10_sheets",
+          "instance": 4,
+          "exp_dir": "final_axt/claude/10_sheets/2026-05-24_08-41-35_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_10_paper_sorting.4_20",
+          "doc_id": "1JSVVjn6f_HIEOQMDcTu3TG2HcTNNfD0d-G3_FrrWZP4",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1JSVVjn6f_HIEOQMDcTu3TG2HcTNNfD0d-G3_FrrWZP4/edit",
+          "regrade_status": "ok",
+          "score_result": 2,
+          "score_total": 167,
+          "score_fraction": 0.011976047904191617,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 0,
+              "max_points": 7,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Original Papers Validation",
+              "result": 0,
+              "max_points": 45,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "New Papers Discovery",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "New Papers Validation",
+              "result": 0,
+              "max_points": 98,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Formatting & Organization",
+              "result": 2,
+              "max_points": 12,
+              "fraction": 0.16666666666666666
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Sheets-10",
+          "family": "sheets",
+          "split": "10_sheets",
+          "instance": 5,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 11,
+          "score_total": 173,
+          "score_fraction": 0.06358381502890173,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 5,
+              "max_points": 7,
+              "fraction": 0.7142857142857143,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Original Papers Validation",
+              "result": 4,
+              "max_points": 45,
+              "fraction": 0.08888888888888889,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "New Papers Discovery",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "New Papers Validation",
+              "result": 0,
+              "max_points": 104,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Formatting & Organization",
+              "result": 2,
+              "max_points": 12,
+              "fraction": 0.16666666666666666,
+              "steps": []
+            }
+          ]
+        }
+      },
+      "Sheets-25": {
+        "instance_1": {
+          "task": "Sheets-25",
+          "family": "sheets",
+          "task_num": 25,
+          "split": "25_sheets",
+          "instance": 1,
+          "exp_dir": "final_axt/claude/25_sheets/2026-05-18_04-01-58_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_25_skitourplan.1_28",
+          "doc_id": "1TMC8twonKm_SKJ-YblJuPfM4XplV09q0vJLywTfELl8",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1TMC8twonKm_SKJ-YblJuPfM4XplV09q0vJLywTfELl8/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 46,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 0,
+              "max_points": 9,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Run Selection Criteria",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Run Data Accuracy",
+              "result": 0,
+              "max_points": 21,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Avalanche Forecast Data",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Danger Rating Cell Coloring",
+              "result": 0,
+              "max_points": 3,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Sheets-25",
+          "family": "sheets",
+          "task_num": 25,
+          "split": "25_sheets",
+          "instance": 2,
+          "exp_dir": "final_axt/claude/25_sheets/2026-05-18_04-01-58_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_25_skitourplan.2_14",
+          "doc_id": "1wdz0gdW2IOcXjWmMTip2GuEnlnnRmZNDG2UYZfowvCU",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1wdz0gdW2IOcXjWmMTip2GuEnlnnRmZNDG2UYZfowvCU/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 55,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 0,
+              "max_points": 9,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Run Selection Criteria",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Run Data Accuracy",
+              "result": 0,
+              "max_points": 28,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Avalanche Forecast Data",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Danger Rating Cell Coloring",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Sheets-25",
+          "family": "sheets",
+          "task_num": 25,
+          "split": "25_sheets",
+          "instance": 3,
+          "exp_dir": "final_axt/claude/25_sheets/2026-05-18_04-01-58_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_25_skitourplan.3_7",
+          "doc_id": "1TmqBYVtjLXKbO1pUNvZUah4vRXzS_No3G_WW7l8-mho",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1TmqBYVtjLXKbO1pUNvZUah4vRXzS_No3G_WW7l8-mho/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 46,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 0,
+              "max_points": 9,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Run Selection Criteria",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Run Data Accuracy",
+              "result": 0,
+              "max_points": 21,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Avalanche Forecast Data",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Danger Rating Cell Coloring",
+              "result": 0,
+              "max_points": 3,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "Sheets-28": {
+        "instance_1": {
+          "task": "Sheets-28",
+          "family": "sheets",
+          "task_num": 28,
+          "split": "28_sheets",
+          "instance": 1,
+          "exp_dir": "final_axt/claude/28_sheets/2026-05-21_00-35-54_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_28_personal_travel_planner.1_28",
+          "doc_id": "1wtWI82zNYH8glfmrN2UGT1krMS6ZOBP7Z2SMF49gXA0",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1wtWI82zNYH8glfmrN2UGT1krMS6ZOBP7Z2SMF49gXA0/edit",
+          "regrade_status": "ok",
+          "score_result": 30,
+          "score_total": 370,
+          "score_fraction": 0.08108108108108109,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Table Structure and Layout",
+              "result": 10,
+              "max_points": 40,
+              "fraction": 0.25
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Content Completeness",
+              "result": 10,
+              "max_points": 130,
+              "fraction": 0.07692307692307693
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Destination Validity and Uniqueness",
+              "result": 10,
+              "max_points": 40,
+              "fraction": 0.25
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Content Accuracy",
+              "result": 0,
+              "max_points": 70,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Conditional Formatting and Styling",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Logical Scheduling and Route Planning",
+              "result": 0,
+              "max_points": 70,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Sheets-28",
+          "family": "sheets",
+          "task_num": 28,
+          "split": "28_sheets",
+          "instance": 2,
+          "exp_dir": "final_axt/claude/28_sheets/2026-05-21_01-17-48_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_28_personal_travel_planner.2_14",
+          "doc_id": "14mAhcSReQlsAFxME2i3AymXK_qaNKe7qbSeNlUcHQWw",
+          "doc_url": "https://docs.google.com/spreadsheets/d/14mAhcSReQlsAFxME2i3AymXK_qaNKe7qbSeNlUcHQWw/edit",
+          "regrade_status": "ok",
+          "score_result": 56,
+          "score_total": 370,
+          "score_fraction": 0.15135135135135136,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Table Structure and Layout",
+              "result": 10,
+              "max_points": 40,
+              "fraction": 0.25
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Content Completeness",
+              "result": 10,
+              "max_points": 130,
+              "fraction": 0.07692307692307693
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Destination Validity and Uniqueness",
+              "result": 10,
+              "max_points": 40,
+              "fraction": 0.25
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Content Accuracy",
+              "result": 0,
+              "max_points": 70,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Conditional Formatting and Styling",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Logical Scheduling and Route Planning",
+              "result": 26,
+              "max_points": 70,
+              "fraction": 0.37142857142857144
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Sheets-28",
+          "family": "sheets",
+          "task_num": 28,
+          "split": "28_sheets",
+          "instance": 3,
+          "exp_dir": "final_axt/claude/28_sheets/2026-05-21_01-17-48_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_28_personal_travel_planner.3_7",
+          "doc_id": "1gczAU-UFul3mwJk4ChOzVc-tcpDlxsZIK0ic1ZTyimA",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1gczAU-UFul3mwJk4ChOzVc-tcpDlxsZIK0ic1ZTyimA/edit",
+          "regrade_status": "ok",
+          "score_result": 20,
+          "score_total": 370,
+          "score_fraction": 0.05405405405405406,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Table Structure and Layout",
+              "result": 10,
+              "max_points": 40,
+              "fraction": 0.25
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Content Completeness",
+              "result": 0,
+              "max_points": 130,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Destination Validity and Uniqueness",
+              "result": 10,
+              "max_points": 40,
+              "fraction": 0.25
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Content Accuracy",
+              "result": 0,
+              "max_points": 70,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Conditional Formatting and Styling",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Logical Scheduling and Route Planning",
+              "result": 0,
+              "max_points": 70,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Sheets-28",
+          "family": "sheets",
+          "task_num": 28,
+          "split": "28_sheets",
+          "instance": 5,
+          "exp_dir": "final_axt/claude/28_sheets/2026-05-21_01-17-48_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_28_personal_travel_planner.5_18",
+          "doc_id": "1-6DJc3mtaMSnLAliTMv0EDk37Q3VsBeRWh91hoFasVU",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1-6DJc3mtaMSnLAliTMv0EDk37Q3VsBeRWh91hoFasVU/edit",
+          "regrade_status": "ok",
+          "score_result": 56,
+          "score_total": 370,
+          "score_fraction": 0.15135135135135136,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Table Structure and Layout",
+              "result": 10,
+              "max_points": 40,
+              "fraction": 0.25
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Content Completeness",
+              "result": 10,
+              "max_points": 130,
+              "fraction": 0.07692307692307693
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Destination Validity and Uniqueness",
+              "result": 10,
+              "max_points": 40,
+              "fraction": 0.25
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Content Accuracy",
+              "result": 0,
+              "max_points": 70,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Conditional Formatting and Styling",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Logical Scheduling and Route Planning",
+              "result": 26,
+              "max_points": 70,
+              "fraction": 0.37142857142857144
+            }
+          ]
+        }
+      },
+      "Sheets-38": {
+        "instance_1": {
+          "task": "Sheets-38",
+          "family": "sheets",
+          "task_num": 38,
+          "split": "38_sheets",
+          "instance": 1,
+          "exp_dir": "final_axt/claude/38_sheets/2026-05-05_23-26-25_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_38_apartment_finder.1_28",
+          "doc_id": "1e9HIXfBryaQCjwJAUzlBGd0qa2ktmVcmMm4zkLHTJ5A",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1e9HIXfBryaQCjwJAUzlBGd0qa2ktmVcmMm4zkLHTJ5A/edit",
+          "regrade_status": "ok",
+          "score_result": 4,
+          "score_total": 54,
+          "score_fraction": 0.07407407407407407,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Listing Data Accuracy",
+              "result": 0,
+              "max_points": 35,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Conditional Formatting Applied",
+              "result": 1,
+              "max_points": 2,
+              "fraction": 0.5
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Summary Statistics Table",
+              "result": 1,
+              "max_points": 2,
+              "fraction": 0.5
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Text Visibility and Formatting",
+              "result": 2,
+              "max_points": 3,
+              "fraction": 0.6666666666666666
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Sheets-38",
+          "family": "sheets",
+          "task_num": 38,
+          "split": "38_sheets",
+          "instance": 2,
+          "exp_dir": "final_axt/claude/38_sheets/2026-05-05_23-26-25_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_38_apartment_finder.2_14",
+          "doc_id": "1Ib4ar9XumfF_khg0iypnmHjwm_ocXsXSook3X2uCPQM",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1Ib4ar9XumfF_khg0iypnmHjwm_ocXsXSook3X2uCPQM/edit",
+          "regrade_status": "ok",
+          "score_result": 2,
+          "score_total": 36,
+          "score_fraction": 0.05555555555555555,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 0,
+              "max_points": 9,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Listing Data Accuracy",
+              "result": 0,
+              "max_points": 18,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Conditional Formatting Applied",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Summary Statistics Table",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Text Visibility and Formatting",
+              "result": 2,
+              "max_points": 3,
+              "fraction": 0.6666666666666666
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Sheets-38",
+          "family": "sheets",
+          "task_num": 38,
+          "split": "38_sheets",
+          "instance": 3,
+          "exp_dir": "final_axt/claude/38_sheets/2026-05-05_23-26-25_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_38_apartment_finder.3_7",
+          "doc_id": "18ZM6WNDwyWQZCTaAFaM0YDMZpJTHYFav8D-nAYjXmpk",
+          "doc_url": "https://docs.google.com/spreadsheets/d/18ZM6WNDwyWQZCTaAFaM0YDMZpJTHYFav8D-nAYjXmpk/edit",
+          "regrade_status": "ok",
+          "score_result": 6,
+          "score_total": 54,
+          "score_fraction": 0.1111111111111111,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Listing Data Accuracy",
+              "result": 0,
+              "max_points": 35,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Conditional Formatting Applied",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Summary Statistics Table",
+              "result": 1,
+              "max_points": 2,
+              "fraction": 0.5
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Text Visibility and Formatting",
+              "result": 3,
+              "max_points": 3,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Sheets-38",
+          "family": "sheets",
+          "task_num": 38,
+          "split": "38_sheets",
+          "instance": 4,
+          "exp_dir": "final_axt/claude/38_sheets/2026-05-06_00-10-23_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_38_apartment_finder.4_20",
+          "doc_id": "1Ev3c0oiNIB8nA4ZJhDIH4q_pL2DrCuQ4K4oZS_aM2VE",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1Ev3c0oiNIB8nA4ZJhDIH4q_pL2DrCuQ4K4oZS_aM2VE/edit",
+          "regrade_status": "ok",
+          "score_result": 2,
+          "score_total": 37,
+          "score_fraction": 0.05405405405405406,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 0,
+              "max_points": 8,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Listing Data Accuracy",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Conditional Formatting Applied",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Summary Statistics Table",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Text Visibility and Formatting",
+              "result": 2,
+              "max_points": 3,
+              "fraction": 0.6666666666666666
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Sheets-38",
+          "family": "sheets",
+          "task_num": 38,
+          "split": "38_sheets",
+          "instance": 5,
+          "exp_dir": "final_axt/claude/38_sheets/2026-05-05_23-26-25_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_38_apartment_finder.5_18",
+          "doc_id": "1NLsD1G7PR1Rtvnvh_MCDQO5m4tnWx3-gduxp4EONljU",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1NLsD1G7PR1Rtvnvh_MCDQO5m4tnWx3-gduxp4EONljU/edit",
+          "regrade_status": "ok",
+          "score_result": 3,
+          "score_total": 54,
+          "score_fraction": 0.05555555555555555,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 0,
+              "max_points": 9,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Listing Data Accuracy",
+              "result": 0,
+              "max_points": 36,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Conditional Formatting Applied",
+              "result": 1,
+              "max_points": 2,
+              "fraction": 0.5
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Summary Statistics Table",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Text Visibility and Formatting",
+              "result": 2,
+              "max_points": 3,
+              "fraction": 0.6666666666666666
+            }
+          ]
+        }
+      },
+      "Sheets-45": {
+        "instance_1": {
+          "task": "Sheets-45",
+          "family": "sheets",
+          "task_num": 45,
+          "split": "45_sheets",
+          "instance": 1,
+          "exp_dir": "final_axt/claude/45_sheets/2026-05-24_02-50-39_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_45_wedding_planner.1_28",
+          "doc_id": "1kl6MAcKJVV0vLk9HjnzvQEyk9Q0i_QYLfN5bbPr3_EY",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1kl6MAcKJVV0vLk9HjnzvQEyk9Q0i_QYLfN5bbPr3_EY/edit",
+          "regrade_status": "ok",
+          "score_result": 5,
+          "score_total": 63,
+          "score_fraction": 0.07936507936507936,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Color Extraction",
+              "result": 4,
+              "max_points": 5,
+              "fraction": 0.8
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Article Source Links",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Cell Formatting",
+              "result": 0,
+              "max_points": 12,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Paint Store References",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Wedding Decoration Matrix",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Color Palette Tab",
+              "result": 1,
+              "max_points": 5,
+              "fraction": 0.2
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Sheets-45",
+          "family": "sheets",
+          "task_num": 45,
+          "split": "45_sheets",
+          "instance": 2,
+          "exp_dir": "final_axt/claude/45_sheets/2026-05-25_11-59-40_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_45_wedding_planner.2_14",
+          "doc_id": "170-AFLKT7lLXAFZneOa5xZpVRwIftqBobGFbH2OqTGk",
+          "doc_url": "https://docs.google.com/spreadsheets/d/170-AFLKT7lLXAFZneOa5xZpVRwIftqBobGFbH2OqTGk/edit",
+          "regrade_status": "ok",
+          "score_result": 5,
+          "score_total": 63,
+          "score_fraction": 0.07936507936507936,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Color Extraction",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Article Source Links",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Cell Formatting",
+              "result": 0,
+              "max_points": 12,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Paint Store References",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Wedding Decoration Matrix",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Color Palette Tab",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Sheets-45",
+          "family": "sheets",
+          "task_num": 45,
+          "split": "45_sheets",
+          "instance": 3,
+          "exp_dir": "final_axt/claude/45_sheets/2026-05-25_11-59-40_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_45_wedding_planner.3_7",
+          "doc_id": "177NjpbB2ojHjo3DgCuJgUq4BlA9uEOesDWbchyj03LA",
+          "doc_url": "https://docs.google.com/spreadsheets/d/177NjpbB2ojHjo3DgCuJgUq4BlA9uEOesDWbchyj03LA/edit",
+          "regrade_status": "ok",
+          "score_result": 5,
+          "score_total": 63,
+          "score_fraction": 0.07936507936507936,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Color Extraction",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Article Source Links",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Cell Formatting",
+              "result": 0,
+              "max_points": 12,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Paint Store References",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Wedding Decoration Matrix",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Color Palette Tab",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Sheets-45",
+          "family": "sheets",
+          "task_num": 45,
+          "split": "45_sheets",
+          "instance": 4,
+          "exp_dir": "final_axt/claude/45_sheets/2026-05-25_11-59-40_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_45_wedding_planner.4_20",
+          "doc_id": "1fp1DG0yaZW8kBgTZJQPFT8Bt_qSFS83KWWMaVEFcUsQ",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1fp1DG0yaZW8kBgTZJQPFT8Bt_qSFS83KWWMaVEFcUsQ/edit",
+          "regrade_status": "ok",
+          "score_result": 3,
+          "score_total": 76,
+          "score_fraction": 0.039473684210526314,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Color Extraction",
+              "result": 3,
+              "max_points": 5,
+              "fraction": 0.6
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Article Source Links",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Cell Formatting",
+              "result": 0,
+              "max_points": 12,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Paint Store References",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Mood Descriptions",
+              "result": 0,
+              "max_points": 12,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Wedding Decoration Matrix",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Named Color Palette Tab",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Sheets-45",
+          "family": "sheets",
+          "task_num": 45,
+          "split": "45_sheets",
+          "instance": 5,
+          "exp_dir": "final_axt/claude/45_sheets/2026-05-25_11-59-40_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_45_wedding_planner.5_18",
+          "doc_id": "1_4SqSino4XuOhwmNIo2gEBp7xGsj1_1UfjCA0nKnKZ4",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1_4SqSino4XuOhwmNIo2gEBp7xGsj1_1UfjCA0nKnKZ4/edit",
+          "regrade_status": "ok",
+          "score_result": 5,
+          "score_total": 68,
+          "score_fraction": 0.07352941176470588,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Color Extraction",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Article Source Links",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Cell Formatting",
+              "result": 0,
+              "max_points": 12,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Fabric/Textile Store References",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Beach Wedding Decoration Matrix",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Day/Evening Color Palette Tab",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Decoration-Palette Checklist Tab",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "Sheets-55": {
+        "instance_1": {
+          "task": "Sheets-55",
+          "family": "sheets",
+          "task_num": 55,
+          "split": "55_sheets",
+          "instance": 1,
+          "exp_dir": "final_axt/claude/55_sheets/2026-05-03_08-59-56_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_55_movie_recommendation.1_28",
+          "doc_id": "159Kxa9DF8sZR2ENxTim8kCigDHjXQmfiDgWvag2KSKo",
+          "doc_url": "https://docs.google.com/spreadsheets/d/159Kxa9DF8sZR2ENxTim8kCigDHjXQmfiDgWvag2KSKo/edit",
+          "regrade_status": "ok",
+          "score_result": 3,
+          "score_total": 58,
+          "score_fraction": 0.05172413793103448,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 3,
+              "max_points": 5,
+              "fraction": 0.6
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Accuracy",
+              "result": 0,
+              "max_points": 50,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Sorting and Conditional Formatting",
+              "result": 0,
+              "max_points": 3,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Sheets-55",
+          "family": "sheets",
+          "task_num": 55,
+          "split": "55_sheets",
+          "instance": 2,
+          "exp_dir": "final_axt/claude/55_sheets/2026-05-03_08-59-56_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_55_movie_recommendation.2_14",
+          "doc_id": "1d6eACmBfaT-v2Z8bMp0NjbOkVUq1o4J6Rvv7Ci9uiOA",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1d6eACmBfaT-v2Z8bMp0NjbOkVUq1o4J6Rvv7Ci9uiOA/edit",
+          "regrade_status": "ok",
+          "score_result": 2,
+          "score_total": 68,
+          "score_fraction": 0.029411764705882353,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 2,
+              "max_points": 5,
+              "fraction": 0.4
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Accuracy",
+              "result": 0,
+              "max_points": 60,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Sorting and Conditional Formatting",
+              "result": 0,
+              "max_points": 3,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Sheets-55",
+          "family": "sheets",
+          "task_num": 55,
+          "split": "55_sheets",
+          "instance": 3,
+          "exp_dir": "final_axt/claude/55_sheets/2026-05-03_08-59-56_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_55_movie_recommendation.3_7",
+          "doc_id": "10-bLp8eJ9MJdAXqqOYc2UlgVk7IsSRiYcJObjI0lWR0",
+          "doc_url": "https://docs.google.com/spreadsheets/d/10-bLp8eJ9MJdAXqqOYc2UlgVk7IsSRiYcJObjI0lWR0/edit",
+          "regrade_status": "ok",
+          "score_result": 3,
+          "score_total": 68,
+          "score_fraction": 0.04411764705882353,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 3,
+              "max_points": 5,
+              "fraction": 0.6
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Accuracy",
+              "result": 0,
+              "max_points": 60,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Sorting and Conditional Formatting",
+              "result": 0,
+              "max_points": 3,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Sheets-55",
+          "family": "sheets",
+          "task_num": 55,
+          "split": "55_sheets",
+          "instance": 4,
+          "exp_dir": "final_axt/claude/55_sheets/2026-05-03_09-11-34_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_55_movie_recommendation.4_20",
+          "doc_id": "14rmduV9Erm4sQWhz6aPHDOH-O6KXa0_xEBCbwwIBn_A",
+          "doc_url": "https://docs.google.com/spreadsheets/d/14rmduV9Erm4sQWhz6aPHDOH-O6KXa0_xEBCbwwIBn_A/edit",
+          "regrade_status": "ok",
+          "score_result": 1,
+          "score_total": 78,
+          "score_fraction": 0.01282051282051282,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 1,
+              "max_points": 5,
+              "fraction": 0.2
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Accuracy",
+              "result": 0,
+              "max_points": 70,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Sorting and Conditional Formatting",
+              "result": 0,
+              "max_points": 3,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Sheets-55",
+          "family": "sheets",
+          "task_num": 55,
+          "split": "55_sheets",
+          "instance": 5,
+          "exp_dir": "final_axt/claude/55_sheets/2026-05-03_08-59-56_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_55_movie_recommendation.5_18",
+          "doc_id": "1M3EyGSD0HITLaKLdqThbwrOmx7pPL9A95th7yBNhc5g",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1M3EyGSD0HITLaKLdqThbwrOmx7pPL9A95th7yBNhc5g/edit",
+          "regrade_status": "ok",
+          "score_result": 1,
+          "score_total": 88,
+          "score_fraction": 0.011363636363636364,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 1,
+              "max_points": 5,
+              "fraction": 0.2
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Accuracy",
+              "result": 0,
+              "max_points": 80,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Sorting and Conditional Formatting",
+              "result": 0,
+              "max_points": 3,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "Slides-17": {
+        "instance_1": {
+          "task": "Slides-17",
+          "family": "slides",
+          "task_num": 17,
+          "split": "17_slides",
+          "instance": 1,
+          "exp_dir": "final_axt/claude/17_slides/2026-04-28_00-53-21_GenericAgent-claude-opus-4-7_axt_on_knows.slides_17_remove_images_add_placeholders.1_28",
+          "doc_id": "1S6OUpjw2IQI1WuNTw-7Z-TvuqD5QSUnSbBDjFapag7Q",
+          "doc_url": "https://docs.google.com/presentation/d/1S6OUpjw2IQI1WuNTw-7Z-TvuqD5QSUnSbBDjFapag7Q/edit",
+          "regrade_status": "ok",
+          "score_result": 30,
+          "score_total": 120,
+          "score_fraction": 0.25,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Images Saved to Drive",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Placeholder Text Boxes",
+              "result": 10,
+              "max_points": 40,
+              "fraction": 0.25
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Web Images with Attribution",
+              "result": 0,
+              "max_points": 50,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Formatting Check",
+              "result": 20,
+              "max_points": 20,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Slides-17",
+          "family": "slides",
+          "task_num": 17,
+          "split": "17_slides",
+          "instance": 2,
+          "exp_dir": "final_axt/claude/17_slides/2026-04-28_00-53-21_GenericAgent-claude-opus-4-7_axt_on_knows.slides_17_remove_images_add_placeholders.2_14",
+          "doc_id": "1b1tIETBe3Ri9qWF58ORs7qNooz4n317GzlD8W1XMAmc",
+          "doc_url": "https://docs.google.com/presentation/d/1b1tIETBe3Ri9qWF58ORs7qNooz4n317GzlD8W1XMAmc/edit",
+          "regrade_status": "ok",
+          "score_result": 30,
+          "score_total": 120,
+          "score_fraction": 0.25,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Images Saved to Drive",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Placeholder Text Boxes",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Web Images with Attribution",
+              "result": 0,
+              "max_points": 50,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Formatting Check",
+              "result": 20,
+              "max_points": 20,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Slides-17",
+          "family": "slides",
+          "task_num": 17,
+          "split": "17_slides",
+          "instance": 3,
+          "exp_dir": "final_axt/claude/17_slides/2026-04-28_00-53-21_GenericAgent-claude-opus-4-7_axt_on_knows.slides_17_remove_images_add_placeholders.3_7",
+          "doc_id": "1UfF9_i-WM3wBQY_RXmHdKxeFmwjH3lOyXycmY9Wzq9c",
+          "doc_url": "https://docs.google.com/presentation/d/1UfF9_i-WM3wBQY_RXmHdKxeFmwjH3lOyXycmY9Wzq9c/edit",
+          "regrade_status": "ok",
+          "score_result": 40,
+          "score_total": 120,
+          "score_fraction": 0.3333333333333333,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Images Saved to Drive",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Placeholder Text Boxes",
+              "result": 10,
+              "max_points": 40,
+              "fraction": 0.25
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Web Images with Attribution",
+              "result": 0,
+              "max_points": 50,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Formatting Check",
+              "result": 20,
+              "max_points": 20,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Slides-17",
+          "family": "slides",
+          "task_num": 17,
+          "split": "17_slides",
+          "instance": 4,
+          "exp_dir": "final_axt/claude/17_slides/2026-04-28_00-53-21_GenericAgent-claude-opus-4-7_axt_on_knows.slides_17_remove_images_add_placeholders.4_20",
+          "doc_id": "155QWh8gilq2DlxuCFgbdxun_x2aGDHQ4qCnXzfcAa9Y",
+          "doc_url": "https://docs.google.com/presentation/d/155QWh8gilq2DlxuCFgbdxun_x2aGDHQ4qCnXzfcAa9Y/edit",
+          "regrade_status": "ok",
+          "score_result": 40,
+          "score_total": 120,
+          "score_fraction": 0.3333333333333333,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Images Saved to Drive",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Placeholder Text Boxes",
+              "result": 10,
+              "max_points": 40,
+              "fraction": 0.25
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Web Images with Attribution",
+              "result": 0,
+              "max_points": 50,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Formatting Check",
+              "result": 20,
+              "max_points": 20,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Slides-17",
+          "family": "slides",
+          "task_num": 17,
+          "split": "17_slides",
+          "instance": 5,
+          "exp_dir": "final_axt/claude/17_slides/2026-04-28_00-53-21_GenericAgent-claude-opus-4-7_axt_on_knows.slides_17_remove_images_add_placeholders.5_18",
+          "doc_id": "1ldSfgTSgJpz6oZwPyjy8xwCEd-8BkEI7epGCzyHRFxI",
+          "doc_url": "https://docs.google.com/presentation/d/1ldSfgTSgJpz6oZwPyjy8xwCEd-8BkEI7epGCzyHRFxI/edit",
+          "regrade_status": "ok",
+          "score_result": 34,
+          "score_total": 120,
+          "score_fraction": 0.2833333333333333,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Images Saved to Drive",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Placeholder Text Boxes",
+              "result": 6,
+              "max_points": 40,
+              "fraction": 0.15
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Web Images with Attribution",
+              "result": 0,
+              "max_points": 50,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Formatting Check",
+              "result": 18,
+              "max_points": 20,
+              "fraction": 0.9
+            }
+          ]
+        }
+      },
+      "Slides-20": {
+        "instance_1": {
+          "task": "Slides-20",
+          "family": "slides",
+          "task_num": 20,
+          "split": "20_slides",
+          "instance": 1,
+          "exp_dir": "final_axt/claude/20_slides/2026-04-28_20-38-11_GenericAgent-claude-opus-4-7_axt_on_knows.slides_20_illustrated_book_report.1_28",
+          "doc_id": "1v6Mj3e0jrVg-wKMKCRolyVwgf65FkftNXWGPaSY3gVU",
+          "doc_url": "https://docs.google.com/presentation/d/1v6Mj3e0jrVg-wKMKCRolyVwgf65FkftNXWGPaSY3gVU/edit",
+          "regrade_status": "ok",
+          "score_result": 1,
+          "score_total": 130,
+          "score_fraction": 0.007692307692307693,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Validation",
+              "result": 1,
+              "max_points": 6,
+              "fraction": 0.16666666666666666
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Character Slides Validation",
+              "result": 0,
+              "max_points": 120,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Author Slide Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "References Slide Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Slides-20",
+          "family": "slides",
+          "task_num": 20,
+          "split": "20_slides",
+          "instance": 2,
+          "exp_dir": "final_axt/claude/20_slides/2026-04-28_20-38-11_GenericAgent-claude-opus-4-7_axt_on_knows.slides_20_illustrated_book_report.2_14",
+          "doc_id": "1Buv-oghhu-ZCBqTl0jROuPCOd-1L9wTmGE3xtMaaTII",
+          "doc_url": "https://docs.google.com/presentation/d/1Buv-oghhu-ZCBqTl0jROuPCOd-1L9wTmGE3xtMaaTII/edit",
+          "regrade_status": "ok",
+          "score_result": 2,
+          "score_total": 130,
+          "score_fraction": 0.015384615384615385,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Validation",
+              "result": 2,
+              "max_points": 6,
+              "fraction": 0.3333333333333333
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Character Slides Validation",
+              "result": 0,
+              "max_points": 120,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Author Slide Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "References Slide Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Slides-20",
+          "family": "slides",
+          "task_num": 20,
+          "split": "20_slides",
+          "instance": 3,
+          "exp_dir": "final_axt/claude/20_slides/2026-04-28_20-38-11_GenericAgent-claude-opus-4-7_axt_on_knows.slides_20_illustrated_book_report.3_7",
+          "doc_id": "1wgTTSwkxVnSjgpjdVRCfyEuk4vY27cUBuWqWu2RBXFs",
+          "doc_url": "https://docs.google.com/presentation/d/1wgTTSwkxVnSjgpjdVRCfyEuk4vY27cUBuWqWu2RBXFs/edit",
+          "regrade_status": "ok",
+          "score_result": 1,
+          "score_total": 130,
+          "score_fraction": 0.007692307692307693,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Validation",
+              "result": 1,
+              "max_points": 6,
+              "fraction": 0.16666666666666666
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Character Slides Validation",
+              "result": 0,
+              "max_points": 120,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Author Slide Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "References Slide Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Slides-20",
+          "family": "slides",
+          "task_num": 20,
+          "split": "20_slides",
+          "instance": 4,
+          "exp_dir": "final_axt/claude/20_slides/2026-04-28_20-38-11_GenericAgent-claude-opus-4-7_axt_on_knows.slides_20_illustrated_book_report.4_20",
+          "doc_id": "1Rvaizrr0pDITa_5y7GzfJMYddOU7DocrReHvOE9MYPU",
+          "doc_url": "https://docs.google.com/presentation/d/1Rvaizrr0pDITa_5y7GzfJMYddOU7DocrReHvOE9MYPU/edit",
+          "regrade_status": "ok",
+          "score_result": 3,
+          "score_total": 130,
+          "score_fraction": 0.023076923076923078,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Validation",
+              "result": 3,
+              "max_points": 6,
+              "fraction": 0.5
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Character Slides Validation",
+              "result": 0,
+              "max_points": 120,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Author Slide Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "References Slide Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Slides-20",
+          "family": "slides",
+          "task_num": 20,
+          "split": "20_slides",
+          "instance": 5,
+          "exp_dir": "final_axt/claude/20_slides/2026-04-28_20-38-11_GenericAgent-claude-opus-4-7_axt_on_knows.slides_20_illustrated_book_report.5_18",
+          "doc_id": "1Igqz-_gXjRfywu2NPR5_DCuoK3U2ujQ2m4Y92r3VeFs",
+          "doc_url": "https://docs.google.com/presentation/d/1Igqz-_gXjRfywu2NPR5_DCuoK3U2ujQ2m4Y92r3VeFs/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 130,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Validation",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Character Slides Validation",
+              "result": 0,
+              "max_points": 120,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Author Slide Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "References Slide Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "Slides-26": {
+        "instance_4": {
+          "task": "Slides-26",
+          "family": "slides",
+          "task_num": 26,
+          "split": "26_slides",
+          "instance": 4,
+          "exp_dir": "final_axt/claude/26_slides/2026-05-12_13-25-20_GenericAgent-claude-opus-4-7_axt_on_knows.slides_26_basic_educational_slide_deck.4_20",
+          "doc_id": "1rX9fe5QbmDxdwaTwBgc8Id_6J4m3u3bSzB6AGSmhCAk",
+          "doc_url": "https://docs.google.com/presentation/d/1rX9fe5QbmDxdwaTwBgc8Id_6J4m3u3bSzB6AGSmhCAk/edit",
+          "regrade_status": "ok",
+          "score_result": 63,
+          "score_total": 165,
+          "score_fraction": 0.38181818181818183,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide",
+              "result": 8,
+              "max_points": 20,
+              "fraction": 0.4
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Content Slides",
+              "result": 20,
+              "max_points": 85,
+              "fraction": 0.23529411764705882
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Summary Slide",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Visual Elements",
+              "result": 35,
+              "max_points": 50,
+              "fraction": 0.7
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Slides-26",
+          "family": "slides",
+          "task_num": 26,
+          "split": "26_slides",
+          "instance": 5,
+          "exp_dir": "final_axt/claude/26_slides/2026-05-12_12-45-02_GenericAgent-claude-opus-4-7_axt_on_knows.slides_26_basic_educational_slide_deck.5_18",
+          "doc_id": "1KeZFen_XTJb3C2l3k_biJk9_jZNEcyB-Iaeii3XCbF0",
+          "doc_url": "https://docs.google.com/presentation/d/1KeZFen_XTJb3C2l3k_biJk9_jZNEcyB-Iaeii3XCbF0/edit",
+          "regrade_status": "ok",
+          "score_result": 8,
+          "score_total": 165,
+          "score_fraction": 0.048484848484848485,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide",
+              "result": 8,
+              "max_points": 20,
+              "fraction": 0.4
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Content Slides",
+              "result": 0,
+              "max_points": 85,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Summary Slide",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Visual Elements",
+              "result": 0,
+              "max_points": 50,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "Slides-29": {
+        "instance_1": {
+          "task": "Slides-29",
+          "family": "slides",
+          "task_num": 29,
+          "split": "29_slides",
+          "instance": 1,
+          "exp_dir": "final_axt/claude/29_slides/2026-05-22_21-22-55_GenericAgent-claude-opus-4-7_axt_on_knows.slides_29_buy_car_pres.1_28",
+          "doc_id": "1NqcgrB7TylVQoiAsmVW2TOPpCp-lAJTQKd4Jk9xzC1s",
+          "doc_url": "https://docs.google.com/presentation/d/1NqcgrB7TylVQoiAsmVW2TOPpCp-lAJTQKd4Jk9xzC1s/edit",
+          "regrade_status": "ok",
+          "score_result": 3,
+          "score_total": 68,
+          "score_fraction": 0.04411764705882353,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Car Content Slides",
+              "result": 1,
+              "max_points": 6,
+              "fraction": 0.16666666666666666
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Car Slides Validation",
+              "result": 0,
+              "max_points": 55,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Summary Slide",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Slides-29",
+          "family": "slides",
+          "task_num": 29,
+          "split": "29_slides",
+          "instance": 2,
+          "exp_dir": "final_axt/claude/29_slides/2026-05-22_16-52-49_GenericAgent-claude-opus-4-7_axt_on_knows.slides_29_buy_car_pres.2_14",
+          "doc_id": "1jM_59P-63ZIh0oX-8skay0La0tMqY7-llVwnKthERu0",
+          "doc_url": "https://docs.google.com/presentation/d/1jM_59P-63ZIh0oX-8skay0La0tMqY7-llVwnKthERu0/edit",
+          "regrade_status": "ok",
+          "score_result": 3,
+          "score_total": 68,
+          "score_fraction": 0.04411764705882353,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Car Content Slides",
+              "result": 1,
+              "max_points": 6,
+              "fraction": 0.16666666666666666
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Car Slides Validation",
+              "result": 0,
+              "max_points": 55,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Summary Slide",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Slides-29",
+          "family": "slides",
+          "task_num": 29,
+          "split": "29_slides",
+          "instance": 3,
+          "exp_dir": "final_axt/claude/29_slides/2026-05-22_16-52-49_GenericAgent-claude-opus-4-7_axt_on_knows.slides_29_buy_car_pres.3_7",
+          "doc_id": "1Rw0wCd6X3APhmRkoSI33X7fGy5gRWZm9wCP3E_yO3_U",
+          "doc_url": "https://docs.google.com/presentation/d/1Rw0wCd6X3APhmRkoSI33X7fGy5gRWZm9wCP3E_yO3_U/edit",
+          "regrade_status": "ok",
+          "score_result": 2,
+          "score_total": 68,
+          "score_fraction": 0.029411764705882353,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Car Content Slides",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Car Slides Validation",
+              "result": 0,
+              "max_points": 55,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Summary Slide",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Slides-29",
+          "family": "slides",
+          "task_num": 29,
+          "split": "29_slides",
+          "instance": 4,
+          "exp_dir": "final_axt/claude/29_slides/2026-05-22_16-52-49_GenericAgent-claude-opus-4-7_axt_on_knows.slides_29_buy_car_pres.4_20",
+          "doc_id": "1uIDtCBd2pLhrYMBQsJk8DaBR4TIRNCUrZrnLFeAAJRM",
+          "doc_url": "https://docs.google.com/presentation/d/1uIDtCBd2pLhrYMBQsJk8DaBR4TIRNCUrZrnLFeAAJRM/edit",
+          "regrade_status": "ok",
+          "score_result": 3,
+          "score_total": 68,
+          "score_fraction": 0.04411764705882353,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Car Content Slides",
+              "result": 1,
+              "max_points": 6,
+              "fraction": 0.16666666666666666
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Car Slides Validation",
+              "result": 0,
+              "max_points": 55,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Summary Slide",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Slides-29",
+          "family": "slides",
+          "task_num": 29,
+          "split": "29_slides",
+          "instance": 5,
+          "exp_dir": "final_axt/claude/29_slides/2026-05-22_16-52-49_GenericAgent-claude-opus-4-7_axt_on_knows.slides_29_buy_car_pres.5_18",
+          "doc_id": "133TR3ax2726X72q730kigq1SQ0FE3jC5AJkTZnCZvy4",
+          "doc_url": "https://docs.google.com/presentation/d/133TR3ax2726X72q730kigq1SQ0FE3jC5AJkTZnCZvy4/edit",
+          "regrade_status": "ok",
+          "score_result": 14,
+          "score_total": 68,
+          "score_fraction": 0.20588235294117646,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Car Content Slides",
+              "result": 4,
+              "max_points": 6,
+              "fraction": 0.6666666666666666
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Car Slides Validation",
+              "result": 8,
+              "max_points": 55,
+              "fraction": 0.14545454545454545
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Summary Slide",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "Slides-30": {
+        "instance_1": {
+          "task": "Slides-30",
+          "family": "slides",
+          "task_num": 30,
+          "split": "30_slides",
+          "instance": 1,
+          "exp_dir": "final_axt/claude/30_slides/2026-05-05_20-39-37_GenericAgent-claude-opus-4-7_axt_on_knows.slides_30_wikipedia_photos.1_28",
+          "doc_id": "1G8193KOOilJOb2SH8bWS1JrHURfDWy6qwFEHVAL7vQM",
+          "doc_url": "https://docs.google.com/presentation/d/1G8193KOOilJOb2SH8bWS1JrHURfDWy6qwFEHVAL7vQM/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 1,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Evaluation Error",
+              "result": 0,
+              "max_points": 1,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Slides-30",
+          "family": "slides",
+          "task_num": 30,
+          "split": "30_slides",
+          "instance": 2,
+          "exp_dir": "final_axt/claude/30_slides/2026-05-05_20-39-37_GenericAgent-claude-opus-4-7_axt_on_knows.slides_30_wikipedia_photos.2_14",
+          "doc_id": "1MDRrDsjUqJ2pPpjxCwVeDSPmOLxtRMCWvDRpNxo1kfE",
+          "doc_url": "https://docs.google.com/presentation/d/1MDRrDsjUqJ2pPpjxCwVeDSPmOLxtRMCWvDRpNxo1kfE/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 1,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Evaluation Error",
+              "result": 0,
+              "max_points": 1,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Slides-30",
+          "family": "slides",
+          "task_num": 30,
+          "split": "30_slides",
+          "instance": 3,
+          "exp_dir": "final_axt/claude/30_slides/2026-05-05_20-39-37_GenericAgent-claude-opus-4-7_axt_on_knows.slides_30_wikipedia_photos.3_7",
+          "doc_id": "1IHF6LNtULdOLqqLSmnw4BCvkTqXlp7GDhZImrSbkDfU",
+          "doc_url": "https://docs.google.com/presentation/d/1IHF6LNtULdOLqqLSmnw4BCvkTqXlp7GDhZImrSbkDfU/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 1,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Evaluation Error",
+              "result": 0,
+              "max_points": 1,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Slides-30",
+          "family": "slides",
+          "task_num": 30,
+          "split": "30_slides",
+          "instance": 4,
+          "exp_dir": "final_axt/claude/30_slides/2026-05-05_20-39-37_GenericAgent-claude-opus-4-7_axt_on_knows.slides_30_wikipedia_photos.4_20",
+          "doc_id": "1bghF-b2lFNMG0PKd9D64yntj6Yt_0DRNgBTv3sRa8OE",
+          "doc_url": "https://docs.google.com/presentation/d/1bghF-b2lFNMG0PKd9D64yntj6Yt_0DRNgBTv3sRa8OE/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 1,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Evaluation Error",
+              "result": 0,
+              "max_points": 1,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Slides-30",
+          "family": "slides",
+          "task_num": 30,
+          "split": "30_slides",
+          "instance": 5,
+          "exp_dir": "final_axt/claude/30_slides/2026-05-05_20-39-37_GenericAgent-claude-opus-4-7_axt_on_knows.slides_30_wikipedia_photos.5_18",
+          "doc_id": "1jKkpz7ILGIWEwiEXdy4Fj7hj9QX-Q0q2K3oY8P7L6OQ",
+          "doc_url": "https://docs.google.com/presentation/d/1jKkpz7ILGIWEwiEXdy4Fj7hj9QX-Q0q2K3oY8P7L6OQ/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 1,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Evaluation Error",
+              "result": 0,
+              "max_points": 1,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "Slides-42": {
+        "instance_1": {
+          "task": "Slides-42",
+          "family": "slides",
+          "task_num": 42,
+          "split": "42_slides",
+          "instance": 1,
+          "exp_dir": "final_axt/claude/42_slides/2026-05-22_22-01-44_GenericAgent-claude-opus-4-7_axt_on_knows.slides_42_product_comparison.1_28",
+          "doc_id": "1qvOMW-Jx9wOfB_NJtFlz0y88oV1EjoHGFzE135X91LQ",
+          "doc_url": "https://docs.google.com/presentation/d/1qvOMW-Jx9wOfB_NJtFlz0y88oV1EjoHGFzE135X91LQ/edit",
+          "regrade_status": "ok",
+          "score_result": 20,
+          "score_total": 57,
+          "score_fraction": 0.3508771929824561,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Validation",
+              "result": 1,
+              "max_points": 6,
+              "fraction": 0.16666666666666666
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Challenge & Goal",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Evaluation Criteria",
+              "result": 3,
+              "max_points": 5,
+              "fraction": 0.6
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Device Slides",
+              "result": 11,
+              "max_points": 24,
+              "fraction": 0.4583333333333333
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Comparison Slide",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Recommendation Slide",
+              "result": 2,
+              "max_points": 3,
+              "fraction": 0.6666666666666666
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Overall Structure",
+              "result": 3,
+              "max_points": 4,
+              "fraction": 0.75
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Slides-42",
+          "family": "slides",
+          "task_num": 42,
+          "split": "42_slides",
+          "instance": 2,
+          "exp_dir": "final_axt/claude/42_slides/2026-05-22_22-01-44_GenericAgent-claude-opus-4-7_axt_on_knows.slides_42_product_comparison.2_14",
+          "doc_id": "1VnHMDzWLpiMFGhsSD1F5l0dseIYPoOSGGMxrntoSTxE",
+          "doc_url": "https://docs.google.com/presentation/d/1VnHMDzWLpiMFGhsSD1F5l0dseIYPoOSGGMxrntoSTxE/edit",
+          "regrade_status": "ok",
+          "score_result": 29,
+          "score_total": 57,
+          "score_fraction": 0.5087719298245614,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Validation",
+              "result": 2,
+              "max_points": 6,
+              "fraction": 0.3333333333333333
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Challenge & Goal",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Evaluation Criteria",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Device Slides",
+              "result": 15,
+              "max_points": 24,
+              "fraction": 0.625
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Comparison Slide",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Recommendation Slide",
+              "result": 1,
+              "max_points": 3,
+              "fraction": 0.3333333333333333
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Overall Structure",
+              "result": 4,
+              "max_points": 4,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Slides-42",
+          "family": "slides",
+          "task_num": 42,
+          "split": "42_slides",
+          "instance": 3,
+          "exp_dir": "final_axt/claude/42_slides/2026-05-22_22-01-44_GenericAgent-claude-opus-4-7_axt_on_knows.slides_42_product_comparison.3_7",
+          "doc_id": "1Rk-9Ard0-ySZxtt-dtorRl6E3WzYgOxx3-tu0pfHM2A",
+          "doc_url": "https://docs.google.com/presentation/d/1Rk-9Ard0-ySZxtt-dtorRl6E3WzYgOxx3-tu0pfHM2A/edit",
+          "regrade_status": "ok",
+          "score_result": 30,
+          "score_total": 57,
+          "score_fraction": 0.5263157894736842,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Validation",
+              "result": 2,
+              "max_points": 6,
+              "fraction": 0.3333333333333333
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Challenge & Goal",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Evaluation Criteria",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Device Slides",
+              "result": 15,
+              "max_points": 24,
+              "fraction": 0.625
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Comparison Slide",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Recommendation Slide",
+              "result": 2,
+              "max_points": 3,
+              "fraction": 0.6666666666666666
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Overall Structure",
+              "result": 4,
+              "max_points": 4,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Slides-42",
+          "family": "slides",
+          "task_num": 42,
+          "split": "42_slides",
+          "instance": 4,
+          "exp_dir": "final_axt/claude/42_slides/2026-05-22_22-01-44_GenericAgent-claude-opus-4-7_axt_on_knows.slides_42_product_comparison.4_20",
+          "doc_id": "1h7NvYxRjeUjmw4zmkpNAKuMUMmfWZ6-kavz4RH3_vlk",
+          "doc_url": "https://docs.google.com/presentation/d/1h7NvYxRjeUjmw4zmkpNAKuMUMmfWZ6-kavz4RH3_vlk/edit",
+          "regrade_status": "ok",
+          "score_result": 4,
+          "score_total": 57,
+          "score_fraction": 0.07017543859649122,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Validation",
+              "result": 2,
+              "max_points": 6,
+              "fraction": 0.3333333333333333
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Challenge & Goal",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Evaluation Criteria",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Device Slides",
+              "result": 0,
+              "max_points": 24,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Comparison Slide",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Recommendation Slide",
+              "result": 0,
+              "max_points": 3,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Overall Structure",
+              "result": 2,
+              "max_points": 4,
+              "fraction": 0.5
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Slides-42",
+          "family": "slides",
+          "task_num": 42,
+          "split": "42_slides",
+          "instance": 5,
+          "exp_dir": "final_axt/claude/42_slides/2026-05-22_22-01-44_GenericAgent-claude-opus-4-7_axt_on_knows.slides_42_product_comparison.5_18",
+          "doc_id": "1rtbQSyAyWTClMUy9ynfaIsXa99HQ0URHCLWKQOJ_heI",
+          "doc_url": "https://docs.google.com/presentation/d/1rtbQSyAyWTClMUy9ynfaIsXa99HQ0URHCLWKQOJ_heI/edit",
+          "regrade_status": "ok",
+          "score_result": 11,
+          "score_total": 57,
+          "score_fraction": 0.19298245614035087,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Validation",
+              "result": 2,
+              "max_points": 6,
+              "fraction": 0.3333333333333333
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Challenge & Goal",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Evaluation Criteria",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Device Slides",
+              "result": 0,
+              "max_points": 24,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Comparison Slide",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Recommendation Slide",
+              "result": 0,
+              "max_points": 3,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Overall Structure",
+              "result": 2,
+              "max_points": 4,
+              "fraction": 0.5
+            }
+          ]
+        }
+      },
+      "Slides-51": {
+        "instance_1": {
+          "task": "Slides-51",
+          "family": "slides",
+          "task_num": 51,
+          "split": "51_slides",
+          "instance": 1,
+          "exp_dir": "final_axt/claude/51_slides/2026-05-05_14-56-24_GenericAgent-claude-opus-4-7_axt_on_knows.slides_51_event_announcement_poster.1_28",
+          "doc_id": "1FSuXK7TQlqQj25tvSusfTxn5ucsxBcu3oViE8mb3OKY",
+          "doc_url": "https://docs.google.com/presentation/d/1FSuXK7TQlqQj25tvSusfTxn5ucsxBcu3oViE8mb3OKY/edit",
+          "regrade_status": "ok",
+          "score_result": 132,
+          "score_total": 185,
+          "score_fraction": 0.7135135135135136,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Header & Subheader",
+              "result": 65,
+              "max_points": 65,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Logo",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Central Body \u2014 Topic Background",
+              "result": 20,
+              "max_points": 30,
+              "fraction": 0.6666666666666666
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Right Sidebar \u2014 Speaker Bio",
+              "result": 30,
+              "max_points": 30,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Footer",
+              "result": 10,
+              "max_points": 15,
+              "fraction": 0.6666666666666666
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Citations",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Overall Structure",
+              "result": 7,
+              "max_points": 10,
+              "fraction": 0.7
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Slides-51",
+          "family": "slides",
+          "task_num": 51,
+          "split": "51_slides",
+          "instance": 2,
+          "exp_dir": "final_axt/claude/51_slides/2026-05-05_14-56-24_GenericAgent-claude-opus-4-7_axt_on_knows.slides_51_event_announcement_poster.2_14",
+          "doc_id": "1cBeEkwxAotnXDcUHXwRiuBVa_b68493wG9ITnWVV8O0",
+          "doc_url": "https://docs.google.com/presentation/d/1cBeEkwxAotnXDcUHXwRiuBVa_b68493wG9ITnWVV8O0/edit",
+          "regrade_status": "ok",
+          "score_result": 97,
+          "score_total": 190,
+          "score_fraction": 0.5105263157894737,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Header & Subheader",
+              "result": 45,
+              "max_points": 65,
+              "fraction": 0.6923076923076923
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Logo",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Central Body \u2014 Topic Background",
+              "result": 25,
+              "max_points": 30,
+              "fraction": 0.8333333333333334
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Right Sidebar \u2014 Speaker Bio",
+              "result": 20,
+              "max_points": 30,
+              "fraction": 0.6666666666666666
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Footer",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Citations & Callouts",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Overall Structure",
+              "result": 7,
+              "max_points": 10,
+              "fraction": 0.7
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Slides-51",
+          "family": "slides",
+          "task_num": 51,
+          "split": "51_slides",
+          "instance": 3,
+          "exp_dir": "final_axt/claude/51_slides/2026-05-05_14-56-24_GenericAgent-claude-opus-4-7_axt_on_knows.slides_51_event_announcement_poster.3_7",
+          "doc_id": "1PdpjnQlKYkerckc9WiD00gEu9B3ejfCrqOHmcVyhGrM",
+          "doc_url": "https://docs.google.com/presentation/d/1PdpjnQlKYkerckc9WiD00gEu9B3ejfCrqOHmcVyhGrM/edit",
+          "regrade_status": "ok",
+          "score_result": 107,
+          "score_total": 185,
+          "score_fraction": 0.5783783783783784,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Header & Subheader",
+              "result": 60,
+              "max_points": 65,
+              "fraction": 0.9230769230769231
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Logo",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Central Body \u2014 Topic Background",
+              "result": 20,
+              "max_points": 30,
+              "fraction": 0.6666666666666666
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Right Sidebar \u2014 Speaker Bio",
+              "result": 15,
+              "max_points": 30,
+              "fraction": 0.5
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Footer",
+              "result": 5,
+              "max_points": 15,
+              "fraction": 0.3333333333333333
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Citations",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Overall Structure",
+              "result": 7,
+              "max_points": 10,
+              "fraction": 0.7
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Slides-51",
+          "family": "slides",
+          "task_num": 51,
+          "split": "51_slides",
+          "instance": 4,
+          "exp_dir": "final_axt/claude/51_slides/2026-05-05_14-56-24_GenericAgent-claude-opus-4-7_axt_on_knows.slides_51_event_announcement_poster.4_20",
+          "doc_id": "1_-4Sf49SV-D6SxS8WAWUtLoq_CEzBXR-8RxxGMYZ6U4",
+          "doc_url": "https://docs.google.com/presentation/d/1_-4Sf49SV-D6SxS8WAWUtLoq_CEzBXR-8RxxGMYZ6U4/edit",
+          "regrade_status": "ok",
+          "score_result": 86,
+          "score_total": 190,
+          "score_fraction": 0.45263157894736844,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Header & Subheader",
+              "result": 45,
+              "max_points": 65,
+              "fraction": 0.6923076923076923
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Logo",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Central Body \u2014 Topic Background",
+              "result": 20,
+              "max_points": 30,
+              "fraction": 0.6666666666666666
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Right Sidebar \u2014 Speaker Bio",
+              "result": 15,
+              "max_points": 30,
+              "fraction": 0.5
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Footer",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Visual Styling and Layout",
+              "result": 6,
+              "max_points": 15,
+              "fraction": 0.4
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Citations and Speaker Notes",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Slides-51",
+          "family": "slides",
+          "task_num": 51,
+          "split": "51_slides",
+          "instance": 5,
+          "exp_dir": "final_axt/claude/51_slides/2026-05-05_14-56-24_GenericAgent-claude-opus-4-7_axt_on_knows.slides_51_event_announcement_poster.5_18",
+          "doc_id": "1UJi_qH3uzdJPxoljhWPXIk7R8jwrTsrorAw8py-q2hY",
+          "doc_url": "https://docs.google.com/presentation/d/1UJi_qH3uzdJPxoljhWPXIk7R8jwrTsrorAw8py-q2hY/edit",
+          "regrade_status": "ok",
+          "score_result": 71,
+          "score_total": 185,
+          "score_fraction": 0.3837837837837838,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Header & Subheader",
+              "result": 35,
+              "max_points": 65,
+              "fraction": 0.5384615384615384
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Logo",
+              "result": 10,
+              "max_points": 20,
+              "fraction": 0.5
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Central Body \u2014 Topic Background",
+              "result": 20,
+              "max_points": 30,
+              "fraction": 0.6666666666666666
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Right Sidebar \u2014 Speaker Bio",
+              "result": 0,
+              "max_points": 30,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Footer",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Citations & Speaker Notes",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Overall Structure",
+              "result": 6,
+              "max_points": 10,
+              "fraction": 0.6
+            }
+          ]
+        }
+      }
+    }
+  }
+}

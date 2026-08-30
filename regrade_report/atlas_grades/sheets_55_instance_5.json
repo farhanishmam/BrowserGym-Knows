@@ -1,0 +1,395 @@
+{
+  "split": "sheets_55",
+  "instance": 5,
+  "doc_id": "10FFr84axBSv0NQWAckbDDzTL7dzUOe0vlLGzH4Y1llc",
+  "client_doc_id": null,
+  "task_family": "sheets_55_Movie_Recommendation",
+  "workspace_kind": "sheets",
+  "status": "ok",
+  "seconds": 20.1,
+  "reward": 0.09090909090909091,
+  "score_result": 8,
+  "score_total": 88,
+  "score_fraction": 0.09090909090909091,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Spreadsheet Structure",
+      "result": 5,
+      "total": 5,
+      "fraction": 1.0,
+      "execution_time": 1.7461400032043457,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Required Columns",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 7/7 columns",
+          "execution_time": 1.7426860332489014,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Columns In Order",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Columns in expected order",
+          "execution_time": 3.0994415283203125e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "At Least 5 Movies",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 5 data rows",
+          "execution_time": 6.9141387939453125e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 4,
+          "name": "Unique Movies",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "No duplicate titles",
+          "execution_time": 0.0018341541290283203,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "No Blank Cells",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "No blank cells",
+          "execution_time": 0.001531839370727539,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Data Accuracy",
+      "result": 0,
+      "total": 80,
+      "fraction": 0.0,
+      "execution_time": 16.1463520526886,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "IMDb Page Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/5 movies have their IMDb page in browsing history. Not visited: The English Patient, Rain Man, Shakespeare in Love, The Silence of the Lambs, Driving Miss Daisy",
+          "execution_time": 2.2172927856445312e-05,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 2,
+          "name": "Genre Verification",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/5 movies match preferred genres. Could not retrieve IMDb data: Shakespeare in Love, The English Patient, Rain Man, The Silence of the Lambs, Driving Miss Daisy",
+          "execution_time": 0.0011200904846191406,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "At Least 3 Distinct Genres",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "Found 0 distinct primary IMDb genre(s): [] (target: >= 3). Could not retrieve IMDb data: The English Patient, Rain Man, Shakespeare in Love, The Silence of the Lambs, Driving Miss Daisy",
+          "execution_time": 5.245208740234375e-06,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "Release Year In Range",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/5 movies released in 1985-2005. Could not retrieve IMDb data: The English Patient, Rain Man, Shakespeare in Love, The Silence of the Lambs, Driving Miss Daisy",
+          "execution_time": 0.00032591819763183594,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 5,
+          "name": "Oscar Verification",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/5 movies have correct Oscar listings. Could not retrieve awards data: The English Patient, Rain Man, Shakespeare in Love, The Silence of the Lambs, Driving Miss Daisy",
+          "execution_time": 0.00014209747314453125,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 6,
+          "name": "IMDb Score Verification",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/5 IMDb scores verified. Could not retrieve IMDb data: The English Patient, Rain Man, Shakespeare in Love, The Silence of the Lambs, Driving Miss Daisy",
+          "execution_time": 0.0004181861877441406,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 7,
+          "name": "MPA Rating Verification",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/5 MPA ratings verified. Could not retrieve IMDb data: The English Patient, Rain Man, Shakespeare in Love, The Silence of the Lambs, Driving Miss Daisy",
+          "execution_time": 0.0002639293670654297,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "Total Duration In Range",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "Could not retrieve IMDb duration for: The English Patient, Rain Man, Shakespeare in Love, The Silence of the Lambs, Driving Miss Daisy. Partial total (verified movies only) = 0 min",
+          "execution_time": 0.0003199577331542969,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Sorting and Conditional Formatting",
+      "result": 3,
+      "total": 3,
+      "fraction": 1.0,
+      "execution_time": 0.005167245864868164,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Sorted by Duration",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Duration sorted (descending)",
+          "execution_time": 0.0007030963897705078,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Highest Score Green + Bold",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Green fill + bold on highest score",
+          "execution_time": 1.5020370483398438e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Lowest Score Red + Bold",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Red fill + bold on lowest score",
+          "execution_time": 5.9604644775390625e-06,
+          "category": "fuzzy_match"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 88,
+      "result": 8
+    },
+    "checkpoints": [
+      {
+        "name": "Spreadsheet Structure",
+        "score": "5/5",
+        "execution_time": 1.7461400032043457,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Required Columns",
+            "success": true,
+            "details": "Found 7/7 columns",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.7426860332489014,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Columns In Order",
+            "success": true,
+            "details": "Columns in expected order",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "At Least 5 Movies",
+            "success": true,
+            "details": "Found 5 data rows",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.9141387939453125e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 4,
+            "name": "Unique Movies",
+            "success": true,
+            "details": "No duplicate titles",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0018341541290283203,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "No Blank Cells",
+            "success": true,
+            "details": "No blank cells",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.001531839370727539,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Data Accuracy",
+        "score": "0/80",
+        "execution_time": 16.1463520526886,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "IMDb Page Visited",
+            "success": false,
+            "details": "0/5 movies have their IMDb page in browsing history. Not visited: The English Patient, Rain Man, Shakespeare in Love, The Silence of the Lambs, Driving Miss Daisy",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 2.2172927856445312e-05,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 2,
+            "name": "Genre Verification",
+            "success": false,
+            "details": "0/5 movies match preferred genres. Could not retrieve IMDb data: Shakespeare in Love, The English Patient, Rain Man, The Silence of the Lambs, Driving Miss Daisy",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.0011200904846191406,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "At Least 3 Distinct Genres",
+            "success": false,
+            "details": "Found 0 distinct primary IMDb genre(s): [] (target: >= 3). Could not retrieve IMDb data: The English Patient, Rain Man, Shakespeare in Love, The Silence of the Lambs, Driving Miss Daisy",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 5.245208740234375e-06,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "Release Year In Range",
+            "success": false,
+            "details": "0/5 movies released in 1985-2005. Could not retrieve IMDb data: The English Patient, Rain Man, Shakespeare in Love, The Silence of the Lambs, Driving Miss Daisy",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.00032591819763183594,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 5,
+            "name": "Oscar Verification",
+            "success": false,
+            "details": "0/5 movies have correct Oscar listings. Could not retrieve awards data: The English Patient, Rain Man, Shakespeare in Love, The Silence of the Lambs, Driving Miss Daisy",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.00014209747314453125,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 6,
+            "name": "IMDb Score Verification",
+            "success": false,
+            "details": "0/5 IMDb scores verified. Could not retrieve IMDb data: The English Patient, Rain Man, Shakespeare in Love, The Silence of the Lambs, Driving Miss Daisy",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.0004181861877441406,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 7,
+            "name": "MPA Rating Verification",
+            "success": false,
+            "details": "0/5 MPA ratings verified. Could not retrieve IMDb data: The English Patient, Rain Man, Shakespeare in Love, The Silence of the Lambs, Driving Miss Daisy",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.0002639293670654297,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "Total Duration In Range",
+            "success": false,
+            "details": "Could not retrieve IMDb duration for: The English Patient, Rain Man, Shakespeare in Love, The Silence of the Lambs, Driving Miss Daisy. Partial total (verified movies only) = 0 min",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.0003199577331542969,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Sorting and Conditional Formatting",
+        "score": "3/3",
+        "execution_time": 0.005167245864868164,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Sorted by Duration",
+            "success": true,
+            "details": "Duration sorted (descending)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0007030963897705078,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Highest Score Green + Bold",
+            "success": true,
+            "details": "Green fill + bold on highest score",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.5020370483398438e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Lowest Score Red + Bold",
+            "success": true,
+            "details": "Red fill + bold on lowest score",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.9604644775390625e-06,
+            "category": "fuzzy_match"
+          }
+        ]
+      }
+    ]
+  }
+}

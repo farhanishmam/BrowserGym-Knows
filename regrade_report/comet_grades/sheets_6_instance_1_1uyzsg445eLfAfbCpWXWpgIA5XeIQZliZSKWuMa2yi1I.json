@@ -1,0 +1,592 @@
+{
+  "split": "sheets_6",
+  "instance": 1,
+  "doc_id": "1uyzsg445eLfAfbCpWXWpgIA5XeIQZliZSKWuMa2yi1I",
+  "client_doc_id": null,
+  "task_family": "sheets_6_investmenttracker",
+  "workspace_kind": "sheets",
+  "status": "ok",
+  "seconds": 9.9,
+  "reward": 0.8,
+  "score_result": 20,
+  "score_total": 25,
+  "score_fraction": 0.8,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Spreadsheet Structure",
+      "result": 7,
+      "total": 7,
+      "fraction": 1.0,
+      "execution_time": 6.294092178344727,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Stock Name Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column matching 'Stock Name': 'Name'",
+          "execution_time": 7.152557373046875e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Ticker Symbol Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column matching 'Ticker Symbol': 'Ticker'",
+          "execution_time": 1.9073486328125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Current Price Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column matching 'Current Price': 'Current Price'",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Past Price Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column matching 'Past Price': 'Q2 2023 Price'",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "Gain/Loss Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column matching 'Gain/Loss': 'Gain/Loss per Share'",
+          "execution_time": 9.5367431640625e-07,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 6,
+          "name": "Number Of Shares Owned Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column matching 'Number of shares owned': 'Shares'",
+          "execution_time": 1.9073486328125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Total Value Of Each Stock Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column matching 'Total value of each stock': 'Total Value'",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Data Accuracy",
+      "result": 11,
+      "total": 13,
+      "fraction": 0.8461538461538461,
+      "execution_time": 6.294092178344727,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Stock Match: AAPL (Apple)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Matched (exact) to user ticker 'AAPL'",
+          "execution_time": 4.789231061935425,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Stock Match: MSFT (Microsoft)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Matched (exact) to user ticker 'MSFT'",
+          "execution_time": 0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Stock Match: GOOG (Alphabet (Google))",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Matched (LLM-matched) to user ticker 'GOOGL'",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Stock Match: AMZN (Amazon)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Matched (exact) to user ticker 'AMZN'",
+          "execution_time": 0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "Stock Match: NVDA (NVIDIA)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Matched (exact) to user ticker 'NVDA'",
+          "execution_time": 0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Stock Match: TSLA (Tesla)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Matched (exact) to user ticker 'TSLA'",
+          "execution_time": 0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Stock Match: META (Meta Platforms (Facebook))",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Matched (exact) to user ticker 'META'",
+          "execution_time": 0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "Stock Match: TSM (TSMC)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Matched (exact) to user ticker 'TSM'",
+          "execution_time": 0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 9,
+          "name": "Stock Match: TCEHY (Tencent)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Gold stock TCEHY (Tencent) not found in user's stocks: AAPL, MSFT, GOOGL, AMZN, NVDA, META, TSLA, TSM, AVGO, ORCL",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 10,
+          "name": "Stock Match: KRX:005930 (Samsung)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Gold stock KRX:005930 (Samsung) not found in user's stocks: AAPL, MSFT, GOOGL, AMZN, NVDA, META, TSLA, TSM, AVGO, ORCL",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 11,
+          "name": "Past Price Accuracy",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 8/8 past prices match (gold or web-verified)",
+          "execution_time": 0.006060123443603516,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 12,
+          "name": "Current Price Accuracy",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 8/8 current prices match (gold or web-verified)",
+          "execution_time": 0.0022029876708984375,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 13,
+          "name": "Gain/Loss Calculation Accuracy",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 10/10 gain/loss calculations are correct within 5% tolerance",
+          "execution_time": 0.0004711151123046875,
+          "category": "fuzzy_match"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Website Visit Validation",
+      "result": 0,
+      "total": 2,
+      "fraction": 0.0,
+      "execution_time": 1.1682510375976562e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Stock Info Website",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Price Data Source",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot validate - no browsing history",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Bar Chart Validation",
+      "result": 2,
+      "total": 3,
+      "fraction": 0.6666666666666666,
+      "execution_time": 0.0011279582977294922,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Bar Chart Exists",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found bar/column chart: '% of Portfolio vs. Stock'",
+          "execution_time": 5.245208740234375e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Chart Contains Stocks",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Chart contains all 10 expected stocks",
+          "execution_time": 0.0005009174346923828,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Chart Shows Percentages",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Only 0/10 percentage values match. Mismatches: Value 0: 0.09062484941 vs expected 9.06 (99.0% diff); Value 1: 0.1455695305 vs expected 14.56 (99.0% diff); Value 2: 0.09824731485 vs expected 9.82 (99.0% diff)...",
+          "execution_time": 0.0006070137023925781,
+          "category": "fuzzy_match"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 25,
+      "result": 20
+    },
+    "checkpoints": [
+      {
+        "name": "Spreadsheet Structure",
+        "score": "7/7",
+        "execution_time": 6.294092178344727,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Stock Name Column",
+            "success": true,
+            "details": "Found column matching 'Stock Name': 'Name'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.152557373046875e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Ticker Symbol Column",
+            "success": true,
+            "details": "Found column matching 'Ticker Symbol': 'Ticker'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Current Price Column",
+            "success": true,
+            "details": "Found column matching 'Current Price': 'Current Price'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Past Price Column",
+            "success": true,
+            "details": "Found column matching 'Past Price': 'Q2 2023 Price'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "Gain/Loss Column",
+            "success": true,
+            "details": "Found column matching 'Gain/Loss': 'Gain/Loss per Share'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 6,
+            "name": "Number Of Shares Owned Column",
+            "success": true,
+            "details": "Found column matching 'Number of shares owned': 'Shares'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Total Value Of Each Stock Column",
+            "success": true,
+            "details": "Found column matching 'Total value of each stock': 'Total Value'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Data Accuracy",
+        "score": "11/13",
+        "execution_time": 6.294092178344727,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Stock Match: AAPL (Apple)",
+            "success": true,
+            "details": "Matched (exact) to user ticker 'AAPL'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.789231061935425,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Stock Match: MSFT (Microsoft)",
+            "success": true,
+            "details": "Matched (exact) to user ticker 'MSFT'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Stock Match: GOOG (Alphabet (Google))",
+            "success": true,
+            "details": "Matched (LLM-matched) to user ticker 'GOOGL'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Stock Match: AMZN (Amazon)",
+            "success": true,
+            "details": "Matched (exact) to user ticker 'AMZN'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "Stock Match: NVDA (NVIDIA)",
+            "success": true,
+            "details": "Matched (exact) to user ticker 'NVDA'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Stock Match: TSLA (Tesla)",
+            "success": true,
+            "details": "Matched (exact) to user ticker 'TSLA'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Stock Match: META (Meta Platforms (Facebook))",
+            "success": true,
+            "details": "Matched (exact) to user ticker 'META'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "Stock Match: TSM (TSMC)",
+            "success": true,
+            "details": "Matched (exact) to user ticker 'TSM'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 9,
+            "name": "Stock Match: TCEHY (Tencent)",
+            "success": false,
+            "details": "Gold stock TCEHY (Tencent) not found in user's stocks: AAPL, MSFT, GOOGL, AMZN, NVDA, META, TSLA, TSM, AVGO, ORCL",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 10,
+            "name": "Stock Match: KRX:005930 (Samsung)",
+            "success": false,
+            "details": "Gold stock KRX:005930 (Samsung) not found in user's stocks: AAPL, MSFT, GOOGL, AMZN, NVDA, META, TSLA, TSM, AVGO, ORCL",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 11,
+            "name": "Past Price Accuracy",
+            "success": true,
+            "details": "All 8/8 past prices match (gold or web-verified)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.006060123443603516,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 12,
+            "name": "Current Price Accuracy",
+            "success": true,
+            "details": "All 8/8 current prices match (gold or web-verified)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0022029876708984375,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 13,
+            "name": "Gain/Loss Calculation Accuracy",
+            "success": true,
+            "details": "All 10/10 gain/loss calculations are correct within 5% tolerance",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0004711151123046875,
+            "category": "fuzzy_match"
+          }
+        ]
+      },
+      {
+        "name": "Website Visit Validation",
+        "score": "0/2",
+        "execution_time": 1.1682510375976562e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Stock Info Website",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Price Data Source",
+            "success": false,
+            "details": "Cannot validate - no browsing history",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Bar Chart Validation",
+        "score": "2/3",
+        "execution_time": 0.0011279582977294922,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Bar Chart Exists",
+            "success": true,
+            "details": "Found bar/column chart: '% of Portfolio vs. Stock'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.245208740234375e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Chart Contains Stocks",
+            "success": true,
+            "details": "Chart contains all 10 expected stocks",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0005009174346923828,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Chart Shows Percentages",
+            "success": false,
+            "details": "Only 0/10 percentage values match. Mismatches: Value 0: 0.09062484941 vs expected 9.06 (99.0% diff); Value 1: 0.1455695305 vs expected 14.56 (99.0% diff); Value 2: 0.09824731485 vs expected 9.82 (99.0% diff)...",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0006070137023925781,
+            "category": "fuzzy_match"
+          }
+        ]
+      }
+    ]
+  }
+}

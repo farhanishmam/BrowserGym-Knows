@@ -1,0 +1,1560 @@
+{
+  "split": "sheets_2",
+  "instance": 4,
+  "doc_id": "1N8BORoPOFtklBP3tGV6cgSOOoav13A7pT6mL6xmCIwQ",
+  "client_doc_id": null,
+  "task_family": "sheets_2_personal_recipe_foodcomposition",
+  "workspace_kind": "sheets",
+  "status": "ok",
+  "seconds": 38.0,
+  "reward": 0.7751479289940828,
+  "score_result": 131,
+  "score_total": 169,
+  "score_fraction": 0.7751479289940828,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Spreadsheet Structure & Column Layout",
+      "result": 16,
+      "total": 16,
+      "fraction": 1.0,
+      "execution_time": 4.636159181594849,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Ingredients Column First",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'Ingredients' as first column",
+          "execution_time": 4.76837158203125e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Link Column Second",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'Link' as second column",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Carbohydrates Column Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column 'Carbohydrates (g)'",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Fat Column Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column 'Fat (g)'",
+          "execution_time": 1.9073486328125e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Fiber Column Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column 'Fiber (g)'",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 6,
+          "name": "Protein Column Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column 'Protein (g)'",
+          "execution_time": 9.5367431640625e-07,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 7,
+          "name": "Sugar Column Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column 'Sugar (g)'",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 8,
+          "name": "Calcium Column Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column 'Calcium (mg)'",
+          "execution_time": 9.5367431640625e-07,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 9,
+          "name": "Iron Column Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column 'Iron (mg)'",
+          "execution_time": 9.5367431640625e-07,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 10,
+          "name": "Potassium Column Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column 'Potassium (mg)'",
+          "execution_time": 9.5367431640625e-07,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 11,
+          "name": "Sodium Column Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column 'Sodium (mg)'",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 12,
+          "name": "Vitamin A Column Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column 'Vitamin A (\u00b5g)'",
+          "execution_time": 1.9073486328125e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 13,
+          "name": "Vitamin C Column Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column 'Vitamin C (mg)'",
+          "execution_time": 9.5367431640625e-07,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 14,
+          "name": "Macros Alphabetical Order",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Macro nutrient columns are in alphabetical order",
+          "execution_time": 1.430511474609375e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 15,
+          "name": "Minerals Alphabetical Order",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Mineral nutrient columns are in alphabetical order",
+          "execution_time": 1.1920928955078125e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 16,
+          "name": "Vitamins Alphabetical Order",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Vitamin nutrient columns are in alphabetical order",
+          "execution_time": 5.9604644775390625e-06,
+          "category": "structural"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Group Headers & Formatting",
+      "result": 5,
+      "total": 6,
+      "fraction": 0.8333333333333334,
+      "execution_time": 0.00011587142944335938,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Macros Merged Header",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'Macros' header spanning 5 columns",
+          "execution_time": 1.3113021850585938e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Minerals Merged Header",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'Minerals' header spanning 4 columns",
+          "execution_time": 6.198883056640625e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Vitamins Merged Header",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'Vitamins' header spanning 2 columns",
+          "execution_time": 4.76837158203125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Headers Centered and Italicized",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All group headers are centered and italicized",
+          "execution_time": 8.821487426757812e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "Column Titles Bolded",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 13 column titles are bolded",
+          "execution_time": 1.7881393432617188e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Horizontal Line Under Titles",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No horizontal line found under column titles",
+          "execution_time": 3.2901763916015625e-05,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Color Formatting",
+      "result": 4,
+      "total": 4,
+      "fraction": 1.0,
+      "execution_time": 0.00010514259338378906,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Macros Same Color",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 5 macro columns share the same background color",
+          "execution_time": 2.09808349609375e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "Minerals Same Color",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 4 mineral columns share the same background color",
+          "execution_time": 1.3113021850585938e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Vitamins Same Color",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 2 vitamin columns share the same background color",
+          "execution_time": 6.198883056640625e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 4,
+          "name": "Distinct Group Colors",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All three nutrient groups have distinct background colors",
+          "execution_time": 8.344650268554688e-06,
+          "category": "fuzzy_match"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Ingredients Present",
+      "result": 10,
+      "total": 11,
+      "fraction": 0.9090909090909091,
+      "execution_time": 15.763495922088623,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "extra-firm tofu Present",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "'extra-firm tofu' not found in spreadsheet",
+          "execution_time": 4.76837158203125e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "brown rice Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'brown rice' in spreadsheet (LLM match)",
+          "execution_time": 9.5367431640625e-07,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "garlic Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'garlic' in spreadsheet (LLM match)",
+          "execution_time": 9.5367431640625e-07,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "green onion Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'green onion' in spreadsheet (LLM match)",
+          "execution_time": 9.5367431640625e-07,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "peas Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'peas' in spreadsheet (LLM match)",
+          "execution_time": 0.0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 6,
+          "name": "carrots Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'carrots' in spreadsheet (LLM match)",
+          "execution_time": 0.0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 7,
+          "name": "soy sauce Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'soy sauce' in spreadsheet (LLM match)",
+          "execution_time": 0.0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 8,
+          "name": "peanut butter Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'peanut butter' in spreadsheet (LLM match)",
+          "execution_time": 0.0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 9,
+          "name": "brown sugar Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'brown sugar' in spreadsheet (LLM match)",
+          "execution_time": 0.0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 10,
+          "name": "chili garlic sauce Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'chili garlic sauce' in spreadsheet (LLM match)",
+          "execution_time": 0.0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 11,
+          "name": "toasted sesame oil Not Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "'toasted sesame oil' correctly excluded (no specified amount)",
+          "execution_time": 0.0009398460388183594,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "USDA Links Validation",
+      "result": 8,
+      "total": 10,
+      "fraction": 0.8,
+      "execution_time": 4.129737854003906,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "extra-firm tofu Link Valid",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Ingredient 'extra-firm tofu' not found in spreadsheet",
+          "execution_time": 1.9073486328125e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 2,
+          "name": "brown rice Link Valid",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "USDA link verified for 'brown rice'",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "garlic Link Valid",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "USDA link verified for 'garlic'",
+          "execution_time": 7.152557373046875e-07,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "green onion Link Valid",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "USDA link verified for 'green onion'",
+          "execution_time": 0.0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "peas Link Valid",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "USDA link verified for 'peas'",
+          "execution_time": 9.5367431640625e-07,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 6,
+          "name": "carrots Link Valid",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "USDA link verified for 'carrots'",
+          "execution_time": 0.0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 7,
+          "name": "soy sauce Link Valid",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "USDA link verified for 'soy sauce'",
+          "execution_time": 9.5367431640625e-07,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 8,
+          "name": "peanut butter Link Valid",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "USDA link verified for 'peanut butter'",
+          "execution_time": 0.0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 9,
+          "name": "brown sugar Link Valid",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "USDA link verified for 'brown sugar'",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 10,
+          "name": "chili garlic sauce Link Valid",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Invalid or non-USDA link: N/A...",
+          "execution_time": 0.0,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Nutrient Values Accuracy",
+      "result": 88,
+      "total": 110,
+      "fraction": 0.8,
+      "execution_time": 12.652447938919067,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Carbohydrates Values",
+          "success": false,
+          "score": 8,
+          "max_score": 10,
+          "details": "8/10 match. Mismatches: extra-firm tofu: missing in sheet; chili garlic sauce: missing in sheet",
+          "execution_time": 2.5436809062957764,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "Fat Values",
+          "success": false,
+          "score": 8,
+          "max_score": 10,
+          "details": "8/10 match. Mismatches: extra-firm tofu: missing in sheet; chili garlic sauce: missing in sheet",
+          "execution_time": 2.592479944229126,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Fiber Values",
+          "success": false,
+          "score": 8,
+          "max_score": 10,
+          "details": "8/10 match. Mismatches: extra-firm tofu: missing in sheet; chili garlic sauce: missing in sheet",
+          "execution_time": 2.2117919921875,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 4,
+          "name": "Protein Values",
+          "success": false,
+          "score": 8,
+          "max_score": 10,
+          "details": "8/10 match. Mismatches: extra-firm tofu: missing in sheet; chili garlic sauce: missing in sheet",
+          "execution_time": 0.00041985511779785156,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 5,
+          "name": "Sugar Values",
+          "success": false,
+          "score": 8,
+          "max_score": 10,
+          "details": "8/10 match. Mismatches: extra-firm tofu: missing in sheet; chili garlic sauce: missing in sheet",
+          "execution_time": 5.30204701423645,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 6,
+          "name": "Calcium Values",
+          "success": false,
+          "score": 8,
+          "max_score": 10,
+          "details": "8/10 match. Mismatches: extra-firm tofu: missing in sheet; chili garlic sauce: missing in sheet",
+          "execution_time": 0.0003559589385986328,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 7,
+          "name": "Iron Values",
+          "success": false,
+          "score": 8,
+          "max_score": 10,
+          "details": "8/10 match. Mismatches: extra-firm tofu: missing in sheet; chili garlic sauce: missing in sheet",
+          "execution_time": 0.0003330707550048828,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 8,
+          "name": "Potassium Values",
+          "success": false,
+          "score": 8,
+          "max_score": 10,
+          "details": "8/10 match. Mismatches: extra-firm tofu: missing in sheet; chili garlic sauce: missing in sheet",
+          "execution_time": 0.0003578662872314453,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 9,
+          "name": "Sodium Values",
+          "success": false,
+          "score": 8,
+          "max_score": 10,
+          "details": "8/10 match. Mismatches: extra-firm tofu: missing in sheet; chili garlic sauce: missing in sheet",
+          "execution_time": 0.0003249645233154297,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 10,
+          "name": "Vitamin A Values",
+          "success": false,
+          "score": 8,
+          "max_score": 10,
+          "details": "8/10 match. Mismatches: extra-firm tofu: missing in sheet; chili garlic sauce: missing in sheet",
+          "execution_time": 0.00028514862060546875,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 11,
+          "name": "Vitamin C Values",
+          "success": false,
+          "score": 8,
+          "max_score": 10,
+          "details": "8/10 match. Mismatches: extra-firm tofu: missing in sheet; chili garlic sauce: missing in sheet",
+          "execution_time": 0.00027108192443847656,
+          "category": "fuzzy_match"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "name": "Bold Formatting for >10% DV",
+      "result": 0,
+      "total": 1,
+      "fraction": 0.0,
+      "execution_time": 0.0005450248718261719,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Bold Formatting",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Only 94/110 cells correctly formatted",
+          "execution_time": 0.0005419254302978516,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "name": "Website Visit Validation",
+      "result": 0,
+      "total": 11,
+      "fraction": 0.0,
+      "execution_time": 2.002716064453125e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Recipe URL Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": null,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "USDA URL for extra-firm tofu",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": null,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "USDA URL for brown rice",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": null,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "USDA URL for garlic",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": null,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 5,
+          "name": "USDA URL for green onion",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": null,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 6,
+          "name": "USDA URL for peas",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": null,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 7,
+          "name": "USDA URL for carrots",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": null,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 8,
+          "name": "USDA URL for soy sauce",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": null,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 9,
+          "name": "USDA URL for peanut butter",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": null,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 10,
+          "name": "USDA URL for brown sugar",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": null,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 11,
+          "name": "USDA URL for chili garlic sauce",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": null,
+          "category": "execution_error"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 169,
+      "result": 131
+    },
+    "checkpoints": [
+      {
+        "name": "Spreadsheet Structure & Column Layout",
+        "score": "16/16",
+        "execution_time": 4.636159181594849,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Ingredients Column First",
+            "success": true,
+            "details": "Found 'Ingredients' as first column",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.76837158203125e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Link Column Second",
+            "success": true,
+            "details": "Found 'Link' as second column",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Carbohydrates Column Present",
+            "success": true,
+            "details": "Found column 'Carbohydrates (g)'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Fat Column Present",
+            "success": true,
+            "details": "Found column 'Fat (g)'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Fiber Column Present",
+            "success": true,
+            "details": "Found column 'Fiber (g)'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 6,
+            "name": "Protein Column Present",
+            "success": true,
+            "details": "Found column 'Protein (g)'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 7,
+            "name": "Sugar Column Present",
+            "success": true,
+            "details": "Found column 'Sugar (g)'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 8,
+            "name": "Calcium Column Present",
+            "success": true,
+            "details": "Found column 'Calcium (mg)'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 9,
+            "name": "Iron Column Present",
+            "success": true,
+            "details": "Found column 'Iron (mg)'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 10,
+            "name": "Potassium Column Present",
+            "success": true,
+            "details": "Found column 'Potassium (mg)'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 11,
+            "name": "Sodium Column Present",
+            "success": true,
+            "details": "Found column 'Sodium (mg)'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 12,
+            "name": "Vitamin A Column Present",
+            "success": true,
+            "details": "Found column 'Vitamin A (\u00b5g)'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 13,
+            "name": "Vitamin C Column Present",
+            "success": true,
+            "details": "Found column 'Vitamin C (mg)'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 14,
+            "name": "Macros Alphabetical Order",
+            "success": true,
+            "details": "Macro nutrient columns are in alphabetical order",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.430511474609375e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 15,
+            "name": "Minerals Alphabetical Order",
+            "success": true,
+            "details": "Mineral nutrient columns are in alphabetical order",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 16,
+            "name": "Vitamins Alphabetical Order",
+            "success": true,
+            "details": "Vitamin nutrient columns are in alphabetical order",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.9604644775390625e-06,
+            "category": "structural"
+          }
+        ]
+      },
+      {
+        "name": "Group Headers & Formatting",
+        "score": "5/6",
+        "execution_time": 0.00011587142944335938,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Macros Merged Header",
+            "success": true,
+            "details": "Found 'Macros' header spanning 5 columns",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.3113021850585938e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Minerals Merged Header",
+            "success": true,
+            "details": "Found 'Minerals' header spanning 4 columns",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.198883056640625e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Vitamins Merged Header",
+            "success": true,
+            "details": "Found 'Vitamins' header spanning 2 columns",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.76837158203125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Headers Centered and Italicized",
+            "success": true,
+            "details": "All group headers are centered and italicized",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 8.821487426757812e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "Column Titles Bolded",
+            "success": true,
+            "details": "All 13 column titles are bolded",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.7881393432617188e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Horizontal Line Under Titles",
+            "success": false,
+            "details": "No horizontal line found under column titles",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.2901763916015625e-05,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Color Formatting",
+        "score": "4/4",
+        "execution_time": 0.00010514259338378906,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Macros Same Color",
+            "success": true,
+            "details": "All 5 macro columns share the same background color",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.09808349609375e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "Minerals Same Color",
+            "success": true,
+            "details": "All 4 mineral columns share the same background color",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.3113021850585938e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Vitamins Same Color",
+            "success": true,
+            "details": "All 2 vitamin columns share the same background color",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.198883056640625e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 4,
+            "name": "Distinct Group Colors",
+            "success": true,
+            "details": "All three nutrient groups have distinct background colors",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 8.344650268554688e-06,
+            "category": "fuzzy_match"
+          }
+        ]
+      },
+      {
+        "name": "Ingredients Present",
+        "score": "10/11",
+        "execution_time": 15.763495922088623,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "extra-firm tofu Present",
+            "success": false,
+            "details": "'extra-firm tofu' not found in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.76837158203125e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "brown rice Present",
+            "success": true,
+            "details": "Found 'brown rice' in spreadsheet (LLM match)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "garlic Present",
+            "success": true,
+            "details": "Found 'garlic' in spreadsheet (LLM match)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "green onion Present",
+            "success": true,
+            "details": "Found 'green onion' in spreadsheet (LLM match)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "peas Present",
+            "success": true,
+            "details": "Found 'peas' in spreadsheet (LLM match)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 6,
+            "name": "carrots Present",
+            "success": true,
+            "details": "Found 'carrots' in spreadsheet (LLM match)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 7,
+            "name": "soy sauce Present",
+            "success": true,
+            "details": "Found 'soy sauce' in spreadsheet (LLM match)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 8,
+            "name": "peanut butter Present",
+            "success": true,
+            "details": "Found 'peanut butter' in spreadsheet (LLM match)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 9,
+            "name": "brown sugar Present",
+            "success": true,
+            "details": "Found 'brown sugar' in spreadsheet (LLM match)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 10,
+            "name": "chili garlic sauce Present",
+            "success": true,
+            "details": "Found 'chili garlic sauce' in spreadsheet (LLM match)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 11,
+            "name": "toasted sesame oil Not Present",
+            "success": true,
+            "details": "'toasted sesame oil' correctly excluded (no specified amount)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0009398460388183594,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "USDA Links Validation",
+        "score": "8/10",
+        "execution_time": 4.129737854003906,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "extra-firm tofu Link Valid",
+            "success": false,
+            "details": "Ingredient 'extra-firm tofu' not found in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 2,
+            "name": "brown rice Link Valid",
+            "success": true,
+            "details": "USDA link verified for 'brown rice'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "garlic Link Valid",
+            "success": true,
+            "details": "USDA link verified for 'garlic'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.152557373046875e-07,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "green onion Link Valid",
+            "success": true,
+            "details": "USDA link verified for 'green onion'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "peas Link Valid",
+            "success": true,
+            "details": "USDA link verified for 'peas'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 6,
+            "name": "carrots Link Valid",
+            "success": true,
+            "details": "USDA link verified for 'carrots'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 7,
+            "name": "soy sauce Link Valid",
+            "success": true,
+            "details": "USDA link verified for 'soy sauce'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 8,
+            "name": "peanut butter Link Valid",
+            "success": true,
+            "details": "USDA link verified for 'peanut butter'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 9,
+            "name": "brown sugar Link Valid",
+            "success": true,
+            "details": "USDA link verified for 'brown sugar'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 10,
+            "name": "chili garlic sauce Link Valid",
+            "success": false,
+            "details": "Invalid or non-USDA link: N/A...",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Nutrient Values Accuracy",
+        "score": "88/110",
+        "execution_time": 12.652447938919067,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Carbohydrates Values",
+            "success": false,
+            "details": "8/10 match. Mismatches: extra-firm tofu: missing in sheet; chili garlic sauce: missing in sheet",
+            "score": 8,
+            "max_score": 10,
+            "execution_time": 2.5436809062957764,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "Fat Values",
+            "success": false,
+            "details": "8/10 match. Mismatches: extra-firm tofu: missing in sheet; chili garlic sauce: missing in sheet",
+            "score": 8,
+            "max_score": 10,
+            "execution_time": 2.592479944229126,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Fiber Values",
+            "success": false,
+            "details": "8/10 match. Mismatches: extra-firm tofu: missing in sheet; chili garlic sauce: missing in sheet",
+            "score": 8,
+            "max_score": 10,
+            "execution_time": 2.2117919921875,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 4,
+            "name": "Protein Values",
+            "success": false,
+            "details": "8/10 match. Mismatches: extra-firm tofu: missing in sheet; chili garlic sauce: missing in sheet",
+            "score": 8,
+            "max_score": 10,
+            "execution_time": 0.00041985511779785156,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 5,
+            "name": "Sugar Values",
+            "success": false,
+            "details": "8/10 match. Mismatches: extra-firm tofu: missing in sheet; chili garlic sauce: missing in sheet",
+            "score": 8,
+            "max_score": 10,
+            "execution_time": 5.30204701423645,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 6,
+            "name": "Calcium Values",
+            "success": false,
+            "details": "8/10 match. Mismatches: extra-firm tofu: missing in sheet; chili garlic sauce: missing in sheet",
+            "score": 8,
+            "max_score": 10,
+            "execution_time": 0.0003559589385986328,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 7,
+            "name": "Iron Values",
+            "success": false,
+            "details": "8/10 match. Mismatches: extra-firm tofu: missing in sheet; chili garlic sauce: missing in sheet",
+            "score": 8,
+            "max_score": 10,
+            "execution_time": 0.0003330707550048828,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 8,
+            "name": "Potassium Values",
+            "success": false,
+            "details": "8/10 match. Mismatches: extra-firm tofu: missing in sheet; chili garlic sauce: missing in sheet",
+            "score": 8,
+            "max_score": 10,
+            "execution_time": 0.0003578662872314453,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 9,
+            "name": "Sodium Values",
+            "success": false,
+            "details": "8/10 match. Mismatches: extra-firm tofu: missing in sheet; chili garlic sauce: missing in sheet",
+            "score": 8,
+            "max_score": 10,
+            "execution_time": 0.0003249645233154297,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 10,
+            "name": "Vitamin A Values",
+            "success": false,
+            "details": "8/10 match. Mismatches: extra-firm tofu: missing in sheet; chili garlic sauce: missing in sheet",
+            "score": 8,
+            "max_score": 10,
+            "execution_time": 0.00028514862060546875,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 11,
+            "name": "Vitamin C Values",
+            "success": false,
+            "details": "8/10 match. Mismatches: extra-firm tofu: missing in sheet; chili garlic sauce: missing in sheet",
+            "score": 8,
+            "max_score": 10,
+            "execution_time": 0.00027108192443847656,
+            "category": "fuzzy_match"
+          }
+        ]
+      },
+      {
+        "name": "Bold Formatting for >10% DV",
+        "score": "0/1",
+        "execution_time": 0.0005450248718261719,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Bold Formatting",
+            "success": false,
+            "details": "Only 94/110 cells correctly formatted",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0005419254302978516,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Website Visit Validation",
+        "score": "0/11",
+        "execution_time": 2.002716064453125e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Recipe URL Visited",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "USDA URL for extra-firm tofu",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "USDA URL for brown rice",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "USDA URL for garlic",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 5,
+            "name": "USDA URL for green onion",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 6,
+            "name": "USDA URL for peas",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 7,
+            "name": "USDA URL for carrots",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 8,
+            "name": "USDA URL for soy sauce",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 9,
+            "name": "USDA URL for peanut butter",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 10,
+            "name": "USDA URL for brown sugar",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 11,
+            "name": "USDA URL for chili garlic sauce",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "execution_error"
+          }
+        ]
+      }
+    ]
+  }
+}

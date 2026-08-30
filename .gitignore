@@ -549,3 +549,5 @@ sheets_7_atlas_eval_results.json
 storage_state.json
 comet_results/
 scores_axt/
+regrade_report/__pycache__/
+regrade_report/*.merged.html

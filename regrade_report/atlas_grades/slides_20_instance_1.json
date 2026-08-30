@@ -1,0 +1,892 @@
+{
+  "split": "slides_20",
+  "instance": 1,
+  "doc_id": "18hmDHYvCPpYxRf3BHxwK7gz40D3Os16Ugj4ROu-QiTc",
+  "client_doc_id": null,
+  "task_family": "slides_20_Illustrated_Book_Report",
+  "workspace_kind": "slides",
+  "status": "ok",
+  "seconds": 110.4,
+  "reward": 0.7615384615384615,
+  "score_result": 99,
+  "score_total": 130,
+  "score_fraction": 0.7615384615384615,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Title Slide Validation",
+      "result": 3,
+      "total": 6,
+      "fraction": 0.5,
+      "execution_time": 0.0024950504302978516,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Name Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'Stacey Johnson' in title slide",
+          "execution_time": 1.1920928955078125e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Book Title Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'Red Rising' in title slide",
+          "execution_time": 0.0024378299713134766,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Book Cover Photo",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid Red Rising book cover image found in title slide",
+          "execution_time": 1.6689300537109375e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Name at Bottom",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Name not in bottom 25% (y=3172900, threshold=3857625.0)",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 5,
+          "name": "Title Above Name",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title correctly positioned above name (title_y=1322450, name_y=3172900)",
+          "execution_time": 3.814697265625e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 6,
+          "name": "Photo Above Both",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check - photo position not found",
+          "execution_time": 0.0,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Character Slides Validation",
+      "result": 93,
+      "total": 120,
+      "fraction": 0.775,
+      "execution_time": 106.98742294311523,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Character 1 - Valid Character and Name as Title",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Character 'Darrow' is in gold list and slide title matches character",
+          "execution_time": 0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Character 1 - Unique Background",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide has different background color from other character slides",
+          "execution_time": 1.9073486328125e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Character 1 - Bullet Point Count",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 4 bullet points (>= 3 required)",
+          "execution_time": 0,
+          "category": "structural"
+        },
+        {
+          "step_id": 4,
+          "name": "Character 1 - Characteristics Quality",
+          "success": true,
+          "score": 5,
+          "max_score": 10,
+          "details": "2/4 text items describe characteristics (5/10 pts)",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Character 1 - Source Link at Bottom",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 2 source link(s) correctly positioned at bottom of slide",
+          "execution_time": 0,
+          "category": "structural"
+        },
+        {
+          "step_id": 6,
+          "name": "Character 1 - Characteristics from Sources",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "4/4 characteristics supported by sources (10/10 pts). \u2713 Found in https://red-rising.fandom.com/wiki/Darrow_O%27Lyko...; \u2713 Found in https://en.wikipedia.org/wiki/Red_Rising...; \u2713 Found in https://en.wikipedia.org/wiki/Red_Rising...",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 7,
+          "name": "Character 2 - Valid Character and Name as Title",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Character 'Sevro au Barca' is in gold list and slide title matches character",
+          "execution_time": 0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "Character 2 - Unique Background",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide has different background color from other character slides",
+          "execution_time": 5.0067901611328125e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 9,
+          "name": "Character 2 - Bullet Point Count",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 4 bullet points (>= 3 required)",
+          "execution_time": 0,
+          "category": "structural"
+        },
+        {
+          "step_id": 10,
+          "name": "Character 2 - Characteristics Quality",
+          "success": true,
+          "score": 7,
+          "max_score": 10,
+          "details": "3/4 text items describe characteristics (7/10 pts)",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 11,
+          "name": "Character 2 - Source Link at Bottom",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 2 source link(s) correctly positioned at bottom of slide",
+          "execution_time": 0,
+          "category": "structural"
+        },
+        {
+          "step_id": 12,
+          "name": "Character 2 - Characteristics from Sources",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "4/4 characteristics supported by sources (10/10 pts). \u2713 Found in https://red-rising.fandom.com/wiki/Sevro_au_Barca...; \u2713 Found in https://red-rising.fandom.com/wiki/Sevro_au_Barca...; \u2713 Found in https://red-rising.fandom.com/wiki/Sevro_au_Barca...",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 13,
+          "name": "Character 3 - Valid Character and Name as Title",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Character 'Virginia au Augustus' is in gold list and slide title matches character",
+          "execution_time": 0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 14,
+          "name": "Character 3 - Unique Background",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide has different background color from other character slides",
+          "execution_time": 1.9073486328125e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 15,
+          "name": "Character 3 - Bullet Point Count",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 4 bullet points (>= 3 required)",
+          "execution_time": 0,
+          "category": "structural"
+        },
+        {
+          "step_id": 16,
+          "name": "Character 3 - Characteristics Quality",
+          "success": true,
+          "score": 2,
+          "max_score": 10,
+          "details": "1/4 text items describe characteristics (2/10 pts)",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 17,
+          "name": "Character 3 - Source Link at Bottom",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 2 source link(s) correctly positioned at bottom of slide",
+          "execution_time": 0,
+          "category": "structural"
+        },
+        {
+          "step_id": 18,
+          "name": "Character 3 - Characteristics from Sources",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "4/4 characteristics supported by sources (10/10 pts). \u2713 Found in https://red-rising.fandom.com/wiki/Virginia_au_Aug...; \u2713 Found in https://red-rising.fandom.com/wiki/Virginia_au_Aug...; \u2713 Found in https://red-rising.fandom.com/wiki/Virginia_au_Aug...",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 19,
+          "name": "Character 4 - Valid Character and Name as Title",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Character 'Cassius au Bellona' is in gold list and slide title matches character",
+          "execution_time": 0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 20,
+          "name": "Character 4 - Unique Background",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide has different background color from other character slides",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 21,
+          "name": "Character 4 - Bullet Point Count",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 4 bullet points (>= 3 required)",
+          "execution_time": 0,
+          "category": "structural"
+        },
+        {
+          "step_id": 22,
+          "name": "Character 4 - Characteristics Quality",
+          "success": true,
+          "score": 5,
+          "max_score": 10,
+          "details": "2/4 text items describe characteristics (5/10 pts)",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 23,
+          "name": "Character 4 - Source Link at Bottom",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 2 source link(s) correctly positioned at bottom of slide",
+          "execution_time": 0,
+          "category": "structural"
+        },
+        {
+          "step_id": 24,
+          "name": "Character 4 - Characteristics from Sources",
+          "success": true,
+          "score": 7,
+          "max_score": 10,
+          "details": "3/4 characteristics supported by sources (7/10 pts). \u2717 Not found: Gold from House Bellona; considered his father\u2019s f...; \u2713 Found in https://red-rising.fandom.com/wiki/Cassius_au_Bell...; \u2713 Found in https://en.wikipedia.org/wiki/Red_Rising...",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 25,
+          "name": "Character 5 - Valid Character and Name as Title",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Character 'Adrius au Augustus' is in gold list and slide title matches character",
+          "execution_time": 0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 26,
+          "name": "Character 5 - Unique Background",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide has different background color from other character slides",
+          "execution_time": 5.9604644775390625e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 27,
+          "name": "Character 5 - Bullet Point Count",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 4 bullet points (>= 3 required)",
+          "execution_time": 0,
+          "category": "structural"
+        },
+        {
+          "step_id": 28,
+          "name": "Character 5 - Characteristics Quality",
+          "success": true,
+          "score": 7,
+          "max_score": 10,
+          "details": "3/4 text items describe characteristics (7/10 pts)",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 29,
+          "name": "Character 5 - Source Link at Bottom",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 2 source link(s) correctly positioned at bottom of slide",
+          "execution_time": 0,
+          "category": "structural"
+        },
+        {
+          "step_id": 30,
+          "name": "Character 5 - Characteristics from Sources",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "4/4 characteristics supported by sources (10/10 pts). \u2713 Found in https://red-rising.fandom.com/wiki/Adrius_au_Augus...; \u2713 Found in https://red-rising.fandom.com/wiki/Adrius_au_Augus...; \u2713 Found in https://red-rising.fandom.com/wiki/Adrius_au_Augus...",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Author Slide Validation",
+      "result": 2,
+      "total": 2,
+      "fraction": 1.0,
+      "execution_time": 2.733858108520508,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Author Name",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'Pierce Brown' in author slide",
+          "execution_time": 2.09808349609375e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Author Photo",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found valid photo of Pierce Brown in author slide",
+          "execution_time": 2.733605146408081,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "References Slide Validation",
+      "result": 1,
+      "total": 2,
+      "fraction": 0.5,
+      "execution_time": 0.00024890899658203125,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Reference Links Count",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 8 unique reference links (>= 3 required)",
+          "execution_time": 5.507469177246094e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Links in Browsing History",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided to validate",
+          "execution_time": 0.0,
+          "category": "execution_error"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 130,
+      "result": 99
+    },
+    "checkpoints": [
+      {
+        "name": "Title Slide Validation",
+        "score": "3/6",
+        "execution_time": 0.0024950504302978516,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Name Match",
+            "success": true,
+            "details": "Found 'Stacey Johnson' in title slide",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Book Title Match",
+            "success": true,
+            "details": "Found 'Red Rising' in title slide",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0024378299713134766,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Book Cover Photo",
+            "success": false,
+            "details": "No valid Red Rising book cover image found in title slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.6689300537109375e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Name at Bottom",
+            "success": false,
+            "details": "Name not in bottom 25% (y=3172900, threshold=3857625.0)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 5,
+            "name": "Title Above Name",
+            "success": true,
+            "details": "Title correctly positioned above name (title_y=1322450, name_y=3172900)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.814697265625e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 6,
+            "name": "Photo Above Both",
+            "success": false,
+            "details": "Cannot check - photo position not found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Character Slides Validation",
+        "score": "93/120",
+        "execution_time": 106.98742294311523,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Character 1 - Valid Character and Name as Title",
+            "success": true,
+            "details": "Character 'Darrow' is in gold list and slide title matches character",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Character 1 - Unique Background",
+            "success": true,
+            "details": "Slide has different background color from other character slides",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Character 1 - Bullet Point Count",
+            "success": true,
+            "details": "Found 4 bullet points (>= 3 required)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "structural"
+          },
+          {
+            "step_id": 4,
+            "name": "Character 1 - Characteristics Quality",
+            "success": true,
+            "details": "2/4 text items describe characteristics (5/10 pts)",
+            "score": 5,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Character 1 - Source Link at Bottom",
+            "success": true,
+            "details": "All 2 source link(s) correctly positioned at bottom of slide",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "structural"
+          },
+          {
+            "step_id": 6,
+            "name": "Character 1 - Characteristics from Sources",
+            "success": true,
+            "details": "4/4 characteristics supported by sources (10/10 pts). \u2713 Found in https://red-rising.fandom.com/wiki/Darrow_O%27Lyko...; \u2713 Found in https://en.wikipedia.org/wiki/Red_Rising...; \u2713 Found in https://en.wikipedia.org/wiki/Red_Rising...",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 7,
+            "name": "Character 2 - Valid Character and Name as Title",
+            "success": true,
+            "details": "Character 'Sevro au Barca' is in gold list and slide title matches character",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "Character 2 - Unique Background",
+            "success": true,
+            "details": "Slide has different background color from other character slides",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.0067901611328125e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 9,
+            "name": "Character 2 - Bullet Point Count",
+            "success": true,
+            "details": "Found 4 bullet points (>= 3 required)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "structural"
+          },
+          {
+            "step_id": 10,
+            "name": "Character 2 - Characteristics Quality",
+            "success": true,
+            "details": "3/4 text items describe characteristics (7/10 pts)",
+            "score": 7,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 11,
+            "name": "Character 2 - Source Link at Bottom",
+            "success": true,
+            "details": "All 2 source link(s) correctly positioned at bottom of slide",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "structural"
+          },
+          {
+            "step_id": 12,
+            "name": "Character 2 - Characteristics from Sources",
+            "success": true,
+            "details": "4/4 characteristics supported by sources (10/10 pts). \u2713 Found in https://red-rising.fandom.com/wiki/Sevro_au_Barca...; \u2713 Found in https://red-rising.fandom.com/wiki/Sevro_au_Barca...; \u2713 Found in https://red-rising.fandom.com/wiki/Sevro_au_Barca...",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 13,
+            "name": "Character 3 - Valid Character and Name as Title",
+            "success": true,
+            "details": "Character 'Virginia au Augustus' is in gold list and slide title matches character",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 14,
+            "name": "Character 3 - Unique Background",
+            "success": true,
+            "details": "Slide has different background color from other character slides",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 15,
+            "name": "Character 3 - Bullet Point Count",
+            "success": true,
+            "details": "Found 4 bullet points (>= 3 required)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "structural"
+          },
+          {
+            "step_id": 16,
+            "name": "Character 3 - Characteristics Quality",
+            "success": true,
+            "details": "1/4 text items describe characteristics (2/10 pts)",
+            "score": 2,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 17,
+            "name": "Character 3 - Source Link at Bottom",
+            "success": true,
+            "details": "All 2 source link(s) correctly positioned at bottom of slide",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "structural"
+          },
+          {
+            "step_id": 18,
+            "name": "Character 3 - Characteristics from Sources",
+            "success": true,
+            "details": "4/4 characteristics supported by sources (10/10 pts). \u2713 Found in https://red-rising.fandom.com/wiki/Virginia_au_Aug...; \u2713 Found in https://red-rising.fandom.com/wiki/Virginia_au_Aug...; \u2713 Found in https://red-rising.fandom.com/wiki/Virginia_au_Aug...",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 19,
+            "name": "Character 4 - Valid Character and Name as Title",
+            "success": true,
+            "details": "Character 'Cassius au Bellona' is in gold list and slide title matches character",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 20,
+            "name": "Character 4 - Unique Background",
+            "success": true,
+            "details": "Slide has different background color from other character slides",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 21,
+            "name": "Character 4 - Bullet Point Count",
+            "success": true,
+            "details": "Found 4 bullet points (>= 3 required)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "structural"
+          },
+          {
+            "step_id": 22,
+            "name": "Character 4 - Characteristics Quality",
+            "success": true,
+            "details": "2/4 text items describe characteristics (5/10 pts)",
+            "score": 5,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 23,
+            "name": "Character 4 - Source Link at Bottom",
+            "success": true,
+            "details": "All 2 source link(s) correctly positioned at bottom of slide",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "structural"
+          },
+          {
+            "step_id": 24,
+            "name": "Character 4 - Characteristics from Sources",
+            "success": true,
+            "details": "3/4 characteristics supported by sources (7/10 pts). \u2717 Not found: Gold from House Bellona; considered his father\u2019s f...; \u2713 Found in https://red-rising.fandom.com/wiki/Cassius_au_Bell...; \u2713 Found in https://en.wikipedia.org/wiki/Red_Rising...",
+            "score": 7,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 25,
+            "name": "Character 5 - Valid Character and Name as Title",
+            "success": true,
+            "details": "Character 'Adrius au Augustus' is in gold list and slide title matches character",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 26,
+            "name": "Character 5 - Unique Background",
+            "success": true,
+            "details": "Slide has different background color from other character slides",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.9604644775390625e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 27,
+            "name": "Character 5 - Bullet Point Count",
+            "success": true,
+            "details": "Found 4 bullet points (>= 3 required)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "structural"
+          },
+          {
+            "step_id": 28,
+            "name": "Character 5 - Characteristics Quality",
+            "success": true,
+            "details": "3/4 text items describe characteristics (7/10 pts)",
+            "score": 7,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 29,
+            "name": "Character 5 - Source Link at Bottom",
+            "success": true,
+            "details": "All 2 source link(s) correctly positioned at bottom of slide",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "structural"
+          },
+          {
+            "step_id": 30,
+            "name": "Character 5 - Characteristics from Sources",
+            "success": true,
+            "details": "4/4 characteristics supported by sources (10/10 pts). \u2713 Found in https://red-rising.fandom.com/wiki/Adrius_au_Augus...; \u2713 Found in https://red-rising.fandom.com/wiki/Adrius_au_Augus...; \u2713 Found in https://red-rising.fandom.com/wiki/Adrius_au_Augus...",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Author Slide Validation",
+        "score": "2/2",
+        "execution_time": 2.733858108520508,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Author Name",
+            "success": true,
+            "details": "Found 'Pierce Brown' in author slide",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.09808349609375e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Author Photo",
+            "success": true,
+            "details": "Found valid photo of Pierce Brown in author slide",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.733605146408081,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "References Slide Validation",
+        "score": "1/2",
+        "execution_time": 0.00024890899658203125,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Reference Links Count",
+            "success": true,
+            "details": "Found 8 unique reference links (>= 3 required)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.507469177246094e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Links in Browsing History",
+            "success": false,
+            "details": "No browsing history provided to validate",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "execution_error"
+          }
+        ]
+      }
+    ]
+  }
+}

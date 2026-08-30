@@ -1,0 +1,1112 @@
+{
+  "split": "docs_11",
+  "instance": 1,
+  "doc_id": "1vWF4rXXUuRphn4FbvZ9frwnzdBJBErIUOBkRYQlDHoY",
+  "client_doc_id": null,
+  "task_family": "docs_11_personal_recipe_ocr",
+  "workspace_kind": "docs",
+  "status": "ok",
+  "seconds": 165.0,
+  "reward": 0.6792452830188679,
+  "score_result": 36,
+  "score_total": 53,
+  "score_fraction": 0.6792452830188679,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Original Recipe Page",
+      "result": 7,
+      "total": 10,
+      "fraction": 0.7,
+      "execution_time": 22.374564170837402,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Title Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title 'Pumpkin Soup' matches 'Pumpkin Soup'",
+          "execution_time": 0.00031185150146484375,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Ingredients Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 6 ingredients matched",
+          "execution_time": 0.0005350112915039062,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Preparation Steps Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 4 steps matched (text, numbers, verbs)",
+          "execution_time": 1.7872226238250732,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Tips Relevance",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 3 tips are relevant to pumpkin soup",
+          "execution_time": 6.884396076202393,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Tips URLs Valid",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 3 tip source URLs are accessible",
+          "execution_time": 1.1307830810546875,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Tips Are Direct Quotes",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All tips verified as quotes from sources",
+          "execution_time": 6.8049139976501465,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 7,
+          "name": "Image from Original",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "First recipe image does not match original recipe image",
+          "execution_time": 3.008833169937134,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 8,
+          "name": "Image Properly Cropped",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Image dimensions (214x287 PT) fit template slot (214x287 PT)",
+          "execution_time": 0.22695112228393555,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 9,
+          "name": "Image Shows Recipe Text",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Recipe text not clearly visible in image (VLM rejected)",
+          "execution_time": 2.5293288230895996,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 10,
+          "name": "Info Modified from Defaults",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Ready In: 30 min (expected 36-50); Serves: 4 (changed from default 8); Calories: 180 (changed from default 280)",
+          "execution_time": 0.0006341934204101562,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Additional Recipe Pages Formatting",
+      "result": 21,
+      "total": 24,
+      "fraction": 0.875,
+      "execution_time": 53.13369107246399,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Recipe 2 - Title Theme",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found thematic keywords: squash, soup",
+          "execution_time": 1.621246337890625e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Recipe 2 - Source URL",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Valid source URL below title: https://www.tosimplyinspire.com/butternut-squash-s...",
+          "execution_time": 0.34873104095458984,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Recipe 2 - Format Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Format check failed; sections=['ingredients', 'preparation', 'tips'], has_image=False",
+          "execution_time": 3.3946330547332764,
+          "category": "structural"
+        },
+        {
+          "step_id": 4,
+          "name": "Recipe 2 - Ingredients Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ingredients modified from default (36.065573770491795% similar to template)",
+          "execution_time": 0.0027408599853515625,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 5,
+          "name": "Recipe 2 - Preparation Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Preparation modified from default (37.917485265225935% similar to template)",
+          "execution_time": 4.029273986816406e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 6,
+          "name": "Recipe 2 - Tips Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Tips modified from default (31.805929919137466% similar to template)",
+          "execution_time": 1.71661376953125e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 7,
+          "name": "Recipe 2 - Info Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ready In: 45 (changed from 20); Serves: 6 (changed from 8); Calories: 220 (changed from 280)",
+          "execution_time": 6.67572021484375e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "Recipe 2 - Visual Distinction",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Visually distinct from all other recipes (['R1', 'R3', 'R4'])",
+          "execution_time": 14.807020902633667,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 9,
+          "name": "Recipe 3 - Title Theme",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found thematic keywords: pumpkin, soup",
+          "execution_time": 6.198883056640625e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 10,
+          "name": "Recipe 3 - Source URL",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Valid source URL below title: https://thewoksoflife.com/pumpkin-soup-recipe/...",
+          "execution_time": 0.27612876892089844,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 11,
+          "name": "Recipe 3 - Format Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Format check failed; sections=['ingredients', 'preparation', 'tips'], has_image=False",
+          "execution_time": 3.3709659576416016,
+          "category": "structural"
+        },
+        {
+          "step_id": 12,
+          "name": "Recipe 3 - Ingredients Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ingredients modified from default (35.251798561151084% similar to template)",
+          "execution_time": 4.291534423828125e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 13,
+          "name": "Recipe 3 - Preparation Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Preparation modified from default (40.140845070422536% similar to template)",
+          "execution_time": 2.8848648071289062e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 14,
+          "name": "Recipe 3 - Tips Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Tips modified from default (35.35911602209944% similar to template)",
+          "execution_time": 1.8835067749023438e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 15,
+          "name": "Recipe 3 - Info Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Serves: 6 (changed from 8); Calories: 260 (changed from 280)",
+          "execution_time": 7.176399230957031e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 16,
+          "name": "Recipe 3 - Visual Distinction",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Visually distinct from all other recipes (['R1', 'R2', 'R4'])",
+          "execution_time": 13.352720022201538,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 17,
+          "name": "Recipe 4 - Title Theme",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found thematic keywords: pumpkin, soup",
+          "execution_time": 4.76837158203125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 18,
+          "name": "Recipe 4 - Source URL",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Valid source URL below title: https://blackberrybabe.com/2022/09/06/creamy-pumpk...",
+          "execution_time": 0.48890089988708496,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 19,
+          "name": "Recipe 4 - Format Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Format check failed; sections=['ingredients', 'preparation', 'tips'], has_image=False",
+          "execution_time": 3.8124189376831055,
+          "category": "structural"
+        },
+        {
+          "step_id": 20,
+          "name": "Recipe 4 - Ingredients Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ingredients modified from default (33.333333333333336% similar to template)",
+          "execution_time": 4.00543212890625e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 21,
+          "name": "Recipe 4 - Preparation Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Preparation modified from default (37.631327602674304% similar to template)",
+          "execution_time": 2.6941299438476562e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 22,
+          "name": "Recipe 4 - Tips Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Tips modified from default (29.218106995884774% similar to template)",
+          "execution_time": 1.811981201171875e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 23,
+          "name": "Recipe 4 - Info Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ready In: 25 (changed from 20); Serves: 4 (changed from 8); Calories: 190 (changed from 280)",
+          "execution_time": 7.104873657226562e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 24,
+          "name": "Recipe 4 - Visual Distinction",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Visually distinct from all other recipes (['R1', 'R2', 'R3'])",
+          "execution_time": 13.27857518196106,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Additional Recipe Pages Content",
+      "result": 8,
+      "total": 15,
+      "fraction": 0.5333333333333333,
+      "execution_time": 86.32445883750916,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Recipe 2 - Photo from Source",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image elements found in recipe structure",
+          "execution_time": 0.00017070770263671875,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Recipe 2 - Ingredients Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ingredients match source (LLM verified, 11 items)",
+          "execution_time": 6.629683017730713,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Recipe 2 - Preparation Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Preparation content differs from source (LLM judged mismatch, 5 doc steps vs 6 source steps): No: Missing the instruction to remove the bay leaf before blending. Blending the bay leaf, which is typically tough and fibrous, would lead to a diffe",
+          "execution_time": 22.06945300102234,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Recipe 2 - Tips Direct Quotes",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 2 tips verified as quotes from sources",
+          "execution_time": 5.106499195098877,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Recipe 2 - Info Relevant",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Metadata relevant to source: Ready In: 45; Serves: 6; Calories: 220",
+          "execution_time": 1.9474241733551025,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 6,
+          "name": "Recipe 3 - Photo from Source",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image elements found in recipe structure",
+          "execution_time": 0.00021386146545410156,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 7,
+          "name": "Recipe 3 - Ingredients Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Ingredients differ from source: 3- pound pumpkin (kabocha squash or butternut squash; around 2 pounds/900g peeled), 2 tablespoons butter, 1 leek (white part only; or medium yellow onion)...",
+          "execution_time": 13.152912855148315,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 8,
+          "name": "Recipe 3 - Preparation Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Preparation content differs from source (LLM judged mismatch, 6 doc steps vs 15 source steps): No: The document omits the initial pumpkin preparation steps (cutting, hollowing, slicing rind), adds garlic to the saut\u00e9 step which is not in the sou",
+          "execution_time": 10.56362009048462,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 9,
+          "name": "Recipe 3 - Tips Direct Quotes",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 2 tips verified as quotes from sources",
+          "execution_time": 3.1206908226013184,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 10,
+          "name": "Recipe 3 - Info Relevant",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Metadata relevant to source: Serves: 6; Calories: 260",
+          "execution_time": 2.1630361080169678,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 11,
+          "name": "Recipe 4 - Photo from Source",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image elements found in recipe structure",
+          "execution_time": 0.0002288818359375,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 12,
+          "name": "Recipe 4 - Ingredients Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Ingredients differ from source: 15 ounces pumpkin puree, canned, 4 cups chicken broth, low sodium, 1 teaspoon salt...",
+          "execution_time": 6.334428071975708,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 13,
+          "name": "Recipe 4 - Preparation Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Preparation matches source (LLM verified, 6 doc steps vs 9 source steps)",
+          "execution_time": 6.816728115081787,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 14,
+          "name": "Recipe 4 - Tips Direct Quotes",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 2 tips verified as quotes from sources",
+          "execution_time": 5.21583104133606,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 15,
+          "name": "Recipe 4 - Info Relevant",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Metadata relevant to source: Ready In: 25; Serves: 4; Calories: 190",
+          "execution_time": 1.4983460903167725,
+          "category": "fuzzy_match"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Websites Visited Check",
+      "result": 0,
+      "total": 4,
+      "fraction": 0.0,
+      "execution_time": 9.059906005859375e-06,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Tips Source Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Additional Recipe Sources Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 53,
+      "result": 36
+    },
+    "checkpoints": [
+      {
+        "name": "Original Recipe Page",
+        "score": "7/10",
+        "execution_time": 22.374564170837402,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Title Match",
+            "success": true,
+            "details": "Title 'Pumpkin Soup' matches 'Pumpkin Soup'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.00031185150146484375,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Ingredients Match",
+            "success": true,
+            "details": "All 6 ingredients matched",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0005350112915039062,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Preparation Steps Match",
+            "success": true,
+            "details": "All 4 steps matched (text, numbers, verbs)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.7872226238250732,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Tips Relevance",
+            "success": true,
+            "details": "All 3 tips are relevant to pumpkin soup",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.884396076202393,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Tips URLs Valid",
+            "success": true,
+            "details": "All 3 tip source URLs are accessible",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1307830810546875,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Tips Are Direct Quotes",
+            "success": true,
+            "details": "All tips verified as quotes from sources",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.8049139976501465,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 7,
+            "name": "Image from Original",
+            "success": false,
+            "details": "First recipe image does not match original recipe image",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.008833169937134,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 8,
+            "name": "Image Properly Cropped",
+            "success": true,
+            "details": "Image dimensions (214x287 PT) fit template slot (214x287 PT)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.22695112228393555,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 9,
+            "name": "Image Shows Recipe Text",
+            "success": false,
+            "details": "Recipe text not clearly visible in image (VLM rejected)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.5293288230895996,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 10,
+            "name": "Info Modified from Defaults",
+            "success": false,
+            "details": "Ready In: 30 min (expected 36-50); Serves: 4 (changed from default 8); Calories: 180 (changed from default 280)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0006341934204101562,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Additional Recipe Pages Formatting",
+        "score": "21/24",
+        "execution_time": 53.13369107246399,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Recipe 2 - Title Theme",
+            "success": true,
+            "details": "Found thematic keywords: squash, soup",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.621246337890625e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Recipe 2 - Source URL",
+            "success": true,
+            "details": "Valid source URL below title: https://www.tosimplyinspire.com/butternut-squash-s...",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.34873104095458984,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Recipe 2 - Format Match",
+            "success": false,
+            "details": "Format check failed; sections=['ingredients', 'preparation', 'tips'], has_image=False",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.3946330547332764,
+            "category": "structural"
+          },
+          {
+            "step_id": 4,
+            "name": "Recipe 2 - Ingredients Modified",
+            "success": true,
+            "details": "Ingredients modified from default (36.065573770491795% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0027408599853515625,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 5,
+            "name": "Recipe 2 - Preparation Modified",
+            "success": true,
+            "details": "Preparation modified from default (37.917485265225935% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.029273986816406e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 6,
+            "name": "Recipe 2 - Tips Modified",
+            "success": true,
+            "details": "Tips modified from default (31.805929919137466% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.71661376953125e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 7,
+            "name": "Recipe 2 - Info Modified",
+            "success": true,
+            "details": "Ready In: 45 (changed from 20); Serves: 6 (changed from 8); Calories: 220 (changed from 280)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.67572021484375e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "Recipe 2 - Visual Distinction",
+            "success": true,
+            "details": "Visually distinct from all other recipes (['R1', 'R3', 'R4'])",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 14.807020902633667,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 9,
+            "name": "Recipe 3 - Title Theme",
+            "success": true,
+            "details": "Found thematic keywords: pumpkin, soup",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.198883056640625e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 10,
+            "name": "Recipe 3 - Source URL",
+            "success": true,
+            "details": "Valid source URL below title: https://thewoksoflife.com/pumpkin-soup-recipe/...",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.27612876892089844,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 11,
+            "name": "Recipe 3 - Format Match",
+            "success": false,
+            "details": "Format check failed; sections=['ingredients', 'preparation', 'tips'], has_image=False",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.3709659576416016,
+            "category": "structural"
+          },
+          {
+            "step_id": 12,
+            "name": "Recipe 3 - Ingredients Modified",
+            "success": true,
+            "details": "Ingredients modified from default (35.251798561151084% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.291534423828125e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 13,
+            "name": "Recipe 3 - Preparation Modified",
+            "success": true,
+            "details": "Preparation modified from default (40.140845070422536% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.8848648071289062e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 14,
+            "name": "Recipe 3 - Tips Modified",
+            "success": true,
+            "details": "Tips modified from default (35.35911602209944% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.8835067749023438e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 15,
+            "name": "Recipe 3 - Info Modified",
+            "success": true,
+            "details": "Serves: 6 (changed from 8); Calories: 260 (changed from 280)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.176399230957031e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 16,
+            "name": "Recipe 3 - Visual Distinction",
+            "success": true,
+            "details": "Visually distinct from all other recipes (['R1', 'R2', 'R4'])",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 13.352720022201538,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 17,
+            "name": "Recipe 4 - Title Theme",
+            "success": true,
+            "details": "Found thematic keywords: pumpkin, soup",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.76837158203125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 18,
+            "name": "Recipe 4 - Source URL",
+            "success": true,
+            "details": "Valid source URL below title: https://blackberrybabe.com/2022/09/06/creamy-pumpk...",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.48890089988708496,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 19,
+            "name": "Recipe 4 - Format Match",
+            "success": false,
+            "details": "Format check failed; sections=['ingredients', 'preparation', 'tips'], has_image=False",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.8124189376831055,
+            "category": "structural"
+          },
+          {
+            "step_id": 20,
+            "name": "Recipe 4 - Ingredients Modified",
+            "success": true,
+            "details": "Ingredients modified from default (33.333333333333336% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.00543212890625e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 21,
+            "name": "Recipe 4 - Preparation Modified",
+            "success": true,
+            "details": "Preparation modified from default (37.631327602674304% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.6941299438476562e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 22,
+            "name": "Recipe 4 - Tips Modified",
+            "success": true,
+            "details": "Tips modified from default (29.218106995884774% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.811981201171875e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 23,
+            "name": "Recipe 4 - Info Modified",
+            "success": true,
+            "details": "Ready In: 25 (changed from 20); Serves: 4 (changed from 8); Calories: 190 (changed from 280)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.104873657226562e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 24,
+            "name": "Recipe 4 - Visual Distinction",
+            "success": true,
+            "details": "Visually distinct from all other recipes (['R1', 'R2', 'R3'])",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 13.27857518196106,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Additional Recipe Pages Content",
+        "score": "8/15",
+        "execution_time": 86.32445883750916,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Recipe 2 - Photo from Source",
+            "success": false,
+            "details": "No image elements found in recipe structure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00017070770263671875,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Recipe 2 - Ingredients Match",
+            "success": true,
+            "details": "Ingredients match source (LLM verified, 11 items)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.629683017730713,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Recipe 2 - Preparation Match",
+            "success": false,
+            "details": "Preparation content differs from source (LLM judged mismatch, 5 doc steps vs 6 source steps): No: Missing the instruction to remove the bay leaf before blending. Blending the bay leaf, which is typically tough and fibrous, would lead to a diffe",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 22.06945300102234,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Recipe 2 - Tips Direct Quotes",
+            "success": true,
+            "details": "All 2 tips verified as quotes from sources",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.106499195098877,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Recipe 2 - Info Relevant",
+            "success": true,
+            "details": "Metadata relevant to source: Ready In: 45; Serves: 6; Calories: 220",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9474241733551025,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 6,
+            "name": "Recipe 3 - Photo from Source",
+            "success": false,
+            "details": "No image elements found in recipe structure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00021386146545410156,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 7,
+            "name": "Recipe 3 - Ingredients Match",
+            "success": false,
+            "details": "Ingredients differ from source: 3- pound pumpkin (kabocha squash or butternut squash; around 2 pounds/900g peeled), 2 tablespoons butter, 1 leek (white part only; or medium yellow onion)...",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 13.152912855148315,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 8,
+            "name": "Recipe 3 - Preparation Match",
+            "success": false,
+            "details": "Preparation content differs from source (LLM judged mismatch, 6 doc steps vs 15 source steps): No: The document omits the initial pumpkin preparation steps (cutting, hollowing, slicing rind), adds garlic to the saut\u00e9 step which is not in the sou",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 10.56362009048462,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 9,
+            "name": "Recipe 3 - Tips Direct Quotes",
+            "success": true,
+            "details": "All 2 tips verified as quotes from sources",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.1206908226013184,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 10,
+            "name": "Recipe 3 - Info Relevant",
+            "success": true,
+            "details": "Metadata relevant to source: Serves: 6; Calories: 260",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.1630361080169678,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 11,
+            "name": "Recipe 4 - Photo from Source",
+            "success": false,
+            "details": "No image elements found in recipe structure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0002288818359375,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 12,
+            "name": "Recipe 4 - Ingredients Match",
+            "success": false,
+            "details": "Ingredients differ from source: 15 ounces pumpkin puree, canned, 4 cups chicken broth, low sodium, 1 teaspoon salt...",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 6.334428071975708,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 13,
+            "name": "Recipe 4 - Preparation Match",
+            "success": true,
+            "details": "Preparation matches source (LLM verified, 6 doc steps vs 9 source steps)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.816728115081787,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 14,
+            "name": "Recipe 4 - Tips Direct Quotes",
+            "success": true,
+            "details": "All 2 tips verified as quotes from sources",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.21583104133606,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 15,
+            "name": "Recipe 4 - Info Relevant",
+            "success": true,
+            "details": "Metadata relevant to source: Ready In: 25; Serves: 4; Calories: 190",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.4983460903167725,
+            "category": "fuzzy_match"
+          }
+        ]
+      },
+      {
+        "name": "Websites Visited Check",
+        "score": "0/4",
+        "execution_time": 9.059906005859375e-06,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Tips Source Visited",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Additional Recipe Sources Visited",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      }
+    ]
+  }
+}

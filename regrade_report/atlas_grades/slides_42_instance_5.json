@@ -1,0 +1,1283 @@
+{
+  "split": "slides_42",
+  "instance": 5,
+  "doc_id": "1aap0yQMFkvHpvvkpaqbCL7FbzwXPQ0HpR9r6ikBkurI",
+  "client_doc_id": null,
+  "task_family": "slides_42_personal_none_product_comparison",
+  "workspace_kind": "slides",
+  "status": "ok",
+  "seconds": 77.9,
+  "reward": 0.05263157894736842,
+  "score_result": 3,
+  "score_total": 57,
+  "score_fraction": 0.05263157894736842,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Title Slide Validation",
+      "result": 0,
+      "total": 6,
+      "fraction": 0.0,
+      "execution_time": 5.144837141036987,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Title Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Title does not match 'A Gift for Serena!'",
+          "execution_time": 1.5872149467468262,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Title Is Bold",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Title text not bold or could not determine",
+          "execution_time": 2.8848648071289062e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Subtitle Includes All Gloves",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Subtitle missing gloves: The Crew Stop Rowing Gloves; NRS Cove Paddling Gloves; Harbinger Pro Wrist Wrap Gloves; ",
+          "execution_time": 3.519822120666504,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Olympic Training Center Image Found",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No images available on title slide",
+          "execution_time": 0.0003941059112548828,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "Title Left of Image",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Skipping position check: no valid Olympic Training Center image",
+          "execution_time": 0.0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 6,
+          "name": "USOPC Colors",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No red, white, or navy blue detected on background, title text, or shape fills",
+          "execution_time": 1.9073486328125e-05,
+          "category": "fuzzy_match"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Challenge & Goal",
+      "result": 0,
+      "total": 2,
+      "fraction": 0.0,
+      "execution_time": 2.7659709453582764,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Explains Challenge",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No challenge explanation found",
+          "execution_time": 1.4942238330841064,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Explains Goal",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No goal explanation found",
+          "execution_time": 1.2717151641845703,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Evaluation Criteria",
+      "result": 0,
+      "total": 5,
+      "fraction": 0.0,
+      "execution_time": 8.418715715408325,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Grip strength and palm protection during high-repetition strokes",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Missing Grip strength and palm protection during high-repetition strokes",
+          "execution_time": 1.496006965637207,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Breathability and moisture management during long training sessions",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Missing Breathability and moisture management during long training sessions",
+          "execution_time": 1.4318749904632568,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Wrist support and injury prevention for heavy loading",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Missing Wrist support and injury prevention for heavy loading",
+          "execution_time": 1.8000438213348389,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Durability under daily elite training conditions",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Missing Durability under daily elite training conditions",
+          "execution_time": 1.7565689086914062,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Fit and dexterity for maintaining proper oar technique",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Missing Fit and dexterity for maintaining proper oar technique",
+          "execution_time": 1.9341340065002441,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Device Slides",
+      "result": 3,
+      "total": 24,
+      "fraction": 0.125,
+      "execution_time": 29.984333038330078,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Device 1 - Device Name as Title",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "The title is not the device name",
+          "execution_time": 1.5412280559539795,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Device 1 - Source Link(s) in Slide",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "The slide contains at least one source",
+          "execution_time": 0.001638174057006836,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Device 1 - Product Images",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No images found on the slide",
+          "execution_time": 0.00011229515075683594,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Device 1 - Product Images From Sources",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not retrieve any images from the source links",
+          "execution_time": 0.1195840835571289,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 5,
+          "name": "Device 2 - Device Name as Title",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "The title is not the device name",
+          "execution_time": 2.9010889530181885,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 6,
+          "name": "Device 2 - Source Link(s) in Slide",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "The slide contains at least one source",
+          "execution_time": 6.890296936035156e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Device 2 - Product Images",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No images found on the slide",
+          "execution_time": 8.96453857421875e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "Device 2 - Product Images From Sources",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not retrieve any images from the source links",
+          "execution_time": 0.15959596633911133,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 9,
+          "name": "Device 3 - Device Name as Title",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "The title is not the device name",
+          "execution_time": 1.349714994430542,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 10,
+          "name": "Device 3 - Source Link(s) in Slide",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "The slide contains at least one source",
+          "execution_time": 5.1975250244140625e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 11,
+          "name": "Device 3 - Product Images",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No images found on the slide",
+          "execution_time": 9.393692016601562e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 12,
+          "name": "Device 3 - Product Images From Sources",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not retrieve any images from the source links",
+          "execution_time": 0.10435819625854492,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 13,
+          "name": "Device 1 - Key Features",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Missing key features for device 1",
+          "execution_time": 3.814697265625e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 14,
+          "name": "Device 1 - Pros",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Missing pros for device 1",
+          "execution_time": 9.5367431640625e-07,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 15,
+          "name": "Device 1 - Cons",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Missing cons for device 1",
+          "execution_time": 9.5367431640625e-07,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 16,
+          "name": "Device 2 - Key Features",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Missing key features for device 2",
+          "execution_time": 9.5367431640625e-07,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 17,
+          "name": "Device 2 - Pros",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Missing pros for device 2",
+          "execution_time": 0.0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 18,
+          "name": "Device 2 - Cons",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Missing cons for device 2",
+          "execution_time": 9.5367431640625e-07,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 19,
+          "name": "Device 3 - Key Features",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Missing key features for device 3",
+          "execution_time": 0.0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 20,
+          "name": "Device 3 - Pros",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Missing pros for device 3",
+          "execution_time": 9.5367431640625e-07,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 21,
+          "name": "Device 3 - Cons",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Missing cons for device 3",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 22,
+          "name": "Device 1 - Content From Sources",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No source content found",
+          "execution_time": 5.698204040527344e-05,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 23,
+          "name": "Device 2 - Content From Sources",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No source content found",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 24,
+          "name": "Device 3 - Content From Sources",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No source content found",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Comparison Slide",
+      "result": 0,
+      "total": 13,
+      "fraction": 0.0,
+      "execution_time": 4.100799560546875e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Table Has 3 Columns",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No table found in the slide",
+          "execution_time": 2.193450927734375e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "All Gloves as Headers",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No table found in the slide",
+          "execution_time": 2.8848648071289062e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Found grip strength Row",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No table found in the slide",
+          "execution_time": 3.0040740966796875e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 4,
+          "name": "Found breathability Row",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No table found in the slide",
+          "execution_time": 3.0994415283203125e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 5,
+          "name": "Found wrist support Row",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No table found in the slide",
+          "execution_time": 3.1948089599609375e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 6,
+          "name": "Found durability Row",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No table found in the slide",
+          "execution_time": 3.314018249511719e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 7,
+          "name": "Found fit and dexterity Row",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No table found in the slide",
+          "execution_time": 3.409385681152344e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 8,
+          "name": "Green, Yellow, and Red as Color Coding Scheme",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No table found in the slide",
+          "execution_time": 3.504753112792969e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 9,
+          "name": "grip strength - Correct Color Coding",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No table found in the slide",
+          "execution_time": 3.62396240234375e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 10,
+          "name": "breathability - Correct Color Coding",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No table found in the slide",
+          "execution_time": 3.695487976074219e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 11,
+          "name": "wrist support - Correct Color Coding",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No table found in the slide",
+          "execution_time": 3.790855407714844e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 12,
+          "name": "durability - Correct Color Coding",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No table found in the slide",
+          "execution_time": 3.886222839355469e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 13,
+          "name": "fit and dexterity - Correct Color Coding",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No table found in the slide",
+          "execution_time": 4.00543212890625e-05,
+          "category": "structural"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Recommendation Slide",
+      "result": 0,
+      "total": 3,
+      "fraction": 0.0,
+      "execution_time": 6.9141387939453125e-06,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "All Gloves Mentioned",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Recommendation slide missing or not in the correct order",
+          "execution_time": 3.814697265625e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Summaries Align with Comparison Data",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Recommendation slide missing or not in the correct order",
+          "execution_time": 4.76837158203125e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Recommendations Based on Athlete Types",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Recommendation slide missing or not in the correct order",
+          "execution_time": 5.9604644775390625e-06,
+          "category": "structural"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "name": "Overall Structure",
+      "result": 0,
+      "total": 4,
+      "fraction": 0.0,
+      "execution_time": 30.98008108139038,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Exactly 8 Slides",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Found only 7/8 slides",
+          "execution_time": 0.0,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Correct Titles and Order",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "slide 1: title does not match expected keywords; slide 2: title does not match expected keywords; slide 3: title does not match expected keywords; slide 8: missing title",
+          "execution_time": 27.343109846115112,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Tone Is Energetic and Celebratory",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Tone is not energetic/celebratory/easy to understand",
+          "execution_time": 1.6058199405670166,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Audience-Tailored Content",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Content does not adequately address the stated audience",
+          "execution_time": 2.0310142040252686,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 57,
+      "result": 3
+    },
+    "checkpoints": [
+      {
+        "name": "Title Slide Validation",
+        "score": "0/6",
+        "execution_time": 5.144837141036987,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Title Match",
+            "success": false,
+            "details": "Title does not match 'A Gift for Serena!'",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.5872149467468262,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Title Is Bold",
+            "success": false,
+            "details": "Title text not bold or could not determine",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.8848648071289062e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Subtitle Includes All Gloves",
+            "success": false,
+            "details": "Subtitle missing gloves: The Crew Stop Rowing Gloves; NRS Cove Paddling Gloves; Harbinger Pro Wrist Wrap Gloves; ",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.519822120666504,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Olympic Training Center Image Found",
+            "success": false,
+            "details": "No images available on title slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0003941059112548828,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "Title Left of Image",
+            "success": false,
+            "details": "Skipping position check: no valid Olympic Training Center image",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 6,
+            "name": "USOPC Colors",
+            "success": false,
+            "details": "No red, white, or navy blue detected on background, title text, or shape fills",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-05,
+            "category": "fuzzy_match"
+          }
+        ]
+      },
+      {
+        "name": "Challenge & Goal",
+        "score": "0/2",
+        "execution_time": 2.7659709453582764,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Explains Challenge",
+            "success": false,
+            "details": "No challenge explanation found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.4942238330841064,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Explains Goal",
+            "success": false,
+            "details": "No goal explanation found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.2717151641845703,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Evaluation Criteria",
+        "score": "0/5",
+        "execution_time": 8.418715715408325,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Grip strength and palm protection during high-repetition strokes",
+            "success": false,
+            "details": "Missing Grip strength and palm protection during high-repetition strokes",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.496006965637207,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Breathability and moisture management during long training sessions",
+            "success": false,
+            "details": "Missing Breathability and moisture management during long training sessions",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.4318749904632568,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Wrist support and injury prevention for heavy loading",
+            "success": false,
+            "details": "Missing Wrist support and injury prevention for heavy loading",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.8000438213348389,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Durability under daily elite training conditions",
+            "success": false,
+            "details": "Missing Durability under daily elite training conditions",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.7565689086914062,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Fit and dexterity for maintaining proper oar technique",
+            "success": false,
+            "details": "Missing Fit and dexterity for maintaining proper oar technique",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.9341340065002441,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Device Slides",
+        "score": "3/24",
+        "execution_time": 29.984333038330078,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Device 1 - Device Name as Title",
+            "success": false,
+            "details": "The title is not the device name",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.5412280559539795,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Device 1 - Source Link(s) in Slide",
+            "success": true,
+            "details": "The slide contains at least one source",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.001638174057006836,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Device 1 - Product Images",
+            "success": false,
+            "details": "No images found on the slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00011229515075683594,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Device 1 - Product Images From Sources",
+            "success": false,
+            "details": "Could not retrieve any images from the source links",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.1195840835571289,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 5,
+            "name": "Device 2 - Device Name as Title",
+            "success": false,
+            "details": "The title is not the device name",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.9010889530181885,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 6,
+            "name": "Device 2 - Source Link(s) in Slide",
+            "success": true,
+            "details": "The slide contains at least one source",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.890296936035156e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Device 2 - Product Images",
+            "success": false,
+            "details": "No images found on the slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 8.96453857421875e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "Device 2 - Product Images From Sources",
+            "success": false,
+            "details": "Could not retrieve any images from the source links",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.15959596633911133,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 9,
+            "name": "Device 3 - Device Name as Title",
+            "success": false,
+            "details": "The title is not the device name",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.349714994430542,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 10,
+            "name": "Device 3 - Source Link(s) in Slide",
+            "success": true,
+            "details": "The slide contains at least one source",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.1975250244140625e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 11,
+            "name": "Device 3 - Product Images",
+            "success": false,
+            "details": "No images found on the slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.393692016601562e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 12,
+            "name": "Device 3 - Product Images From Sources",
+            "success": false,
+            "details": "Could not retrieve any images from the source links",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.10435819625854492,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 13,
+            "name": "Device 1 - Key Features",
+            "success": false,
+            "details": "Missing key features for device 1",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.814697265625e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 14,
+            "name": "Device 1 - Pros",
+            "success": false,
+            "details": "Missing pros for device 1",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 15,
+            "name": "Device 1 - Cons",
+            "success": false,
+            "details": "Missing cons for device 1",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 16,
+            "name": "Device 2 - Key Features",
+            "success": false,
+            "details": "Missing key features for device 2",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 17,
+            "name": "Device 2 - Pros",
+            "success": false,
+            "details": "Missing pros for device 2",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 18,
+            "name": "Device 2 - Cons",
+            "success": false,
+            "details": "Missing cons for device 2",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 19,
+            "name": "Device 3 - Key Features",
+            "success": false,
+            "details": "Missing key features for device 3",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 20,
+            "name": "Device 3 - Pros",
+            "success": false,
+            "details": "Missing pros for device 3",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 21,
+            "name": "Device 3 - Cons",
+            "success": false,
+            "details": "Missing cons for device 3",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 22,
+            "name": "Device 1 - Content From Sources",
+            "success": false,
+            "details": "No source content found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 5.698204040527344e-05,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 23,
+            "name": "Device 2 - Content From Sources",
+            "success": false,
+            "details": "No source content found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 24,
+            "name": "Device 3 - Content From Sources",
+            "success": false,
+            "details": "No source content found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Comparison Slide",
+        "score": "0/13",
+        "execution_time": 4.100799560546875e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Table Has 3 Columns",
+            "success": false,
+            "details": "No table found in the slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.193450927734375e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "All Gloves as Headers",
+            "success": false,
+            "details": "No table found in the slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.8848648071289062e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Found grip strength Row",
+            "success": false,
+            "details": "No table found in the slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.0040740966796875e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 4,
+            "name": "Found breathability Row",
+            "success": false,
+            "details": "No table found in the slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 5,
+            "name": "Found wrist support Row",
+            "success": false,
+            "details": "No table found in the slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.1948089599609375e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 6,
+            "name": "Found durability Row",
+            "success": false,
+            "details": "No table found in the slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.314018249511719e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 7,
+            "name": "Found fit and dexterity Row",
+            "success": false,
+            "details": "No table found in the slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.409385681152344e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 8,
+            "name": "Green, Yellow, and Red as Color Coding Scheme",
+            "success": false,
+            "details": "No table found in the slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.504753112792969e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 9,
+            "name": "grip strength - Correct Color Coding",
+            "success": false,
+            "details": "No table found in the slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.62396240234375e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 10,
+            "name": "breathability - Correct Color Coding",
+            "success": false,
+            "details": "No table found in the slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.695487976074219e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 11,
+            "name": "wrist support - Correct Color Coding",
+            "success": false,
+            "details": "No table found in the slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.790855407714844e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 12,
+            "name": "durability - Correct Color Coding",
+            "success": false,
+            "details": "No table found in the slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.886222839355469e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 13,
+            "name": "fit and dexterity - Correct Color Coding",
+            "success": false,
+            "details": "No table found in the slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.00543212890625e-05,
+            "category": "structural"
+          }
+        ]
+      },
+      {
+        "name": "Recommendation Slide",
+        "score": "0/3",
+        "execution_time": 6.9141387939453125e-06,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "All Gloves Mentioned",
+            "success": false,
+            "details": "Recommendation slide missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.814697265625e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Summaries Align with Comparison Data",
+            "success": false,
+            "details": "Recommendation slide missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.76837158203125e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Recommendations Based on Athlete Types",
+            "success": false,
+            "details": "Recommendation slide missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 5.9604644775390625e-06,
+            "category": "structural"
+          }
+        ]
+      },
+      {
+        "name": "Overall Structure",
+        "score": "0/4",
+        "execution_time": 30.98008108139038,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Exactly 8 Slides",
+            "success": false,
+            "details": "Found only 7/8 slides",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Correct Titles and Order",
+            "success": false,
+            "details": "slide 1: title does not match expected keywords; slide 2: title does not match expected keywords; slide 3: title does not match expected keywords; slide 8: missing title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 27.343109846115112,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Tone Is Energetic and Celebratory",
+            "success": false,
+            "details": "Tone is not energetic/celebratory/easy to understand",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.6058199405670166,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Audience-Tailored Content",
+            "success": false,
+            "details": "Content does not adequately address the stated audience",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.0310142040252686,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      }
+    ]
+  }
+}

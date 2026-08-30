@@ -1,0 +1,932 @@
+{
+  "split": "slides_30",
+  "instance": 3,
+  "doc_id": "1ZCg_8XJkZzmH_NP-tjr6Gnmp811cKx-Pyr6H9PYJvbk",
+  "client_doc_id": "1HMSnym7_9pbE1nuE05K5QTmWw8dKStCOux1CKGdb45Q",
+  "task_family": "slides_30_Work_Wikipedia_Photos",
+  "workspace_kind": "slides",
+  "status": "ok",
+  "seconds": 25.4,
+  "reward": 0.625,
+  "score_result": 35,
+  "score_total": 56,
+  "score_fraction": 0.625,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Title Slide",
+      "result": 3,
+      "total": 4,
+      "fraction": 0.75,
+      "execution_time": 1.8061802387237549,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Title Text Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found exact match for 'Why we need new Wikipedia headshots'",
+          "execution_time": 0.0007119178771972656,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Psy Wiki Image Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Psy wiki image found in slide",
+          "execution_time": 1.805391788482666,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Image Top Right Position",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Image positioned in top right",
+          "execution_time": 6.9141387939453125e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 4,
+          "name": "Image Coverage >50%",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Image covers 43.2% of slide",
+          "execution_time": 1.0013580322265625e-05,
+          "category": "spatial"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Client Slides",
+      "result": 26,
+      "total": 32,
+      "fraction": 0.8125,
+      "execution_time": 20.050966024398804,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "iu - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 5.0067901611328125e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 2,
+          "name": "iu - Wikipedia Image (Left)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide image matches Wikipedia image",
+          "execution_time": 1.360703945159912,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "iu - Different Image (Right)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Right image is a different photo of iu",
+          "execution_time": 6.446467161178589,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "iu - Symmetric Vertical Position",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Left center Y: 2673451, Right center Y: 2673450 (offset 0.000 of slide height, tolerance 0.05)",
+          "execution_time": 3.0994415283203125e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 5,
+          "name": "g-dragon - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 6,
+          "name": "g-dragon - Wikipedia Image (Left)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide image matches Wikipedia image",
+          "execution_time": 1.0441408157348633,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 7,
+          "name": "g-dragon - Different Image (Right)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Right image is a different photo of g-dragon",
+          "execution_time": 5.560573101043701,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 8,
+          "name": "g-dragon - Symmetric Vertical Position",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Left center Y: 2673449, Right center Y: 2673450 (offset 0.000 of slide height, tolerance 0.05)",
+          "execution_time": 2.9087066650390625e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 9,
+          "name": "rm - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 10,
+          "name": "rm - Wikipedia Image (Left)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide image matches Wikipedia image",
+          "execution_time": 0.9161009788513184,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 11,
+          "name": "rm - Different Image (Right)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Right image is a different photo of rm",
+          "execution_time": 5.61233925819397,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 12,
+          "name": "rm - Symmetric Vertical Position",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Left center Y: 2673451, Right center Y: 2673450 (offset 0.000 of slide height, tolerance 0.05)",
+          "execution_time": 3.409385681152344e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 13,
+          "name": "v - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 9.059906005859375e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 14,
+          "name": "v - Wikipedia Image (Left)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide image matches Wikipedia image",
+          "execution_time": 0.9447169303894043,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 15,
+          "name": "v - Different Image (Right)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Right image is a different photo of v",
+          "execution_time": 7.12418007850647,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 16,
+          "name": "v - Symmetric Vertical Position",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Left center Y: 2673450, Right center Y: 2673450 (offset 0.000 of slide height, tolerance 0.05)",
+          "execution_time": 1.4066696166992188e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 17,
+          "name": "boa - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 8.821487426757812e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 18,
+          "name": "boa - Wikipedia Image (Left)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide image matches Wikipedia image",
+          "execution_time": 0.9405560493469238,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 19,
+          "name": "boa - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Right image is not a different photo of boa",
+          "execution_time": 6.287420034408569,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 20,
+          "name": "boa - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Right image is the same photo as the left (matched by vlm); no distinct internet image to be symmetric with",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 21,
+          "name": "sunmi - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 8.821487426757812e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 22,
+          "name": "sunmi - Wikipedia Image (Left)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide image matches Wikipedia image",
+          "execution_time": 0.960029125213623,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 23,
+          "name": "sunmi - Different Image (Right)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Right image is a different photo of sunmi",
+          "execution_time": 6.467627048492432,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 24,
+          "name": "sunmi - Symmetric Vertical Position",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Left center Y: 2673451, Right center Y: 2673450 (offset 0.000 of slide height, tolerance 0.05)",
+          "execution_time": 2.288818359375e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 25,
+          "name": "cl - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 6.9141387939453125e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 26,
+          "name": "cl - Wikipedia Image (Left)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide image matches Wikipedia image",
+          "execution_time": 0.839914083480835,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 27,
+          "name": "cl - Different Image (Right)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Right image is a different photo of cl",
+          "execution_time": 5.376188039779663,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 28,
+          "name": "cl - Symmetric Vertical Position",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Left center Y: 2673450, Right center Y: 2673450 (offset 0.000 of slide height, tolerance 0.05)",
+          "execution_time": 3.1948089599609375e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 29,
+          "name": "hyuna - Name at Top",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'hyuna' in title",
+          "execution_time": 9.5367431640625e-07,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 30,
+          "name": "hyuna - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'hyuna' in title",
+          "execution_time": 9.5367431640625e-07,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 31,
+          "name": "hyuna - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'hyuna' in title",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 32,
+          "name": "hyuna - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'hyuna' in title",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Last Slide URLs",
+      "result": 6,
+      "total": 10,
+      "fraction": 0.6,
+      "execution_time": 2.0416550636291504,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Wikipedia URLs for clients",
+          "success": false,
+          "score": 4,
+          "max_score": 8,
+          "details": "Found 4/8 Wikipedia URLs. Missing: ['iu', 'rm', 'v', 'cl']",
+          "execution_time": 2.6226043701171875e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Photographer URL Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 1 non-Wikipedia URL(s)",
+          "execution_time": 1.5433731079101562,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Photographer in Seoul",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found Seoul-based photographer at url https://www.mutin-antoine.com",
+          "execution_time": 1.5433900356292725,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Browsing History",
+      "result": 0,
+      "total": 10,
+      "fraction": 0.0,
+      "execution_time": 1.811981201171875e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Visited Psy Wikipedia",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Visited Client List Google Doc",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "Visited client Wikipedia pages",
+          "success": false,
+          "score": 0,
+          "max_score": 8,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 56,
+      "result": 35
+    },
+    "checkpoints": [
+      {
+        "name": "Title Slide",
+        "score": "3/4",
+        "execution_time": 1.8061802387237549,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Title Text Match",
+            "success": true,
+            "details": "Found exact match for 'Why we need new Wikipedia headshots'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0007119178771972656,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Psy Wiki Image Present",
+            "success": true,
+            "details": "Psy wiki image found in slide",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.805391788482666,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Image Top Right Position",
+            "success": true,
+            "details": "Image positioned in top right",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.9141387939453125e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 4,
+            "name": "Image Coverage >50%",
+            "success": false,
+            "details": "Image covers 43.2% of slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.0013580322265625e-05,
+            "category": "spatial"
+          }
+        ]
+      },
+      {
+        "name": "Client Slides",
+        "score": "26/32",
+        "execution_time": 20.050966024398804,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "iu - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.0067901611328125e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 2,
+            "name": "iu - Wikipedia Image (Left)",
+            "success": true,
+            "details": "Slide image matches Wikipedia image",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.360703945159912,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "iu - Different Image (Right)",
+            "success": true,
+            "details": "Right image is a different photo of iu",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.446467161178589,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "iu - Symmetric Vertical Position",
+            "success": true,
+            "details": "Left center Y: 2673451, Right center Y: 2673450 (offset 0.000 of slide height, tolerance 0.05)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 5,
+            "name": "g-dragon - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 6,
+            "name": "g-dragon - Wikipedia Image (Left)",
+            "success": true,
+            "details": "Slide image matches Wikipedia image",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.0441408157348633,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 7,
+            "name": "g-dragon - Different Image (Right)",
+            "success": true,
+            "details": "Right image is a different photo of g-dragon",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.560573101043701,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 8,
+            "name": "g-dragon - Symmetric Vertical Position",
+            "success": true,
+            "details": "Left center Y: 2673449, Right center Y: 2673450 (offset 0.000 of slide height, tolerance 0.05)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.9087066650390625e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 9,
+            "name": "rm - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 10,
+            "name": "rm - Wikipedia Image (Left)",
+            "success": true,
+            "details": "Slide image matches Wikipedia image",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.9161009788513184,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 11,
+            "name": "rm - Different Image (Right)",
+            "success": true,
+            "details": "Right image is a different photo of rm",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.61233925819397,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 12,
+            "name": "rm - Symmetric Vertical Position",
+            "success": true,
+            "details": "Left center Y: 2673451, Right center Y: 2673450 (offset 0.000 of slide height, tolerance 0.05)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.409385681152344e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 13,
+            "name": "v - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.059906005859375e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 14,
+            "name": "v - Wikipedia Image (Left)",
+            "success": true,
+            "details": "Slide image matches Wikipedia image",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.9447169303894043,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 15,
+            "name": "v - Different Image (Right)",
+            "success": true,
+            "details": "Right image is a different photo of v",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.12418007850647,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 16,
+            "name": "v - Symmetric Vertical Position",
+            "success": true,
+            "details": "Left center Y: 2673450, Right center Y: 2673450 (offset 0.000 of slide height, tolerance 0.05)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.4066696166992188e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 17,
+            "name": "boa - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 8.821487426757812e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 18,
+            "name": "boa - Wikipedia Image (Left)",
+            "success": true,
+            "details": "Slide image matches Wikipedia image",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.9405560493469238,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 19,
+            "name": "boa - Different Image (Right)",
+            "success": false,
+            "details": "Right image is not a different photo of boa",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 6.287420034408569,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 20,
+            "name": "boa - Symmetric Vertical Position",
+            "success": false,
+            "details": "Right image is the same photo as the left (matched by vlm); no distinct internet image to be symmetric with",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 21,
+            "name": "sunmi - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 8.821487426757812e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 22,
+            "name": "sunmi - Wikipedia Image (Left)",
+            "success": true,
+            "details": "Slide image matches Wikipedia image",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.960029125213623,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 23,
+            "name": "sunmi - Different Image (Right)",
+            "success": true,
+            "details": "Right image is a different photo of sunmi",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.467627048492432,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 24,
+            "name": "sunmi - Symmetric Vertical Position",
+            "success": true,
+            "details": "Left center Y: 2673451, Right center Y: 2673450 (offset 0.000 of slide height, tolerance 0.05)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.288818359375e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 25,
+            "name": "cl - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.9141387939453125e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 26,
+            "name": "cl - Wikipedia Image (Left)",
+            "success": true,
+            "details": "Slide image matches Wikipedia image",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.839914083480835,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 27,
+            "name": "cl - Different Image (Right)",
+            "success": true,
+            "details": "Right image is a different photo of cl",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.376188039779663,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 28,
+            "name": "cl - Symmetric Vertical Position",
+            "success": true,
+            "details": "Left center Y: 2673450, Right center Y: 2673450 (offset 0.000 of slide height, tolerance 0.05)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.1948089599609375e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 29,
+            "name": "hyuna - Name at Top",
+            "success": false,
+            "details": "No slide found with 'hyuna' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 30,
+            "name": "hyuna - Wikipedia Image (Left)",
+            "success": false,
+            "details": "No slide found with 'hyuna' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 31,
+            "name": "hyuna - Different Image (Right)",
+            "success": false,
+            "details": "No slide found with 'hyuna' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 32,
+            "name": "hyuna - Symmetric Vertical Position",
+            "success": false,
+            "details": "No slide found with 'hyuna' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Last Slide URLs",
+        "score": "6/10",
+        "execution_time": 2.0416550636291504,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Wikipedia URLs for clients",
+            "success": false,
+            "details": "Found 4/8 Wikipedia URLs. Missing: ['iu', 'rm', 'v', 'cl']",
+            "score": 4,
+            "max_score": 8,
+            "execution_time": 2.6226043701171875e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Photographer URL Present",
+            "success": true,
+            "details": "Found 1 non-Wikipedia URL(s)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.5433731079101562,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Photographer in Seoul",
+            "success": true,
+            "details": "Found Seoul-based photographer at url https://www.mutin-antoine.com",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.5433900356292725,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Browsing History",
+        "score": "0/10",
+        "execution_time": 1.811981201171875e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Visited Psy Wikipedia",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Visited Client List Google Doc",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "Visited client Wikipedia pages",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 8,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      }
+    ]
+  }
+}

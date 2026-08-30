@@ -1,0 +1,1283 @@
+{
+  "split": "slides_42",
+  "instance": 3,
+  "doc_id": "10Ig1UGVLAbiw0dbiJjmUA52tKVD8_pERe8Xm_2ZIJik",
+  "client_doc_id": null,
+  "task_family": "slides_42_personal_none_product_comparison",
+  "workspace_kind": "slides",
+  "status": "ok",
+  "seconds": 89.1,
+  "reward": 0.14035087719298245,
+  "score_result": 8,
+  "score_total": 57,
+  "score_fraction": 0.14035087719298245,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Title Slide Validation",
+      "result": 0,
+      "total": 6,
+      "fraction": 0.0,
+      "execution_time": 4.947566986083984,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Title Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Title does not match 'A Gift for Maya!'",
+          "execution_time": 1.2204270362854004,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Title Is Bold",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Title text not bold or could not determine",
+          "execution_time": 5.3882598876953125e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Subtitle Includes All Notebooks",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Subtitle missing notebooks: Leuchtturm1917 Hardcover Notebook; Rhodia Webnotebook; Moleskine Classic Hard Cover Notebook; ",
+          "execution_time": 3.6822872161865234,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Johns Hopkins Image Found",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No images available on title slide",
+          "execution_time": 0.0005090236663818359,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "Title Left of Image",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Skipping position check: no valid Johns Hopkins image",
+          "execution_time": 0.0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 6,
+          "name": "Johns Hopkins Colors",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No Heritage Blue or black detected on background, title text, or shape fills",
+          "execution_time": 2.8848648071289062e-05,
+          "category": "fuzzy_match"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Challenge & Goal",
+      "result": 0,
+      "total": 2,
+      "fraction": 0.0,
+      "execution_time": 2.4298763275146484,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Explains Challenge",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No challenge explanation found",
+          "execution_time": 1.3811590671539307,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Explains Goal",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No goal explanation found",
+          "execution_time": 1.0486948490142822,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Evaluation Criteria",
+      "result": 1,
+      "total": 5,
+      "fraction": 0.2,
+      "execution_time": 8.188936948776245,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Paper quality for ink and gel pen compatibility",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found Paper quality for ink and gel pen compatibility",
+          "execution_time": 3.719329833984375e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Durability for lab and field environments",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Missing Durability for lab and field environments",
+          "execution_time": 2.5865402221679688,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Page layout options for notes and sketches",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Missing Page layout options for notes and sketches",
+          "execution_time": 1.7266521453857422,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Indexing and organization features",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Missing Indexing and organization features",
+          "execution_time": 1.7469780445098877,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Size and portability for carrying between lab, library, and class",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Missing Size and portability for carrying between lab, library, and class",
+          "execution_time": 2.1286683082580566,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Device Slides",
+      "result": 7,
+      "total": 24,
+      "fraction": 0.2916666666666667,
+      "execution_time": 36.206568241119385,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Device 1 - Device Name as Title",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "The title is not the device name",
+          "execution_time": 1.3183200359344482,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Device 1 - Source Link(s) in Slide",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "The slide contains at least one source",
+          "execution_time": 0.0018041133880615234,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Device 1 - Product Images",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No images found on the slide",
+          "execution_time": 0.00010204315185546875,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Device 1 - Product Images From Sources",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not retrieve any images from the source links",
+          "execution_time": 0.09403204917907715,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 5,
+          "name": "Device 2 - Device Name as Title",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "The title is not the device name",
+          "execution_time": 1.5031540393829346,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 6,
+          "name": "Device 2 - Source Link(s) in Slide",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "The slide contains at least one source",
+          "execution_time": 4.506111145019531e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Device 2 - Product Images",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No images found on the slide",
+          "execution_time": 0.00012087821960449219,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "Device 2 - Product Images From Sources",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not retrieve any images from the source links",
+          "execution_time": 0.10795927047729492,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 9,
+          "name": "Device 3 - Device Name as Title",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "The title is not the device name",
+          "execution_time": 1.1607098579406738,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 10,
+          "name": "Device 3 - Source Link(s) in Slide",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "The slide contains at least one source",
+          "execution_time": 5.0067901611328125e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 11,
+          "name": "Device 3 - Product Images",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No images found on the slide",
+          "execution_time": 0.00010371208190917969,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 12,
+          "name": "Device 3 - Product Images From Sources",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not retrieve any images from the source links",
+          "execution_time": 0.0942692756652832,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 13,
+          "name": "Device 1 - Key Features",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Key features found for device 1",
+          "execution_time": 8.344650268554688e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 14,
+          "name": "Device 1 - Pros",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Pros found for device 1",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 15,
+          "name": "Device 1 - Cons",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Missing cons for device 1",
+          "execution_time": 9.5367431640625e-07,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 16,
+          "name": "Device 2 - Key Features",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Key features found for device 2",
+          "execution_time": 1.9073486328125e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 17,
+          "name": "Device 2 - Pros",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Missing pros for device 2",
+          "execution_time": 0.0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 18,
+          "name": "Device 2 - Cons",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Missing cons for device 2",
+          "execution_time": 0.0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 19,
+          "name": "Device 3 - Key Features",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Key features found for device 3",
+          "execution_time": 9.5367431640625e-07,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 20,
+          "name": "Device 3 - Pros",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Missing pros for device 3",
+          "execution_time": 9.5367431640625e-07,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 21,
+          "name": "Device 3 - Cons",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Missing cons for device 3",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 22,
+          "name": "Device 1 - Content From Sources",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Only 0.0% of listed features is from sources",
+          "execution_time": 0.0002770423889160156,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 23,
+          "name": "Device 2 - Content From Sources",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Only 0.0% of listed features is from sources",
+          "execution_time": 4.0531158447265625e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 24,
+          "name": "Device 3 - Content From Sources",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Only 0.0% of listed features is from sources",
+          "execution_time": 1.9073486328125e-06,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Comparison Slide",
+      "result": 0,
+      "total": 13,
+      "fraction": 0.0,
+      "execution_time": 7.486343383789062e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Table Has 3 Columns",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No table found in the slide",
+          "execution_time": 5.793571472167969e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "All Notebooks as Headers",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No table found in the slide",
+          "execution_time": 6.389617919921875e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Found paper quality Row",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No table found in the slide",
+          "execution_time": 6.4849853515625e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 4,
+          "name": "Found durability Row",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No table found in the slide",
+          "execution_time": 6.604194641113281e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 5,
+          "name": "Found page layout Row",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No table found in the slide",
+          "execution_time": 6.604194641113281e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 6,
+          "name": "Found indexing Row",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No table found in the slide",
+          "execution_time": 6.699562072753906e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 7,
+          "name": "Found size and portability Row",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No table found in the slide",
+          "execution_time": 6.794929504394531e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 8,
+          "name": "Green, Yellow, and Red as Color Coding Scheme",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No table found in the slide",
+          "execution_time": 6.914138793945312e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 9,
+          "name": "paper quality - Correct Color Coding",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No table found in the slide",
+          "execution_time": 7.009506225585938e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 10,
+          "name": "durability - Correct Color Coding",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No table found in the slide",
+          "execution_time": 7.104873657226562e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 11,
+          "name": "page layout - Correct Color Coding",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No table found in the slide",
+          "execution_time": 7.200241088867188e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 12,
+          "name": "indexing - Correct Color Coding",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No table found in the slide",
+          "execution_time": 7.295608520507812e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 13,
+          "name": "size and portability - Correct Color Coding",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No table found in the slide",
+          "execution_time": 7.390975952148438e-05,
+          "category": "structural"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Recommendation Slide",
+      "result": 0,
+      "total": 3,
+      "fraction": 0.0,
+      "execution_time": 4.0531158447265625e-06,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "All Notebooks Mentioned",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Recommendation slide missing or not in the correct order",
+          "execution_time": 1.9073486328125e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Summaries Align with Comparison Data",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Recommendation slide missing or not in the correct order",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Recommendations Based on Researcher Types",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Recommendation slide missing or not in the correct order",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "structural"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "name": "Overall Structure",
+      "result": 0,
+      "total": 4,
+      "fraction": 0.0,
+      "execution_time": 36.590778827667236,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Exactly 8 Slides",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Found only 7/8 slides",
+          "execution_time": 9.5367431640625e-07,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Correct Titles and Order",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "slide 1: title does not match expected keywords; slide 2: title does not match expected keywords; slide 3: title does not match expected keywords; slide 7: title does not match expected keywords; slide 8: missing title; missing device titles: Leuchtturm1917 Hardcover Notebook, Rhodia Webnotebook, Moleskine Classic Hard Cover Notebook",
+          "execution_time": 32.96552610397339,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Tone Is Warm and Encouraging",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Tone is not warm/encouraging/easy to understand",
+          "execution_time": 1.9238040447235107,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Audience-Tailored Content",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Content does not adequately address the stated audience",
+          "execution_time": 1.7013790607452393,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 57,
+      "result": 8
+    },
+    "checkpoints": [
+      {
+        "name": "Title Slide Validation",
+        "score": "0/6",
+        "execution_time": 4.947566986083984,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Title Match",
+            "success": false,
+            "details": "Title does not match 'A Gift for Maya!'",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.2204270362854004,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Title Is Bold",
+            "success": false,
+            "details": "Title text not bold or could not determine",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 5.3882598876953125e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Subtitle Includes All Notebooks",
+            "success": false,
+            "details": "Subtitle missing notebooks: Leuchtturm1917 Hardcover Notebook; Rhodia Webnotebook; Moleskine Classic Hard Cover Notebook; ",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.6822872161865234,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Johns Hopkins Image Found",
+            "success": false,
+            "details": "No images available on title slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0005090236663818359,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "Title Left of Image",
+            "success": false,
+            "details": "Skipping position check: no valid Johns Hopkins image",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 6,
+            "name": "Johns Hopkins Colors",
+            "success": false,
+            "details": "No Heritage Blue or black detected on background, title text, or shape fills",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.8848648071289062e-05,
+            "category": "fuzzy_match"
+          }
+        ]
+      },
+      {
+        "name": "Challenge & Goal",
+        "score": "0/2",
+        "execution_time": 2.4298763275146484,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Explains Challenge",
+            "success": false,
+            "details": "No challenge explanation found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.3811590671539307,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Explains Goal",
+            "success": false,
+            "details": "No goal explanation found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.0486948490142822,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Evaluation Criteria",
+        "score": "1/5",
+        "execution_time": 8.188936948776245,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Paper quality for ink and gel pen compatibility",
+            "success": true,
+            "details": "Found Paper quality for ink and gel pen compatibility",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.719329833984375e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Durability for lab and field environments",
+            "success": false,
+            "details": "Missing Durability for lab and field environments",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.5865402221679688,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Page layout options for notes and sketches",
+            "success": false,
+            "details": "Missing Page layout options for notes and sketches",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.7266521453857422,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Indexing and organization features",
+            "success": false,
+            "details": "Missing Indexing and organization features",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.7469780445098877,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Size and portability for carrying between lab, library, and class",
+            "success": false,
+            "details": "Missing Size and portability for carrying between lab, library, and class",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.1286683082580566,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Device Slides",
+        "score": "7/24",
+        "execution_time": 36.206568241119385,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Device 1 - Device Name as Title",
+            "success": false,
+            "details": "The title is not the device name",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.3183200359344482,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Device 1 - Source Link(s) in Slide",
+            "success": true,
+            "details": "The slide contains at least one source",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0018041133880615234,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Device 1 - Product Images",
+            "success": false,
+            "details": "No images found on the slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00010204315185546875,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Device 1 - Product Images From Sources",
+            "success": false,
+            "details": "Could not retrieve any images from the source links",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.09403204917907715,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 5,
+            "name": "Device 2 - Device Name as Title",
+            "success": false,
+            "details": "The title is not the device name",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.5031540393829346,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 6,
+            "name": "Device 2 - Source Link(s) in Slide",
+            "success": true,
+            "details": "The slide contains at least one source",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.506111145019531e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Device 2 - Product Images",
+            "success": false,
+            "details": "No images found on the slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00012087821960449219,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "Device 2 - Product Images From Sources",
+            "success": false,
+            "details": "Could not retrieve any images from the source links",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.10795927047729492,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 9,
+            "name": "Device 3 - Device Name as Title",
+            "success": false,
+            "details": "The title is not the device name",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.1607098579406738,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 10,
+            "name": "Device 3 - Source Link(s) in Slide",
+            "success": true,
+            "details": "The slide contains at least one source",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.0067901611328125e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 11,
+            "name": "Device 3 - Product Images",
+            "success": false,
+            "details": "No images found on the slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00010371208190917969,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 12,
+            "name": "Device 3 - Product Images From Sources",
+            "success": false,
+            "details": "Could not retrieve any images from the source links",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0942692756652832,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 13,
+            "name": "Device 1 - Key Features",
+            "success": true,
+            "details": "Key features found for device 1",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 8.344650268554688e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 14,
+            "name": "Device 1 - Pros",
+            "success": true,
+            "details": "Pros found for device 1",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 15,
+            "name": "Device 1 - Cons",
+            "success": false,
+            "details": "Missing cons for device 1",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 16,
+            "name": "Device 2 - Key Features",
+            "success": true,
+            "details": "Key features found for device 2",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 17,
+            "name": "Device 2 - Pros",
+            "success": false,
+            "details": "Missing pros for device 2",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 18,
+            "name": "Device 2 - Cons",
+            "success": false,
+            "details": "Missing cons for device 2",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 19,
+            "name": "Device 3 - Key Features",
+            "success": true,
+            "details": "Key features found for device 3",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 20,
+            "name": "Device 3 - Pros",
+            "success": false,
+            "details": "Missing pros for device 3",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 21,
+            "name": "Device 3 - Cons",
+            "success": false,
+            "details": "Missing cons for device 3",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 22,
+            "name": "Device 1 - Content From Sources",
+            "success": false,
+            "details": "Only 0.0% of listed features is from sources",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0002770423889160156,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 23,
+            "name": "Device 2 - Content From Sources",
+            "success": false,
+            "details": "Only 0.0% of listed features is from sources",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.0531158447265625e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 24,
+            "name": "Device 3 - Content From Sources",
+            "success": false,
+            "details": "Only 0.0% of listed features is from sources",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Comparison Slide",
+        "score": "0/13",
+        "execution_time": 7.486343383789062e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Table Has 3 Columns",
+            "success": false,
+            "details": "No table found in the slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 5.793571472167969e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "All Notebooks as Headers",
+            "success": false,
+            "details": "No table found in the slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 6.389617919921875e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Found paper quality Row",
+            "success": false,
+            "details": "No table found in the slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 6.4849853515625e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 4,
+            "name": "Found durability Row",
+            "success": false,
+            "details": "No table found in the slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 6.604194641113281e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 5,
+            "name": "Found page layout Row",
+            "success": false,
+            "details": "No table found in the slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 6.604194641113281e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 6,
+            "name": "Found indexing Row",
+            "success": false,
+            "details": "No table found in the slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 6.699562072753906e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 7,
+            "name": "Found size and portability Row",
+            "success": false,
+            "details": "No table found in the slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 6.794929504394531e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 8,
+            "name": "Green, Yellow, and Red as Color Coding Scheme",
+            "success": false,
+            "details": "No table found in the slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 6.914138793945312e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 9,
+            "name": "paper quality - Correct Color Coding",
+            "success": false,
+            "details": "No table found in the slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 7.009506225585938e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 10,
+            "name": "durability - Correct Color Coding",
+            "success": false,
+            "details": "No table found in the slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 7.104873657226562e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 11,
+            "name": "page layout - Correct Color Coding",
+            "success": false,
+            "details": "No table found in the slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 7.200241088867188e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 12,
+            "name": "indexing - Correct Color Coding",
+            "success": false,
+            "details": "No table found in the slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 7.295608520507812e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 13,
+            "name": "size and portability - Correct Color Coding",
+            "success": false,
+            "details": "No table found in the slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 7.390975952148438e-05,
+            "category": "structural"
+          }
+        ]
+      },
+      {
+        "name": "Recommendation Slide",
+        "score": "0/3",
+        "execution_time": 4.0531158447265625e-06,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "All Notebooks Mentioned",
+            "success": false,
+            "details": "Recommendation slide missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Summaries Align with Comparison Data",
+            "success": false,
+            "details": "Recommendation slide missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Recommendations Based on Researcher Types",
+            "success": false,
+            "details": "Recommendation slide missing or not in the correct order",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "structural"
+          }
+        ]
+      },
+      {
+        "name": "Overall Structure",
+        "score": "0/4",
+        "execution_time": 36.590778827667236,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Exactly 8 Slides",
+            "success": false,
+            "details": "Found only 7/8 slides",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Correct Titles and Order",
+            "success": false,
+            "details": "slide 1: title does not match expected keywords; slide 2: title does not match expected keywords; slide 3: title does not match expected keywords; slide 7: title does not match expected keywords; slide 8: missing title; missing device titles: Leuchtturm1917 Hardcover Notebook, Rhodia Webnotebook, Moleskine Classic Hard Cover Notebook",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 32.96552610397339,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Tone Is Warm and Encouraging",
+            "success": false,
+            "details": "Tone is not warm/encouraging/easy to understand",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.9238040447235107,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Audience-Tailored Content",
+            "success": false,
+            "details": "Content does not adequately address the stated audience",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.7013790607452393,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      }
+    ]
+  }
+}

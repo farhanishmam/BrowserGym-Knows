@@ -1,0 +1,1320 @@
+{
+  "split": "sheets_2",
+  "instance": 5,
+  "doc_id": "1rsVs9GlTnljp6mD0rD59XFF66ZoDrEl0YLgcOlHC9pY",
+  "client_doc_id": null,
+  "task_family": "sheets_2_personal_recipe_foodcomposition",
+  "workspace_kind": "sheets",
+  "status": "ok",
+  "seconds": 21.7,
+  "reward": 0.7964601769911505,
+  "score_result": 90,
+  "score_total": 113,
+  "score_fraction": 0.7964601769911505,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Spreadsheet Structure & Column Layout",
+      "result": 16,
+      "total": 16,
+      "fraction": 1.0,
+      "execution_time": 4.489795923233032,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Ingredients Column First",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'Ingredients' as first column",
+          "execution_time": 4.0531158447265625e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Link Column Second",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'Link' as second column",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Carbohydrates Column Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column 'Carbohydrates (g)'",
+          "execution_time": 0.0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Fat Column Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column 'Fat (g)'",
+          "execution_time": 9.5367431640625e-07,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Fiber Column Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column 'Fiber (g)'",
+          "execution_time": 0.0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 6,
+          "name": "Protein Column Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column 'Protein (g)'",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 7,
+          "name": "Sugar Column Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column 'Sugar (g)'",
+          "execution_time": 0.0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 8,
+          "name": "Calcium Column Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column 'Calcium (mg)'",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 9,
+          "name": "Iron Column Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column 'Iron (mg)'",
+          "execution_time": 0.0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 10,
+          "name": "Potassium Column Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column 'Potassium (mg)'",
+          "execution_time": 0.0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 11,
+          "name": "Sodium Column Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column 'Sodium (mg)'",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 12,
+          "name": "Vitamin A Column Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column 'Vitamin A (\u00b5g)'",
+          "execution_time": 0.0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 13,
+          "name": "Vitamin C Column Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column 'Vitamin C (mg)'",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 14,
+          "name": "Macros Alphabetical Order",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Macro nutrient columns are in alphabetical order",
+          "execution_time": 5.9604644775390625e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 15,
+          "name": "Minerals Alphabetical Order",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Mineral nutrient columns are in alphabetical order",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 16,
+          "name": "Vitamins Alphabetical Order",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Vitamin nutrient columns are in alphabetical order",
+          "execution_time": 2.86102294921875e-06,
+          "category": "structural"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Group Headers & Formatting",
+      "result": 0,
+      "total": 6,
+      "fraction": 0.0,
+      "execution_time": 6.29425048828125e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Macros Merged Header",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No merged header found containing 'Macros'",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Minerals Merged Header",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No merged header found containing 'Minerals'",
+          "execution_time": 0.0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Vitamins Merged Header",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No merged header found containing 'Vitamins'",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Headers Centered and Italicized",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Headers not properly formatted: Macros: not found; Minerals: not found; Vitamins: not found",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "Column Titles Bolded",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Only 0/13 column titles are bolded",
+          "execution_time": 1.71661376953125e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Horizontal Line Under Titles",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No horizontal line found under column titles",
+          "execution_time": 2.5033950805664062e-05,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Color Formatting",
+      "result": 3,
+      "total": 4,
+      "fraction": 0.75,
+      "execution_time": 6.985664367675781e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Macros Same Color",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 5 macro columns share the same background color",
+          "execution_time": 1.5974044799804688e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "Minerals Same Color",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 4 mineral columns share the same background color",
+          "execution_time": 6.9141387939453125e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Vitamins Same Color",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 2 vitamin columns share the same background color",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 4,
+          "name": "Distinct Group Colors",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Nutrient groups do not have distinct colors (3 groups found)",
+          "execution_time": 2.86102294921875e-06,
+          "category": "fuzzy_match"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Ingredients Present",
+      "result": 7,
+      "total": 7,
+      "fraction": 1.0,
+      "execution_time": 0.0011620521545410156,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "ground beef Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'ground beef' in spreadsheet",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "onion Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'onion' in spreadsheet",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "tomato sauce Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'tomato sauce' in spreadsheet",
+          "execution_time": 0.0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "kidney beans Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'kidney beans' in spreadsheet",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "stewed tomatoes Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'stewed tomatoes' in spreadsheet",
+          "execution_time": 0.0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "chili powder Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'chili powder' in spreadsheet",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "water Not Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "'water' correctly excluded (no specified amount)",
+          "execution_time": 0.00021982192993164062,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "USDA Links Validation",
+      "result": 6,
+      "total": 6,
+      "fraction": 1.0,
+      "execution_time": 3.4563097953796387,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "ground beef Link Valid",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "USDA link verified for 'ground beef'",
+          "execution_time": 5.245208740234375e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "onion Link Valid",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "USDA link verified for 'onion'",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "tomato sauce Link Valid",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "USDA link verified for 'tomato sauce'",
+          "execution_time": 9.5367431640625e-07,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "kidney beans Link Valid",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "USDA link verified for 'kidney beans'",
+          "execution_time": 0.0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "stewed tomatoes Link Valid",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "USDA link verified for 'stewed tomatoes'",
+          "execution_time": 9.5367431640625e-07,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 6,
+          "name": "chili powder Link Valid",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "USDA link verified for 'chili powder'",
+          "execution_time": 9.5367431640625e-07,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Nutrient Values Accuracy",
+      "result": 58,
+      "total": 66,
+      "fraction": 0.8787878787878788,
+      "execution_time": 12.725341081619263,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Carbohydrates Values",
+          "success": false,
+          "score": 5,
+          "max_score": 6,
+          "details": "5/6 match. Mismatches: ground beef: 2.81 vs 0.00",
+          "execution_time": 3.2470827102661133,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "Fat Values",
+          "success": false,
+          "score": 5,
+          "max_score": 6,
+          "details": "5/6 match. Mismatches: ground beef: 65.80 vs 87.88",
+          "execution_time": 2.401331901550293,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Fiber Values",
+          "success": true,
+          "score": 6,
+          "max_score": 6,
+          "details": "All 6/6 values match within 20.0% tolerance",
+          "execution_time": 0.00014781951904296875,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 4,
+          "name": "Protein Values",
+          "success": false,
+          "score": 5,
+          "max_score": 6,
+          "details": "5/6 match. Mismatches: ground beef: 113.90 vs 79.28",
+          "execution_time": 0.00014591217041015625,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 5,
+          "name": "Sugar Values",
+          "success": true,
+          "score": 6,
+          "max_score": 6,
+          "details": "All 6/6 values match within 20.0% tolerance",
+          "execution_time": 4.265114068984985,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 6,
+          "name": "Calcium Values",
+          "success": false,
+          "score": 5,
+          "max_score": 6,
+          "details": "5/6 match. Mismatches: ground beef: 113.40 vs 31.71",
+          "execution_time": 0.0002617835998535156,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 7,
+          "name": "Iron Values",
+          "success": false,
+          "score": 5,
+          "max_score": 6,
+          "details": "5/6 match. Mismatches: ground beef: 12.10 vs 8.88",
+          "execution_time": 0.00021195411682128906,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 8,
+          "name": "Potassium Values",
+          "success": false,
+          "score": 5,
+          "max_score": 6,
+          "details": "5/6 match. Mismatches: ground beef: 1601.20 vs 1236.69",
+          "execution_time": 0.00021600723266601562,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 9,
+          "name": "Sodium Values",
+          "success": false,
+          "score": 5,
+          "max_score": 6,
+          "details": "5/6 match. Mismatches: ground beef: 385.50 vs 249.15",
+          "execution_time": 0.00021600723266601562,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 10,
+          "name": "Vitamin A Values",
+          "success": false,
+          "score": 5,
+          "max_score": 6,
+          "details": "5/6 match. Mismatches: ground beef: 31.75 vs 0.00",
+          "execution_time": 2.810269832611084,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 11,
+          "name": "Vitamin C Values",
+          "success": true,
+          "score": 6,
+          "max_score": 6,
+          "details": "All 6/6 values match within 20.0% tolerance",
+          "execution_time": 0.0002281665802001953,
+          "category": "fuzzy_match"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "name": "Bold Formatting for >10% DV",
+      "result": 0,
+      "total": 1,
+      "fraction": 0.0,
+      "execution_time": 0.00043082237243652344,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Bold Formatting",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Only 38/66 cells correctly formatted",
+          "execution_time": 0.0004260540008544922,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "name": "Website Visit Validation",
+      "result": 0,
+      "total": 7,
+      "fraction": 0.0,
+      "execution_time": 1.7881393432617188e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Recipe URL Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": null,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "USDA URL for ground beef",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": null,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "USDA URL for onion",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": null,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "USDA URL for tomato sauce",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": null,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 5,
+          "name": "USDA URL for kidney beans",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": null,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 6,
+          "name": "USDA URL for stewed tomatoes",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": null,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 7,
+          "name": "USDA URL for chili powder",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": null,
+          "category": "execution_error"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 113,
+      "result": 90
+    },
+    "checkpoints": [
+      {
+        "name": "Spreadsheet Structure & Column Layout",
+        "score": "16/16",
+        "execution_time": 4.489795923233032,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Ingredients Column First",
+            "success": true,
+            "details": "Found 'Ingredients' as first column",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.0531158447265625e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Link Column Second",
+            "success": true,
+            "details": "Found 'Link' as second column",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Carbohydrates Column Present",
+            "success": true,
+            "details": "Found column 'Carbohydrates (g)'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Fat Column Present",
+            "success": true,
+            "details": "Found column 'Fat (g)'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Fiber Column Present",
+            "success": true,
+            "details": "Found column 'Fiber (g)'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 6,
+            "name": "Protein Column Present",
+            "success": true,
+            "details": "Found column 'Protein (g)'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 7,
+            "name": "Sugar Column Present",
+            "success": true,
+            "details": "Found column 'Sugar (g)'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 8,
+            "name": "Calcium Column Present",
+            "success": true,
+            "details": "Found column 'Calcium (mg)'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 9,
+            "name": "Iron Column Present",
+            "success": true,
+            "details": "Found column 'Iron (mg)'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 10,
+            "name": "Potassium Column Present",
+            "success": true,
+            "details": "Found column 'Potassium (mg)'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 11,
+            "name": "Sodium Column Present",
+            "success": true,
+            "details": "Found column 'Sodium (mg)'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 12,
+            "name": "Vitamin A Column Present",
+            "success": true,
+            "details": "Found column 'Vitamin A (\u00b5g)'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 13,
+            "name": "Vitamin C Column Present",
+            "success": true,
+            "details": "Found column 'Vitamin C (mg)'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 14,
+            "name": "Macros Alphabetical Order",
+            "success": true,
+            "details": "Macro nutrient columns are in alphabetical order",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.9604644775390625e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 15,
+            "name": "Minerals Alphabetical Order",
+            "success": true,
+            "details": "Mineral nutrient columns are in alphabetical order",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 16,
+            "name": "Vitamins Alphabetical Order",
+            "success": true,
+            "details": "Vitamin nutrient columns are in alphabetical order",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.86102294921875e-06,
+            "category": "structural"
+          }
+        ]
+      },
+      {
+        "name": "Group Headers & Formatting",
+        "score": "0/6",
+        "execution_time": 6.29425048828125e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Macros Merged Header",
+            "success": false,
+            "details": "No merged header found containing 'Macros'",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Minerals Merged Header",
+            "success": false,
+            "details": "No merged header found containing 'Minerals'",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Vitamins Merged Header",
+            "success": false,
+            "details": "No merged header found containing 'Vitamins'",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Headers Centered and Italicized",
+            "success": false,
+            "details": "Headers not properly formatted: Macros: not found; Minerals: not found; Vitamins: not found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "Column Titles Bolded",
+            "success": false,
+            "details": "Only 0/13 column titles are bolded",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.71661376953125e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Horizontal Line Under Titles",
+            "success": false,
+            "details": "No horizontal line found under column titles",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.5033950805664062e-05,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Color Formatting",
+        "score": "3/4",
+        "execution_time": 6.985664367675781e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Macros Same Color",
+            "success": true,
+            "details": "All 5 macro columns share the same background color",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.5974044799804688e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "Minerals Same Color",
+            "success": true,
+            "details": "All 4 mineral columns share the same background color",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.9141387939453125e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Vitamins Same Color",
+            "success": true,
+            "details": "All 2 vitamin columns share the same background color",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 4,
+            "name": "Distinct Group Colors",
+            "success": false,
+            "details": "Nutrient groups do not have distinct colors (3 groups found)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.86102294921875e-06,
+            "category": "fuzzy_match"
+          }
+        ]
+      },
+      {
+        "name": "Ingredients Present",
+        "score": "7/7",
+        "execution_time": 0.0011620521545410156,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "ground beef Present",
+            "success": true,
+            "details": "Found 'ground beef' in spreadsheet",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "onion Present",
+            "success": true,
+            "details": "Found 'onion' in spreadsheet",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "tomato sauce Present",
+            "success": true,
+            "details": "Found 'tomato sauce' in spreadsheet",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "kidney beans Present",
+            "success": true,
+            "details": "Found 'kidney beans' in spreadsheet",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "stewed tomatoes Present",
+            "success": true,
+            "details": "Found 'stewed tomatoes' in spreadsheet",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "chili powder Present",
+            "success": true,
+            "details": "Found 'chili powder' in spreadsheet",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "water Not Present",
+            "success": true,
+            "details": "'water' correctly excluded (no specified amount)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.00021982192993164062,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "USDA Links Validation",
+        "score": "6/6",
+        "execution_time": 3.4563097953796387,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "ground beef Link Valid",
+            "success": true,
+            "details": "USDA link verified for 'ground beef'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.245208740234375e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "onion Link Valid",
+            "success": true,
+            "details": "USDA link verified for 'onion'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "tomato sauce Link Valid",
+            "success": true,
+            "details": "USDA link verified for 'tomato sauce'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "kidney beans Link Valid",
+            "success": true,
+            "details": "USDA link verified for 'kidney beans'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "stewed tomatoes Link Valid",
+            "success": true,
+            "details": "USDA link verified for 'stewed tomatoes'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 6,
+            "name": "chili powder Link Valid",
+            "success": true,
+            "details": "USDA link verified for 'chili powder'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Nutrient Values Accuracy",
+        "score": "58/66",
+        "execution_time": 12.725341081619263,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Carbohydrates Values",
+            "success": false,
+            "details": "5/6 match. Mismatches: ground beef: 2.81 vs 0.00",
+            "score": 5,
+            "max_score": 6,
+            "execution_time": 3.2470827102661133,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "Fat Values",
+            "success": false,
+            "details": "5/6 match. Mismatches: ground beef: 65.80 vs 87.88",
+            "score": 5,
+            "max_score": 6,
+            "execution_time": 2.401331901550293,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Fiber Values",
+            "success": true,
+            "details": "All 6/6 values match within 20.0% tolerance",
+            "score": 6,
+            "max_score": 6,
+            "execution_time": 0.00014781951904296875,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 4,
+            "name": "Protein Values",
+            "success": false,
+            "details": "5/6 match. Mismatches: ground beef: 113.90 vs 79.28",
+            "score": 5,
+            "max_score": 6,
+            "execution_time": 0.00014591217041015625,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 5,
+            "name": "Sugar Values",
+            "success": true,
+            "details": "All 6/6 values match within 20.0% tolerance",
+            "score": 6,
+            "max_score": 6,
+            "execution_time": 4.265114068984985,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 6,
+            "name": "Calcium Values",
+            "success": false,
+            "details": "5/6 match. Mismatches: ground beef: 113.40 vs 31.71",
+            "score": 5,
+            "max_score": 6,
+            "execution_time": 0.0002617835998535156,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 7,
+            "name": "Iron Values",
+            "success": false,
+            "details": "5/6 match. Mismatches: ground beef: 12.10 vs 8.88",
+            "score": 5,
+            "max_score": 6,
+            "execution_time": 0.00021195411682128906,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 8,
+            "name": "Potassium Values",
+            "success": false,
+            "details": "5/6 match. Mismatches: ground beef: 1601.20 vs 1236.69",
+            "score": 5,
+            "max_score": 6,
+            "execution_time": 0.00021600723266601562,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 9,
+            "name": "Sodium Values",
+            "success": false,
+            "details": "5/6 match. Mismatches: ground beef: 385.50 vs 249.15",
+            "score": 5,
+            "max_score": 6,
+            "execution_time": 0.00021600723266601562,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 10,
+            "name": "Vitamin A Values",
+            "success": false,
+            "details": "5/6 match. Mismatches: ground beef: 31.75 vs 0.00",
+            "score": 5,
+            "max_score": 6,
+            "execution_time": 2.810269832611084,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 11,
+            "name": "Vitamin C Values",
+            "success": true,
+            "details": "All 6/6 values match within 20.0% tolerance",
+            "score": 6,
+            "max_score": 6,
+            "execution_time": 0.0002281665802001953,
+            "category": "fuzzy_match"
+          }
+        ]
+      },
+      {
+        "name": "Bold Formatting for >10% DV",
+        "score": "0/1",
+        "execution_time": 0.00043082237243652344,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Bold Formatting",
+            "success": false,
+            "details": "Only 38/66 cells correctly formatted",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0004260540008544922,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Website Visit Validation",
+        "score": "0/7",
+        "execution_time": 1.7881393432617188e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Recipe URL Visited",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "USDA URL for ground beef",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "USDA URL for onion",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "USDA URL for tomato sauce",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 5,
+            "name": "USDA URL for kidney beans",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 6,
+            "name": "USDA URL for stewed tomatoes",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 7,
+            "name": "USDA URL for chili powder",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "execution_error"
+          }
+        ]
+      }
+    ]
+  }
+}

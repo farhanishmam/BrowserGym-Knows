@@ -1,0 +1,846 @@
+{
+  "split": "sheets_38",
+  "instance": 2,
+  "doc_id": "1zZ216Vyxo0oyhMj8bSuR29pw_sj3ZZV86LW_0v8SCcQ",
+  "client_doc_id": null,
+  "task_family": "sheets_38_apartment_finder",
+  "workspace_kind": "sheets",
+  "status": "ok",
+  "seconds": 1.2,
+  "reward": 0.08333333333333333,
+  "score_result": 3,
+  "score_total": 36,
+  "score_fraction": 0.08333333333333333,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Spreadsheet Structure",
+      "result": 0,
+      "total": 9,
+      "fraction": 0.0,
+      "execution_time": 2.9802322387695312e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Address Column",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No table data found in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Price/Rent Column",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No table data found in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "Bedrooms Column",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No table data found in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "Bathrooms Column",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No table data found in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 5,
+          "name": "Square Footage Column",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No table data found in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 6,
+          "name": "Furnished Column",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No table data found in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 7,
+          "name": "Listing URL Column",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No table data found in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 8,
+          "name": "Positive Features Column",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No table data found in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 9,
+          "name": "Dealbreakers Column",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No table data found in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Listing Data Accuracy",
+      "result": 0,
+      "total": 18,
+      "fraction": 0.0,
+      "execution_time": 2.193450927734375e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Listing 1 - URL Valid",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No listing data found in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Listing 1 - Price Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No listing data found in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "Listing 1 - Bedrooms Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No listing data found in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "Listing 1 - Bathrooms Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No listing data found in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 5,
+          "name": "Listing 1 - Address Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No listing data found in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 6,
+          "name": "Listing 1 - Furnished Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No listing data found in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 7,
+          "name": "Listing 2 - URL Valid",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No listing data found in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 8,
+          "name": "Listing 2 - Price Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No listing data found in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 9,
+          "name": "Listing 2 - Bedrooms Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No listing data found in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 10,
+          "name": "Listing 2 - Bathrooms Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No listing data found in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 11,
+          "name": "Listing 2 - Address Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No listing data found in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 12,
+          "name": "Listing 2 - Furnished Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No listing data found in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 13,
+          "name": "Listing 3 - URL Valid",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No listing data found in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 14,
+          "name": "Listing 3 - Price Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No listing data found in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 15,
+          "name": "Listing 3 - Bedrooms Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No listing data found in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 16,
+          "name": "Listing 3 - Bathrooms Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No listing data found in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 17,
+          "name": "Listing 3 - Address Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No listing data found in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 18,
+          "name": "Listing 3 - Furnished Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No listing data found in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Website Visit Validation",
+      "result": 0,
+      "total": 2,
+      "fraction": 0.0,
+      "execution_time": 3.0994415283203125e-06,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Craigslist Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 9.5367431640625e-07,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Listings in History",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history to check",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Conditional Formatting Applied",
+      "result": 1,
+      "total": 2,
+      "fraction": 0.5,
+      "execution_time": 9.059906005859375e-06,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Formatting Exists",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 1 color scale/gradient formatting rules",
+          "execution_time": 1.9073486328125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Correct Color Scale",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Color scales found but don't use green-red format",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Summary Statistics Table",
+      "result": 0,
+      "total": 2,
+      "fraction": 0.0,
+      "execution_time": 2.86102294921875e-06,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Summary Table Exists",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No tables found in spreadsheet",
+          "execution_time": 9.5367431640625e-07,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Contains Formulas",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check - no tables found",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Text Visibility and Formatting",
+      "result": 2,
+      "total": 3,
+      "fraction": 0.6666666666666666,
+      "execution_time": 8.869171142578125e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Headers Visible",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All column headers are fully visible",
+          "execution_time": 1.811981201171875e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 2,
+          "name": "Data Cells Adequate",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "11/40 cells have hidden/truncated text",
+          "execution_time": 5.030632019042969e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 3,
+          "name": "Summary Text Visible",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 17 summary cells are fully visible",
+          "execution_time": 1.2159347534179688e-05,
+          "category": "spatial"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 36,
+      "result": 3
+    },
+    "checkpoints": [
+      {
+        "name": "Spreadsheet Structure",
+        "score": "0/9",
+        "execution_time": 2.9802322387695312e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Address Column",
+            "success": false,
+            "details": "No table data found in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Price/Rent Column",
+            "success": false,
+            "details": "No table data found in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "Bedrooms Column",
+            "success": false,
+            "details": "No table data found in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "Bathrooms Column",
+            "success": false,
+            "details": "No table data found in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 5,
+            "name": "Square Footage Column",
+            "success": false,
+            "details": "No table data found in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 6,
+            "name": "Furnished Column",
+            "success": false,
+            "details": "No table data found in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 7,
+            "name": "Listing URL Column",
+            "success": false,
+            "details": "No table data found in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 8,
+            "name": "Positive Features Column",
+            "success": false,
+            "details": "No table data found in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 9,
+            "name": "Dealbreakers Column",
+            "success": false,
+            "details": "No table data found in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Listing Data Accuracy",
+        "score": "0/18",
+        "execution_time": 2.193450927734375e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Listing 1 - URL Valid",
+            "success": false,
+            "details": "No listing data found in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Listing 1 - Price Match",
+            "success": false,
+            "details": "No listing data found in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "Listing 1 - Bedrooms Match",
+            "success": false,
+            "details": "No listing data found in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "Listing 1 - Bathrooms Match",
+            "success": false,
+            "details": "No listing data found in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 5,
+            "name": "Listing 1 - Address Match",
+            "success": false,
+            "details": "No listing data found in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 6,
+            "name": "Listing 1 - Furnished Match",
+            "success": false,
+            "details": "No listing data found in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 7,
+            "name": "Listing 2 - URL Valid",
+            "success": false,
+            "details": "No listing data found in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 8,
+            "name": "Listing 2 - Price Match",
+            "success": false,
+            "details": "No listing data found in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 9,
+            "name": "Listing 2 - Bedrooms Match",
+            "success": false,
+            "details": "No listing data found in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 10,
+            "name": "Listing 2 - Bathrooms Match",
+            "success": false,
+            "details": "No listing data found in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 11,
+            "name": "Listing 2 - Address Match",
+            "success": false,
+            "details": "No listing data found in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 12,
+            "name": "Listing 2 - Furnished Match",
+            "success": false,
+            "details": "No listing data found in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 13,
+            "name": "Listing 3 - URL Valid",
+            "success": false,
+            "details": "No listing data found in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 14,
+            "name": "Listing 3 - Price Match",
+            "success": false,
+            "details": "No listing data found in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 15,
+            "name": "Listing 3 - Bedrooms Match",
+            "success": false,
+            "details": "No listing data found in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 16,
+            "name": "Listing 3 - Bathrooms Match",
+            "success": false,
+            "details": "No listing data found in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 17,
+            "name": "Listing 3 - Address Match",
+            "success": false,
+            "details": "No listing data found in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 18,
+            "name": "Listing 3 - Furnished Match",
+            "success": false,
+            "details": "No listing data found in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Website Visit Validation",
+        "score": "0/2",
+        "execution_time": 3.0994415283203125e-06,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Craigslist Visited",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Listings in History",
+            "success": false,
+            "details": "No browsing history to check",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Conditional Formatting Applied",
+        "score": "1/2",
+        "execution_time": 9.059906005859375e-06,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Formatting Exists",
+            "success": true,
+            "details": "Found 1 color scale/gradient formatting rules",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Correct Color Scale",
+            "success": false,
+            "details": "Color scales found but don't use green-red format",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Summary Statistics Table",
+        "score": "0/2",
+        "execution_time": 2.86102294921875e-06,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Summary Table Exists",
+            "success": false,
+            "details": "No tables found in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Contains Formulas",
+            "success": false,
+            "details": "Cannot check - no tables found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Text Visibility and Formatting",
+        "score": "2/3",
+        "execution_time": 8.869171142578125e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Headers Visible",
+            "success": true,
+            "details": "All column headers are fully visible",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.811981201171875e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 2,
+            "name": "Data Cells Adequate",
+            "success": false,
+            "details": "11/40 cells have hidden/truncated text",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 5.030632019042969e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 3,
+            "name": "Summary Text Visible",
+            "success": true,
+            "details": "All 17 summary cells are fully visible",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.2159347534179688e-05,
+            "category": "spatial"
+          }
+        ]
+      }
+    ]
+  }
+}

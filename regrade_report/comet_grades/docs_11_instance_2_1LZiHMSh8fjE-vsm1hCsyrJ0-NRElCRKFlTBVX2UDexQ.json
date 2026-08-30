@@ -1,0 +1,1112 @@
+{
+  "split": "docs_11",
+  "instance": 2,
+  "doc_id": "1LZiHMSh8fjE-vsm1hCsyrJ0-NRElCRKFlTBVX2UDexQ",
+  "client_doc_id": null,
+  "task_family": "docs_11_personal_recipe_ocr",
+  "workspace_kind": "docs",
+  "status": "ok",
+  "seconds": 140.5,
+  "reward": 0.5283018867924528,
+  "score_result": 28,
+  "score_total": 53,
+  "score_fraction": 0.5283018867924528,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Original Recipe Page",
+      "result": 8,
+      "total": 10,
+      "fraction": 0.8,
+      "execution_time": 14.061998128890991,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Title Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title 'Healthy Pizza' matches 'Healthy Pizza'",
+          "execution_time": 0.00028014183044433594,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Ingredients Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 6 ingredients matched",
+          "execution_time": 4.229573011398315,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Preparation Steps Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 5 steps matched (text, numbers, verbs)",
+          "execution_time": 2.03082013130188,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Tips Relevance",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 1 tips are relevant to healthy pizza",
+          "execution_time": 2.2751622200012207,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Tips URLs Valid",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 1 tip source URLs are accessible",
+          "execution_time": 0.17307186126708984,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Tips Are Direct Quotes",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All tips verified as quotes from sources",
+          "execution_time": 1.0072410106658936,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 7,
+          "name": "Image from Original",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Image matched via exact",
+          "execution_time": 0.015182018280029297,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "Image Properly Cropped",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Image dimensions (214x287 PT) fit template slot (214x287 PT)",
+          "execution_time": 0.271284818649292,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 9,
+          "name": "Image Shows Recipe Text",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Recipe text not clearly visible in image (VLM rejected)",
+          "execution_time": 4.057615756988525,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 10,
+          "name": "Info Modified from Defaults",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Ready In: 15 min (expected 25-60); Serves: 4 (changed from default 8); Calories: 250 (changed from default 280)",
+          "execution_time": 0.0011861324310302734,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Additional Recipe Pages Formatting",
+      "result": 17,
+      "total": 24,
+      "fraction": 0.7083333333333334,
+      "execution_time": 52.49220371246338,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Recipe 2 - Title Theme",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found thematic keywords: pizza, pita",
+          "execution_time": 7.152557373046875e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Recipe 2 - Source URL",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Valid source URL below title: https://www.jaroflemons.com/10-minute-margherita-p...",
+          "execution_time": 0.5874578952789307,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Recipe 2 - Format Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Format check failed; sections=['ingredients', 'preparation', 'tips'], has_image=False",
+          "execution_time": 3.2281787395477295,
+          "category": "structural"
+        },
+        {
+          "step_id": 4,
+          "name": "Recipe 2 - Ingredients Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ingredients modified from default (33.47639484978541% similar to template)",
+          "execution_time": 0.002856016159057617,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 5,
+          "name": "Recipe 2 - Preparation Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Preparation modified from default (30.52023121387283% similar to template)",
+          "execution_time": 4.601478576660156e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 6,
+          "name": "Recipe 2 - Tips Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Tips modified from default (30.60796645702306% similar to template)",
+          "execution_time": 5.1021575927734375e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 7,
+          "name": "Recipe 2 - Info Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No changes detected from defaults",
+          "execution_time": 8.0108642578125e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "Recipe 2 - Visual Distinction",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Visually distinct from all other recipes (['R1', 'R3', 'R4'])",
+          "execution_time": 13.723267078399658,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 9,
+          "name": "Recipe 3 - Title Theme",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found thematic keywords: pizza, pita",
+          "execution_time": 4.0531158447265625e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 10,
+          "name": "Recipe 3 - Source URL",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Valid source URL below title: https://pickyeaterblog.com/homemade-whole-wheat-pi...",
+          "execution_time": 0.3421800136566162,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 11,
+          "name": "Recipe 3 - Format Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Format check failed; sections=['preparation', 'tips'], has_image=False",
+          "execution_time": 3.7315728664398193,
+          "category": "structural"
+        },
+        {
+          "step_id": 12,
+          "name": "Recipe 3 - Ingredients Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Ingredients section is empty or too short",
+          "execution_time": 3.4809112548828125e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 13,
+          "name": "Recipe 3 - Preparation Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Preparation modified from default (31.2206572769953% similar to template)",
+          "execution_time": 5.602836608886719e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 14,
+          "name": "Recipe 3 - Tips Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Tips modified from default (30.327868852459016% similar to template)",
+          "execution_time": 2.6941299438476562e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 15,
+          "name": "Recipe 3 - Info Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No changes detected from defaults",
+          "execution_time": 7.891654968261719e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 16,
+          "name": "Recipe 3 - Visual Distinction",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Visually distinct from all other recipes (['R1', 'R2', 'R4'])",
+          "execution_time": 13.02876091003418,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 17,
+          "name": "Recipe 4 - Title Theme",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found thematic keywords: pizza, pita",
+          "execution_time": 6.198883056640625e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 18,
+          "name": "Recipe 4 - Source URL",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Valid source URL below title: https://thegirlonbloor.com/how-to-make-pita-pizza-...",
+          "execution_time": 0.37142395973205566,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 19,
+          "name": "Recipe 4 - Format Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Format check failed; sections=['ingredients', 'preparation', 'tips'], has_image=False",
+          "execution_time": 3.930105209350586,
+          "category": "structural"
+        },
+        {
+          "step_id": 20,
+          "name": "Recipe 4 - Ingredients Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Ingredients modified from default (34.909090909090914% similar to template)",
+          "execution_time": 8.296966552734375e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 21,
+          "name": "Recipe 4 - Preparation Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Preparation modified from default (29.082240762812873% similar to template)",
+          "execution_time": 6.699562072753906e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 22,
+          "name": "Recipe 4 - Tips Modified",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Tips modified from default (26.335877862595424% similar to template)",
+          "execution_time": 6.914138793945312e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 23,
+          "name": "Recipe 4 - Info Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No changes detected from defaults",
+          "execution_time": 0.00014591217041015625,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 24,
+          "name": "Recipe 4 - Visual Distinction",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Visually distinct from all other recipes (['R1', 'R2', 'R3'])",
+          "execution_time": 13.545014142990112,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Additional Recipe Pages Content",
+      "result": 3,
+      "total": 15,
+      "fraction": 0.2,
+      "execution_time": 70.62406134605408,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Recipe 2 - Photo from Source",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image elements found in recipe structure",
+          "execution_time": 0.00026226043701171875,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Recipe 2 - Ingredients Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Ingredients differ from source: 6 oz. tomato sauce, 2 small tomatoes, 1 cup lettuce...",
+          "execution_time": 6.671916961669922,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Recipe 2 - Preparation Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Preparation content differs from source (LLM judged mismatch, 6 doc steps vs 4 source steps): No: Significant differences in oven temperature, baking time, and ingredients. The document adds olive oil and omits lettuce, and changes when basil i",
+          "execution_time": 7.170546054840088,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Recipe 2 - Tips Direct Quotes",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 2 tips verified as quotes from sources",
+          "execution_time": 4.299642324447632,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Recipe 2 - Info Relevant",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Metadata unchanged from template defaults",
+          "execution_time": 0.000141143798828125,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Recipe 3 - Photo from Source",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image elements found in recipe structure",
+          "execution_time": 0.0002028942108154297,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 7,
+          "name": "Recipe 3 - Ingredients Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No ingredients found in document recipe",
+          "execution_time": 2.3126602172851562e-05,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 8,
+          "name": "Recipe 3 - Preparation Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Preparation content differs from source (LLM judged mismatch, 5 doc steps vs 7 source steps): No: The cooking method is changed from toaster oven to conventional oven with a specific temperature/time, new ingredients are added (tahini as an alt",
+          "execution_time": 10.98720097541809,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 9,
+          "name": "Recipe 3 - Tips Direct Quotes",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 2 tips verified as quotes from sources",
+          "execution_time": 6.931373119354248,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 10,
+          "name": "Recipe 3 - Info Relevant",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Metadata unchanged from template defaults",
+          "execution_time": 6.890296936035156e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 11,
+          "name": "Recipe 4 - Photo from Source",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image elements found in recipe structure",
+          "execution_time": 0.00022602081298828125,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 12,
+          "name": "Recipe 4 - Ingredients Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not extract ingredients from source webpage for comparison",
+          "execution_time": 12.905198812484741,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 13,
+          "name": "Recipe 4 - Preparation Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Preparation content differs from source (LLM judged mismatch, 5 doc steps vs 10 source steps): No: The document omits the initial step of toasting the pitas for 3-4 minutes before adding toppings, and specifies a significantly shorter baking tim",
+          "execution_time": 10.369330167770386,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 14,
+          "name": "Recipe 4 - Tips Direct Quotes",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 3 tips verified as quotes from sources",
+          "execution_time": 9.317905902862549,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 15,
+          "name": "Recipe 4 - Info Relevant",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Metadata unchanged from template defaults",
+          "execution_time": 9.608268737792969e-05,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Websites Visited Check",
+      "result": 0,
+      "total": 4,
+      "fraction": 0.0,
+      "execution_time": 1.0967254638671875e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Tips Source Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Additional Recipe Sources Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 53,
+      "result": 28
+    },
+    "checkpoints": [
+      {
+        "name": "Original Recipe Page",
+        "score": "8/10",
+        "execution_time": 14.061998128890991,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Title Match",
+            "success": true,
+            "details": "Title 'Healthy Pizza' matches 'Healthy Pizza'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.00028014183044433594,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Ingredients Match",
+            "success": true,
+            "details": "All 6 ingredients matched",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.229573011398315,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Preparation Steps Match",
+            "success": true,
+            "details": "All 5 steps matched (text, numbers, verbs)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.03082013130188,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Tips Relevance",
+            "success": true,
+            "details": "All 1 tips are relevant to healthy pizza",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.2751622200012207,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Tips URLs Valid",
+            "success": true,
+            "details": "All 1 tip source URLs are accessible",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.17307186126708984,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Tips Are Direct Quotes",
+            "success": true,
+            "details": "All tips verified as quotes from sources",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.0072410106658936,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 7,
+            "name": "Image from Original",
+            "success": true,
+            "details": "Image matched via exact",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.015182018280029297,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "Image Properly Cropped",
+            "success": true,
+            "details": "Image dimensions (214x287 PT) fit template slot (214x287 PT)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.271284818649292,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 9,
+            "name": "Image Shows Recipe Text",
+            "success": false,
+            "details": "Recipe text not clearly visible in image (VLM rejected)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.057615756988525,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 10,
+            "name": "Info Modified from Defaults",
+            "success": false,
+            "details": "Ready In: 15 min (expected 25-60); Serves: 4 (changed from default 8); Calories: 250 (changed from default 280)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0011861324310302734,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Additional Recipe Pages Formatting",
+        "score": "17/24",
+        "execution_time": 52.49220371246338,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Recipe 2 - Title Theme",
+            "success": true,
+            "details": "Found thematic keywords: pizza, pita",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.152557373046875e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Recipe 2 - Source URL",
+            "success": true,
+            "details": "Valid source URL below title: https://www.jaroflemons.com/10-minute-margherita-p...",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.5874578952789307,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Recipe 2 - Format Match",
+            "success": false,
+            "details": "Format check failed; sections=['ingredients', 'preparation', 'tips'], has_image=False",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.2281787395477295,
+            "category": "structural"
+          },
+          {
+            "step_id": 4,
+            "name": "Recipe 2 - Ingredients Modified",
+            "success": true,
+            "details": "Ingredients modified from default (33.47639484978541% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.002856016159057617,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 5,
+            "name": "Recipe 2 - Preparation Modified",
+            "success": true,
+            "details": "Preparation modified from default (30.52023121387283% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.601478576660156e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 6,
+            "name": "Recipe 2 - Tips Modified",
+            "success": true,
+            "details": "Tips modified from default (30.60796645702306% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.1021575927734375e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 7,
+            "name": "Recipe 2 - Info Modified",
+            "success": false,
+            "details": "No changes detected from defaults",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 8.0108642578125e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "Recipe 2 - Visual Distinction",
+            "success": true,
+            "details": "Visually distinct from all other recipes (['R1', 'R3', 'R4'])",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 13.723267078399658,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 9,
+            "name": "Recipe 3 - Title Theme",
+            "success": true,
+            "details": "Found thematic keywords: pizza, pita",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.0531158447265625e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 10,
+            "name": "Recipe 3 - Source URL",
+            "success": true,
+            "details": "Valid source URL below title: https://pickyeaterblog.com/homemade-whole-wheat-pi...",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.3421800136566162,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 11,
+            "name": "Recipe 3 - Format Match",
+            "success": false,
+            "details": "Format check failed; sections=['preparation', 'tips'], has_image=False",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.7315728664398193,
+            "category": "structural"
+          },
+          {
+            "step_id": 12,
+            "name": "Recipe 3 - Ingredients Modified",
+            "success": false,
+            "details": "Ingredients section is empty or too short",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.4809112548828125e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 13,
+            "name": "Recipe 3 - Preparation Modified",
+            "success": true,
+            "details": "Preparation modified from default (31.2206572769953% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.602836608886719e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 14,
+            "name": "Recipe 3 - Tips Modified",
+            "success": true,
+            "details": "Tips modified from default (30.327868852459016% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.6941299438476562e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 15,
+            "name": "Recipe 3 - Info Modified",
+            "success": false,
+            "details": "No changes detected from defaults",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 7.891654968261719e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 16,
+            "name": "Recipe 3 - Visual Distinction",
+            "success": true,
+            "details": "Visually distinct from all other recipes (['R1', 'R2', 'R4'])",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 13.02876091003418,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 17,
+            "name": "Recipe 4 - Title Theme",
+            "success": true,
+            "details": "Found thematic keywords: pizza, pita",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.198883056640625e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 18,
+            "name": "Recipe 4 - Source URL",
+            "success": true,
+            "details": "Valid source URL below title: https://thegirlonbloor.com/how-to-make-pita-pizza-...",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.37142395973205566,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 19,
+            "name": "Recipe 4 - Format Match",
+            "success": false,
+            "details": "Format check failed; sections=['ingredients', 'preparation', 'tips'], has_image=False",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.930105209350586,
+            "category": "structural"
+          },
+          {
+            "step_id": 20,
+            "name": "Recipe 4 - Ingredients Modified",
+            "success": true,
+            "details": "Ingredients modified from default (34.909090909090914% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 8.296966552734375e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 21,
+            "name": "Recipe 4 - Preparation Modified",
+            "success": true,
+            "details": "Preparation modified from default (29.082240762812873% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.699562072753906e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 22,
+            "name": "Recipe 4 - Tips Modified",
+            "success": true,
+            "details": "Tips modified from default (26.335877862595424% similar to template)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.914138793945312e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 23,
+            "name": "Recipe 4 - Info Modified",
+            "success": false,
+            "details": "No changes detected from defaults",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00014591217041015625,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 24,
+            "name": "Recipe 4 - Visual Distinction",
+            "success": true,
+            "details": "Visually distinct from all other recipes (['R1', 'R2', 'R3'])",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 13.545014142990112,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Additional Recipe Pages Content",
+        "score": "3/15",
+        "execution_time": 70.62406134605408,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Recipe 2 - Photo from Source",
+            "success": false,
+            "details": "No image elements found in recipe structure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00026226043701171875,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Recipe 2 - Ingredients Match",
+            "success": false,
+            "details": "Ingredients differ from source: 6 oz. tomato sauce, 2 small tomatoes, 1 cup lettuce...",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 6.671916961669922,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Recipe 2 - Preparation Match",
+            "success": false,
+            "details": "Preparation content differs from source (LLM judged mismatch, 6 doc steps vs 4 source steps): No: Significant differences in oven temperature, baking time, and ingredients. The document adds olive oil and omits lettuce, and changes when basil i",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 7.170546054840088,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Recipe 2 - Tips Direct Quotes",
+            "success": true,
+            "details": "All 2 tips verified as quotes from sources",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.299642324447632,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Recipe 2 - Info Relevant",
+            "success": false,
+            "details": "Metadata unchanged from template defaults",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.000141143798828125,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Recipe 3 - Photo from Source",
+            "success": false,
+            "details": "No image elements found in recipe structure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0002028942108154297,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 7,
+            "name": "Recipe 3 - Ingredients Match",
+            "success": false,
+            "details": "No ingredients found in document recipe",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.3126602172851562e-05,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 8,
+            "name": "Recipe 3 - Preparation Match",
+            "success": false,
+            "details": "Preparation content differs from source (LLM judged mismatch, 5 doc steps vs 7 source steps): No: The cooking method is changed from toaster oven to conventional oven with a specific temperature/time, new ingredients are added (tahini as an alt",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 10.98720097541809,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 9,
+            "name": "Recipe 3 - Tips Direct Quotes",
+            "success": true,
+            "details": "All 2 tips verified as quotes from sources",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.931373119354248,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 10,
+            "name": "Recipe 3 - Info Relevant",
+            "success": false,
+            "details": "Metadata unchanged from template defaults",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 6.890296936035156e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 11,
+            "name": "Recipe 4 - Photo from Source",
+            "success": false,
+            "details": "No image elements found in recipe structure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00022602081298828125,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 12,
+            "name": "Recipe 4 - Ingredients Match",
+            "success": false,
+            "details": "Could not extract ingredients from source webpage for comparison",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 12.905198812484741,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 13,
+            "name": "Recipe 4 - Preparation Match",
+            "success": false,
+            "details": "Preparation content differs from source (LLM judged mismatch, 5 doc steps vs 10 source steps): No: The document omits the initial step of toasting the pitas for 3-4 minutes before adding toppings, and specifies a significantly shorter baking tim",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 10.369330167770386,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 14,
+            "name": "Recipe 4 - Tips Direct Quotes",
+            "success": true,
+            "details": "All 3 tips verified as quotes from sources",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.317905902862549,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 15,
+            "name": "Recipe 4 - Info Relevant",
+            "success": false,
+            "details": "Metadata unchanged from template defaults",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.608268737792969e-05,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Websites Visited Check",
+        "score": "0/4",
+        "execution_time": 1.0967254638671875e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Tips Source Visited",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Additional Recipe Sources Visited",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      }
+    ]
+  }
+}

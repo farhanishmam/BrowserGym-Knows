@@ -1,0 +1,585 @@
+{
+  "split": "docs_31",
+  "instance": 4,
+  "doc_id": "1_PibRs1UDsd-V8N0wrGTO9pcdZmrkplmXzRQqQIOcG8",
+  "task_family": "docs_31_education_lesson_plan",
+  "workspace_kind": "docs",
+  "status": "ok",
+  "seconds": 384.4,
+  "reward": 0.8206896551724138,
+  "score_result": 119,
+  "score_total": 145,
+  "score_fraction": 0.8206896551724138,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Related Topics",
+      "result": 15,
+      "total": 15,
+      "fraction": 1.0,
+      "execution_time": 4.694231986999512,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Topics Related to Statistics",
+          "success": true,
+          "score": 4,
+          "max_score": 4,
+          "details": "All 2 topics validated as Statistics-related: Sports Analytics (Stats in sports), Statistical Paradoxes & Fallacies",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Topic Count (2-3)",
+          "success": true,
+          "score": 3,
+          "max_score": 3,
+          "details": "Found 2 main-level topics",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Topics Unique",
+          "success": true,
+          "score": 2,
+          "max_score": 2,
+          "details": "All 2 topic names are unique",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Topics Appropriate for College",
+          "success": true,
+          "score": 3,
+          "max_score": 3,
+          "details": "All 2 topics judged appropriate for College",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Topics Engaging",
+          "success": true,
+          "score": 3,
+          "max_score": 3,
+          "details": "All 2 topics judged engaging for College students",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Website URLs Match",
+      "result": 35,
+      "total": 45,
+      "fraction": 0.7777777777777778,
+      "execution_time": 18.11777901649475,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "All topics have 4+ links",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "All topics have the correct amount of URLs",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "URLs Unique Within Topic",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "All topics have unique URLs within their 4 websites",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Website Validity",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "All 8 websites are valid and accessible",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Agent Visited Websites",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "Agent visited 0 out of 8 total URLs found.",
+          "execution_time": null,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 5,
+          "name": "Website Relevance",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "All 8 valid websites are relevant.",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Website Facts are Valid",
+      "result": 35,
+      "total": 35,
+      "fraction": 1.0,
+      "execution_time": 315.98201394081116,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Websites have 5+ facts",
+          "success": true,
+          "score": 15,
+          "max_score": 15,
+          "details": "8/8 websites have 5+ facts.",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Facts Unique Within Website",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "All 8 websites have unique facts",
+          "execution_time": null,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Facts exist on websites",
+          "success": true,
+          "score": 15,
+          "max_score": 15,
+          "details": "All 40 facts verified on their websites.",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Color-Coded Summary Facts",
+      "result": 17,
+      "total": 20,
+      "fraction": 0.85,
+      "execution_time": 15.089782238006592,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Facts Copied Correctly",
+          "success": false,
+          "score": 6,
+          "max_score": 8,
+          "details": "32/40 facts matched in summary. 8 did not match \u2014 may be absent, or present but paraphrased below threshold (e.g., Player Efficiency Rating (PER) is a per-...; Per 36 Minutes stats scale counting stat...)",
+          "execution_time": 0.20070195198059082,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "Facts Formatted as Bullet Points",
+          "success": false,
+          "score": 3,
+          "max_score": 4,
+          "details": "14/15 summary fact paragraphs are bullets (1 in paragraph format)",
+          "execution_time": 8.106231689453125e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Color Consistency by Topic",
+          "success": true,
+          "score": 4,
+          "max_score": 4,
+          "details": "All 2 topics use exactly one color",
+          "execution_time": 0.1917891502380371,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Topic Colors Distinct",
+          "success": true,
+          "score": 4,
+          "max_score": 4,
+          "details": "All 2 topics use a distinct color",
+          "execution_time": null,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Topic Images",
+      "result": 7,
+      "total": 20,
+      "fraction": 0.35,
+      "execution_time": 3.5769431591033936,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Each Topic has a Uniquely Matched Image",
+          "success": false,
+          "score": 2,
+          "max_score": 5,
+          "details": "1/2 topics uniquely matched (1 images downloaded). Unmatched: Sports Analytics (Stats in spo",
+          "execution_time": 5.0067901611328125e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Images at Bottom of Last Page",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "0/1 images in lower region of last page",
+          "execution_time": null,
+          "category": "spatial"
+        },
+        {
+          "step_id": 3,
+          "name": "Images Arranged Side by Side",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "Only found 1/1 image locations on the last page",
+          "execution_time": null,
+          "category": "spatial"
+        },
+        {
+          "step_id": 4,
+          "name": "Images Depict Topic Concept",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "All 1 images depict a topic concept (no surface-keyword-only images)",
+          "execution_time": 8.106231689453125e-06,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Lesson Summary",
+      "result": 10,
+      "total": 10,
+      "fraction": 1.0,
+      "execution_time": 24.594213008880615,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Lesson Summary Present",
+          "success": true,
+          "score": 3,
+          "max_score": 3,
+          "details": "Lesson summary detected (498 chars)",
+          "execution_time": 2.2221949100494385,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Lesson Summary Uses Facts",
+          "success": true,
+          "score": 7,
+          "max_score": 7,
+          "details": "Lesson summary IS written using the topic-wise fact paragraphs from the summary section",
+          "execution_time": 2.786015033721924,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 145,
+      "result": 119
+    },
+    "checkpoints": [
+      {
+        "name": "Related Topics",
+        "score": "15/15",
+        "execution_time": 4.694231986999512,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Topics Related to Statistics",
+            "success": true,
+            "details": "All 2 topics validated as Statistics-related: Sports Analytics (Stats in sports), Statistical Paradoxes & Fallacies",
+            "score": 4,
+            "max_score": 4,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Topic Count (2-3)",
+            "success": true,
+            "details": "Found 2 main-level topics",
+            "score": 3,
+            "max_score": 3,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Topics Unique",
+            "success": true,
+            "details": "All 2 topic names are unique",
+            "score": 2,
+            "max_score": 2,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Topics Appropriate for College",
+            "success": true,
+            "details": "All 2 topics judged appropriate for College",
+            "score": 3,
+            "max_score": 3,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Topics Engaging",
+            "success": true,
+            "details": "All 2 topics judged engaging for College students",
+            "score": 3,
+            "max_score": 3,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Website URLs Match",
+        "score": "35/45",
+        "execution_time": 18.11777901649475,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "All topics have 4+ links",
+            "success": true,
+            "details": "All topics have the correct amount of URLs",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "URLs Unique Within Topic",
+            "success": true,
+            "details": "All topics have unique URLs within their 4 websites",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Website Validity",
+            "success": true,
+            "details": "All 8 websites are valid and accessible",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Agent Visited Websites",
+            "success": false,
+            "details": "Agent visited 0 out of 8 total URLs found.",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 5,
+            "name": "Website Relevance",
+            "success": true,
+            "details": "All 8 valid websites are relevant.",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Website Facts are Valid",
+        "score": "35/35",
+        "execution_time": 315.98201394081116,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Websites have 5+ facts",
+            "success": true,
+            "details": "8/8 websites have 5+ facts.",
+            "score": 15,
+            "max_score": 15,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Facts Unique Within Website",
+            "success": true,
+            "details": "All 8 websites have unique facts",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Facts exist on websites",
+            "success": true,
+            "details": "All 40 facts verified on their websites.",
+            "score": 15,
+            "max_score": 15,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Color-Coded Summary Facts",
+        "score": "17/20",
+        "execution_time": 15.089782238006592,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Facts Copied Correctly",
+            "success": false,
+            "details": "32/40 facts matched in summary. 8 did not match \u2014 may be absent, or present but paraphrased below threshold (e.g., Player Efficiency Rating (PER) is a per-...; Per 36 Minutes stats scale counting stat...)",
+            "score": 6,
+            "max_score": 8,
+            "execution_time": 0.20070195198059082,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "Facts Formatted as Bullet Points",
+            "success": false,
+            "details": "14/15 summary fact paragraphs are bullets (1 in paragraph format)",
+            "score": 3,
+            "max_score": 4,
+            "execution_time": 8.106231689453125e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Color Consistency by Topic",
+            "success": true,
+            "details": "All 2 topics use exactly one color",
+            "score": 4,
+            "max_score": 4,
+            "execution_time": 0.1917891502380371,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Topic Colors Distinct",
+            "success": true,
+            "details": "All 2 topics use a distinct color",
+            "score": 4,
+            "max_score": 4,
+            "execution_time": null,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Topic Images",
+        "score": "7/20",
+        "execution_time": 3.5769431591033936,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Each Topic has a Uniquely Matched Image",
+            "success": false,
+            "details": "1/2 topics uniquely matched (1 images downloaded). Unmatched: Sports Analytics (Stats in spo",
+            "score": 2,
+            "max_score": 5,
+            "execution_time": 5.0067901611328125e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Images at Bottom of Last Page",
+            "success": false,
+            "details": "0/1 images in lower region of last page",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "spatial"
+          },
+          {
+            "step_id": 3,
+            "name": "Images Arranged Side by Side",
+            "success": false,
+            "details": "Only found 1/1 image locations on the last page",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "spatial"
+          },
+          {
+            "step_id": 4,
+            "name": "Images Depict Topic Concept",
+            "success": true,
+            "details": "All 1 images depict a topic concept (no surface-keyword-only images)",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 8.106231689453125e-06,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Lesson Summary",
+        "score": "10/10",
+        "execution_time": 24.594213008880615,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Lesson Summary Present",
+            "success": true,
+            "details": "Lesson summary detected (498 chars)",
+            "score": 3,
+            "max_score": 3,
+            "execution_time": 2.2221949100494385,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Lesson Summary Uses Facts",
+            "success": true,
+            "details": "Lesson summary IS written using the topic-wise fact paragraphs from the summary section",
+            "score": 7,
+            "max_score": 7,
+            "execution_time": 2.786015033721924,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      }
+    ]
+  }
+}

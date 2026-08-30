@@ -1,0 +1,275 @@
+{
+  "split": "docs_1",
+  "instance": 2,
+  "doc_id": "1iYAUKmeLnoCM2rxgsnNxYCl8EwfMRea6kGj-8dQSYsE",
+  "client_doc_id": null,
+  "task_family": "docs_1_formal_letter",
+  "workspace_kind": "docs",
+  "status": "ok",
+  "seconds": 21.5,
+  "reward": 1.0,
+  "score_result": 10,
+  "score_total": 10,
+  "score_fraction": 1.0,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Contact Information",
+      "result": 6,
+      "total": 6,
+      "fraction": 1.0,
+      "execution_time": 0.0007989406585693359,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Name Text Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'Andrew Reischling' in document",
+          "execution_time": 0.0005283355712890625,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Name Location",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Name correctly positioned in upper left (page 1, 11% from left, 13% from top)",
+          "execution_time": 5.364418029785156e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 3,
+          "name": "Email Text Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'andyreischling601@gmail.com' in document",
+          "execution_time": 5.507469177246094e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Email Location",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Email correctly positioned in upper left (page 1, 12% from left, 17% from top)",
+          "execution_time": 1.9073486328125e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 5,
+          "name": "Title Text Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'Writer' in document",
+          "execution_time": 4.291534423828125e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Title Location",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title correctly positioned in upper left (page 1, 12% from left, 15% from top)",
+          "execution_time": 1.4066696166992188e-05,
+          "category": "spatial"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Logo Image",
+      "result": 2,
+      "total": 2,
+      "fraction": 1.0,
+      "execution_time": 6.2715370655059814,
+      "steps": [
+        {
+          "step_id": 7,
+          "name": "Logo Image Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Logo matched via vlm at image_1_kix.hyj2bzgcjsbq.png",
+          "execution_time": 3.576164722442627,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 8,
+          "name": "Logo Location",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Logo verified in upper left region by VLM",
+          "execution_time": 2.6953330039978027,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Signature Image",
+      "result": 2,
+      "total": 2,
+      "fraction": 1.0,
+      "execution_time": 1.8795256614685059,
+      "steps": [
+        {
+          "step_id": 9,
+          "name": "Signature Image Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Signature found at /Users/farhanishmam/GitHub Projects/BrowserGym-Knows/browsergym/knows/src/browsergym/knows/eval/tasks/docs_1_formal_letter/instance_2/data/images/image_2_kix.qpa74kdcuq7w.png",
+          "execution_time": 0.021424055099487305,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 10,
+          "name": "Signature Location",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Signature correctly positioned in lower section (page 2, 12% from left, 65% from top)",
+          "execution_time": 1.6105809211730957,
+          "category": "spatial"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 10,
+      "result": 10
+    },
+    "checkpoints": [
+      {
+        "name": "Contact Information",
+        "score": "6/6",
+        "execution_time": 0.0007989406585693359,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Name Text Match",
+            "success": true,
+            "details": "Found 'Andrew Reischling' in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0005283355712890625,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Name Location",
+            "success": true,
+            "details": "Name correctly positioned in upper left (page 1, 11% from left, 13% from top)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.364418029785156e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 3,
+            "name": "Email Text Match",
+            "success": true,
+            "details": "Found 'andyreischling601@gmail.com' in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.507469177246094e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Email Location",
+            "success": true,
+            "details": "Email correctly positioned in upper left (page 1, 12% from left, 17% from top)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 5,
+            "name": "Title Text Match",
+            "success": true,
+            "details": "Found 'Writer' in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.291534423828125e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Title Location",
+            "success": true,
+            "details": "Title correctly positioned in upper left (page 1, 12% from left, 15% from top)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.4066696166992188e-05,
+            "category": "spatial"
+          }
+        ]
+      },
+      {
+        "name": "Logo Image",
+        "score": "2/2",
+        "execution_time": 6.2715370655059814,
+        "steps": [
+          {
+            "step_id": 7,
+            "name": "Logo Image Match",
+            "success": true,
+            "details": "Logo matched via vlm at image_1_kix.hyj2bzgcjsbq.png",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.576164722442627,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 8,
+            "name": "Logo Location",
+            "success": true,
+            "details": "Logo verified in upper left region by VLM",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.6953330039978027,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Signature Image",
+        "score": "2/2",
+        "execution_time": 1.8795256614685059,
+        "steps": [
+          {
+            "step_id": 9,
+            "name": "Signature Image Match",
+            "success": true,
+            "details": "Signature found at /Users/farhanishmam/GitHub Projects/BrowserGym-Knows/browsergym/knows/src/browsergym/knows/eval/tasks/docs_1_formal_letter/instance_2/data/images/image_2_kix.qpa74kdcuq7w.png",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.021424055099487305,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 10,
+            "name": "Signature Location",
+            "success": true,
+            "details": "Signature correctly positioned in lower section (page 2, 12% from left, 65% from top)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.6105809211730957,
+            "category": "spatial"
+          }
+        ]
+      }
+    ]
+  }
+}

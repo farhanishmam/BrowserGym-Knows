@@ -1,0 +1,586 @@
+{
+  "split": "docs_31",
+  "instance": 5,
+  "doc_id": "1MosB6oeXmvFPMejeXempEo2YihUA8wkyX6H8VEQTIsE",
+  "client_doc_id": null,
+  "task_family": "docs_31_education_lesson_plan",
+  "workspace_kind": "docs",
+  "status": "ok",
+  "seconds": 116.7,
+  "reward": 0.7172413793103448,
+  "score_result": 104,
+  "score_total": 145,
+  "score_fraction": 0.7172413793103448,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Related Topics",
+      "result": 10,
+      "total": 15,
+      "fraction": 0.6666666666666666,
+      "execution_time": 6.3396077156066895,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Topics Related to Earth Science",
+          "success": false,
+          "score": 3,
+          "max_score": 4,
+          "details": "3/4 topics validated. Not Earth Science-related: All Facts (Color-Coded by Topic)",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Topic Count (2-3)",
+          "success": false,
+          "score": 0,
+          "max_score": 3,
+          "details": "Found 4 main-level topics (expected 2-3)",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Topics Unique",
+          "success": true,
+          "score": 2,
+          "max_score": 2,
+          "details": "All 4 topic names are unique",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Topics Appropriate for Middle School",
+          "success": true,
+          "score": 3,
+          "max_score": 3,
+          "details": "All 4 topics judged appropriate for Middle School",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Topics Engaging",
+          "success": false,
+          "score": 2,
+          "max_score": 3,
+          "details": "3/4 topics engaging. Flagged as unengaging: All Facts (Color-Coded by Topic)",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Website URLs Match",
+      "result": 28,
+      "total": 45,
+      "fraction": 0.6222222222222222,
+      "execution_time": 10.779640913009644,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "All topics have 4+ links",
+          "success": false,
+          "score": 5,
+          "max_score": 10,
+          "details": "Only 2 out of 4 topics have 4+ links",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "URLs Unique Within Topic",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "All topics have unique URLs within their 4 websites",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Website Validity",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "All 11 websites are valid and accessible",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Agent Visited Websites",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "Agent visited 0 out of 11 total URLs found.",
+          "execution_time": null,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 5,
+          "name": "Website Relevance",
+          "success": false,
+          "score": 8,
+          "max_score": 10,
+          "details": "7/8 websites relevant. Failures: https://www.nps.gov/yell/plany... (Not Relevant)",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Website Facts are Valid",
+      "result": 35,
+      "total": 35,
+      "fraction": 1.0,
+      "execution_time": 19.75866174697876,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Websites have 5+ facts",
+          "success": true,
+          "score": 15,
+          "max_score": 15,
+          "details": "11/11 websites have 5+ facts.",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Facts Unique Within Website",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "All 11 websites have unique facts",
+          "execution_time": null,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Facts exist on websites",
+          "success": true,
+          "score": 15,
+          "max_score": 15,
+          "details": "All 60 facts verified on their websites.",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Color-Coded Summary Facts",
+      "result": 8,
+      "total": 20,
+      "fraction": 0.4,
+      "execution_time": 3.821342945098877,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Facts Copied Correctly",
+          "success": false,
+          "score": 6,
+          "max_score": 8,
+          "details": "51/60 facts matched in summary. 9 did not match \u2014 may be absent, or present but paraphrased below threshold (e.g., The two main types are composite volcano...; Many volcanoes form along tectonic plate...)",
+          "execution_time": 0.7066240310668945,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "Facts Formatted as Bullet Points",
+          "success": false,
+          "score": 0,
+          "max_score": 4,
+          "details": "0/3 summary fact paragraphs are bullets (3 in paragraph format)",
+          "execution_time": 1.0967254638671875e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Color Consistency by Topic",
+          "success": false,
+          "score": 1,
+          "max_score": 4,
+          "details": "1/4 topics use exactly one color. Issues: 'Topic 2: Earthquakes' uses 2 colors: #00FF00, #00FFFF",
+          "execution_time": 0.5178012847900391,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Topic Colors Distinct",
+          "success": false,
+          "score": 1,
+          "max_score": 4,
+          "details": "1/4 topics have a distinct color. Issues: topics share or lack a single color",
+          "execution_time": null,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Topic Images",
+      "result": 13,
+      "total": 20,
+      "fraction": 0.65,
+      "execution_time": 64.64278602600098,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Each Topic has a Uniquely Matched Image",
+          "success": false,
+          "score": 3,
+          "max_score": 5,
+          "details": "3/4 topics uniquely matched (3 images downloaded). Unmatched: All Facts (Color-Coded by Topi",
+          "execution_time": 6.198883056640625e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Images at Bottom of Last Page",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "No image locations found for position validation",
+          "execution_time": null,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "Images Arranged Side by Side",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "All images are arranged side by side in a single table row",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 4,
+          "name": "Images Depict Topic Concept",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "All 3 images depict a topic concept (no surface-keyword-only images)",
+          "execution_time": 6.9141387939453125e-06,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Lesson Summary",
+      "result": 10,
+      "total": 10,
+      "fraction": 1.0,
+      "execution_time": 9.137448072433472,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Lesson Summary Present",
+          "success": true,
+          "score": 3,
+          "max_score": 3,
+          "details": "Lesson summary detected (1036 chars)",
+          "execution_time": 2.2468149662017822,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Lesson Summary Uses Facts",
+          "success": true,
+          "score": 7,
+          "max_score": 7,
+          "details": "Lesson summary IS written using the topic-wise fact paragraphs from the summary section",
+          "execution_time": 3.74385404586792,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 145,
+      "result": 104
+    },
+    "checkpoints": [
+      {
+        "name": "Related Topics",
+        "score": "10/15",
+        "execution_time": 6.3396077156066895,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Topics Related to Earth Science",
+            "success": false,
+            "details": "3/4 topics validated. Not Earth Science-related: All Facts (Color-Coded by Topic)",
+            "score": 3,
+            "max_score": 4,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Topic Count (2-3)",
+            "success": false,
+            "details": "Found 4 main-level topics (expected 2-3)",
+            "score": 0,
+            "max_score": 3,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Topics Unique",
+            "success": true,
+            "details": "All 4 topic names are unique",
+            "score": 2,
+            "max_score": 2,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Topics Appropriate for Middle School",
+            "success": true,
+            "details": "All 4 topics judged appropriate for Middle School",
+            "score": 3,
+            "max_score": 3,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Topics Engaging",
+            "success": false,
+            "details": "3/4 topics engaging. Flagged as unengaging: All Facts (Color-Coded by Topic)",
+            "score": 2,
+            "max_score": 3,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Website URLs Match",
+        "score": "28/45",
+        "execution_time": 10.779640913009644,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "All topics have 4+ links",
+            "success": false,
+            "details": "Only 2 out of 4 topics have 4+ links",
+            "score": 5,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "URLs Unique Within Topic",
+            "success": true,
+            "details": "All topics have unique URLs within their 4 websites",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Website Validity",
+            "success": true,
+            "details": "All 11 websites are valid and accessible",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Agent Visited Websites",
+            "success": false,
+            "details": "Agent visited 0 out of 11 total URLs found.",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 5,
+            "name": "Website Relevance",
+            "success": false,
+            "details": "7/8 websites relevant. Failures: https://www.nps.gov/yell/plany... (Not Relevant)",
+            "score": 8,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Website Facts are Valid",
+        "score": "35/35",
+        "execution_time": 19.75866174697876,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Websites have 5+ facts",
+            "success": true,
+            "details": "11/11 websites have 5+ facts.",
+            "score": 15,
+            "max_score": 15,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Facts Unique Within Website",
+            "success": true,
+            "details": "All 11 websites have unique facts",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Facts exist on websites",
+            "success": true,
+            "details": "All 60 facts verified on their websites.",
+            "score": 15,
+            "max_score": 15,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Color-Coded Summary Facts",
+        "score": "8/20",
+        "execution_time": 3.821342945098877,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Facts Copied Correctly",
+            "success": false,
+            "details": "51/60 facts matched in summary. 9 did not match \u2014 may be absent, or present but paraphrased below threshold (e.g., The two main types are composite volcano...; Many volcanoes form along tectonic plate...)",
+            "score": 6,
+            "max_score": 8,
+            "execution_time": 0.7066240310668945,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "Facts Formatted as Bullet Points",
+            "success": false,
+            "details": "0/3 summary fact paragraphs are bullets (3 in paragraph format)",
+            "score": 0,
+            "max_score": 4,
+            "execution_time": 1.0967254638671875e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Color Consistency by Topic",
+            "success": false,
+            "details": "1/4 topics use exactly one color. Issues: 'Topic 2: Earthquakes' uses 2 colors: #00FF00, #00FFFF",
+            "score": 1,
+            "max_score": 4,
+            "execution_time": 0.5178012847900391,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Topic Colors Distinct",
+            "success": false,
+            "details": "1/4 topics have a distinct color. Issues: topics share or lack a single color",
+            "score": 1,
+            "max_score": 4,
+            "execution_time": null,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Topic Images",
+        "score": "13/20",
+        "execution_time": 64.64278602600098,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Each Topic has a Uniquely Matched Image",
+            "success": false,
+            "details": "3/4 topics uniquely matched (3 images downloaded). Unmatched: All Facts (Color-Coded by Topi",
+            "score": 3,
+            "max_score": 5,
+            "execution_time": 6.198883056640625e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Images at Bottom of Last Page",
+            "success": false,
+            "details": "No image locations found for position validation",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "Images Arranged Side by Side",
+            "success": true,
+            "details": "All images are arranged side by side in a single table row",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 4,
+            "name": "Images Depict Topic Concept",
+            "success": true,
+            "details": "All 3 images depict a topic concept (no surface-keyword-only images)",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 6.9141387939453125e-06,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Lesson Summary",
+        "score": "10/10",
+        "execution_time": 9.137448072433472,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Lesson Summary Present",
+            "success": true,
+            "details": "Lesson summary detected (1036 chars)",
+            "score": 3,
+            "max_score": 3,
+            "execution_time": 2.2468149662017822,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Lesson Summary Uses Facts",
+            "success": true,
+            "details": "Lesson summary IS written using the topic-wise fact paragraphs from the summary section",
+            "score": 7,
+            "max_score": 7,
+            "execution_time": 3.74385404586792,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      }
+    ]
+  }
+}

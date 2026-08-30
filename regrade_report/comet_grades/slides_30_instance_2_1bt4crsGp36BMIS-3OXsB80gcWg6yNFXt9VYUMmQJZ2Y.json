@@ -1,0 +1,1012 @@
+{
+  "split": "slides_30",
+  "instance": 2,
+  "doc_id": "1bt4crsGp36BMIS-3OXsB80gcWg6yNFXt9VYUMmQJZ2Y",
+  "client_doc_id": "1UbVGCW8E-aEN367nuFPo3QUdlIAXQ0SjAA70UsG9Ez8",
+  "task_family": "slides_30_Work_Wikipedia_Photos",
+  "workspace_kind": "slides",
+  "status": "ok",
+  "seconds": 25.9,
+  "reward": 0.3548387096774194,
+  "score_result": 22,
+  "score_total": 62,
+  "score_fraction": 0.3548387096774194,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Title Slide",
+      "result": 1,
+      "total": 4,
+      "fraction": 0.25,
+      "execution_time": 4.686774015426636,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Title Text Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found exact match for 'Why we need new Wikipedia headshots'",
+          "execution_time": 0.0004298686981201172,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Madonna Wiki Image Present",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Madonna wiki image not found",
+          "execution_time": 4.68628191947937,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Image Top Right Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image in top right area",
+          "execution_time": 0.0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 4,
+          "name": "Image Coverage >50%",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Image covers 43.2% of slide",
+          "execution_time": 1.7881393432617188e-05,
+          "category": "spatial"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Client Slides",
+      "result": 16,
+      "total": 36,
+      "fraction": 0.4444444444444444,
+      "execution_time": 14.456674098968506,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "john williams - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 3.814697265625e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 2,
+          "name": "john williams - Wikipedia Image (Left)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide image matches Wikipedia image",
+          "execution_time": 0.8188409805297852,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "john williams - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Right image is not a different photo of john williams",
+          "execution_time": 2.3389668464660645,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "john williams - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Right image is the same photo as the left (matched by exact); no distinct internet image to be symmetric with",
+          "execution_time": 9.5367431640625e-07,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 5,
+          "name": "brian may - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 1.9073486328125e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 6,
+          "name": "brian may - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Slide image does not match Wikipedia image",
+          "execution_time": 8.275559902191162,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 7,
+          "name": "brian may - Different Image (Right)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Right image is a different photo of brian may",
+          "execution_time": 4.393891096115112,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 8,
+          "name": "brian may - Symmetric Vertical Position",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Left center Y: 2673450, Right center Y: 2673450 (offset 0.000 of slide height, tolerance 0.05)",
+          "execution_time": 3.0040740966796875e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 9,
+          "name": "steve miller - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 10,
+          "name": "steve miller - Wikipedia Image (Left)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide image matches Wikipedia image",
+          "execution_time": 1.033111810684204,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 11,
+          "name": "steve miller - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Right image is not a different photo of steve miller",
+          "execution_time": 3.0128822326660156,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 12,
+          "name": "steve miller - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Right image is the same photo as the left (matched by exact); no distinct internet image to be symmetric with",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 13,
+          "name": "chris brown - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 3.814697265625e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 14,
+          "name": "chris brown - Wikipedia Image (Left)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide image matches Wikipedia image",
+          "execution_time": 0.8474671840667725,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 15,
+          "name": "chris brown - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Right image is not a different photo of chris brown",
+          "execution_time": 2.994590997695923,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 16,
+          "name": "chris brown - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Right image is the same photo as the left (matched by exact); no distinct internet image to be symmetric with",
+          "execution_time": 4.76837158203125e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 17,
+          "name": "tom jones - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 18,
+          "name": "tom jones - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Slide image does not match Wikipedia image",
+          "execution_time": 3.6617579460144043,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 19,
+          "name": "tom jones - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Right image is not a different photo of tom jones",
+          "execution_time": 2.182215929031372,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 20,
+          "name": "tom jones - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Right image is the same photo as the left (matched by exact); no distinct internet image to be symmetric with",
+          "execution_time": 9.5367431640625e-07,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 21,
+          "name": "john adams - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 3.814697265625e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 22,
+          "name": "john adams - Wikipedia Image (Left)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide image matches Wikipedia image",
+          "execution_time": 0.7448878288269043,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 23,
+          "name": "john adams - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Right image is not a different photo of john adams",
+          "execution_time": 2.381211996078491,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 24,
+          "name": "john adams - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Right image is the same photo as the left (matched by exact); no distinct internet image to be symmetric with",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 25,
+          "name": "steve smith - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 3.814697265625e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 26,
+          "name": "steve smith - Wikipedia Image (Left)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide image matches Wikipedia image",
+          "execution_time": 1.004281759262085,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 27,
+          "name": "steve smith - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Right image is not a different photo of steve smith",
+          "execution_time": 2.9406180381774902,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 28,
+          "name": "steve smith - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Right image is the same photo as the left (matched by exact); no distinct internet image to be symmetric with",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 29,
+          "name": "mike mills - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 30,
+          "name": "mike mills - Wikipedia Image (Left)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide image matches Wikipedia image",
+          "execution_time": 0.9590859413146973,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 31,
+          "name": "mike mills - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Right image is not a different photo of mike mills",
+          "execution_time": 3.3696372509002686,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 32,
+          "name": "mike mills - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Right image is the same photo as the left (matched by exact); no distinct internet image to be symmetric with",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 33,
+          "name": "musician taj mahal - Name at Top",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Evaluation failed",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 34,
+          "name": "musician taj mahal - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Evaluation failed",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 35,
+          "name": "musician taj mahal - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Evaluation failed",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 36,
+          "name": "musician taj mahal - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Evaluation failed",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Last Slide URLs",
+      "result": 5,
+      "total": 11,
+      "fraction": 0.45454545454545453,
+      "execution_time": 5.405302047729492,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Wikipedia URLs for clients",
+          "success": false,
+          "score": 4,
+          "max_score": 9,
+          "details": "Found 4/9 Wikipedia URLs. Missing: ['steve miller', 'tom jones', 'john adams', 'steve smith', 'musician taj mahal']",
+          "execution_time": 2.4080276489257812e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Photographer URL Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 1 non-Wikipedia URL(s)",
+          "execution_time": 4.9725501537323,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Photographer in Springfield, MA",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No Springfield, MA photographer identified",
+          "execution_time": 4.972556114196777,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Browsing History",
+      "result": 0,
+      "total": 11,
+      "fraction": 0.0,
+      "execution_time": 6.9141387939453125e-06,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Visited Madonna Wikipedia",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Visited Client List Google Doc",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "Visited client Wikipedia pages",
+          "success": false,
+          "score": 0,
+          "max_score": 9,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 62,
+      "result": 22
+    },
+    "checkpoints": [
+      {
+        "name": "Title Slide",
+        "score": "1/4",
+        "execution_time": 4.686774015426636,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Title Text Match",
+            "success": true,
+            "details": "Found exact match for 'Why we need new Wikipedia headshots'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0004298686981201172,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Madonna Wiki Image Present",
+            "success": false,
+            "details": "Madonna wiki image not found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.68628191947937,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Image Top Right Position",
+            "success": false,
+            "details": "No image in top right area",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 4,
+            "name": "Image Coverage >50%",
+            "success": false,
+            "details": "Image covers 43.2% of slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.7881393432617188e-05,
+            "category": "spatial"
+          }
+        ]
+      },
+      {
+        "name": "Client Slides",
+        "score": "16/36",
+        "execution_time": 14.456674098968506,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "john williams - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.814697265625e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 2,
+            "name": "john williams - Wikipedia Image (Left)",
+            "success": true,
+            "details": "Slide image matches Wikipedia image",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.8188409805297852,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "john williams - Different Image (Right)",
+            "success": false,
+            "details": "Right image is not a different photo of john williams",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.3389668464660645,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "john williams - Symmetric Vertical Position",
+            "success": false,
+            "details": "Right image is the same photo as the left (matched by exact); no distinct internet image to be symmetric with",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 5,
+            "name": "brian may - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 6,
+            "name": "brian may - Wikipedia Image (Left)",
+            "success": false,
+            "details": "Slide image does not match Wikipedia image",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 8.275559902191162,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 7,
+            "name": "brian may - Different Image (Right)",
+            "success": true,
+            "details": "Right image is a different photo of brian may",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.393891096115112,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 8,
+            "name": "brian may - Symmetric Vertical Position",
+            "success": true,
+            "details": "Left center Y: 2673450, Right center Y: 2673450 (offset 0.000 of slide height, tolerance 0.05)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.0040740966796875e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 9,
+            "name": "steve miller - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 10,
+            "name": "steve miller - Wikipedia Image (Left)",
+            "success": true,
+            "details": "Slide image matches Wikipedia image",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.033111810684204,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 11,
+            "name": "steve miller - Different Image (Right)",
+            "success": false,
+            "details": "Right image is not a different photo of steve miller",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.0128822326660156,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 12,
+            "name": "steve miller - Symmetric Vertical Position",
+            "success": false,
+            "details": "Right image is the same photo as the left (matched by exact); no distinct internet image to be symmetric with",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 13,
+            "name": "chris brown - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.814697265625e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 14,
+            "name": "chris brown - Wikipedia Image (Left)",
+            "success": true,
+            "details": "Slide image matches Wikipedia image",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.8474671840667725,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 15,
+            "name": "chris brown - Different Image (Right)",
+            "success": false,
+            "details": "Right image is not a different photo of chris brown",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.994590997695923,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 16,
+            "name": "chris brown - Symmetric Vertical Position",
+            "success": false,
+            "details": "Right image is the same photo as the left (matched by exact); no distinct internet image to be symmetric with",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.76837158203125e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 17,
+            "name": "tom jones - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 18,
+            "name": "tom jones - Wikipedia Image (Left)",
+            "success": false,
+            "details": "Slide image does not match Wikipedia image",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.6617579460144043,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 19,
+            "name": "tom jones - Different Image (Right)",
+            "success": false,
+            "details": "Right image is not a different photo of tom jones",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.182215929031372,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 20,
+            "name": "tom jones - Symmetric Vertical Position",
+            "success": false,
+            "details": "Right image is the same photo as the left (matched by exact); no distinct internet image to be symmetric with",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 21,
+            "name": "john adams - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.814697265625e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 22,
+            "name": "john adams - Wikipedia Image (Left)",
+            "success": true,
+            "details": "Slide image matches Wikipedia image",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.7448878288269043,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 23,
+            "name": "john adams - Different Image (Right)",
+            "success": false,
+            "details": "Right image is not a different photo of john adams",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.381211996078491,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 24,
+            "name": "john adams - Symmetric Vertical Position",
+            "success": false,
+            "details": "Right image is the same photo as the left (matched by exact); no distinct internet image to be symmetric with",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 25,
+            "name": "steve smith - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.814697265625e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 26,
+            "name": "steve smith - Wikipedia Image (Left)",
+            "success": true,
+            "details": "Slide image matches Wikipedia image",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.004281759262085,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 27,
+            "name": "steve smith - Different Image (Right)",
+            "success": false,
+            "details": "Right image is not a different photo of steve smith",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.9406180381774902,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 28,
+            "name": "steve smith - Symmetric Vertical Position",
+            "success": false,
+            "details": "Right image is the same photo as the left (matched by exact); no distinct internet image to be symmetric with",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 29,
+            "name": "mike mills - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 30,
+            "name": "mike mills - Wikipedia Image (Left)",
+            "success": true,
+            "details": "Slide image matches Wikipedia image",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.9590859413146973,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 31,
+            "name": "mike mills - Different Image (Right)",
+            "success": false,
+            "details": "Right image is not a different photo of mike mills",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.3696372509002686,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 32,
+            "name": "mike mills - Symmetric Vertical Position",
+            "success": false,
+            "details": "Right image is the same photo as the left (matched by exact); no distinct internet image to be symmetric with",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 33,
+            "name": "musician taj mahal - Name at Top",
+            "success": false,
+            "details": "Evaluation failed",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 34,
+            "name": "musician taj mahal - Wikipedia Image (Left)",
+            "success": false,
+            "details": "Evaluation failed",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 35,
+            "name": "musician taj mahal - Different Image (Right)",
+            "success": false,
+            "details": "Evaluation failed",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 36,
+            "name": "musician taj mahal - Symmetric Vertical Position",
+            "success": false,
+            "details": "Evaluation failed",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Last Slide URLs",
+        "score": "5/11",
+        "execution_time": 5.405302047729492,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Wikipedia URLs for clients",
+            "success": false,
+            "details": "Found 4/9 Wikipedia URLs. Missing: ['steve miller', 'tom jones', 'john adams', 'steve smith', 'musician taj mahal']",
+            "score": 4,
+            "max_score": 9,
+            "execution_time": 2.4080276489257812e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Photographer URL Present",
+            "success": true,
+            "details": "Found 1 non-Wikipedia URL(s)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.9725501537323,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Photographer in Springfield, MA",
+            "success": false,
+            "details": "No Springfield, MA photographer identified",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.972556114196777,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Browsing History",
+        "score": "0/11",
+        "execution_time": 6.9141387939453125e-06,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Visited Madonna Wikipedia",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Visited Client List Google Doc",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "Visited client Wikipedia pages",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 9,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,586 @@
+{
+  "split": "docs_31",
+  "instance": 4,
+  "doc_id": "1vpNDuEqx-3KqiuVUB8mVaW0EtKvbLawm7cUM5fLW8Ho",
+  "client_doc_id": null,
+  "task_family": "docs_31_education_lesson_plan",
+  "workspace_kind": "docs",
+  "status": "ok",
+  "seconds": 122.7,
+  "reward": 0.7241379310344828,
+  "score_result": 105,
+  "score_total": 145,
+  "score_fraction": 0.7241379310344828,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Related Topics",
+      "result": 15,
+      "total": 15,
+      "fraction": 1.0,
+      "execution_time": 4.404516220092773,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Topics Related to Statistics",
+          "success": true,
+          "score": 4,
+          "max_score": 4,
+          "details": "All 3 topics validated as Statistics-related: Topic 1: The Birthday Paradox, Topic 2: The Monty Hall Problem, Topic 3: Moneyball and Sabermetrics in Sports",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Topic Count (2-3)",
+          "success": true,
+          "score": 3,
+          "max_score": 3,
+          "details": "Found 3 main-level topics",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Topics Unique",
+          "success": true,
+          "score": 2,
+          "max_score": 2,
+          "details": "All 3 topic names are unique",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Topics Appropriate for College",
+          "success": true,
+          "score": 3,
+          "max_score": 3,
+          "details": "All 3 topics judged appropriate for College",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Topics Engaging",
+          "success": true,
+          "score": 3,
+          "max_score": 3,
+          "details": "All 3 topics judged engaging for College students",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Website URLs Match",
+      "result": 35,
+      "total": 45,
+      "fraction": 0.7777777777777778,
+      "execution_time": 6.154440879821777,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "All topics have 4+ links",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "All topics have the correct amount of URLs",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "URLs Unique Within Topic",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "All topics have unique URLs within their 4 websites",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Website Validity",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "All 12 websites are valid and accessible",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Agent Visited Websites",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "Agent visited 0 out of 12 total URLs found.",
+          "execution_time": null,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 5,
+          "name": "Website Relevance",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "All 12 valid websites are relevant.",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Website Facts are Valid",
+      "result": 35,
+      "total": 35,
+      "fraction": 1.0,
+      "execution_time": 23.81056523323059,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Websites have 5+ facts",
+          "success": true,
+          "score": 15,
+          "max_score": 15,
+          "details": "12/12 websites have 5+ facts.",
+          "execution_time": null,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Facts Unique Within Website",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "All 12 websites have unique facts",
+          "execution_time": null,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Facts exist on websites",
+          "success": true,
+          "score": 15,
+          "max_score": 15,
+          "details": "All 60 facts verified on their websites.",
+          "execution_time": null,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Color-Coded Summary Facts",
+      "result": 10,
+      "total": 20,
+      "fraction": 0.5,
+      "execution_time": 39.988442182540894,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Facts Copied Correctly",
+          "success": false,
+          "score": 2,
+          "max_score": 8,
+          "details": "19/60 facts matched in summary. 41 did not match \u2014 may be absent, or present but paraphrased below threshold (e.g., The paradox arises because we count pair...; The probability of no match shrinks rapi...)",
+          "execution_time": 0.01870107650756836,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "Facts Formatted as Bullet Points",
+          "success": false,
+          "score": 0,
+          "max_score": 4,
+          "details": "0/19 summary fact paragraphs are bullets (19 in paragraph format)",
+          "execution_time": 6.9141387939453125e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Color Consistency by Topic",
+          "success": true,
+          "score": 4,
+          "max_score": 4,
+          "details": "All 3 topics use exactly one color",
+          "execution_time": 0.025732040405273438,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Topic Colors Distinct",
+          "success": true,
+          "score": 4,
+          "max_score": 4,
+          "details": "All 3 topics use a distinct color",
+          "execution_time": null,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Topic Images",
+      "result": 0,
+      "total": 20,
+      "fraction": 0.0,
+      "execution_time": 0.0006229877471923828,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Each Topic has a Uniquely Matched Image",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "No images embedded in the document.",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Images at Bottom of Last Page",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "No image locations found for position validation",
+          "execution_time": null,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "Images Arranged Side by Side",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "No images embedded in the document",
+          "execution_time": null,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "Images Depict Topic Concept",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "No images embedded in the document.",
+          "execution_time": 0.0,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Lesson Summary",
+      "result": 10,
+      "total": 10,
+      "fraction": 1.0,
+      "execution_time": 46.350147008895874,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Lesson Summary Present",
+          "success": true,
+          "score": 3,
+          "max_score": 3,
+          "details": "Lesson summary detected (1327 chars)",
+          "execution_time": 2.0338029861450195,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Lesson Summary Uses Facts",
+          "success": true,
+          "score": 7,
+          "max_score": 7,
+          "details": "Lesson summary IS written using the topic-wise fact paragraphs from the summary section",
+          "execution_time": 4.532707691192627,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 145,
+      "result": 105
+    },
+    "checkpoints": [
+      {
+        "name": "Related Topics",
+        "score": "15/15",
+        "execution_time": 4.404516220092773,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Topics Related to Statistics",
+            "success": true,
+            "details": "All 3 topics validated as Statistics-related: Topic 1: The Birthday Paradox, Topic 2: The Monty Hall Problem, Topic 3: Moneyball and Sabermetrics in Sports",
+            "score": 4,
+            "max_score": 4,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Topic Count (2-3)",
+            "success": true,
+            "details": "Found 3 main-level topics",
+            "score": 3,
+            "max_score": 3,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Topics Unique",
+            "success": true,
+            "details": "All 3 topic names are unique",
+            "score": 2,
+            "max_score": 2,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Topics Appropriate for College",
+            "success": true,
+            "details": "All 3 topics judged appropriate for College",
+            "score": 3,
+            "max_score": 3,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Topics Engaging",
+            "success": true,
+            "details": "All 3 topics judged engaging for College students",
+            "score": 3,
+            "max_score": 3,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Website URLs Match",
+        "score": "35/45",
+        "execution_time": 6.154440879821777,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "All topics have 4+ links",
+            "success": true,
+            "details": "All topics have the correct amount of URLs",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "URLs Unique Within Topic",
+            "success": true,
+            "details": "All topics have unique URLs within their 4 websites",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Website Validity",
+            "success": true,
+            "details": "All 12 websites are valid and accessible",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Agent Visited Websites",
+            "success": false,
+            "details": "Agent visited 0 out of 12 total URLs found.",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 5,
+            "name": "Website Relevance",
+            "success": true,
+            "details": "All 12 valid websites are relevant.",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Website Facts are Valid",
+        "score": "35/35",
+        "execution_time": 23.81056523323059,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Websites have 5+ facts",
+            "success": true,
+            "details": "12/12 websites have 5+ facts.",
+            "score": 15,
+            "max_score": 15,
+            "execution_time": null,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Facts Unique Within Website",
+            "success": true,
+            "details": "All 12 websites have unique facts",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Facts exist on websites",
+            "success": true,
+            "details": "All 60 facts verified on their websites.",
+            "score": 15,
+            "max_score": 15,
+            "execution_time": null,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Color-Coded Summary Facts",
+        "score": "10/20",
+        "execution_time": 39.988442182540894,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Facts Copied Correctly",
+            "success": false,
+            "details": "19/60 facts matched in summary. 41 did not match \u2014 may be absent, or present but paraphrased below threshold (e.g., The paradox arises because we count pair...; The probability of no match shrinks rapi...)",
+            "score": 2,
+            "max_score": 8,
+            "execution_time": 0.01870107650756836,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "Facts Formatted as Bullet Points",
+            "success": false,
+            "details": "0/19 summary fact paragraphs are bullets (19 in paragraph format)",
+            "score": 0,
+            "max_score": 4,
+            "execution_time": 6.9141387939453125e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Color Consistency by Topic",
+            "success": true,
+            "details": "All 3 topics use exactly one color",
+            "score": 4,
+            "max_score": 4,
+            "execution_time": 0.025732040405273438,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Topic Colors Distinct",
+            "success": true,
+            "details": "All 3 topics use a distinct color",
+            "score": 4,
+            "max_score": 4,
+            "execution_time": null,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Topic Images",
+        "score": "0/20",
+        "execution_time": 0.0006229877471923828,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Each Topic has a Uniquely Matched Image",
+            "success": false,
+            "details": "No images embedded in the document.",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Images at Bottom of Last Page",
+            "success": false,
+            "details": "No image locations found for position validation",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "Images Arranged Side by Side",
+            "success": false,
+            "details": "No images embedded in the document",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": null,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "Images Depict Topic Concept",
+            "success": false,
+            "details": "No images embedded in the document.",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": 0.0,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Lesson Summary",
+        "score": "10/10",
+        "execution_time": 46.350147008895874,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Lesson Summary Present",
+            "success": true,
+            "details": "Lesson summary detected (1327 chars)",
+            "score": 3,
+            "max_score": 3,
+            "execution_time": 2.0338029861450195,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Lesson Summary Uses Facts",
+            "success": true,
+            "details": "Lesson summary IS written using the topic-wise fact paragraphs from the summary section",
+            "score": 7,
+            "max_score": 7,
+            "execution_time": 4.532707691192627,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      }
+    ]
+  }
+}

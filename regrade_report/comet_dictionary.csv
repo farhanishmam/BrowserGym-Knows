@@ -1,0 +1,519 @@
+baseline,baseline_label,obs,model,task,family,split,instance,cp,checkpoint_name,cp_result,cp_max_points,cp_fraction,trial_result,trial_total,trial_fraction,regrade_status,source,exp_dir
+comet,Comet,comet,comet,Docs-1,docs,docs_1,1,CP1,Contact Information,6,6,1.0,8,10,0.8,stale_old_evaluator,regraded,comet_results/docs_1_results.json
+comet,Comet,comet,comet,Docs-1,docs,docs_1,1,CP2,Logo Image,0,2,0.0,8,10,0.8,stale_old_evaluator,regraded,comet_results/docs_1_results.json
+comet,Comet,comet,comet,Docs-1,docs,docs_1,1,CP3,Signature Image,2,2,1.0,8,10,0.8,stale_old_evaluator,regraded,comet_results/docs_1_results.json
+comet,Comet,comet,comet,Docs-1,docs,docs_1,2,CP1,Contact Information,6,6,1.0,10,10,1.0,stale_old_evaluator,regraded,comet_results/docs_1_results.json
+comet,Comet,comet,comet,Docs-1,docs,docs_1,2,CP2,Logo Image,2,2,1.0,10,10,1.0,stale_old_evaluator,regraded,comet_results/docs_1_results.json
+comet,Comet,comet,comet,Docs-1,docs,docs_1,2,CP3,Signature Image,2,2,1.0,10,10,1.0,stale_old_evaluator,regraded,comet_results/docs_1_results.json
+comet,Comet,comet,comet,Docs-1,docs,docs_1,3,CP1,Contact Information,6,8,0.75,7,12,0.5833333333333334,stale_old_evaluator,regraded,comet_results/docs_1_results.json
+comet,Comet,comet,comet,Docs-1,docs,docs_1,3,CP2,Logo Image,0,2,0.0,7,12,0.5833333333333334,stale_old_evaluator,regraded,comet_results/docs_1_results.json
+comet,Comet,comet,comet,Docs-1,docs,docs_1,3,CP3,Signature Image,1,2,0.5,7,12,0.5833333333333334,stale_old_evaluator,regraded,comet_results/docs_1_results.json
+comet,Comet,comet,comet,Docs-1,docs,docs_1,4,CP1,Contact Information,8,8,1.0,11,12,0.9166666666666666,stale_old_evaluator,regraded,comet_results/docs_1_results.json
+comet,Comet,comet,comet,Docs-1,docs,docs_1,4,CP2,Logo Image,1,2,0.5,11,12,0.9166666666666666,stale_old_evaluator,regraded,comet_results/docs_1_results.json
+comet,Comet,comet,comet,Docs-1,docs,docs_1,4,CP3,Signature Image,2,2,1.0,11,12,0.9166666666666666,stale_old_evaluator,regraded,comet_results/docs_1_results.json
+comet,Comet,comet,comet,Docs-1,docs,docs_1,5,CP1,Contact Information,4,8,0.5,6,12,0.5,stale_old_evaluator,regraded,comet_results/docs_1_results.json
+comet,Comet,comet,comet,Docs-1,docs,docs_1,5,CP2,Logo Image,0,2,0.0,6,12,0.5,stale_old_evaluator,regraded,comet_results/docs_1_results.json
+comet,Comet,comet,comet,Docs-1,docs,docs_1,5,CP3,Signature Image,2,2,1.0,6,12,0.5,stale_old_evaluator,regraded,comet_results/docs_1_results.json
+comet,Comet,comet,comet,Docs-5,docs,docs_5,1,CP1,Paper Research and Documentation,1,2,0.5,33,37,0.8918918918918919,previous_run,previous_run,
+comet,Comet,comet,comet,Docs-5,docs,docs_5,1,CP2,Paper Requirements Validation,8,10,0.8,33,37,0.8918918918918919,previous_run,previous_run,
+comet,Comet,comet,comet,Docs-5,docs,docs_5,1,CP3,Document Structure Validation,20,20,1.0,33,37,0.8918918918918919,previous_run,previous_run,
+comet,Comet,comet,comet,Docs-5,docs,docs_5,1,CP4,Domain Relevance Validation,4,5,0.8,33,37,0.8918918918918919,previous_run,previous_run,
+comet,Comet,comet,comet,Docs-5,docs,docs_5,2,CP1,Paper Research and Documentation,2,2,1.0,36,37,0.972972972972973,previous_run,previous_run,
+comet,Comet,comet,comet,Docs-5,docs,docs_5,2,CP2,Paper Requirements Validation,9,10,0.9,36,37,0.972972972972973,previous_run,previous_run,
+comet,Comet,comet,comet,Docs-5,docs,docs_5,2,CP3,Document Structure Validation,20,20,1.0,36,37,0.972972972972973,previous_run,previous_run,
+comet,Comet,comet,comet,Docs-5,docs,docs_5,2,CP4,Domain Relevance Validation,5,5,1.0,36,37,0.972972972972973,previous_run,previous_run,
+comet,Comet,comet,comet,Docs-5,docs,docs_5,3,CP1,Paper Research and Documentation,2,2,1.0,33,37,0.8918918918918919,previous_run,previous_run,
+comet,Comet,comet,comet,Docs-5,docs,docs_5,3,CP2,Paper Requirements Validation,10,10,1.0,33,37,0.8918918918918919,previous_run,previous_run,
+comet,Comet,comet,comet,Docs-5,docs,docs_5,3,CP3,Document Structure Validation,16,20,0.8,33,37,0.8918918918918919,previous_run,previous_run,
+comet,Comet,comet,comet,Docs-5,docs,docs_5,3,CP4,Domain Relevance Validation,5,5,1.0,33,37,0.8918918918918919,previous_run,previous_run,
+comet,Comet,comet,comet,Docs-5,docs,docs_5,4,CP1,Paper Research and Documentation,2,2,1.0,37,37,1.0,previous_run,previous_run,
+comet,Comet,comet,comet,Docs-5,docs,docs_5,4,CP2,Paper Requirements Validation,10,10,1.0,37,37,1.0,previous_run,previous_run,
+comet,Comet,comet,comet,Docs-5,docs,docs_5,4,CP3,Document Structure Validation,20,20,1.0,37,37,1.0,previous_run,previous_run,
+comet,Comet,comet,comet,Docs-5,docs,docs_5,4,CP4,Domain Relevance Validation,5,5,1.0,37,37,1.0,previous_run,previous_run,
+comet,Comet,comet,comet,Docs-5,docs,docs_5,5,CP1,Paper Research and Documentation,2,2,1.0,26,37,0.7027027027027027,previous_run,previous_run,
+comet,Comet,comet,comet,Docs-5,docs,docs_5,5,CP2,Paper Requirements Validation,4,10,0.4,26,37,0.7027027027027027,previous_run,previous_run,
+comet,Comet,comet,comet,Docs-5,docs,docs_5,5,CP3,Document Structure Validation,16,20,0.8,26,37,0.7027027027027027,previous_run,previous_run,
+comet,Comet,comet,comet,Docs-5,docs,docs_5,5,CP4,Domain Relevance Validation,4,5,0.8,26,37,0.7027027027027027,previous_run,previous_run,
+comet,Comet,comet,comet,Docs-11,docs,docs_11,1,CP1,Original Recipe Page,7,10,0.7,41,53,0.7735849056603774,previous_run,previous_run,
+comet,Comet,comet,comet,Docs-11,docs,docs_11,1,CP2,Additional Recipe Pages Formatting,21,24,0.875,41,53,0.7735849056603774,previous_run,previous_run,
+comet,Comet,comet,comet,Docs-11,docs,docs_11,1,CP3,Additional Recipe Pages Content,9,15,0.6,41,53,0.7735849056603774,previous_run,previous_run,
+comet,Comet,comet,comet,Docs-11,docs,docs_11,1,CP4,Websites Visited Check,4,4,1.0,41,53,0.7735849056603774,previous_run,previous_run,
+comet,Comet,comet,comet,Docs-11,docs,docs_11,2,CP1,Original Recipe Page,7,10,0.7,31,53,0.5849056603773585,previous_run,previous_run,
+comet,Comet,comet,comet,Docs-11,docs,docs_11,2,CP2,Additional Recipe Pages Formatting,17,24,0.7083333333333334,31,53,0.5849056603773585,previous_run,previous_run,
+comet,Comet,comet,comet,Docs-11,docs,docs_11,2,CP3,Additional Recipe Pages Content,3,15,0.2,31,53,0.5849056603773585,previous_run,previous_run,
+comet,Comet,comet,comet,Docs-11,docs,docs_11,2,CP4,Websites Visited Check,4,4,1.0,31,53,0.5849056603773585,previous_run,previous_run,
+comet,Comet,comet,comet,Docs-11,docs,docs_11,3,CP1,Original Recipe Page,9,10,0.9,43,61,0.7049180327868853,previous_run,previous_run,
+comet,Comet,comet,comet,Docs-11,docs,docs_11,3,CP2,Additional Recipe Pages Formatting,27,32,0.84375,43,61,0.7049180327868853,previous_run,previous_run,
+comet,Comet,comet,comet,Docs-11,docs,docs_11,3,CP3,Additional Recipe Pages Content,4,15,0.26666666666666666,43,61,0.7049180327868853,previous_run,previous_run,
+comet,Comet,comet,comet,Docs-11,docs,docs_11,3,CP4,Websites Visited Check,3,4,0.75,43,61,0.7049180327868853,previous_run,previous_run,
+comet,Comet,comet,comet,Docs-11,docs,docs_11,4,CP1,Original Recipe Page,8,10,0.8,41,53,0.7735849056603774,previous_run,previous_run,
+comet,Comet,comet,comet,Docs-11,docs,docs_11,4,CP2,Additional Recipe Pages Formatting,21,24,0.875,41,53,0.7735849056603774,previous_run,previous_run,
+comet,Comet,comet,comet,Docs-11,docs,docs_11,4,CP3,Additional Recipe Pages Content,8,15,0.5333333333333333,41,53,0.7735849056603774,previous_run,previous_run,
+comet,Comet,comet,comet,Docs-11,docs,docs_11,4,CP4,Websites Visited Check,4,4,1.0,41,53,0.7735849056603774,previous_run,previous_run,
+comet,Comet,comet,comet,Docs-11,docs,docs_11,5,CP1,Original Recipe Page,5,10,0.5,39,81,0.48148148148148145,previous_run,previous_run,
+comet,Comet,comet,comet,Docs-11,docs,docs_11,5,CP2,Additional Recipe Pages Formatting,25,40,0.625,39,81,0.48148148148148145,previous_run,previous_run,
+comet,Comet,comet,comet,Docs-11,docs,docs_11,5,CP3,Additional Recipe Pages Content,4,25,0.16,39,81,0.48148148148148145,previous_run,previous_run,
+comet,Comet,comet,comet,Docs-11,docs,docs_11,5,CP4,Websites Visited Check,5,6,0.8333333333333334,39,81,0.48148148148148145,previous_run,previous_run,
+comet,Comet,comet,comet,Docs-31,docs,docs_31,1,CP1,Related Topics,15,15,1.0,132,145,0.9103448275862069,stale_old_evaluator,regraded,comet_results/docs_31_results.json
+comet,Comet,comet,comet,Docs-31,docs,docs_31,1,CP2,Website URLs Match,41,45,0.9111111111111111,132,145,0.9103448275862069,stale_old_evaluator,regraded,comet_results/docs_31_results.json
+comet,Comet,comet,comet,Docs-31,docs,docs_31,1,CP3,Website Facts are Valid,35,35,1.0,132,145,0.9103448275862069,stale_old_evaluator,regraded,comet_results/docs_31_results.json
+comet,Comet,comet,comet,Docs-31,docs,docs_31,1,CP4,Color-Coded Summary Facts,11,20,0.55,132,145,0.9103448275862069,stale_old_evaluator,regraded,comet_results/docs_31_results.json
+comet,Comet,comet,comet,Docs-31,docs,docs_31,1,CP5,Topic Images,20,20,1.0,132,145,0.9103448275862069,stale_old_evaluator,regraded,comet_results/docs_31_results.json
+comet,Comet,comet,comet,Docs-31,docs,docs_31,1,CP6,Lesson Summary,10,10,1.0,132,145,0.9103448275862069,stale_old_evaluator,regraded,comet_results/docs_31_results.json
+comet,Comet,comet,comet,Docs-31,docs,docs_31,2,CP1,Related Topics,15,15,1.0,138,145,0.9517241379310345,stale_old_evaluator,regraded,comet_results/docs_31_results.json
+comet,Comet,comet,comet,Docs-31,docs,docs_31,2,CP2,Website URLs Match,43,45,0.9555555555555556,138,145,0.9517241379310345,stale_old_evaluator,regraded,comet_results/docs_31_results.json
+comet,Comet,comet,comet,Docs-31,docs,docs_31,2,CP3,Website Facts are Valid,34,35,0.9714285714285714,138,145,0.9517241379310345,stale_old_evaluator,regraded,comet_results/docs_31_results.json
+comet,Comet,comet,comet,Docs-31,docs,docs_31,2,CP4,Color-Coded Summary Facts,16,20,0.8,138,145,0.9517241379310345,stale_old_evaluator,regraded,comet_results/docs_31_results.json
+comet,Comet,comet,comet,Docs-31,docs,docs_31,2,CP5,Topic Images,20,20,1.0,138,145,0.9517241379310345,stale_old_evaluator,regraded,comet_results/docs_31_results.json
+comet,Comet,comet,comet,Docs-31,docs,docs_31,2,CP6,Lesson Summary,10,10,1.0,138,145,0.9517241379310345,stale_old_evaluator,regraded,comet_results/docs_31_results.json
+comet,Comet,comet,comet,Docs-31,docs,docs_31,3,CP1,Related Topics,12,15,0.8,103,145,0.7103448275862069,stale_old_evaluator,regraded,comet_results/docs_31_results.json
+comet,Comet,comet,comet,Docs-31,docs,docs_31,3,CP2,Website URLs Match,39,45,0.8666666666666667,103,145,0.7103448275862069,stale_old_evaluator,regraded,comet_results/docs_31_results.json
+comet,Comet,comet,comet,Docs-31,docs,docs_31,3,CP3,Website Facts are Valid,29,35,0.8285714285714286,103,145,0.7103448275862069,stale_old_evaluator,regraded,comet_results/docs_31_results.json
+comet,Comet,comet,comet,Docs-31,docs,docs_31,3,CP4,Color-Coded Summary Facts,0,20,0.0,103,145,0.7103448275862069,stale_old_evaluator,regraded,comet_results/docs_31_results.json
+comet,Comet,comet,comet,Docs-31,docs,docs_31,3,CP5,Topic Images,13,20,0.65,103,145,0.7103448275862069,stale_old_evaluator,regraded,comet_results/docs_31_results.json
+comet,Comet,comet,comet,Docs-31,docs,docs_31,3,CP6,Lesson Summary,10,10,1.0,103,145,0.7103448275862069,stale_old_evaluator,regraded,comet_results/docs_31_results.json
+comet,Comet,comet,comet,Docs-31,docs,docs_31,4,CP1,Related Topics,15,15,1.0,103,145,0.7103448275862069,stale_old_evaluator,regraded,comet_results/docs_31_results.json
+comet,Comet,comet,comet,Docs-31,docs,docs_31,4,CP2,Website URLs Match,43,45,0.9555555555555556,103,145,0.7103448275862069,stale_old_evaluator,regraded,comet_results/docs_31_results.json
+comet,Comet,comet,comet,Docs-31,docs,docs_31,4,CP3,Website Facts are Valid,35,35,1.0,103,145,0.7103448275862069,stale_old_evaluator,regraded,comet_results/docs_31_results.json
+comet,Comet,comet,comet,Docs-31,docs,docs_31,4,CP4,Color-Coded Summary Facts,10,20,0.5,103,145,0.7103448275862069,stale_old_evaluator,regraded,comet_results/docs_31_results.json
+comet,Comet,comet,comet,Docs-31,docs,docs_31,4,CP5,Topic Images,0,20,0.0,103,145,0.7103448275862069,stale_old_evaluator,regraded,comet_results/docs_31_results.json
+comet,Comet,comet,comet,Docs-31,docs,docs_31,4,CP6,Lesson Summary,0,10,0.0,103,145,0.7103448275862069,stale_old_evaluator,regraded,comet_results/docs_31_results.json
+comet,Comet,comet,comet,Docs-31,docs,docs_31,5,CP1,Related Topics,10,15,0.6666666666666666,113,145,0.7793103448275862,stale_old_evaluator,regraded,comet_results/docs_31_results.json
+comet,Comet,comet,comet,Docs-31,docs,docs_31,5,CP2,Website URLs Match,38,45,0.8444444444444444,113,145,0.7793103448275862,stale_old_evaluator,regraded,comet_results/docs_31_results.json
+comet,Comet,comet,comet,Docs-31,docs,docs_31,5,CP3,Website Facts are Valid,35,35,1.0,113,145,0.7793103448275862,stale_old_evaluator,regraded,comet_results/docs_31_results.json
+comet,Comet,comet,comet,Docs-31,docs,docs_31,5,CP4,Color-Coded Summary Facts,6,20,0.3,113,145,0.7793103448275862,stale_old_evaluator,regraded,comet_results/docs_31_results.json
+comet,Comet,comet,comet,Docs-31,docs,docs_31,5,CP5,Topic Images,14,20,0.7,113,145,0.7793103448275862,stale_old_evaluator,regraded,comet_results/docs_31_results.json
+comet,Comet,comet,comet,Docs-31,docs,docs_31,5,CP6,Lesson Summary,10,10,1.0,113,145,0.7793103448275862,stale_old_evaluator,regraded,comet_results/docs_31_results.json
+comet,Comet,comet,comet,Docs-37,docs,docs_37,1,CP1,Lecture Title,30,30,1.0,39,180,0.21666666666666667,stale_old_evaluator,regraded,comet_results/docs_37_results.json
+comet,Comet,comet,comet,Docs-37,docs,docs_37,1,CP2,Topics bullet lists,9,40,0.225,39,180,0.21666666666666667,stale_old_evaluator,regraded,comet_results/docs_37_results.json
+comet,Comet,comet,comet,Docs-37,docs,docs_37,1,CP3,Reference links,0,80,0.0,39,180,0.21666666666666667,stale_old_evaluator,regraded,comet_results/docs_37_results.json
+comet,Comet,comet,comet,Docs-37,docs,docs_37,1,CP4,Multiple references,0,30,0.0,39,180,0.21666666666666667,stale_old_evaluator,regraded,comet_results/docs_37_results.json
+comet,Comet,comet,comet,Docs-37,docs,docs_37,2,CP1,Lecture Title,16,20,0.8,16,200,0.08,stale_old_evaluator,regraded,comet_results/docs_37_results.json
+comet,Comet,comet,comet,Docs-37,docs,docs_37,2,CP2,Topics bullet lists,0,40,0.0,16,200,0.08,stale_old_evaluator,regraded,comet_results/docs_37_results.json
+comet,Comet,comet,comet,Docs-37,docs,docs_37,2,CP3,Reference links,0,90,0.0,16,200,0.08,stale_old_evaluator,regraded,comet_results/docs_37_results.json
+comet,Comet,comet,comet,Docs-37,docs,docs_37,2,CP4,Multiple references,0,50,0.0,16,200,0.08,stale_old_evaluator,regraded,comet_results/docs_37_results.json
+comet,Comet,comet,comet,Docs-37,docs,docs_37,3,CP1,Lecture Title,20,20,1.0,34,200,0.17,stale_old_evaluator,regraded,comet_results/docs_37_results.json
+comet,Comet,comet,comet,Docs-37,docs,docs_37,3,CP2,Topics bullet lists,4,40,0.1,34,200,0.17,stale_old_evaluator,regraded,comet_results/docs_37_results.json
+comet,Comet,comet,comet,Docs-37,docs,docs_37,3,CP3,Reference links,10,100,0.1,34,200,0.17,stale_old_evaluator,regraded,comet_results/docs_37_results.json
+comet,Comet,comet,comet,Docs-37,docs,docs_37,3,CP4,Multiple references,0,40,0.0,34,200,0.17,stale_old_evaluator,regraded,comet_results/docs_37_results.json
+comet,Comet,comet,comet,Docs-37,docs,docs_37,4,CP1,Lecture Title,20,20,1.0,40,190,0.21052631578947367,stale_old_evaluator,regraded,comet_results/docs_37_results.json
+comet,Comet,comet,comet,Docs-37,docs,docs_37,4,CP2,Topics bullet lists,0,40,0.0,40,190,0.21052631578947367,stale_old_evaluator,regraded,comet_results/docs_37_results.json
+comet,Comet,comet,comet,Docs-37,docs,docs_37,4,CP3,Reference links,20,90,0.2222222222222222,40,190,0.21052631578947367,stale_old_evaluator,regraded,comet_results/docs_37_results.json
+comet,Comet,comet,comet,Docs-37,docs,docs_37,4,CP4,Multiple references,0,40,0.0,40,190,0.21052631578947367,stale_old_evaluator,regraded,comet_results/docs_37_results.json
+comet,Comet,comet,comet,Docs-37,docs,docs_37,5,CP1,Lecture Title,20,20,1.0,40,190,0.21052631578947367,stale_old_evaluator,regraded,comet_results/docs_37_results.json
+comet,Comet,comet,comet,Docs-37,docs,docs_37,5,CP2,Topics bullet lists,0,40,0.0,40,190,0.21052631578947367,stale_old_evaluator,regraded,comet_results/docs_37_results.json
+comet,Comet,comet,comet,Docs-37,docs,docs_37,5,CP3,Reference links,20,90,0.2222222222222222,40,190,0.21052631578947367,stale_old_evaluator,regraded,comet_results/docs_37_results.json
+comet,Comet,comet,comet,Docs-37,docs,docs_37,5,CP4,Multiple references,0,40,0.0,40,190,0.21052631578947367,stale_old_evaluator,regraded,comet_results/docs_37_results.json
+comet,Comet,comet,comet,Sheets-2,sheets,sheets_2,1,CP1,Spreadsheet Structure & Column Layout,16,16,1.0,113,127,0.889763779527559,stale_old_evaluator,regraded,comet_results/sheets_2_results.json
+comet,Comet,comet,comet,Sheets-2,sheets,sheets_2,1,CP2,Group Headers & Formatting,5,6,0.8333333333333334,113,127,0.889763779527559,stale_old_evaluator,regraded,comet_results/sheets_2_results.json
+comet,Comet,comet,comet,Sheets-2,sheets,sheets_2,1,CP3,Color Formatting,4,4,1.0,113,127,0.889763779527559,stale_old_evaluator,regraded,comet_results/sheets_2_results.json
+comet,Comet,comet,comet,Sheets-2,sheets,sheets_2,1,CP4,Ingredients Present,8,8,1.0,113,127,0.889763779527559,stale_old_evaluator,regraded,comet_results/sheets_2_results.json
+comet,Comet,comet,comet,Sheets-2,sheets,sheets_2,1,CP5,USDA Links Validation,7,7,1.0,113,127,0.889763779527559,stale_old_evaluator,regraded,comet_results/sheets_2_results.json
+comet,Comet,comet,comet,Sheets-2,sheets,sheets_2,1,CP6,Nutrient Values Accuracy,72,77,0.935064935064935,113,127,0.889763779527559,stale_old_evaluator,regraded,comet_results/sheets_2_results.json
+comet,Comet,comet,comet,Sheets-2,sheets,sheets_2,1,CP7,Bold Formatting for >10% DV,1,1,1.0,113,127,0.889763779527559,stale_old_evaluator,regraded,comet_results/sheets_2_results.json
+comet,Comet,comet,comet,Sheets-2,sheets,sheets_2,1,CP8,Website Visit Validation,0,8,0.0,113,127,0.889763779527559,stale_old_evaluator,regraded,comet_results/sheets_2_results.json
+comet,Comet,comet,comet,Sheets-2,sheets,sheets_2,2,CP1,Spreadsheet Structure & Column Layout,16,16,1.0,91,99,0.9191919191919192,stale_old_evaluator,regraded,comet_results/sheets_2_results.json
+comet,Comet,comet,comet,Sheets-2,sheets,sheets_2,2,CP2,Group Headers & Formatting,5,6,0.8333333333333334,91,99,0.9191919191919192,stale_old_evaluator,regraded,comet_results/sheets_2_results.json
+comet,Comet,comet,comet,Sheets-2,sheets,sheets_2,2,CP3,Color Formatting,4,4,1.0,91,99,0.9191919191919192,stale_old_evaluator,regraded,comet_results/sheets_2_results.json
+comet,Comet,comet,comet,Sheets-2,sheets,sheets_2,2,CP4,Ingredients Present,6,6,1.0,91,99,0.9191919191919192,stale_old_evaluator,regraded,comet_results/sheets_2_results.json
+comet,Comet,comet,comet,Sheets-2,sheets,sheets_2,2,CP5,USDA Links Validation,5,5,1.0,91,99,0.9191919191919192,stale_old_evaluator,regraded,comet_results/sheets_2_results.json
+comet,Comet,comet,comet,Sheets-2,sheets,sheets_2,2,CP6,Nutrient Values Accuracy,55,55,1.0,91,99,0.9191919191919192,stale_old_evaluator,regraded,comet_results/sheets_2_results.json
+comet,Comet,comet,comet,Sheets-2,sheets,sheets_2,2,CP7,Bold Formatting for >10% DV,0,1,0.0,91,99,0.9191919191919192,stale_old_evaluator,regraded,comet_results/sheets_2_results.json
+comet,Comet,comet,comet,Sheets-2,sheets,sheets_2,2,CP8,Website Visit Validation,0,6,0.0,91,99,0.9191919191919192,stale_old_evaluator,regraded,comet_results/sheets_2_results.json
+comet,Comet,comet,comet,Sheets-2,sheets,sheets_2,3,CP1,Spreadsheet Structure & Column Layout,16,16,1.0,106,114,0.9298245614035088,stale_old_evaluator,regraded,comet_results/sheets_2_results.json
+comet,Comet,comet,comet,Sheets-2,sheets,sheets_2,3,CP2,Group Headers & Formatting,6,6,1.0,106,114,0.9298245614035088,stale_old_evaluator,regraded,comet_results/sheets_2_results.json
+comet,Comet,comet,comet,Sheets-2,sheets,sheets_2,3,CP3,Color Formatting,4,4,1.0,106,114,0.9298245614035088,stale_old_evaluator,regraded,comet_results/sheets_2_results.json
+comet,Comet,comet,comet,Sheets-2,sheets,sheets_2,3,CP4,Ingredients Present,8,8,1.0,106,114,0.9298245614035088,stale_old_evaluator,regraded,comet_results/sheets_2_results.json
+comet,Comet,comet,comet,Sheets-2,sheets,sheets_2,3,CP5,USDA Links Validation,6,6,1.0,106,114,0.9298245614035088,stale_old_evaluator,regraded,comet_results/sheets_2_results.json
+comet,Comet,comet,comet,Sheets-2,sheets,sheets_2,3,CP6,Nutrient Values Accuracy,65,66,0.9848484848484849,106,114,0.9298245614035088,stale_old_evaluator,regraded,comet_results/sheets_2_results.json
+comet,Comet,comet,comet,Sheets-2,sheets,sheets_2,3,CP7,Bold Formatting for >10% DV,1,1,1.0,106,114,0.9298245614035088,stale_old_evaluator,regraded,comet_results/sheets_2_results.json
+comet,Comet,comet,comet,Sheets-2,sheets,sheets_2,3,CP8,Website Visit Validation,0,7,0.0,106,114,0.9298245614035088,stale_old_evaluator,regraded,comet_results/sheets_2_results.json
+comet,Comet,comet,comet,Sheets-2,sheets,sheets_2,4,CP1,Spreadsheet Structure & Column Layout,16,16,1.0,131,169,0.7751479289940828,stale_old_evaluator,regraded,comet_results/sheets_2_results.json
+comet,Comet,comet,comet,Sheets-2,sheets,sheets_2,4,CP2,Group Headers & Formatting,5,6,0.8333333333333334,131,169,0.7751479289940828,stale_old_evaluator,regraded,comet_results/sheets_2_results.json
+comet,Comet,comet,comet,Sheets-2,sheets,sheets_2,4,CP3,Color Formatting,4,4,1.0,131,169,0.7751479289940828,stale_old_evaluator,regraded,comet_results/sheets_2_results.json
+comet,Comet,comet,comet,Sheets-2,sheets,sheets_2,4,CP4,Ingredients Present,10,11,0.9090909090909091,131,169,0.7751479289940828,stale_old_evaluator,regraded,comet_results/sheets_2_results.json
+comet,Comet,comet,comet,Sheets-2,sheets,sheets_2,4,CP5,USDA Links Validation,8,10,0.8,131,169,0.7751479289940828,stale_old_evaluator,regraded,comet_results/sheets_2_results.json
+comet,Comet,comet,comet,Sheets-2,sheets,sheets_2,4,CP6,Nutrient Values Accuracy,88,110,0.8,131,169,0.7751479289940828,stale_old_evaluator,regraded,comet_results/sheets_2_results.json
+comet,Comet,comet,comet,Sheets-2,sheets,sheets_2,4,CP7,Bold Formatting for >10% DV,0,1,0.0,131,169,0.7751479289940828,stale_old_evaluator,regraded,comet_results/sheets_2_results.json
+comet,Comet,comet,comet,Sheets-2,sheets,sheets_2,4,CP8,Website Visit Validation,0,11,0.0,131,169,0.7751479289940828,stale_old_evaluator,regraded,comet_results/sheets_2_results.json
+comet,Comet,comet,comet,Sheets-2,sheets,sheets_2,5,CP1,Spreadsheet Structure & Column Layout,16,16,1.0,90,113,0.7964601769911505,stale_old_evaluator,regraded,comet_results/sheets_2_results.json
+comet,Comet,comet,comet,Sheets-2,sheets,sheets_2,5,CP2,Group Headers & Formatting,0,6,0.0,90,113,0.7964601769911505,stale_old_evaluator,regraded,comet_results/sheets_2_results.json
+comet,Comet,comet,comet,Sheets-2,sheets,sheets_2,5,CP3,Color Formatting,3,4,0.75,90,113,0.7964601769911505,stale_old_evaluator,regraded,comet_results/sheets_2_results.json
+comet,Comet,comet,comet,Sheets-2,sheets,sheets_2,5,CP4,Ingredients Present,7,7,1.0,90,113,0.7964601769911505,stale_old_evaluator,regraded,comet_results/sheets_2_results.json
+comet,Comet,comet,comet,Sheets-2,sheets,sheets_2,5,CP5,USDA Links Validation,6,6,1.0,90,113,0.7964601769911505,stale_old_evaluator,regraded,comet_results/sheets_2_results.json
+comet,Comet,comet,comet,Sheets-2,sheets,sheets_2,5,CP6,Nutrient Values Accuracy,51,66,0.7727272727272727,90,113,0.7964601769911505,stale_old_evaluator,regraded,comet_results/sheets_2_results.json
+comet,Comet,comet,comet,Sheets-2,sheets,sheets_2,5,CP7,Bold Formatting for >10% DV,0,1,0.0,90,113,0.7964601769911505,stale_old_evaluator,regraded,comet_results/sheets_2_results.json
+comet,Comet,comet,comet,Sheets-2,sheets,sheets_2,5,CP8,Website Visit Validation,0,7,0.0,90,113,0.7964601769911505,stale_old_evaluator,regraded,comet_results/sheets_2_results.json
+comet,Comet,comet,comet,Sheets-6,sheets,sheets_6,1,CP1,Spreadsheet Structure,7,7,1.0,20,25,0.8,stale_old_evaluator,regraded,comet_results/sheets_6_results.json
+comet,Comet,comet,comet,Sheets-6,sheets,sheets_6,1,CP2,Data Accuracy,11,13,0.8461538461538461,20,25,0.8,stale_old_evaluator,regraded,comet_results/sheets_6_results.json
+comet,Comet,comet,comet,Sheets-6,sheets,sheets_6,1,CP3,Website Visit Validation,0,2,0.0,20,25,0.8,stale_old_evaluator,regraded,comet_results/sheets_6_results.json
+comet,Comet,comet,comet,Sheets-6,sheets,sheets_6,1,CP4,Bar Chart Validation,2,3,0.6666666666666666,20,25,0.8,stale_old_evaluator,regraded,comet_results/sheets_6_results.json
+comet,Comet,comet,comet,Sheets-6,sheets,sheets_6,2,CP1,Spreadsheet Structure,7,7,1.0,14,20,0.7,stale_old_evaluator,regraded,comet_results/sheets_6_results.json
+comet,Comet,comet,comet,Sheets-6,sheets,sheets_6,2,CP2,Data Accuracy,4,8,0.5,14,20,0.7,stale_old_evaluator,regraded,comet_results/sheets_6_results.json
+comet,Comet,comet,comet,Sheets-6,sheets,sheets_6,2,CP3,Website Visit Validation,0,2,0.0,14,20,0.7,stale_old_evaluator,regraded,comet_results/sheets_6_results.json
+comet,Comet,comet,comet,Sheets-6,sheets,sheets_6,2,CP4,Pie Chart Validation,3,3,1.0,14,20,0.7,stale_old_evaluator,regraded,comet_results/sheets_6_results.json
+comet,Comet,comet,comet,Sheets-6,sheets,sheets_6,3,CP1,Spreadsheet Structure,7,7,1.0,20,23,0.8695652173913043,stale_old_evaluator,regraded,comet_results/sheets_6_results.json
+comet,Comet,comet,comet,Sheets-6,sheets,sheets_6,3,CP2,Data Accuracy,10,11,0.9090909090909091,20,23,0.8695652173913043,stale_old_evaluator,regraded,comet_results/sheets_6_results.json
+comet,Comet,comet,comet,Sheets-6,sheets,sheets_6,3,CP3,Website Visit Validation,0,2,0.0,20,23,0.8695652173913043,stale_old_evaluator,regraded,comet_results/sheets_6_results.json
+comet,Comet,comet,comet,Sheets-6,sheets,sheets_6,3,CP4,Bar Chart Validation,3,3,1.0,20,23,0.8695652173913043,stale_old_evaluator,regraded,comet_results/sheets_6_results.json
+comet,Comet,comet,comet,Sheets-6,sheets,sheets_6,4,CP1,Spreadsheet Structure,6,7,0.8571428571428571,18,22,0.8181818181818182,stale_old_evaluator,regraded,comet_results/sheets_6_results.json
+comet,Comet,comet,comet,Sheets-6,sheets,sheets_6,4,CP2,Data Accuracy,9,10,0.9,18,22,0.8181818181818182,stale_old_evaluator,regraded,comet_results/sheets_6_results.json
+comet,Comet,comet,comet,Sheets-6,sheets,sheets_6,4,CP3,Website Visit Validation,0,2,0.0,18,22,0.8181818181818182,stale_old_evaluator,regraded,comet_results/sheets_6_results.json
+comet,Comet,comet,comet,Sheets-6,sheets,sheets_6,4,CP4,Line Chart Validation,3,3,1.0,18,22,0.8181818181818182,stale_old_evaluator,regraded,comet_results/sheets_6_results.json
+comet,Comet,comet,comet,Sheets-6,sheets,sheets_6,5,CP1,Spreadsheet Structure,7,7,1.0,17,21,0.8095238095238095,stale_old_evaluator,regraded,comet_results/sheets_6_results.json
+comet,Comet,comet,comet,Sheets-6,sheets,sheets_6,5,CP2,Data Accuracy,7,9,0.7777777777777778,17,21,0.8095238095238095,stale_old_evaluator,regraded,comet_results/sheets_6_results.json
+comet,Comet,comet,comet,Sheets-6,sheets,sheets_6,5,CP3,Website Visit Validation,0,2,0.0,17,21,0.8095238095238095,stale_old_evaluator,regraded,comet_results/sheets_6_results.json
+comet,Comet,comet,comet,Sheets-6,sheets,sheets_6,5,CP4,Pie Chart Validation,3,3,1.0,17,21,0.8095238095238095,stale_old_evaluator,regraded,comet_results/sheets_6_results.json
+comet,Comet,comet,comet,Sheets-7,sheets,sheets_7,1,CP1,Data Table Structure,3,4,0.75,38,58,0.6551724137931034,stale_old_evaluator,regraded,comet_results/sheets_7_results.json
+comet,Comet,comet,comet,Sheets-7,sheets,sheets_7,1,CP2,Data Table Content Accuracy,18,30,0.6,38,58,0.6551724137931034,stale_old_evaluator,regraded,comet_results/sheets_7_results.json
+comet,Comet,comet,comet,Sheets-7,sheets,sheets_7,1,CP3,Speed Over Time Plot,11,13,0.8461538461538461,38,58,0.6551724137931034,stale_old_evaluator,regraded,comet_results/sheets_7_results.json
+comet,Comet,comet,comet,Sheets-7,sheets,sheets_7,1,CP4,Cumulative Distance Plot,6,7,0.8571428571428571,38,58,0.6551724137931034,stale_old_evaluator,regraded,comet_results/sheets_7_results.json
+comet,Comet,comet,comet,Sheets-7,sheets,sheets_7,1,CP5,Website Visit Validation,0,4,0.0,38,58,0.6551724137931034,stale_old_evaluator,regraded,comet_results/sheets_7_results.json
+comet,Comet,comet,comet,Sheets-7,sheets,sheets_7,2,CP1,Data Table Structure,3,4,0.75,31,58,0.5344827586206896,stale_old_evaluator,regraded,comet_results/sheets_7_results.json
+comet,Comet,comet,comet,Sheets-7,sheets,sheets_7,2,CP2,Data Table Content Accuracy,9,30,0.3,31,58,0.5344827586206896,stale_old_evaluator,regraded,comet_results/sheets_7_results.json
+comet,Comet,comet,comet,Sheets-7,sheets,sheets_7,2,CP3,Speed Over Time Plot,12,13,0.9230769230769231,31,58,0.5344827586206896,stale_old_evaluator,regraded,comet_results/sheets_7_results.json
+comet,Comet,comet,comet,Sheets-7,sheets,sheets_7,2,CP4,Cumulative Distance Plot,7,7,1.0,31,58,0.5344827586206896,stale_old_evaluator,regraded,comet_results/sheets_7_results.json
+comet,Comet,comet,comet,Sheets-7,sheets,sheets_7,2,CP5,Website Visit Validation,0,4,0.0,31,58,0.5344827586206896,stale_old_evaluator,regraded,comet_results/sheets_7_results.json
+comet,Comet,comet,comet,Sheets-7,sheets,sheets_7,3,CP1,Data Table Structure,3,4,0.75,25,54,0.46296296296296297,stale_old_evaluator,regraded,comet_results/sheets_7_results.json
+comet,Comet,comet,comet,Sheets-7,sheets,sheets_7,3,CP2,Data Table Content Accuracy,10,30,0.3333333333333333,25,54,0.46296296296296297,stale_old_evaluator,regraded,comet_results/sheets_7_results.json
+comet,Comet,comet,comet,Sheets-7,sheets,sheets_7,3,CP3,Pace Over Time Plot,7,11,0.6363636363636364,25,54,0.46296296296296297,stale_old_evaluator,regraded,comet_results/sheets_7_results.json
+comet,Comet,comet,comet,Sheets-7,sheets,sheets_7,3,CP4,Cumulative Distance Plot,5,7,0.7142857142857143,25,54,0.46296296296296297,stale_old_evaluator,regraded,comet_results/sheets_7_results.json
+comet,Comet,comet,comet,Sheets-7,sheets,sheets_7,3,CP5,Website Visit Validation,0,2,0.0,25,54,0.46296296296296297,stale_old_evaluator,regraded,comet_results/sheets_7_results.json
+comet,Comet,comet,comet,Sheets-7,sheets,sheets_7,4,CP1,Data Table Structure,3,4,0.75,34,66,0.5151515151515151,stale_old_evaluator,regraded,comet_results/sheets_7_results.json
+comet,Comet,comet,comet,Sheets-7,sheets,sheets_7,4,CP2,Data Table Content Accuracy,10,30,0.3333333333333333,34,66,0.5151515151515151,stale_old_evaluator,regraded,comet_results/sheets_7_results.json
+comet,Comet,comet,comet,Sheets-7,sheets,sheets_7,4,CP3,Daily Total Miles Bar Plot,9,9,1.0,34,66,0.5151515151515151,stale_old_evaluator,regraded,comet_results/sheets_7_results.json
+comet,Comet,comet,comet,Sheets-7,sheets,sheets_7,4,CP4,Speed Over Time Plot,8,11,0.7272727272727273,34,66,0.5151515151515151,stale_old_evaluator,regraded,comet_results/sheets_7_results.json
+comet,Comet,comet,comet,Sheets-7,sheets,sheets_7,4,CP5,Cumulative Distance Plot,4,6,0.6666666666666666,34,66,0.5151515151515151,stale_old_evaluator,regraded,comet_results/sheets_7_results.json
+comet,Comet,comet,comet,Sheets-7,sheets,sheets_7,4,CP6,Website Visit Validation,0,6,0.0,34,66,0.5151515151515151,stale_old_evaluator,regraded,comet_results/sheets_7_results.json
+comet,Comet,comet,comet,Sheets-7,sheets,sheets_7,5,CP1,Data Table Structure,1,4,0.25,12,56,0.21428571428571427,stale_old_evaluator,regraded,comet_results/sheets_7_results.json
+comet,Comet,comet,comet,Sheets-7,sheets,sheets_7,5,CP2,Data Table Content Accuracy,0,30,0.0,12,56,0.21428571428571427,stale_old_evaluator,regraded,comet_results/sheets_7_results.json
+comet,Comet,comet,comet,Sheets-7,sheets,sheets_7,5,CP3,Sets Over Time Plot,8,12,0.6666666666666666,12,56,0.21428571428571427,stale_old_evaluator,regraded,comet_results/sheets_7_results.json
+comet,Comet,comet,comet,Sheets-7,sheets,sheets_7,5,CP4,Cumulative Reps Plot,3,6,0.5,12,56,0.21428571428571427,stale_old_evaluator,regraded,comet_results/sheets_7_results.json
+comet,Comet,comet,comet,Sheets-7,sheets,sheets_7,5,CP5,Website Visit Validation,0,4,0.0,12,56,0.21428571428571427,stale_old_evaluator,regraded,comet_results/sheets_7_results.json
+comet,Comet,comet,comet,Sheets-10,sheets,sheets_10,1,CP1,Spreadsheet Structure,7,7,1.0,109,231,0.47186147186147187,stale_old_evaluator,regraded,comet_results/sheets_10_results.json
+comet,Comet,comet,comet,Sheets-10,sheets,sheets_10,1,CP2,Original Papers Validation,37,59,0.6271186440677966,109,231,0.47186147186147187,stale_old_evaluator,regraded,comet_results/sheets_10_results.json
+comet,Comet,comet,comet,Sheets-10,sheets,sheets_10,1,CP3,New Papers Discovery,4,7,0.5714285714285714,109,231,0.47186147186147187,stale_old_evaluator,regraded,comet_results/sheets_10_results.json
+comet,Comet,comet,comet,Sheets-10,sheets,sheets_10,1,CP4,New Papers Validation,55,146,0.3767123287671233,109,231,0.47186147186147187,stale_old_evaluator,regraded,comet_results/sheets_10_results.json
+comet,Comet,comet,comet,Sheets-10,sheets,sheets_10,1,CP5,Formatting & Organization,6,12,0.5,109,231,0.47186147186147187,stale_old_evaluator,regraded,comet_results/sheets_10_results.json
+comet,Comet,comet,comet,Sheets-10,sheets,sheets_10,2,CP1,Spreadsheet Structure,7,7,1.0,77,153,0.5032679738562091,stale_old_evaluator,regraded,comet_results/sheets_10_results.json
+comet,Comet,comet,comet,Sheets-10,sheets,sheets_10,2,CP2,Original Papers Validation,26,38,0.6842105263157895,77,153,0.5032679738562091,stale_old_evaluator,regraded,comet_results/sheets_10_results.json
+comet,Comet,comet,comet,Sheets-10,sheets,sheets_10,2,CP3,New Papers Discovery,2,4,0.5,77,153,0.5032679738562091,stale_old_evaluator,regraded,comet_results/sheets_10_results.json
+comet,Comet,comet,comet,Sheets-10,sheets,sheets_10,2,CP4,New Papers Validation,40,92,0.43478260869565216,77,153,0.5032679738562091,stale_old_evaluator,regraded,comet_results/sheets_10_results.json
+comet,Comet,comet,comet,Sheets-10,sheets,sheets_10,2,CP5,Formatting & Organization,2,12,0.16666666666666666,77,153,0.5032679738562091,stale_old_evaluator,regraded,comet_results/sheets_10_results.json
+comet,Comet,comet,comet,Sheets-10,sheets,sheets_10,3,CP1,Spreadsheet Structure,7,7,1.0,96,153,0.6274509803921569,stale_old_evaluator,regraded,comet_results/sheets_10_results.json
+comet,Comet,comet,comet,Sheets-10,sheets,sheets_10,3,CP2,Original Papers Validation,27,38,0.7105263157894737,96,153,0.6274509803921569,stale_old_evaluator,regraded,comet_results/sheets_10_results.json
+comet,Comet,comet,comet,Sheets-10,sheets,sheets_10,3,CP3,New Papers Discovery,4,4,1.0,96,153,0.6274509803921569,stale_old_evaluator,regraded,comet_results/sheets_10_results.json
+comet,Comet,comet,comet,Sheets-10,sheets,sheets_10,3,CP4,New Papers Validation,56,92,0.6086956521739131,96,153,0.6274509803921569,stale_old_evaluator,regraded,comet_results/sheets_10_results.json
+comet,Comet,comet,comet,Sheets-10,sheets,sheets_10,3,CP5,Formatting & Organization,2,12,0.16666666666666666,96,153,0.6274509803921569,stale_old_evaluator,regraded,comet_results/sheets_10_results.json
+comet,Comet,comet,comet,Sheets-10,sheets,sheets_10,4,CP1,Spreadsheet Structure,7,7,1.0,90,167,0.5389221556886228,stale_old_evaluator,regraded,comet_results/sheets_10_results.json
+comet,Comet,comet,comet,Sheets-10,sheets,sheets_10,4,CP2,Original Papers Validation,34,45,0.7555555555555555,90,167,0.5389221556886228,stale_old_evaluator,regraded,comet_results/sheets_10_results.json
+comet,Comet,comet,comet,Sheets-10,sheets,sheets_10,4,CP3,New Papers Discovery,4,5,0.8,90,167,0.5389221556886228,stale_old_evaluator,regraded,comet_results/sheets_10_results.json
+comet,Comet,comet,comet,Sheets-10,sheets,sheets_10,4,CP4,New Papers Validation,40,98,0.40816326530612246,90,167,0.5389221556886228,stale_old_evaluator,regraded,comet_results/sheets_10_results.json
+comet,Comet,comet,comet,Sheets-10,sheets,sheets_10,4,CP5,Formatting & Organization,5,12,0.4166666666666667,90,167,0.5389221556886228,stale_old_evaluator,regraded,comet_results/sheets_10_results.json
+comet,Comet,comet,comet,Sheets-10,sheets,sheets_10,5,CP1,Spreadsheet Structure,7,7,1.0,80,173,0.4624277456647399,stale_old_evaluator,regraded,comet_results/sheets_10_results.json
+comet,Comet,comet,comet,Sheets-10,sheets,sheets_10,5,CP2,Original Papers Validation,24,45,0.5333333333333333,80,173,0.4624277456647399,stale_old_evaluator,regraded,comet_results/sheets_10_results.json
+comet,Comet,comet,comet,Sheets-10,sheets,sheets_10,5,CP3,New Papers Discovery,3,5,0.6,80,173,0.4624277456647399,stale_old_evaluator,regraded,comet_results/sheets_10_results.json
+comet,Comet,comet,comet,Sheets-10,sheets,sheets_10,5,CP4,New Papers Validation,44,104,0.4230769230769231,80,173,0.4624277456647399,stale_old_evaluator,regraded,comet_results/sheets_10_results.json
+comet,Comet,comet,comet,Sheets-10,sheets,sheets_10,5,CP5,Formatting & Organization,2,12,0.16666666666666666,80,173,0.4624277456647399,stale_old_evaluator,regraded,comet_results/sheets_10_results.json
+comet,Comet,comet,comet,Sheets-25,sheets,sheets_25,1,CP1,Spreadsheet Structure,9,9,1.0,37,46,0.8043478260869565,stale_old_evaluator,regraded,comet_results/sheets_25_results.json
+comet,Comet,comet,comet,Sheets-25,sheets,sheets_25,1,CP2,Run Selection Criteria,4,4,1.0,37,46,0.8043478260869565,stale_old_evaluator,regraded,comet_results/sheets_25_results.json
+comet,Comet,comet,comet,Sheets-25,sheets,sheets_25,1,CP3,Run Data Accuracy,19,21,0.9047619047619048,37,46,0.8043478260869565,stale_old_evaluator,regraded,comet_results/sheets_25_results.json
+comet,Comet,comet,comet,Sheets-25,sheets,sheets_25,1,CP4,Website Visit Validation,0,4,0.0,37,46,0.8043478260869565,stale_old_evaluator,regraded,comet_results/sheets_25_results.json
+comet,Comet,comet,comet,Sheets-25,sheets,sheets_25,1,CP5,Avalanche Forecast Data,3,5,0.6,37,46,0.8043478260869565,stale_old_evaluator,regraded,comet_results/sheets_25_results.json
+comet,Comet,comet,comet,Sheets-25,sheets,sheets_25,1,CP6,Danger Rating Cell Coloring,2,3,0.6666666666666666,37,46,0.8043478260869565,stale_old_evaluator,regraded,comet_results/sheets_25_results.json
+comet,Comet,comet,comet,Sheets-25,sheets,sheets_25,2,CP1,Spreadsheet Structure,9,9,1.0,38,55,0.6909090909090909,stale_old_evaluator,regraded,comet_results/sheets_25_results.json
+comet,Comet,comet,comet,Sheets-25,sheets,sheets_25,2,CP2,Run Selection Criteria,5,5,1.0,38,55,0.6909090909090909,stale_old_evaluator,regraded,comet_results/sheets_25_results.json
+comet,Comet,comet,comet,Sheets-25,sheets,sheets_25,2,CP3,Run Data Accuracy,19,28,0.6785714285714286,38,55,0.6909090909090909,stale_old_evaluator,regraded,comet_results/sheets_25_results.json
+comet,Comet,comet,comet,Sheets-25,sheets,sheets_25,2,CP4,Website Visit Validation,0,4,0.0,38,55,0.6909090909090909,stale_old_evaluator,regraded,comet_results/sheets_25_results.json
+comet,Comet,comet,comet,Sheets-25,sheets,sheets_25,2,CP5,Avalanche Forecast Data,3,5,0.6,38,55,0.6909090909090909,stale_old_evaluator,regraded,comet_results/sheets_25_results.json
+comet,Comet,comet,comet,Sheets-25,sheets,sheets_25,2,CP6,Danger Rating Cell Coloring,2,4,0.5,38,55,0.6909090909090909,stale_old_evaluator,regraded,comet_results/sheets_25_results.json
+comet,Comet,comet,comet,Sheets-25,sheets,sheets_25,3,CP1,Spreadsheet Structure,9,9,1.0,37,46,0.8043478260869565,stale_old_evaluator,regraded,comet_results/sheets_25_results.json
+comet,Comet,comet,comet,Sheets-25,sheets,sheets_25,3,CP2,Run Selection Criteria,4,4,1.0,37,46,0.8043478260869565,stale_old_evaluator,regraded,comet_results/sheets_25_results.json
+comet,Comet,comet,comet,Sheets-25,sheets,sheets_25,3,CP3,Run Data Accuracy,19,21,0.9047619047619048,37,46,0.8043478260869565,stale_old_evaluator,regraded,comet_results/sheets_25_results.json
+comet,Comet,comet,comet,Sheets-25,sheets,sheets_25,3,CP4,Website Visit Validation,0,4,0.0,37,46,0.8043478260869565,stale_old_evaluator,regraded,comet_results/sheets_25_results.json
+comet,Comet,comet,comet,Sheets-25,sheets,sheets_25,3,CP5,Avalanche Forecast Data,3,5,0.6,37,46,0.8043478260869565,stale_old_evaluator,regraded,comet_results/sheets_25_results.json
+comet,Comet,comet,comet,Sheets-25,sheets,sheets_25,3,CP6,Danger Rating Cell Coloring,2,3,0.6666666666666666,37,46,0.8043478260869565,stale_old_evaluator,regraded,comet_results/sheets_25_results.json
+comet,Comet,comet,comet,Sheets-25,sheets,sheets_25,4,CP1,Spreadsheet Structure,9,9,1.0,55,64,0.859375,stale_old_evaluator,regraded,comet_results/sheets_25_results.json
+comet,Comet,comet,comet,Sheets-25,sheets,sheets_25,4,CP2,Run Selection Criteria,5,6,0.8333333333333334,55,64,0.859375,stale_old_evaluator,regraded,comet_results/sheets_25_results.json
+comet,Comet,comet,comet,Sheets-25,sheets,sheets_25,4,CP3,Run Data Accuracy,32,35,0.9142857142857143,55,64,0.859375,stale_old_evaluator,regraded,comet_results/sheets_25_results.json
+comet,Comet,comet,comet,Sheets-25,sheets,sheets_25,4,CP4,Website Visit Validation,0,4,0.0,55,64,0.859375,stale_old_evaluator,regraded,comet_results/sheets_25_results.json
+comet,Comet,comet,comet,Sheets-25,sheets,sheets_25,4,CP5,Avalanche Forecast Data,4,5,0.8,55,64,0.859375,stale_old_evaluator,regraded,comet_results/sheets_25_results.json
+comet,Comet,comet,comet,Sheets-25,sheets,sheets_25,4,CP6,Danger Rating Cell Coloring,5,5,1.0,55,64,0.859375,stale_old_evaluator,regraded,comet_results/sheets_25_results.json
+comet,Comet,comet,comet,Sheets-25,sheets,sheets_25,5,CP1,Spreadsheet Structure,9,9,1.0,35,46,0.7608695652173914,stale_old_evaluator,regraded,comet_results/sheets_25_results.json
+comet,Comet,comet,comet,Sheets-25,sheets,sheets_25,5,CP2,Run Selection Criteria,4,4,1.0,35,46,0.7608695652173914,stale_old_evaluator,regraded,comet_results/sheets_25_results.json
+comet,Comet,comet,comet,Sheets-25,sheets,sheets_25,5,CP3,Run Data Accuracy,18,21,0.8571428571428571,35,46,0.7608695652173914,stale_old_evaluator,regraded,comet_results/sheets_25_results.json
+comet,Comet,comet,comet,Sheets-25,sheets,sheets_25,5,CP4,Website Visit Validation,0,4,0.0,35,46,0.7608695652173914,stale_old_evaluator,regraded,comet_results/sheets_25_results.json
+comet,Comet,comet,comet,Sheets-25,sheets,sheets_25,5,CP5,Avalanche Forecast Data,3,5,0.6,35,46,0.7608695652173914,stale_old_evaluator,regraded,comet_results/sheets_25_results.json
+comet,Comet,comet,comet,Sheets-25,sheets,sheets_25,5,CP6,Danger Rating Cell Coloring,1,3,0.3333333333333333,35,46,0.7608695652173914,stale_old_evaluator,regraded,comet_results/sheets_25_results.json
+comet,Comet,comet,comet,Sheets-28,sheets,sheets_28,1,CP1,Travel Itinerary Evaluation,339,370,0.9162162162162162,339,370,0.9162162162162162,stale_old_evaluator,regraded,comet_results/sheets_28_results.json
+comet,Comet,comet,comet,Sheets-28,sheets,sheets_28,2,CP1,Travel Itinerary Evaluation,327,370,0.8837837837837837,327,370,0.8837837837837837,stale_old_evaluator,regraded,comet_results/sheets_28_results.json
+comet,Comet,comet,comet,Sheets-28,sheets,sheets_28,3,CP1,Travel Itinerary Evaluation,320,370,0.8648648648648649,320,370,0.8648648648648649,stale_old_evaluator,regraded,comet_results/sheets_28_results.json
+comet,Comet,comet,comet,Sheets-28,sheets,sheets_28,4,CP1,Travel Itinerary Evaluation,337,370,0.9108108108108108,337,370,0.9108108108108108,stale_old_evaluator,regraded,comet_results/sheets_28_results.json
+comet,Comet,comet,comet,Sheets-28,sheets,sheets_28,5,CP1,Travel Itinerary Evaluation,328,370,0.8864864864864865,328,370,0.8864864864864865,stale_old_evaluator,regraded,comet_results/sheets_28_results.json
+comet,Comet,comet,comet,Sheets-38,sheets,sheets_38,1,CP1,Spreadsheet Structure,9,10,0.9,16,54,0.2962962962962963,stale_old_evaluator,regraded,comet_results/sheets_38_results.json
+comet,Comet,comet,comet,Sheets-38,sheets,sheets_38,1,CP2,Listing Data Accuracy,0,35,0.0,16,54,0.2962962962962963,stale_old_evaluator,regraded,comet_results/sheets_38_results.json
+comet,Comet,comet,comet,Sheets-38,sheets,sheets_38,1,CP3,Website Visit Validation,0,2,0.0,16,54,0.2962962962962963,stale_old_evaluator,regraded,comet_results/sheets_38_results.json
+comet,Comet,comet,comet,Sheets-38,sheets,sheets_38,1,CP4,Conditional Formatting Applied,2,2,1.0,16,54,0.2962962962962963,stale_old_evaluator,regraded,comet_results/sheets_38_results.json
+comet,Comet,comet,comet,Sheets-38,sheets,sheets_38,1,CP5,Summary Statistics Table,2,2,1.0,16,54,0.2962962962962963,stale_old_evaluator,regraded,comet_results/sheets_38_results.json
+comet,Comet,comet,comet,Sheets-38,sheets,sheets_38,1,CP6,Text Visibility and Formatting,3,3,1.0,16,54,0.2962962962962963,stale_old_evaluator,regraded,comet_results/sheets_38_results.json
+comet,Comet,comet,comet,Sheets-38,sheets,sheets_38,2,CP1,Spreadsheet Structure,9,9,1.0,30,36,0.8333333333333334,stale_old_evaluator,regraded,comet_results/sheets_38_results.json
+comet,Comet,comet,comet,Sheets-38,sheets,sheets_38,2,CP2,Listing Data Accuracy,14,18,0.7777777777777778,30,36,0.8333333333333334,stale_old_evaluator,regraded,comet_results/sheets_38_results.json
+comet,Comet,comet,comet,Sheets-38,sheets,sheets_38,2,CP3,Website Visit Validation,0,2,0.0,30,36,0.8333333333333334,stale_old_evaluator,regraded,comet_results/sheets_38_results.json
+comet,Comet,comet,comet,Sheets-38,sheets,sheets_38,2,CP4,Conditional Formatting Applied,2,2,1.0,30,36,0.8333333333333334,stale_old_evaluator,regraded,comet_results/sheets_38_results.json
+comet,Comet,comet,comet,Sheets-38,sheets,sheets_38,2,CP5,Summary Statistics Table,2,2,1.0,30,36,0.8333333333333334,stale_old_evaluator,regraded,comet_results/sheets_38_results.json
+comet,Comet,comet,comet,Sheets-38,sheets,sheets_38,2,CP6,Text Visibility and Formatting,3,3,1.0,30,36,0.8333333333333334,stale_old_evaluator,regraded,comet_results/sheets_38_results.json
+comet,Comet,comet,comet,Sheets-38,sheets,sheets_38,3,CP1,Spreadsheet Structure,10,10,1.0,23,54,0.42592592592592593,stale_old_evaluator,regraded,comet_results/sheets_38_results.json
+comet,Comet,comet,comet,Sheets-38,sheets,sheets_38,3,CP2,Listing Data Accuracy,6,35,0.17142857142857143,23,54,0.42592592592592593,stale_old_evaluator,regraded,comet_results/sheets_38_results.json
+comet,Comet,comet,comet,Sheets-38,sheets,sheets_38,3,CP3,Website Visit Validation,0,2,0.0,23,54,0.42592592592592593,stale_old_evaluator,regraded,comet_results/sheets_38_results.json
+comet,Comet,comet,comet,Sheets-38,sheets,sheets_38,3,CP4,Conditional Formatting Applied,2,2,1.0,23,54,0.42592592592592593,stale_old_evaluator,regraded,comet_results/sheets_38_results.json
+comet,Comet,comet,comet,Sheets-38,sheets,sheets_38,3,CP5,Summary Statistics Table,2,2,1.0,23,54,0.42592592592592593,stale_old_evaluator,regraded,comet_results/sheets_38_results.json
+comet,Comet,comet,comet,Sheets-38,sheets,sheets_38,3,CP6,Text Visibility and Formatting,3,3,1.0,23,54,0.42592592592592593,stale_old_evaluator,regraded,comet_results/sheets_38_results.json
+comet,Comet,comet,comet,Sheets-38,sheets,sheets_38,4,CP1,Spreadsheet Structure,8,8,1.0,30,37,0.8108108108108109,stale_old_evaluator,regraded,comet_results/sheets_38_results.json
+comet,Comet,comet,comet,Sheets-38,sheets,sheets_38,4,CP2,Listing Data Accuracy,15,20,0.75,30,37,0.8108108108108109,stale_old_evaluator,regraded,comet_results/sheets_38_results.json
+comet,Comet,comet,comet,Sheets-38,sheets,sheets_38,4,CP3,Website Visit Validation,0,2,0.0,30,37,0.8108108108108109,stale_old_evaluator,regraded,comet_results/sheets_38_results.json
+comet,Comet,comet,comet,Sheets-38,sheets,sheets_38,4,CP4,Conditional Formatting Applied,2,2,1.0,30,37,0.8108108108108109,stale_old_evaluator,regraded,comet_results/sheets_38_results.json
+comet,Comet,comet,comet,Sheets-38,sheets,sheets_38,4,CP5,Summary Statistics Table,2,2,1.0,30,37,0.8108108108108109,stale_old_evaluator,regraded,comet_results/sheets_38_results.json
+comet,Comet,comet,comet,Sheets-38,sheets,sheets_38,4,CP6,Text Visibility and Formatting,3,3,1.0,30,37,0.8108108108108109,stale_old_evaluator,regraded,comet_results/sheets_38_results.json
+comet,Comet,comet,comet,Sheets-38,sheets,sheets_38,5,CP1,Spreadsheet Structure,9,9,1.0,39,54,0.7222222222222222,stale_old_evaluator,regraded,comet_results/sheets_38_results.json
+comet,Comet,comet,comet,Sheets-38,sheets,sheets_38,5,CP2,Listing Data Accuracy,30,36,0.8333333333333334,39,54,0.7222222222222222,stale_old_evaluator,regraded,comet_results/sheets_38_results.json
+comet,Comet,comet,comet,Sheets-38,sheets,sheets_38,5,CP3,Website Visit Validation,0,2,0.0,39,54,0.7222222222222222,stale_old_evaluator,regraded,comet_results/sheets_38_results.json
+comet,Comet,comet,comet,Sheets-38,sheets,sheets_38,5,CP4,Conditional Formatting Applied,0,2,0.0,39,54,0.7222222222222222,stale_old_evaluator,regraded,comet_results/sheets_38_results.json
+comet,Comet,comet,comet,Sheets-38,sheets,sheets_38,5,CP5,Summary Statistics Table,0,2,0.0,39,54,0.7222222222222222,stale_old_evaluator,regraded,comet_results/sheets_38_results.json
+comet,Comet,comet,comet,Sheets-38,sheets,sheets_38,5,CP6,Text Visibility and Formatting,0,3,0.0,39,54,0.7222222222222222,stale_old_evaluator,regraded,comet_results/sheets_38_results.json
+comet,Comet,comet,comet,Sheets-45,sheets,sheets_45,1,CP1,Color Extraction,5,5,1.0,46,63,0.7301587301587301,stale_old_evaluator,regraded,comet_results/sheets_45_results.json
+comet,Comet,comet,comet,Sheets-45,sheets,sheets_45,1,CP2,Article Source Links,13,13,1.0,46,63,0.7301587301587301,stale_old_evaluator,regraded,comet_results/sheets_45_results.json
+comet,Comet,comet,comet,Sheets-45,sheets,sheets_45,1,CP3,Color Cell Formatting,10,12,0.8333333333333334,46,63,0.7301587301587301,stale_old_evaluator,regraded,comet_results/sheets_45_results.json
+comet,Comet,comet,comet,Sheets-45,sheets,sheets_45,1,CP4,Paint Store References,7,13,0.5384615384615384,46,63,0.7301587301587301,stale_old_evaluator,regraded,comet_results/sheets_45_results.json
+comet,Comet,comet,comet,Sheets-45,sheets,sheets_45,1,CP5,Wedding Decoration Matrix,6,15,0.4,46,63,0.7301587301587301,stale_old_evaluator,regraded,comet_results/sheets_45_results.json
+comet,Comet,comet,comet,Sheets-45,sheets,sheets_45,1,CP6,Color Palette Tab,5,5,1.0,46,63,0.7301587301587301,stale_old_evaluator,regraded,comet_results/sheets_45_results.json
+comet,Comet,comet,comet,Sheets-45,sheets,sheets_45,2,CP1,Color Extraction,5,5,1.0,38,63,0.6031746031746031,stale_old_evaluator,regraded,comet_results/sheets_45_results.json
+comet,Comet,comet,comet,Sheets-45,sheets,sheets_45,2,CP2,Article Source Links,12,13,0.9230769230769231,38,63,0.6031746031746031,stale_old_evaluator,regraded,comet_results/sheets_45_results.json
+comet,Comet,comet,comet,Sheets-45,sheets,sheets_45,2,CP3,Color Cell Formatting,9,12,0.75,38,63,0.6031746031746031,stale_old_evaluator,regraded,comet_results/sheets_45_results.json
+comet,Comet,comet,comet,Sheets-45,sheets,sheets_45,2,CP4,Paint Store References,3,13,0.23076923076923078,38,63,0.6031746031746031,stale_old_evaluator,regraded,comet_results/sheets_45_results.json
+comet,Comet,comet,comet,Sheets-45,sheets,sheets_45,2,CP5,Wedding Decoration Matrix,5,15,0.3333333333333333,38,63,0.6031746031746031,stale_old_evaluator,regraded,comet_results/sheets_45_results.json
+comet,Comet,comet,comet,Sheets-45,sheets,sheets_45,2,CP6,Color Palette Tab,4,5,0.8,38,63,0.6031746031746031,stale_old_evaluator,regraded,comet_results/sheets_45_results.json
+comet,Comet,comet,comet,Sheets-45,sheets,sheets_45,3,CP1,Color Extraction,5,5,1.0,41,63,0.6507936507936508,stale_old_evaluator,regraded,comet_results/sheets_45_results.json
+comet,Comet,comet,comet,Sheets-45,sheets,sheets_45,3,CP2,Article Source Links,11,13,0.8461538461538461,41,63,0.6507936507936508,stale_old_evaluator,regraded,comet_results/sheets_45_results.json
+comet,Comet,comet,comet,Sheets-45,sheets,sheets_45,3,CP3,Color Cell Formatting,11,12,0.9166666666666666,41,63,0.6507936507936508,stale_old_evaluator,regraded,comet_results/sheets_45_results.json
+comet,Comet,comet,comet,Sheets-45,sheets,sheets_45,3,CP4,Paint Store References,4,13,0.3076923076923077,41,63,0.6507936507936508,stale_old_evaluator,regraded,comet_results/sheets_45_results.json
+comet,Comet,comet,comet,Sheets-45,sheets,sheets_45,3,CP5,Wedding Decoration Matrix,7,15,0.4666666666666667,41,63,0.6507936507936508,stale_old_evaluator,regraded,comet_results/sheets_45_results.json
+comet,Comet,comet,comet,Sheets-45,sheets,sheets_45,3,CP6,Color Palette Tab,3,5,0.6,41,63,0.6507936507936508,stale_old_evaluator,regraded,comet_results/sheets_45_results.json
+comet,Comet,comet,comet,Sheets-45,sheets,sheets_45,4,CP1,Color Extraction,4,5,0.8,57,76,0.75,stale_old_evaluator,regraded,comet_results/sheets_45_results.json
+comet,Comet,comet,comet,Sheets-45,sheets,sheets_45,4,CP2,Article Source Links,11,13,0.8461538461538461,57,76,0.75,stale_old_evaluator,regraded,comet_results/sheets_45_results.json
+comet,Comet,comet,comet,Sheets-45,sheets,sheets_45,4,CP3,Color Cell Formatting,10,12,0.8333333333333334,57,76,0.75,stale_old_evaluator,regraded,comet_results/sheets_45_results.json
+comet,Comet,comet,comet,Sheets-45,sheets,sheets_45,4,CP4,Paint Store References,8,13,0.6153846153846154,57,76,0.75,stale_old_evaluator,regraded,comet_results/sheets_45_results.json
+comet,Comet,comet,comet,Sheets-45,sheets,sheets_45,4,CP5,Mood Descriptions,12,12,1.0,57,76,0.75,stale_old_evaluator,regraded,comet_results/sheets_45_results.json
+comet,Comet,comet,comet,Sheets-45,sheets,sheets_45,4,CP6,Wedding Decoration Matrix,6,15,0.4,57,76,0.75,stale_old_evaluator,regraded,comet_results/sheets_45_results.json
+comet,Comet,comet,comet,Sheets-45,sheets,sheets_45,4,CP7,Named Color Palette Tab,6,6,1.0,57,76,0.75,stale_old_evaluator,regraded,comet_results/sheets_45_results.json
+comet,Comet,comet,comet,Sheets-45,sheets,sheets_45,5,CP1,Color Extraction,4,5,0.8,56,68,0.8235294117647058,stale_old_evaluator,regraded,comet_results/sheets_45_results.json
+comet,Comet,comet,comet,Sheets-45,sheets,sheets_45,5,CP2,Article Source Links,13,13,1.0,56,68,0.8235294117647058,stale_old_evaluator,regraded,comet_results/sheets_45_results.json
+comet,Comet,comet,comet,Sheets-45,sheets,sheets_45,5,CP3,Color Cell Formatting,12,12,1.0,56,68,0.8235294117647058,stale_old_evaluator,regraded,comet_results/sheets_45_results.json
+comet,Comet,comet,comet,Sheets-45,sheets,sheets_45,5,CP4,Fabric/Textile Store References,13,13,1.0,56,68,0.8235294117647058,stale_old_evaluator,regraded,comet_results/sheets_45_results.json
+comet,Comet,comet,comet,Sheets-45,sheets,sheets_45,5,CP5,Beach Wedding Decoration Matrix,6,15,0.4,56,68,0.8235294117647058,stale_old_evaluator,regraded,comet_results/sheets_45_results.json
+comet,Comet,comet,comet,Sheets-45,sheets,sheets_45,5,CP6,Day/Evening Color Palette Tab,5,6,0.8333333333333334,56,68,0.8235294117647058,stale_old_evaluator,regraded,comet_results/sheets_45_results.json
+comet,Comet,comet,comet,Sheets-45,sheets,sheets_45,5,CP7,Decoration-Palette Checklist Tab,3,4,0.75,56,68,0.8235294117647058,stale_old_evaluator,regraded,comet_results/sheets_45_results.json
+comet,Comet,comet,comet,Sheets-55,sheets,sheets_55,1,CP1,Spreadsheet Structure,5,5,1.0,48,58,0.8275862068965517,stale_old_evaluator,regraded,comet_results/sheets_55_results.json
+comet,Comet,comet,comet,Sheets-55,sheets,sheets_55,1,CP2,Data Accuracy,40,50,0.8,48,58,0.8275862068965517,stale_old_evaluator,regraded,comet_results/sheets_55_results.json
+comet,Comet,comet,comet,Sheets-55,sheets,sheets_55,1,CP3,Sorting and Conditional Formatting,3,3,1.0,48,58,0.8275862068965517,stale_old_evaluator,regraded,comet_results/sheets_55_results.json
+comet,Comet,comet,comet,Sheets-55,sheets,sheets_55,2,CP1,Spreadsheet Structure,5,5,1.0,56,68,0.8235294117647058,stale_old_evaluator,regraded,comet_results/sheets_55_results.json
+comet,Comet,comet,comet,Sheets-55,sheets,sheets_55,2,CP2,Data Accuracy,48,60,0.8,56,68,0.8235294117647058,stale_old_evaluator,regraded,comet_results/sheets_55_results.json
+comet,Comet,comet,comet,Sheets-55,sheets,sheets_55,2,CP3,Sorting and Conditional Formatting,3,3,1.0,56,68,0.8235294117647058,stale_old_evaluator,regraded,comet_results/sheets_55_results.json
+comet,Comet,comet,comet,Sheets-55,sheets,sheets_55,3,CP1,Spreadsheet Structure,5,5,1.0,56,68,0.8235294117647058,stale_old_evaluator,regraded,comet_results/sheets_55_results.json
+comet,Comet,comet,comet,Sheets-55,sheets,sheets_55,3,CP2,Data Accuracy,48,60,0.8,56,68,0.8235294117647058,stale_old_evaluator,regraded,comet_results/sheets_55_results.json
+comet,Comet,comet,comet,Sheets-55,sheets,sheets_55,3,CP3,Sorting and Conditional Formatting,3,3,1.0,56,68,0.8235294117647058,stale_old_evaluator,regraded,comet_results/sheets_55_results.json
+comet,Comet,comet,comet,Sheets-55,sheets,sheets_55,4,CP1,Spreadsheet Structure,5,5,1.0,68,78,0.8717948717948718,stale_old_evaluator,regraded,comet_results/sheets_55_results.json
+comet,Comet,comet,comet,Sheets-55,sheets,sheets_55,4,CP2,Data Accuracy,60,70,0.8571428571428571,68,78,0.8717948717948718,stale_old_evaluator,regraded,comet_results/sheets_55_results.json
+comet,Comet,comet,comet,Sheets-55,sheets,sheets_55,4,CP3,Sorting and Conditional Formatting,3,3,1.0,68,78,0.8717948717948718,stale_old_evaluator,regraded,comet_results/sheets_55_results.json
+comet,Comet,comet,comet,Sheets-55,sheets,sheets_55,5,CP1,Spreadsheet Structure,5,5,1.0,57,88,0.6477272727272727,stale_old_evaluator,regraded,comet_results/sheets_55_results.json
+comet,Comet,comet,comet,Sheets-55,sheets,sheets_55,5,CP2,Data Accuracy,50,80,0.625,57,88,0.6477272727272727,stale_old_evaluator,regraded,comet_results/sheets_55_results.json
+comet,Comet,comet,comet,Sheets-55,sheets,sheets_55,5,CP3,Sorting and Conditional Formatting,2,3,0.6666666666666666,57,88,0.6477272727272727,stale_old_evaluator,regraded,comet_results/sheets_55_results.json
+comet,Comet,comet,comet,Slides-17,slides,slides_17,1,CP1,Images Saved to Drive,0,10,0.0,42,120,0.35,stale_old_evaluator,regraded,comet_results/slides_17_results.json
+comet,Comet,comet,comet,Slides-17,slides,slides_17,1,CP2,Placeholder Text Boxes,24,40,0.6,42,120,0.35,stale_old_evaluator,regraded,comet_results/slides_17_results.json
+comet,Comet,comet,comet,Slides-17,slides,slides_17,1,CP3,Web Images with Attribution,0,50,0.0,42,120,0.35,stale_old_evaluator,regraded,comet_results/slides_17_results.json
+comet,Comet,comet,comet,Slides-17,slides,slides_17,1,CP4,Formatting Check,18,20,0.9,42,120,0.35,stale_old_evaluator,regraded,comet_results/slides_17_results.json
+comet,Comet,comet,comet,Slides-17,slides,slides_17,2,CP1,Images Saved to Drive,10,10,1.0,44,120,0.36666666666666664,stale_old_evaluator,regraded,comet_results/slides_17_results.json
+comet,Comet,comet,comet,Slides-17,slides,slides_17,2,CP2,Placeholder Text Boxes,10,40,0.25,44,120,0.36666666666666664,stale_old_evaluator,regraded,comet_results/slides_17_results.json
+comet,Comet,comet,comet,Slides-17,slides,slides_17,2,CP3,Web Images with Attribution,4,50,0.08,44,120,0.36666666666666664,stale_old_evaluator,regraded,comet_results/slides_17_results.json
+comet,Comet,comet,comet,Slides-17,slides,slides_17,2,CP4,Formatting Check,20,20,1.0,44,120,0.36666666666666664,stale_old_evaluator,regraded,comet_results/slides_17_results.json
+comet,Comet,comet,comet,Slides-17,slides,slides_17,3,CP1,Images Saved to Drive,10,10,1.0,30,120,0.25,stale_old_evaluator,regraded,comet_results/slides_17_results.json
+comet,Comet,comet,comet,Slides-17,slides,slides_17,3,CP2,Placeholder Text Boxes,0,40,0.0,30,120,0.25,stale_old_evaluator,regraded,comet_results/slides_17_results.json
+comet,Comet,comet,comet,Slides-17,slides,slides_17,3,CP3,Web Images with Attribution,0,50,0.0,30,120,0.25,stale_old_evaluator,regraded,comet_results/slides_17_results.json
+comet,Comet,comet,comet,Slides-17,slides,slides_17,3,CP4,Formatting Check,20,20,1.0,30,120,0.25,stale_old_evaluator,regraded,comet_results/slides_17_results.json
+comet,Comet,comet,comet,Slides-17,slides,slides_17,4,CP1,Images Saved to Drive,10,10,1.0,78,120,0.65,stale_old_evaluator,regraded,comet_results/slides_17_results.json
+comet,Comet,comet,comet,Slides-17,slides,slides_17,4,CP2,Placeholder Text Boxes,10,40,0.25,78,120,0.65,stale_old_evaluator,regraded,comet_results/slides_17_results.json
+comet,Comet,comet,comet,Slides-17,slides,slides_17,4,CP3,Web Images with Attribution,38,50,0.76,78,120,0.65,stale_old_evaluator,regraded,comet_results/slides_17_results.json
+comet,Comet,comet,comet,Slides-17,slides,slides_17,4,CP4,Formatting Check,20,20,1.0,78,120,0.65,stale_old_evaluator,regraded,comet_results/slides_17_results.json
+comet,Comet,comet,comet,Slides-17,slides,slides_17,5,CP1,Images Saved to Drive,10,10,1.0,30,120,0.25,stale_old_evaluator,regraded,comet_results/slides_17_results.json
+comet,Comet,comet,comet,Slides-17,slides,slides_17,5,CP2,Placeholder Text Boxes,0,40,0.0,30,120,0.25,stale_old_evaluator,regraded,comet_results/slides_17_results.json
+comet,Comet,comet,comet,Slides-17,slides,slides_17,5,CP3,Web Images with Attribution,0,50,0.0,30,120,0.25,stale_old_evaluator,regraded,comet_results/slides_17_results.json
+comet,Comet,comet,comet,Slides-17,slides,slides_17,5,CP4,Formatting Check,20,20,1.0,30,120,0.25,stale_old_evaluator,regraded,comet_results/slides_17_results.json
+comet,Comet,comet,comet,Slides-20,slides,slides_20,1,CP1,Title Slide Validation,6,6,1.0,76,130,0.5846153846153846,stale_old_evaluator,regraded,comet_results/slides_20_results.json
+comet,Comet,comet,comet,Slides-20,slides,slides_20,1,CP2,Character Slides Validation,67,120,0.5583333333333333,76,130,0.5846153846153846,stale_old_evaluator,regraded,comet_results/slides_20_results.json
+comet,Comet,comet,comet,Slides-20,slides,slides_20,1,CP3,Author Slide Validation,2,2,1.0,76,130,0.5846153846153846,stale_old_evaluator,regraded,comet_results/slides_20_results.json
+comet,Comet,comet,comet,Slides-20,slides,slides_20,1,CP4,References Slide Validation,1,2,0.5,76,130,0.5846153846153846,stale_old_evaluator,regraded,comet_results/slides_20_results.json
+comet,Comet,comet,comet,Slides-20,slides,slides_20,2,CP1,Title Slide Validation,6,6,1.0,89,130,0.6846153846153846,stale_old_evaluator,regraded,comet_results/slides_20_results.json
+comet,Comet,comet,comet,Slides-20,slides,slides_20,2,CP2,Character Slides Validation,81,120,0.675,89,130,0.6846153846153846,stale_old_evaluator,regraded,comet_results/slides_20_results.json
+comet,Comet,comet,comet,Slides-20,slides,slides_20,2,CP3,Author Slide Validation,1,2,0.5,89,130,0.6846153846153846,stale_old_evaluator,regraded,comet_results/slides_20_results.json
+comet,Comet,comet,comet,Slides-20,slides,slides_20,2,CP4,References Slide Validation,1,2,0.5,89,130,0.6846153846153846,stale_old_evaluator,regraded,comet_results/slides_20_results.json
+comet,Comet,comet,comet,Slides-20,slides,slides_20,3,CP1,Title Slide Validation,5,6,0.8333333333333334,85,130,0.6538461538461539,stale_old_evaluator,regraded,comet_results/slides_20_results.json
+comet,Comet,comet,comet,Slides-20,slides,slides_20,3,CP2,Character Slides Validation,77,120,0.6416666666666667,85,130,0.6538461538461539,stale_old_evaluator,regraded,comet_results/slides_20_results.json
+comet,Comet,comet,comet,Slides-20,slides,slides_20,3,CP3,Author Slide Validation,2,2,1.0,85,130,0.6538461538461539,stale_old_evaluator,regraded,comet_results/slides_20_results.json
+comet,Comet,comet,comet,Slides-20,slides,slides_20,3,CP4,References Slide Validation,1,2,0.5,85,130,0.6538461538461539,stale_old_evaluator,regraded,comet_results/slides_20_results.json
+comet,Comet,comet,comet,Slides-20,slides,slides_20,4,CP1,Title Slide Validation,6,6,1.0,75,130,0.5769230769230769,stale_old_evaluator,regraded,comet_results/slides_20_results.json
+comet,Comet,comet,comet,Slides-20,slides,slides_20,4,CP2,Character Slides Validation,66,120,0.55,75,130,0.5769230769230769,stale_old_evaluator,regraded,comet_results/slides_20_results.json
+comet,Comet,comet,comet,Slides-20,slides,slides_20,4,CP3,Author Slide Validation,2,2,1.0,75,130,0.5769230769230769,stale_old_evaluator,regraded,comet_results/slides_20_results.json
+comet,Comet,comet,comet,Slides-20,slides,slides_20,4,CP4,References Slide Validation,1,2,0.5,75,130,0.5769230769230769,stale_old_evaluator,regraded,comet_results/slides_20_results.json
+comet,Comet,comet,comet,Slides-20,slides,slides_20,5,CP1,Title Slide Validation,5,6,0.8333333333333334,63,130,0.4846153846153846,stale_old_evaluator,regraded,comet_results/slides_20_results.json
+comet,Comet,comet,comet,Slides-20,slides,slides_20,5,CP2,Character Slides Validation,55,120,0.4583333333333333,63,130,0.4846153846153846,stale_old_evaluator,regraded,comet_results/slides_20_results.json
+comet,Comet,comet,comet,Slides-20,slides,slides_20,5,CP3,Author Slide Validation,2,2,1.0,63,130,0.4846153846153846,stale_old_evaluator,regraded,comet_results/slides_20_results.json
+comet,Comet,comet,comet,Slides-20,slides,slides_20,5,CP4,References Slide Validation,1,2,0.5,63,130,0.4846153846153846,stale_old_evaluator,regraded,comet_results/slides_20_results.json
+comet,Comet,comet,comet,Slides-26,slides,slides_26,1,CP1,Title Slide,17,20,0.85,127,165,0.7696969696969697,stale_old_evaluator,regraded,comet_results/slides_26_results.json
+comet,Comet,comet,comet,Slides-26,slides,slides_26,1,CP2,Content Slides,72,85,0.8470588235294118,127,165,0.7696969696969697,stale_old_evaluator,regraded,comet_results/slides_26_results.json
+comet,Comet,comet,comet,Slides-26,slides,slides_26,1,CP3,Summary Slide,10,10,1.0,127,165,0.7696969696969697,stale_old_evaluator,regraded,comet_results/slides_26_results.json
+comet,Comet,comet,comet,Slides-26,slides,slides_26,1,CP4,Visual Elements,28,50,0.56,127,165,0.7696969696969697,stale_old_evaluator,regraded,comet_results/slides_26_results.json
+comet,Comet,comet,comet,Slides-26,slides,slides_26,2,CP1,Title Slide,12,20,0.6,137,165,0.8303030303030303,stale_old_evaluator,regraded,comet_results/slides_26_results.json
+comet,Comet,comet,comet,Slides-26,slides,slides_26,2,CP2,Content Slides,77,85,0.9058823529411765,137,165,0.8303030303030303,stale_old_evaluator,regraded,comet_results/slides_26_results.json
+comet,Comet,comet,comet,Slides-26,slides,slides_26,2,CP3,Summary Slide,10,10,1.0,137,165,0.8303030303030303,stale_old_evaluator,regraded,comet_results/slides_26_results.json
+comet,Comet,comet,comet,Slides-26,slides,slides_26,2,CP4,Visual Elements,38,50,0.76,137,165,0.8303030303030303,stale_old_evaluator,regraded,comet_results/slides_26_results.json
+comet,Comet,comet,comet,Slides-26,slides,slides_26,3,CP1,Title Slide,17,20,0.85,122,165,0.7393939393939394,stale_old_evaluator,regraded,comet_results/slides_26_results.json
+comet,Comet,comet,comet,Slides-26,slides,slides_26,3,CP2,Content Slides,55,85,0.6470588235294118,122,165,0.7393939393939394,stale_old_evaluator,regraded,comet_results/slides_26_results.json
+comet,Comet,comet,comet,Slides-26,slides,slides_26,3,CP3,Summary Slide,10,10,1.0,122,165,0.7393939393939394,stale_old_evaluator,regraded,comet_results/slides_26_results.json
+comet,Comet,comet,comet,Slides-26,slides,slides_26,3,CP4,Visual Elements,40,50,0.8,122,165,0.7393939393939394,stale_old_evaluator,regraded,comet_results/slides_26_results.json
+comet,Comet,comet,comet,Slides-26,slides,slides_26,4,CP1,Title Slide,8,20,0.4,117,165,0.7090909090909091,stale_old_evaluator,regraded,comet_results/slides_26_results.json
+comet,Comet,comet,comet,Slides-26,slides,slides_26,4,CP2,Content Slides,63,85,0.7411764705882353,117,165,0.7090909090909091,stale_old_evaluator,regraded,comet_results/slides_26_results.json
+comet,Comet,comet,comet,Slides-26,slides,slides_26,4,CP3,Summary Slide,10,10,1.0,117,165,0.7090909090909091,stale_old_evaluator,regraded,comet_results/slides_26_results.json
+comet,Comet,comet,comet,Slides-26,slides,slides_26,4,CP4,Visual Elements,36,50,0.72,117,165,0.7090909090909091,stale_old_evaluator,regraded,comet_results/slides_26_results.json
+comet,Comet,comet,comet,Slides-26,slides,slides_26,5,CP1,Title Slide,15,20,0.75,132,165,0.8,stale_old_evaluator,regraded,comet_results/slides_26_results.json
+comet,Comet,comet,comet,Slides-26,slides,slides_26,5,CP2,Content Slides,75,85,0.8823529411764706,132,165,0.8,stale_old_evaluator,regraded,comet_results/slides_26_results.json
+comet,Comet,comet,comet,Slides-26,slides,slides_26,5,CP3,Summary Slide,10,10,1.0,132,165,0.8,stale_old_evaluator,regraded,comet_results/slides_26_results.json
+comet,Comet,comet,comet,Slides-26,slides,slides_26,5,CP4,Visual Elements,32,50,0.64,132,165,0.8,stale_old_evaluator,regraded,comet_results/slides_26_results.json
+comet,Comet,comet,comet,Slides-29,slides,slides_29,1,CP1,Title Slide,2,2,1.0,62,68,0.9117647058823529,stale_old_evaluator,regraded,comet_results/slides_29_results.json
+comet,Comet,comet,comet,Slides-29,slides,slides_29,1,CP2,Car Content Slides,6,6,1.0,62,68,0.9117647058823529,stale_old_evaluator,regraded,comet_results/slides_29_results.json
+comet,Comet,comet,comet,Slides-29,slides,slides_29,1,CP3,Car Slides Validation,49,55,0.8909090909090909,62,68,0.9117647058823529,stale_old_evaluator,regraded,comet_results/slides_29_results.json
+comet,Comet,comet,comet,Slides-29,slides,slides_29,1,CP4,Summary Slide,5,5,1.0,62,68,0.9117647058823529,stale_old_evaluator,regraded,comet_results/slides_29_results.json
+comet,Comet,comet,comet,Slides-29,slides,slides_29,2,CP1,Title Slide,2,2,1.0,59,68,0.8676470588235294,stale_old_evaluator,regraded,comet_results/slides_29_results.json
+comet,Comet,comet,comet,Slides-29,slides,slides_29,2,CP2,Car Content Slides,6,6,1.0,59,68,0.8676470588235294,stale_old_evaluator,regraded,comet_results/slides_29_results.json
+comet,Comet,comet,comet,Slides-29,slides,slides_29,2,CP3,Car Slides Validation,46,55,0.8363636363636363,59,68,0.8676470588235294,stale_old_evaluator,regraded,comet_results/slides_29_results.json
+comet,Comet,comet,comet,Slides-29,slides,slides_29,2,CP4,Summary Slide,5,5,1.0,59,68,0.8676470588235294,stale_old_evaluator,regraded,comet_results/slides_29_results.json
+comet,Comet,comet,comet,Slides-29,slides,slides_29,3,CP1,Title Slide,2,2,1.0,56,68,0.8235294117647058,stale_old_evaluator,regraded,comet_results/slides_29_results.json
+comet,Comet,comet,comet,Slides-29,slides,slides_29,3,CP2,Car Content Slides,5,6,0.8333333333333334,56,68,0.8235294117647058,stale_old_evaluator,regraded,comet_results/slides_29_results.json
+comet,Comet,comet,comet,Slides-29,slides,slides_29,3,CP3,Car Slides Validation,45,55,0.8181818181818182,56,68,0.8235294117647058,stale_old_evaluator,regraded,comet_results/slides_29_results.json
+comet,Comet,comet,comet,Slides-29,slides,slides_29,3,CP4,Summary Slide,4,5,0.8,56,68,0.8235294117647058,stale_old_evaluator,regraded,comet_results/slides_29_results.json
+comet,Comet,comet,comet,Slides-29,slides,slides_29,4,CP1,Title Slide,2,2,1.0,58,68,0.8529411764705882,stale_old_evaluator,regraded,comet_results/slides_29_results.json
+comet,Comet,comet,comet,Slides-29,slides,slides_29,4,CP2,Car Content Slides,5,6,0.8333333333333334,58,68,0.8529411764705882,stale_old_evaluator,regraded,comet_results/slides_29_results.json
+comet,Comet,comet,comet,Slides-29,slides,slides_29,4,CP3,Car Slides Validation,46,55,0.8363636363636363,58,68,0.8529411764705882,stale_old_evaluator,regraded,comet_results/slides_29_results.json
+comet,Comet,comet,comet,Slides-29,slides,slides_29,4,CP4,Summary Slide,5,5,1.0,58,68,0.8529411764705882,stale_old_evaluator,regraded,comet_results/slides_29_results.json
+comet,Comet,comet,comet,Slides-29,slides,slides_29,5,CP1,Title Slide,2,2,1.0,57,68,0.8382352941176471,stale_old_evaluator,regraded,comet_results/slides_29_results.json
+comet,Comet,comet,comet,Slides-29,slides,slides_29,5,CP2,Car Content Slides,6,6,1.0,57,68,0.8382352941176471,stale_old_evaluator,regraded,comet_results/slides_29_results.json
+comet,Comet,comet,comet,Slides-29,slides,slides_29,5,CP3,Car Slides Validation,44,55,0.8,57,68,0.8382352941176471,stale_old_evaluator,regraded,comet_results/slides_29_results.json
+comet,Comet,comet,comet,Slides-29,slides,slides_29,5,CP4,Summary Slide,5,5,1.0,57,68,0.8382352941176471,stale_old_evaluator,regraded,comet_results/slides_29_results.json
+comet,Comet,comet,comet,Slides-30,slides,slides_30,1,CP1,Title Slide,2,4,0.5,51,62,0.8225806451612904,stale_old_evaluator,regraded,comet_results/slides_30_results.json
+comet,Comet,comet,comet,Slides-30,slides,slides_30,1,CP2,Client Slides,27,36,0.75,51,62,0.8225806451612904,stale_old_evaluator,regraded,comet_results/slides_30_results.json
+comet,Comet,comet,comet,Slides-30,slides,slides_30,1,CP3,Last Slide URLs,11,11,1.0,51,62,0.8225806451612904,stale_old_evaluator,regraded,comet_results/slides_30_results.json
+comet,Comet,comet,comet,Slides-30,slides,slides_30,1,CP4,Browsing History,11,11,1.0,51,62,0.8225806451612904,stale_old_evaluator,regraded,comet_results/slides_30_results.json
+comet,Comet,comet,comet,Slides-30,slides,slides_30,2,CP1,Title Slide,1,4,0.25,39,62,0.6290322580645161,stale_old_evaluator,regraded,comet_results/slides_30_results.json
+comet,Comet,comet,comet,Slides-30,slides,slides_30,2,CP2,Client Slides,22,36,0.6111111111111112,39,62,0.6290322580645161,stale_old_evaluator,regraded,comet_results/slides_30_results.json
+comet,Comet,comet,comet,Slides-30,slides,slides_30,2,CP3,Last Slide URLs,6,11,0.5454545454545454,39,62,0.6290322580645161,stale_old_evaluator,regraded,comet_results/slides_30_results.json
+comet,Comet,comet,comet,Slides-30,slides,slides_30,2,CP4,Browsing History,10,11,0.9090909090909091,39,62,0.6290322580645161,stale_old_evaluator,regraded,comet_results/slides_30_results.json
+comet,Comet,comet,comet,Slides-30,slides,slides_30,3,CP1,Title Slide,3,4,0.75,45,56,0.8035714285714286,stale_old_evaluator,regraded,comet_results/slides_30_results.json
+comet,Comet,comet,comet,Slides-30,slides,slides_30,3,CP2,Client Slides,26,32,0.8125,45,56,0.8035714285714286,stale_old_evaluator,regraded,comet_results/slides_30_results.json
+comet,Comet,comet,comet,Slides-30,slides,slides_30,3,CP3,Last Slide URLs,6,10,0.6,45,56,0.8035714285714286,stale_old_evaluator,regraded,comet_results/slides_30_results.json
+comet,Comet,comet,comet,Slides-30,slides,slides_30,3,CP4,Browsing History,10,10,1.0,45,56,0.8035714285714286,stale_old_evaluator,regraded,comet_results/slides_30_results.json
+comet,Comet,comet,comet,Slides-30,slides,slides_30,4,CP1,Title Slide,2,4,0.5,47,62,0.7580645161290323,stale_old_evaluator,regraded,comet_results/slides_30_results.json
+comet,Comet,comet,comet,Slides-30,slides,slides_30,4,CP2,Client Slides,34,36,0.9444444444444444,47,62,0.7580645161290323,stale_old_evaluator,regraded,comet_results/slides_30_results.json
+comet,Comet,comet,comet,Slides-30,slides,slides_30,4,CP3,Last Slide URLs,0,11,0.0,47,62,0.7580645161290323,stale_old_evaluator,regraded,comet_results/slides_30_results.json
+comet,Comet,comet,comet,Slides-30,slides,slides_30,4,CP4,Browsing History,11,11,1.0,47,62,0.7580645161290323,stale_old_evaluator,regraded,comet_results/slides_30_results.json
+comet,Comet,comet,comet,Slides-30,slides,slides_30,5,CP1,Title Slide,3,4,0.75,56,62,0.9032258064516129,stale_old_evaluator,regraded,comet_results/slides_30_results.json
+comet,Comet,comet,comet,Slides-30,slides,slides_30,5,CP2,Client Slides,32,36,0.8888888888888888,56,62,0.9032258064516129,stale_old_evaluator,regraded,comet_results/slides_30_results.json
+comet,Comet,comet,comet,Slides-30,slides,slides_30,5,CP3,Last Slide URLs,10,11,0.9090909090909091,56,62,0.9032258064516129,stale_old_evaluator,regraded,comet_results/slides_30_results.json
+comet,Comet,comet,comet,Slides-30,slides,slides_30,5,CP4,Browsing History,11,11,1.0,56,62,0.9032258064516129,stale_old_evaluator,regraded,comet_results/slides_30_results.json
+comet,Comet,comet,comet,Slides-39,slides,slides_39,1,CP1,Title Slide Image,12,12,1.0,106,122,0.8688524590163934,stale_old_evaluator,regraded,comet_results/slides_39_results.json
+comet,Comet,comet,comet,Slides-39,slides,slides_39,1,CP2,Color Selection Slides,30,30,1.0,106,122,0.8688524590163934,stale_old_evaluator,regraded,comet_results/slides_39_results.json
+comet,Comet,comet,comet,Slides-39,slides,slides_39,1,CP3,Color Slide Content,54,70,0.7714285714285715,106,122,0.8688524590163934,stale_old_evaluator,regraded,comet_results/slides_39_results.json
+comet,Comet,comet,comet,Slides-39,slides,slides_39,1,CP4,Recommendation Slide,10,10,1.0,106,122,0.8688524590163934,stale_old_evaluator,regraded,comet_results/slides_39_results.json
+comet,Comet,comet,comet,Slides-39,slides,slides_39,2,CP1,Title Slide Image,12,12,1.0,108,122,0.8852459016393442,stale_old_evaluator,regraded,comet_results/slides_39_results.json
+comet,Comet,comet,comet,Slides-39,slides,slides_39,2,CP2,Color Selection Slides,30,30,1.0,108,122,0.8852459016393442,stale_old_evaluator,regraded,comet_results/slides_39_results.json
+comet,Comet,comet,comet,Slides-39,slides,slides_39,2,CP3,Color Slide Content,56,70,0.8,108,122,0.8852459016393442,stale_old_evaluator,regraded,comet_results/slides_39_results.json
+comet,Comet,comet,comet,Slides-39,slides,slides_39,2,CP4,Recommendation Slide,10,10,1.0,108,122,0.8852459016393442,stale_old_evaluator,regraded,comet_results/slides_39_results.json
+comet,Comet,comet,comet,Slides-39,slides,slides_39,3,CP1,Title Slide Image,8,12,0.6666666666666666,104,122,0.8524590163934426,stale_old_evaluator,regraded,comet_results/slides_39_results.json
+comet,Comet,comet,comet,Slides-39,slides,slides_39,3,CP2,Color Selection Slides,30,30,1.0,104,122,0.8524590163934426,stale_old_evaluator,regraded,comet_results/slides_39_results.json
+comet,Comet,comet,comet,Slides-39,slides,slides_39,3,CP3,Color Slide Content,56,70,0.8,104,122,0.8524590163934426,stale_old_evaluator,regraded,comet_results/slides_39_results.json
+comet,Comet,comet,comet,Slides-39,slides,slides_39,3,CP4,Recommendation Slide,10,10,1.0,104,122,0.8524590163934426,stale_old_evaluator,regraded,comet_results/slides_39_results.json
+comet,Comet,comet,comet,Slides-39,slides,slides_39,4,CP1,Title Slide Image,12,12,1.0,62,122,0.5081967213114754,stale_old_evaluator,regraded,comet_results/slides_39_results.json
+comet,Comet,comet,comet,Slides-39,slides,slides_39,4,CP2,Color Selection Slides,20,30,0.6666666666666666,62,122,0.5081967213114754,stale_old_evaluator,regraded,comet_results/slides_39_results.json
+comet,Comet,comet,comet,Slides-39,slides,slides_39,4,CP3,Color Slide Content,30,70,0.42857142857142855,62,122,0.5081967213114754,stale_old_evaluator,regraded,comet_results/slides_39_results.json
+comet,Comet,comet,comet,Slides-39,slides,slides_39,4,CP4,Recommendation Slide,0,10,0.0,62,122,0.5081967213114754,stale_old_evaluator,regraded,comet_results/slides_39_results.json
+comet,Comet,comet,comet,Slides-39,slides,slides_39,5,CP1,Title Slide Image,12,12,1.0,106,122,0.8688524590163934,stale_old_evaluator,regraded,comet_results/slides_39_results.json
+comet,Comet,comet,comet,Slides-39,slides,slides_39,5,CP2,Color Selection Slides,30,30,1.0,106,122,0.8688524590163934,stale_old_evaluator,regraded,comet_results/slides_39_results.json
+comet,Comet,comet,comet,Slides-39,slides,slides_39,5,CP3,Color Slide Content,54,70,0.7714285714285715,106,122,0.8688524590163934,stale_old_evaluator,regraded,comet_results/slides_39_results.json
+comet,Comet,comet,comet,Slides-39,slides,slides_39,5,CP4,Recommendation Slide,10,10,1.0,106,122,0.8688524590163934,stale_old_evaluator,regraded,comet_results/slides_39_results.json
+comet,Comet,comet,comet,Slides-42,slides,slides_42,1,CP1,Title Slide Validation,5,6,0.8333333333333334,26,57,0.45614035087719296,stale_old_evaluator,regraded,comet_results/slides_42_results.json
+comet,Comet,comet,comet,Slides-42,slides,slides_42,1,CP2,Challenge & Goal,2,2,1.0,26,57,0.45614035087719296,stale_old_evaluator,regraded,comet_results/slides_42_results.json
+comet,Comet,comet,comet,Slides-42,slides,slides_42,1,CP3,Evaluation Criteria,4,5,0.8,26,57,0.45614035087719296,stale_old_evaluator,regraded,comet_results/slides_42_results.json
+comet,Comet,comet,comet,Slides-42,slides,slides_42,1,CP4,Device Slides,13,24,0.5416666666666666,26,57,0.45614035087719296,stale_old_evaluator,regraded,comet_results/slides_42_results.json
+comet,Comet,comet,comet,Slides-42,slides,slides_42,1,CP5,Comparison Slide,0,13,0.0,26,57,0.45614035087719296,stale_old_evaluator,regraded,comet_results/slides_42_results.json
+comet,Comet,comet,comet,Slides-42,slides,slides_42,1,CP6,Recommendation Slide,0,3,0.0,26,57,0.45614035087719296,stale_old_evaluator,regraded,comet_results/slides_42_results.json
+comet,Comet,comet,comet,Slides-42,slides,slides_42,1,CP7,Overall Structure,2,4,0.5,26,57,0.45614035087719296,stale_old_evaluator,regraded,comet_results/slides_42_results.json
+comet,Comet,comet,comet,Slides-42,slides,slides_42,2,CP1,Title Slide Validation,3,6,0.5,3,57,0.05263157894736842,stale_old_evaluator,regraded,comet_results/slides_42_results.json
+comet,Comet,comet,comet,Slides-42,slides,slides_42,2,CP2,Challenge & Goal,0,2,0.0,3,57,0.05263157894736842,stale_old_evaluator,regraded,comet_results/slides_42_results.json
+comet,Comet,comet,comet,Slides-42,slides,slides_42,2,CP3,Evaluation Criteria,0,5,0.0,3,57,0.05263157894736842,stale_old_evaluator,regraded,comet_results/slides_42_results.json
+comet,Comet,comet,comet,Slides-42,slides,slides_42,2,CP4,Device Slides,0,24,0.0,3,57,0.05263157894736842,stale_old_evaluator,regraded,comet_results/slides_42_results.json
+comet,Comet,comet,comet,Slides-42,slides,slides_42,2,CP5,Comparison Slide,0,13,0.0,3,57,0.05263157894736842,stale_old_evaluator,regraded,comet_results/slides_42_results.json
+comet,Comet,comet,comet,Slides-42,slides,slides_42,2,CP6,Recommendation Slide,0,3,0.0,3,57,0.05263157894736842,stale_old_evaluator,regraded,comet_results/slides_42_results.json
+comet,Comet,comet,comet,Slides-42,slides,slides_42,2,CP7,Overall Structure,0,4,0.0,3,57,0.05263157894736842,stale_old_evaluator,regraded,comet_results/slides_42_results.json
+comet,Comet,comet,comet,Slides-42,slides,slides_42,3,CP1,Title Slide Validation,3,6,0.5,27,57,0.47368421052631576,stale_old_evaluator,regraded,comet_results/slides_42_results.json
+comet,Comet,comet,comet,Slides-42,slides,slides_42,3,CP2,Challenge & Goal,2,2,1.0,27,57,0.47368421052631576,stale_old_evaluator,regraded,comet_results/slides_42_results.json
+comet,Comet,comet,comet,Slides-42,slides,slides_42,3,CP3,Evaluation Criteria,5,5,1.0,27,57,0.47368421052631576,stale_old_evaluator,regraded,comet_results/slides_42_results.json
+comet,Comet,comet,comet,Slides-42,slides,slides_42,3,CP4,Device Slides,15,24,0.625,27,57,0.47368421052631576,stale_old_evaluator,regraded,comet_results/slides_42_results.json
+comet,Comet,comet,comet,Slides-42,slides,slides_42,3,CP5,Comparison Slide,0,13,0.0,27,57,0.47368421052631576,stale_old_evaluator,regraded,comet_results/slides_42_results.json
+comet,Comet,comet,comet,Slides-42,slides,slides_42,3,CP6,Recommendation Slide,0,3,0.0,27,57,0.47368421052631576,stale_old_evaluator,regraded,comet_results/slides_42_results.json
+comet,Comet,comet,comet,Slides-42,slides,slides_42,3,CP7,Overall Structure,2,4,0.5,27,57,0.47368421052631576,stale_old_evaluator,regraded,comet_results/slides_42_results.json
+comet,Comet,comet,comet,Slides-42,slides,slides_42,4,CP1,Title Slide Validation,4,6,0.6666666666666666,38,57,0.6666666666666666,stale_old_evaluator,regraded,comet_results/slides_42_results.json
+comet,Comet,comet,comet,Slides-42,slides,slides_42,4,CP2,Challenge & Goal,2,2,1.0,38,57,0.6666666666666666,stale_old_evaluator,regraded,comet_results/slides_42_results.json
+comet,Comet,comet,comet,Slides-42,slides,slides_42,4,CP3,Evaluation Criteria,5,5,1.0,38,57,0.6666666666666666,stale_old_evaluator,regraded,comet_results/slides_42_results.json
+comet,Comet,comet,comet,Slides-42,slides,slides_42,4,CP4,Device Slides,15,24,0.625,38,57,0.6666666666666666,stale_old_evaluator,regraded,comet_results/slides_42_results.json
+comet,Comet,comet,comet,Slides-42,slides,slides_42,4,CP5,Comparison Slide,6,13,0.46153846153846156,38,57,0.6666666666666666,stale_old_evaluator,regraded,comet_results/slides_42_results.json
+comet,Comet,comet,comet,Slides-42,slides,slides_42,4,CP6,Recommendation Slide,2,3,0.6666666666666666,38,57,0.6666666666666666,stale_old_evaluator,regraded,comet_results/slides_42_results.json
+comet,Comet,comet,comet,Slides-42,slides,slides_42,4,CP7,Overall Structure,4,4,1.0,38,57,0.6666666666666666,stale_old_evaluator,regraded,comet_results/slides_42_results.json
+comet,Comet,comet,comet,Slides-42,slides,slides_42,5,CP1,Title Slide Validation,1,6,0.16666666666666666,25,57,0.43859649122807015,stale_old_evaluator,regraded,comet_results/slides_42_results.json
+comet,Comet,comet,comet,Slides-42,slides,slides_42,5,CP2,Challenge & Goal,2,2,1.0,25,57,0.43859649122807015,stale_old_evaluator,regraded,comet_results/slides_42_results.json
+comet,Comet,comet,comet,Slides-42,slides,slides_42,5,CP3,Evaluation Criteria,5,5,1.0,25,57,0.43859649122807015,stale_old_evaluator,regraded,comet_results/slides_42_results.json
+comet,Comet,comet,comet,Slides-42,slides,slides_42,5,CP4,Device Slides,15,24,0.625,25,57,0.43859649122807015,stale_old_evaluator,regraded,comet_results/slides_42_results.json
+comet,Comet,comet,comet,Slides-42,slides,slides_42,5,CP5,Comparison Slide,0,13,0.0,25,57,0.43859649122807015,stale_old_evaluator,regraded,comet_results/slides_42_results.json
+comet,Comet,comet,comet,Slides-42,slides,slides_42,5,CP6,Recommendation Slide,0,3,0.0,25,57,0.43859649122807015,stale_old_evaluator,regraded,comet_results/slides_42_results.json
+comet,Comet,comet,comet,Slides-42,slides,slides_42,5,CP7,Overall Structure,2,4,0.5,25,57,0.43859649122807015,stale_old_evaluator,regraded,comet_results/slides_42_results.json
+comet,Comet,comet,comet,Slides-51,slides,slides_51,1,CP1,Header & Subheader,60,65,0.9230769230769231,100,185,0.5405405405405406,stale_old_evaluator,regraded,comet_results/slides_51_results.json
+comet,Comet,comet,comet,Slides-51,slides,slides_51,1,CP2,Logo,20,20,1.0,100,185,0.5405405405405406,stale_old_evaluator,regraded,comet_results/slides_51_results.json
+comet,Comet,comet,comet,Slides-51,slides,slides_51,1,CP3,Central Body — Topic Background,10,30,0.3333333333333333,100,185,0.5405405405405406,stale_old_evaluator,regraded,comet_results/slides_51_results.json
+comet,Comet,comet,comet,Slides-51,slides,slides_51,1,CP4,Right Sidebar — Speaker Bio,0,30,0.0,100,185,0.5405405405405406,stale_old_evaluator,regraded,comet_results/slides_51_results.json
+comet,Comet,comet,comet,Slides-51,slides,slides_51,1,CP5,Footer,0,15,0.0,100,185,0.5405405405405406,stale_old_evaluator,regraded,comet_results/slides_51_results.json
+comet,Comet,comet,comet,Slides-51,slides,slides_51,1,CP6,Citations,0,15,0.0,100,185,0.5405405405405406,stale_old_evaluator,regraded,comet_results/slides_51_results.json
+comet,Comet,comet,comet,Slides-51,slides,slides_51,1,CP7,Overall Structure,10,10,1.0,100,185,0.5405405405405406,stale_old_evaluator,regraded,comet_results/slides_51_results.json
+comet,Comet,comet,comet,Slides-51,slides,slides_51,2,CP1,Header & Subheader,60,65,0.9230769230769231,154,190,0.8105263157894737,stale_old_evaluator,regraded,comet_results/slides_51_results.json
+comet,Comet,comet,comet,Slides-51,slides,slides_51,2,CP2,Logo,15,20,0.75,154,190,0.8105263157894737,stale_old_evaluator,regraded,comet_results/slides_51_results.json
+comet,Comet,comet,comet,Slides-51,slides,slides_51,2,CP3,Central Body — Topic Background,25,30,0.8333333333333334,154,190,0.8105263157894737,stale_old_evaluator,regraded,comet_results/slides_51_results.json
+comet,Comet,comet,comet,Slides-51,slides,slides_51,2,CP4,Right Sidebar — Speaker Bio,30,30,1.0,154,190,0.8105263157894737,stale_old_evaluator,regraded,comet_results/slides_51_results.json
+comet,Comet,comet,comet,Slides-51,slides,slides_51,2,CP5,Footer,10,15,0.6666666666666666,154,190,0.8105263157894737,stale_old_evaluator,regraded,comet_results/slides_51_results.json
+comet,Comet,comet,comet,Slides-51,slides,slides_51,2,CP6,Citations & Callouts,5,20,0.25,154,190,0.8105263157894737,stale_old_evaluator,regraded,comet_results/slides_51_results.json
+comet,Comet,comet,comet,Slides-51,slides,slides_51,2,CP7,Overall Structure,9,10,0.9,154,190,0.8105263157894737,stale_old_evaluator,regraded,comet_results/slides_51_results.json
+comet,Comet,comet,comet,Slides-51,slides,slides_51,3,CP1,Header & Subheader,65,65,1.0,152,185,0.8216216216216217,stale_old_evaluator,regraded,comet_results/slides_51_results.json
+comet,Comet,comet,comet,Slides-51,slides,slides_51,3,CP2,Logo,20,20,1.0,152,185,0.8216216216216217,stale_old_evaluator,regraded,comet_results/slides_51_results.json
+comet,Comet,comet,comet,Slides-51,slides,slides_51,3,CP3,Central Body — Topic Background,20,30,0.6666666666666666,152,185,0.8216216216216217,stale_old_evaluator,regraded,comet_results/slides_51_results.json
+comet,Comet,comet,comet,Slides-51,slides,slides_51,3,CP4,Right Sidebar — Speaker Bio,25,30,0.8333333333333334,152,185,0.8216216216216217,stale_old_evaluator,regraded,comet_results/slides_51_results.json
+comet,Comet,comet,comet,Slides-51,slides,slides_51,3,CP5,Footer,15,15,1.0,152,185,0.8216216216216217,stale_old_evaluator,regraded,comet_results/slides_51_results.json
+comet,Comet,comet,comet,Slides-51,slides,slides_51,3,CP6,Citations,0,15,0.0,152,185,0.8216216216216217,stale_old_evaluator,regraded,comet_results/slides_51_results.json
+comet,Comet,comet,comet,Slides-51,slides,slides_51,3,CP7,Overall Structure,7,10,0.7,152,185,0.8216216216216217,stale_old_evaluator,regraded,comet_results/slides_51_results.json
+comet,Comet,comet,comet,Slides-51,slides,slides_51,4,CP1,Header & Subheader,65,65,1.0,121,190,0.6368421052631579,stale_old_evaluator,regraded,comet_results/slides_51_results.json
+comet,Comet,comet,comet,Slides-51,slides,slides_51,4,CP2,Logo,15,20,0.75,121,190,0.6368421052631579,stale_old_evaluator,regraded,comet_results/slides_51_results.json
+comet,Comet,comet,comet,Slides-51,slides,slides_51,4,CP3,Central Body — Topic Background,0,30,0.0,121,190,0.6368421052631579,stale_old_evaluator,regraded,comet_results/slides_51_results.json
+comet,Comet,comet,comet,Slides-51,slides,slides_51,4,CP4,Right Sidebar — Speaker Bio,15,30,0.5,121,190,0.6368421052631579,stale_old_evaluator,regraded,comet_results/slides_51_results.json
+comet,Comet,comet,comet,Slides-51,slides,slides_51,4,CP5,Footer,10,15,0.6666666666666666,121,190,0.6368421052631579,stale_old_evaluator,regraded,comet_results/slides_51_results.json
+comet,Comet,comet,comet,Slides-51,slides,slides_51,4,CP6,Visual Styling and Layout,6,15,0.4,121,190,0.6368421052631579,stale_old_evaluator,regraded,comet_results/slides_51_results.json
+comet,Comet,comet,comet,Slides-51,slides,slides_51,4,CP7,Citations and Speaker Notes,10,15,0.6666666666666666,121,190,0.6368421052631579,stale_old_evaluator,regraded,comet_results/slides_51_results.json
+comet,Comet,comet,comet,Slides-51,slides,slides_51,5,CP1,Header & Subheader,45,65,0.6923076923076923,109,185,0.5891891891891892,stale_old_evaluator,regraded,comet_results/slides_51_results.json
+comet,Comet,comet,comet,Slides-51,slides,slides_51,5,CP2,Logo,0,20,0.0,109,185,0.5891891891891892,stale_old_evaluator,regraded,comet_results/slides_51_results.json
+comet,Comet,comet,comet,Slides-51,slides,slides_51,5,CP3,Central Body — Topic Background,15,30,0.5,109,185,0.5891891891891892,stale_old_evaluator,regraded,comet_results/slides_51_results.json
+comet,Comet,comet,comet,Slides-51,slides,slides_51,5,CP4,Right Sidebar — Speaker Bio,30,30,1.0,109,185,0.5891891891891892,stale_old_evaluator,regraded,comet_results/slides_51_results.json
+comet,Comet,comet,comet,Slides-51,slides,slides_51,5,CP5,Footer,10,15,0.6666666666666666,109,185,0.5891891891891892,stale_old_evaluator,regraded,comet_results/slides_51_results.json
+comet,Comet,comet,comet,Slides-51,slides,slides_51,5,CP6,Citations & Speaker Notes,0,15,0.0,109,185,0.5891891891891892,stale_old_evaluator,regraded,comet_results/slides_51_results.json
+comet,Comet,comet,comet,Slides-51,slides,slides_51,5,CP7,Overall Structure,9,10,0.9,109,185,0.5891891891891892,stale_old_evaluator,regraded,comet_results/slides_51_results.json

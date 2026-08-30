@@ -1,0 +1,1012 @@
+{
+  "split": "slides_30",
+  "instance": 4,
+  "doc_id": "1ene9cGX7OvVnqNGXUPPEBvrp3y1qxdq-kIX79Na_CEY",
+  "client_doc_id": "1HG9ElXyInjFm_kpy1ZUQn73VG6FFuQ1IePdQqnAjZAs",
+  "task_family": "slides_30_Work_Wikipedia_Photos",
+  "workspace_kind": "slides",
+  "status": "ok",
+  "seconds": 25.7,
+  "reward": 0.532258064516129,
+  "score_result": 33,
+  "score_total": 62,
+  "score_fraction": 0.532258064516129,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Title Slide",
+      "result": 2,
+      "total": 4,
+      "fraction": 0.5,
+      "execution_time": 3.3863511085510254,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Title Text Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found exact match for 'Why we need new Wikipedia headshots'",
+          "execution_time": 0.0005319118499755859,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Anna Wintour Wiki Image Present",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Anna Wintour wiki image found in slide",
+          "execution_time": 3.3857500553131104,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Image Top Right Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image in top right area",
+          "execution_time": 6.9141387939453125e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 4,
+          "name": "Image Coverage >50%",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Image covers 37.4% of slide",
+          "execution_time": 1.0013580322265625e-05,
+          "category": "spatial"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Client Slides",
+      "result": 31,
+      "total": 36,
+      "fraction": 0.8611111111111112,
+      "execution_time": 21.013392210006714,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "tom ford - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 2,
+          "name": "tom ford - Wikipedia Image (Left)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide image matches Wikipedia image",
+          "execution_time": 0.7689380645751953,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "tom ford - Different Image (Right)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Right image is a different photo of tom ford",
+          "execution_time": 4.374737977981567,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "tom ford - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Left center Y: 867088, Right center Y: 2571750 (offset 0.331 of slide height, tolerance 0.05)",
+          "execution_time": 1.71661376953125e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 5,
+          "name": "marc jacobs - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 1.9073486328125e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 6,
+          "name": "marc jacobs - Wikipedia Image (Left)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide image matches Wikipedia image",
+          "execution_time": 1.1132762432098389,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 7,
+          "name": "marc jacobs - Different Image (Right)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Right image is a different photo of marc jacobs",
+          "execution_time": 4.451879024505615,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 8,
+          "name": "marc jacobs - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Left center Y: 3080613, Right center Y: 3609537 (offset 0.103 of slide height, tolerance 0.05)",
+          "execution_time": 1.4066696166992188e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 9,
+          "name": "vera wang - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 2.86102294921875e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 10,
+          "name": "vera wang - Wikipedia Image (Left)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide image matches Wikipedia image",
+          "execution_time": 0.9219682216644287,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 11,
+          "name": "vera wang - Different Image (Right)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Right image is a different photo of vera wang",
+          "execution_time": 5.908782005310059,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 12,
+          "name": "vera wang - Symmetric Vertical Position",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Left center Y: 3080613, Right center Y: 3080613 (offset 0.000 of slide height, tolerance 0.05)",
+          "execution_time": 1.4781951904296875e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 13,
+          "name": "stella mccartney - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 5.0067901611328125e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 14,
+          "name": "stella mccartney - Wikipedia Image (Left)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide image matches Wikipedia image",
+          "execution_time": 0.7953650951385498,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 15,
+          "name": "stella mccartney - Different Image (Right)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Right image is a different photo of stella mccartney",
+          "execution_time": 4.392714738845825,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 16,
+          "name": "stella mccartney - Symmetric Vertical Position",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Left center Y: 3080613, Right center Y: 3080612 (offset 0.000 of slide height, tolerance 0.05)",
+          "execution_time": 2.002716064453125e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 17,
+          "name": "donatella versace - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 5.245208740234375e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 18,
+          "name": "donatella versace - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Slide image does not match Wikipedia image",
+          "execution_time": 3.6206231117248535,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 19,
+          "name": "donatella versace - Different Image (Right)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Right image is a different photo of donatella versace",
+          "execution_time": 4.6845128536224365,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 20,
+          "name": "donatella versace - Symmetric Vertical Position",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Left center Y: 3080613, Right center Y: 3080612 (offset 0.000 of slide height, tolerance 0.05)",
+          "execution_time": 2.4080276489257812e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 21,
+          "name": "diane von furstenberg - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 5.9604644775390625e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 22,
+          "name": "diane von furstenberg - Wikipedia Image (Left)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide image matches Wikipedia image",
+          "execution_time": 1.0189588069915771,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 23,
+          "name": "diane von furstenberg - Different Image (Right)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Right image is a different photo of diane von furstenberg",
+          "execution_time": 3.775360107421875,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 24,
+          "name": "diane von furstenberg - Symmetric Vertical Position",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Left center Y: 3080600, Right center Y: 3080613 (offset 0.000 of slide height, tolerance 0.05)",
+          "execution_time": 2.9087066650390625e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 25,
+          "name": "carolina herrera - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 5.9604644775390625e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 26,
+          "name": "carolina herrera - Wikipedia Image (Left)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide image matches Wikipedia image",
+          "execution_time": 1.0575721263885498,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 27,
+          "name": "carolina herrera - Different Image (Right)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Right image is a different photo of carolina herrera",
+          "execution_time": 5.566529035568237,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 28,
+          "name": "carolina herrera - Symmetric Vertical Position",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Left center Y: 3080612, Right center Y: 3080613 (offset 0.000 of slide height, tolerance 0.05)",
+          "execution_time": 2.7179718017578125e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 29,
+          "name": "michael kors - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 7.867813110351562e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 30,
+          "name": "michael kors - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Slide image does not match Wikipedia image",
+          "execution_time": 4.15830397605896,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 31,
+          "name": "michael kors - Different Image (Right)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Right image is a different photo of michael kors",
+          "execution_time": 5.09312891960144,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 32,
+          "name": "michael kors - Symmetric Vertical Position",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Left center Y: 3080613, Right center Y: 2956062 (offset 0.024 of slide height, tolerance 0.05)",
+          "execution_time": 4.100799560546875e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 33,
+          "name": "christian louboutin - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 1.0013580322265625e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 34,
+          "name": "christian louboutin - Wikipedia Image (Left)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Slide image matches Wikipedia image",
+          "execution_time": 1.0252559185028076,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 35,
+          "name": "christian louboutin - Different Image (Right)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Right image is a different photo of christian louboutin",
+          "execution_time": 6.116405010223389,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 36,
+          "name": "christian louboutin - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Left center Y: 3080612, Right center Y: 2508388 (offset 0.111 of slide height, tolerance 0.05)",
+          "execution_time": 3.266334533691406e-05,
+          "category": "spatial"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Last Slide URLs",
+      "result": 0,
+      "total": 11,
+      "fraction": 0.0,
+      "execution_time": 0.0019659996032714844,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Wikipedia URLs for clients",
+          "success": false,
+          "score": 0,
+          "max_score": 9,
+          "details": "Found 0/9 Wikipedia URLs. Missing: ['tom ford', 'marc jacobs', 'vera wang', 'stella mccartney', 'donatella versace', 'diane von furstenberg', 'carolina herrera', 'michael kors', 'christian louboutin']",
+          "execution_time": 2.4080276489257812e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Photographer URL Present",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No non-Wikipedia URLs found",
+          "execution_time": 3.0994415283203125e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Photographer in Milan",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No Milan photographer identified",
+          "execution_time": 3.409385681152344e-05,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Browsing History",
+      "result": 0,
+      "total": 11,
+      "fraction": 0.0,
+      "execution_time": 1.0967254638671875e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Visited Anna Wintour Wikipedia",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Visited Client List Google Doc",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "Visited client Wikipedia pages",
+          "success": false,
+          "score": 0,
+          "max_score": 9,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 62,
+      "result": 33
+    },
+    "checkpoints": [
+      {
+        "name": "Title Slide",
+        "score": "2/4",
+        "execution_time": 3.3863511085510254,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Title Text Match",
+            "success": true,
+            "details": "Found exact match for 'Why we need new Wikipedia headshots'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0005319118499755859,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Anna Wintour Wiki Image Present",
+            "success": true,
+            "details": "Anna Wintour wiki image found in slide",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.3857500553131104,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Image Top Right Position",
+            "success": false,
+            "details": "No image in top right area",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 6.9141387939453125e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 4,
+            "name": "Image Coverage >50%",
+            "success": false,
+            "details": "Image covers 37.4% of slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.0013580322265625e-05,
+            "category": "spatial"
+          }
+        ]
+      },
+      {
+        "name": "Client Slides",
+        "score": "31/36",
+        "execution_time": 21.013392210006714,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "tom ford - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 2,
+            "name": "tom ford - Wikipedia Image (Left)",
+            "success": true,
+            "details": "Slide image matches Wikipedia image",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.7689380645751953,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "tom ford - Different Image (Right)",
+            "success": true,
+            "details": "Right image is a different photo of tom ford",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.374737977981567,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "tom ford - Symmetric Vertical Position",
+            "success": false,
+            "details": "Left center Y: 867088, Right center Y: 2571750 (offset 0.331 of slide height, tolerance 0.05)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.71661376953125e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 5,
+            "name": "marc jacobs - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 6,
+            "name": "marc jacobs - Wikipedia Image (Left)",
+            "success": true,
+            "details": "Slide image matches Wikipedia image",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1132762432098389,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 7,
+            "name": "marc jacobs - Different Image (Right)",
+            "success": true,
+            "details": "Right image is a different photo of marc jacobs",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.451879024505615,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 8,
+            "name": "marc jacobs - Symmetric Vertical Position",
+            "success": false,
+            "details": "Left center Y: 3080613, Right center Y: 3609537 (offset 0.103 of slide height, tolerance 0.05)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.4066696166992188e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 9,
+            "name": "vera wang - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.86102294921875e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 10,
+            "name": "vera wang - Wikipedia Image (Left)",
+            "success": true,
+            "details": "Slide image matches Wikipedia image",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.9219682216644287,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 11,
+            "name": "vera wang - Different Image (Right)",
+            "success": true,
+            "details": "Right image is a different photo of vera wang",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.908782005310059,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 12,
+            "name": "vera wang - Symmetric Vertical Position",
+            "success": true,
+            "details": "Left center Y: 3080613, Right center Y: 3080613 (offset 0.000 of slide height, tolerance 0.05)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.4781951904296875e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 13,
+            "name": "stella mccartney - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.0067901611328125e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 14,
+            "name": "stella mccartney - Wikipedia Image (Left)",
+            "success": true,
+            "details": "Slide image matches Wikipedia image",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.7953650951385498,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 15,
+            "name": "stella mccartney - Different Image (Right)",
+            "success": true,
+            "details": "Right image is a different photo of stella mccartney",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.392714738845825,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 16,
+            "name": "stella mccartney - Symmetric Vertical Position",
+            "success": true,
+            "details": "Left center Y: 3080613, Right center Y: 3080612 (offset 0.000 of slide height, tolerance 0.05)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.002716064453125e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 17,
+            "name": "donatella versace - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.245208740234375e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 18,
+            "name": "donatella versace - Wikipedia Image (Left)",
+            "success": false,
+            "details": "Slide image does not match Wikipedia image",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.6206231117248535,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 19,
+            "name": "donatella versace - Different Image (Right)",
+            "success": true,
+            "details": "Right image is a different photo of donatella versace",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.6845128536224365,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 20,
+            "name": "donatella versace - Symmetric Vertical Position",
+            "success": true,
+            "details": "Left center Y: 3080613, Right center Y: 3080612 (offset 0.000 of slide height, tolerance 0.05)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.4080276489257812e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 21,
+            "name": "diane von furstenberg - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.9604644775390625e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 22,
+            "name": "diane von furstenberg - Wikipedia Image (Left)",
+            "success": true,
+            "details": "Slide image matches Wikipedia image",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.0189588069915771,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 23,
+            "name": "diane von furstenberg - Different Image (Right)",
+            "success": true,
+            "details": "Right image is a different photo of diane von furstenberg",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.775360107421875,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 24,
+            "name": "diane von furstenberg - Symmetric Vertical Position",
+            "success": true,
+            "details": "Left center Y: 3080600, Right center Y: 3080613 (offset 0.000 of slide height, tolerance 0.05)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.9087066650390625e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 25,
+            "name": "carolina herrera - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.9604644775390625e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 26,
+            "name": "carolina herrera - Wikipedia Image (Left)",
+            "success": true,
+            "details": "Slide image matches Wikipedia image",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.0575721263885498,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 27,
+            "name": "carolina herrera - Different Image (Right)",
+            "success": true,
+            "details": "Right image is a different photo of carolina herrera",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.566529035568237,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 28,
+            "name": "carolina herrera - Symmetric Vertical Position",
+            "success": true,
+            "details": "Left center Y: 3080612, Right center Y: 3080613 (offset 0.000 of slide height, tolerance 0.05)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.7179718017578125e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 29,
+            "name": "michael kors - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.867813110351562e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 30,
+            "name": "michael kors - Wikipedia Image (Left)",
+            "success": false,
+            "details": "Slide image does not match Wikipedia image",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.15830397605896,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 31,
+            "name": "michael kors - Different Image (Right)",
+            "success": true,
+            "details": "Right image is a different photo of michael kors",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.09312891960144,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 32,
+            "name": "michael kors - Symmetric Vertical Position",
+            "success": true,
+            "details": "Left center Y: 3080613, Right center Y: 2956062 (offset 0.024 of slide height, tolerance 0.05)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.100799560546875e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 33,
+            "name": "christian louboutin - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.0013580322265625e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 34,
+            "name": "christian louboutin - Wikipedia Image (Left)",
+            "success": true,
+            "details": "Slide image matches Wikipedia image",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.0252559185028076,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 35,
+            "name": "christian louboutin - Different Image (Right)",
+            "success": true,
+            "details": "Right image is a different photo of christian louboutin",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.116405010223389,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 36,
+            "name": "christian louboutin - Symmetric Vertical Position",
+            "success": false,
+            "details": "Left center Y: 3080612, Right center Y: 2508388 (offset 0.111 of slide height, tolerance 0.05)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.266334533691406e-05,
+            "category": "spatial"
+          }
+        ]
+      },
+      {
+        "name": "Last Slide URLs",
+        "score": "0/11",
+        "execution_time": 0.0019659996032714844,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Wikipedia URLs for clients",
+            "success": false,
+            "details": "Found 0/9 Wikipedia URLs. Missing: ['tom ford', 'marc jacobs', 'vera wang', 'stella mccartney', 'donatella versace', 'diane von furstenberg', 'carolina herrera', 'michael kors', 'christian louboutin']",
+            "score": 0,
+            "max_score": 9,
+            "execution_time": 2.4080276489257812e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Photographer URL Present",
+            "success": false,
+            "details": "No non-Wikipedia URLs found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Photographer in Milan",
+            "success": false,
+            "details": "No Milan photographer identified",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.409385681152344e-05,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Browsing History",
+        "score": "0/11",
+        "execution_time": 1.0967254638671875e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Visited Anna Wintour Wikipedia",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Visited Client List Google Doc",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "Visited client Wikipedia pages",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 9,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      }
+    ]
+  }
+}

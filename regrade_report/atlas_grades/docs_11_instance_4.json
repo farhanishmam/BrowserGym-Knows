@@ -1,0 +1,1111 @@
+{
+  "split": "docs_11",
+  "instance": 4,
+  "doc_id": "1JF5LoIZd6puTUAB3QMieiiecB6WFUm-U547iV4-kIE4",
+  "task_family": "docs_11_personal_recipe_ocr",
+  "workspace_kind": "docs",
+  "status": "ok",
+  "seconds": 3.0,
+  "reward": 0.0,
+  "score_result": 0,
+  "score_total": 53,
+  "score_fraction": 0.0,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Original Recipe Page",
+      "result": 0,
+      "total": 10,
+      "fraction": 0.0,
+      "execution_time": null,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Title Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Ingredients Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "Preparation Steps Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "Tips Relevance",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 5,
+          "name": "Tips URLs Valid",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 6,
+          "name": "Tips Are Direct Quotes",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 7,
+          "name": "Image from Original",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 8,
+          "name": "Image Properly Cropped",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 9,
+          "name": "Image Shows Recipe Text",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 10,
+          "name": "Info Modified from Defaults",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Additional Recipe Pages Formatting",
+      "result": 0,
+      "total": 24,
+      "fraction": 0.0,
+      "execution_time": null,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Recipe 2 - Title Theme",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Recipe 2 - Source URL",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "Recipe 2 - Format Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "Recipe 2 - Ingredients Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 5,
+          "name": "Recipe 2 - Preparation Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 6,
+          "name": "Recipe 2 - Tips Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 7,
+          "name": "Recipe 2 - Info Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 8,
+          "name": "Recipe 2 - Visual Distinction",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 9,
+          "name": "Recipe 3 - Title Theme",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 10,
+          "name": "Recipe 3 - Source URL",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 11,
+          "name": "Recipe 3 - Format Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 12,
+          "name": "Recipe 3 - Ingredients Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 13,
+          "name": "Recipe 3 - Preparation Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 14,
+          "name": "Recipe 3 - Tips Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 15,
+          "name": "Recipe 3 - Info Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 16,
+          "name": "Recipe 3 - Visual Distinction",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 17,
+          "name": "Recipe 4 - Title Theme",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 18,
+          "name": "Recipe 4 - Source URL",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 19,
+          "name": "Recipe 4 - Format Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 20,
+          "name": "Recipe 4 - Ingredients Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 21,
+          "name": "Recipe 4 - Preparation Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 22,
+          "name": "Recipe 4 - Tips Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 23,
+          "name": "Recipe 4 - Info Modified",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 24,
+          "name": "Recipe 4 - Visual Distinction",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Additional Recipe Pages Content",
+      "result": 0,
+      "total": 15,
+      "fraction": 0.0,
+      "execution_time": null,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Recipe 2 - Photo from Source",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Recipe 2 - Ingredients Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "Recipe 2 - Preparation Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "Recipe 2 - Tips Direct Quotes",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 5,
+          "name": "Recipe 2 - Info Relevant",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 6,
+          "name": "Recipe 3 - Photo from Source",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 7,
+          "name": "Recipe 3 - Ingredients Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 8,
+          "name": "Recipe 3 - Preparation Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 9,
+          "name": "Recipe 3 - Tips Direct Quotes",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 10,
+          "name": "Recipe 3 - Info Relevant",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 11,
+          "name": "Recipe 4 - Photo from Source",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 12,
+          "name": "Recipe 4 - Ingredients Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 13,
+          "name": "Recipe 4 - Preparation Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 14,
+          "name": "Recipe 4 - Tips Direct Quotes",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 15,
+          "name": "Recipe 4 - Info Relevant",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Websites Visited Check",
+      "result": 0,
+      "total": 4,
+      "fraction": 0.0,
+      "execution_time": null,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Tips Source Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Additional Recipe Sources Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 3,
+          "details": "No valid recipes found in document \u2014 template may not have been used",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 53,
+      "result": 0
+    },
+    "checkpoints": [
+      {
+        "name": "Original Recipe Page",
+        "score": "0/10",
+        "execution_time": null,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Title Match",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Ingredients Match",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "Preparation Steps Match",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "Tips Relevance",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 5,
+            "name": "Tips URLs Valid",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 6,
+            "name": "Tips Are Direct Quotes",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 7,
+            "name": "Image from Original",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 8,
+            "name": "Image Properly Cropped",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 9,
+            "name": "Image Shows Recipe Text",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 10,
+            "name": "Info Modified from Defaults",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Additional Recipe Pages Formatting",
+        "score": "0/24",
+        "execution_time": null,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Recipe 2 - Title Theme",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Recipe 2 - Source URL",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "Recipe 2 - Format Match",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "Recipe 2 - Ingredients Modified",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 5,
+            "name": "Recipe 2 - Preparation Modified",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 6,
+            "name": "Recipe 2 - Tips Modified",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 7,
+            "name": "Recipe 2 - Info Modified",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 8,
+            "name": "Recipe 2 - Visual Distinction",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 9,
+            "name": "Recipe 3 - Title Theme",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 10,
+            "name": "Recipe 3 - Source URL",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 11,
+            "name": "Recipe 3 - Format Match",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 12,
+            "name": "Recipe 3 - Ingredients Modified",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 13,
+            "name": "Recipe 3 - Preparation Modified",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 14,
+            "name": "Recipe 3 - Tips Modified",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 15,
+            "name": "Recipe 3 - Info Modified",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 16,
+            "name": "Recipe 3 - Visual Distinction",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 17,
+            "name": "Recipe 4 - Title Theme",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 18,
+            "name": "Recipe 4 - Source URL",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 19,
+            "name": "Recipe 4 - Format Match",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 20,
+            "name": "Recipe 4 - Ingredients Modified",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 21,
+            "name": "Recipe 4 - Preparation Modified",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 22,
+            "name": "Recipe 4 - Tips Modified",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 23,
+            "name": "Recipe 4 - Info Modified",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 24,
+            "name": "Recipe 4 - Visual Distinction",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Additional Recipe Pages Content",
+        "score": "0/15",
+        "execution_time": null,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Recipe 2 - Photo from Source",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Recipe 2 - Ingredients Match",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "Recipe 2 - Preparation Match",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "Recipe 2 - Tips Direct Quotes",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 5,
+            "name": "Recipe 2 - Info Relevant",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 6,
+            "name": "Recipe 3 - Photo from Source",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 7,
+            "name": "Recipe 3 - Ingredients Match",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 8,
+            "name": "Recipe 3 - Preparation Match",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 9,
+            "name": "Recipe 3 - Tips Direct Quotes",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 10,
+            "name": "Recipe 3 - Info Relevant",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 11,
+            "name": "Recipe 4 - Photo from Source",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 12,
+            "name": "Recipe 4 - Ingredients Match",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 13,
+            "name": "Recipe 4 - Preparation Match",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 14,
+            "name": "Recipe 4 - Tips Direct Quotes",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 15,
+            "name": "Recipe 4 - Info Relevant",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Websites Visited Check",
+        "score": "0/4",
+        "execution_time": null,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Tips Source Visited",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Additional Recipe Sources Visited",
+            "success": false,
+            "details": "No valid recipes found in document \u2014 template may not have been used",
+            "score": 0,
+            "max_score": 3,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      }
+    ]
+  }
+}

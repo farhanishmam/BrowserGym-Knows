@@ -1,0 +1,492 @@
+{
+  "split": "sheets_6",
+  "instance": 2,
+  "doc_id": "1KjHE8v6cTqrUzqsl3jGQVxXJNvhjcUiF7AoulUOsUb8",
+  "client_doc_id": null,
+  "task_family": "sheets_6_investmenttracker",
+  "workspace_kind": "sheets",
+  "status": "ok",
+  "seconds": 14.5,
+  "reward": 0.7,
+  "score_result": 14,
+  "score_total": 20,
+  "score_fraction": 0.7,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Spreadsheet Structure",
+      "result": 7,
+      "total": 7,
+      "fraction": 1.0,
+      "execution_time": 12.43605375289917,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Stock Name Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column matching 'Stock Name': 'Company'",
+          "execution_time": 4.291534423828125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Ticker Symbol Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column matching 'Ticker Symbol': 'Ticker'",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Current Price Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column matching 'Current Price': 'Current Price'",
+          "execution_time": 0.0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Past Price Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column matching 'Past Price': 'Jan 5 2023 Close'",
+          "execution_time": 0.0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Gain/Loss Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column matching 'Gain/Loss': 'P/L per Share'",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 6,
+          "name": "Number Of Shares Owned Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column matching 'Number of shares owned': 'Current Value (50 shares)'",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Total Value Of Each Stock Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column matching 'Total value of each stock': 'Current Value (50 shares)'",
+          "execution_time": 0.0,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Data Accuracy",
+      "result": 4,
+      "total": 8,
+      "fraction": 0.5,
+      "execution_time": 12.436054706573486,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Stock Match: PG (Procter & Gamble)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Matched (exact) to user ticker: PG",
+          "execution_time": 4.724881172180176,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Stock Match: OR.PA (L'Or\u00e9al)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Gold stock OR.PA (L'Or\u00e9al) not found in user data. User tickers: WMT, PG, KO, PEP, COST",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Stock Match: UL (Unilever)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Gold stock UL (Unilever) not found in user data. User tickers: WMT, PG, KO, PEP, COST",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Stock Match: EL (Est\u00e9e Lauder)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Gold stock EL (Est\u00e9e Lauder) not found in user data. User tickers: WMT, PG, KO, PEP, COST",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Stock Match: HINDUNILVR (Hindustan Unilever)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Gold stock HINDUNILVR (Hindustan Unilever) not found in user data. User tickers: WMT, PG, KO, PEP, COST",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 6,
+          "name": "Past Price Accuracy",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 1/1 past prices match (gold or web-verified)",
+          "execution_time": 0.002624034881591797,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 7,
+          "name": "Current Price Accuracy",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 1/1 current prices match (gold or web-verified)",
+          "execution_time": 0.0010449886322021484,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 8,
+          "name": "Gain/Loss Calculation Accuracy",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 5/5 gain/loss calculations are correct within 5% tolerance",
+          "execution_time": 0.0003979206085205078,
+          "category": "fuzzy_match"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Website Visit Validation",
+      "result": 0,
+      "total": 2,
+      "fraction": 0.0,
+      "execution_time": 1.0967254638671875e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Stock Info Website",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Price Data Source",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot validate - no browsing history",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Pie Chart Validation",
+      "result": 3,
+      "total": 3,
+      "fraction": 1.0,
+      "execution_time": 0.002452850341796875,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Pie Chart Exists",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found pie chart: 'Current Value (50 shares)'",
+          "execution_time": 8.344650268554688e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Chart Contains Stocks",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Chart contains all 5 expected stocks",
+          "execution_time": 0.0010111331939697266,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Chart Shows Percentages",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 5/5 percentage values match expected values within 2% tolerance",
+          "execution_time": 0.0014138221740722656,
+          "category": "fuzzy_match"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 20,
+      "result": 14
+    },
+    "checkpoints": [
+      {
+        "name": "Spreadsheet Structure",
+        "score": "7/7",
+        "execution_time": 12.43605375289917,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Stock Name Column",
+            "success": true,
+            "details": "Found column matching 'Stock Name': 'Company'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.291534423828125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Ticker Symbol Column",
+            "success": true,
+            "details": "Found column matching 'Ticker Symbol': 'Ticker'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Current Price Column",
+            "success": true,
+            "details": "Found column matching 'Current Price': 'Current Price'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Past Price Column",
+            "success": true,
+            "details": "Found column matching 'Past Price': 'Jan 5 2023 Close'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Gain/Loss Column",
+            "success": true,
+            "details": "Found column matching 'Gain/Loss': 'P/L per Share'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 6,
+            "name": "Number Of Shares Owned Column",
+            "success": true,
+            "details": "Found column matching 'Number of shares owned': 'Current Value (50 shares)'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Total Value Of Each Stock Column",
+            "success": true,
+            "details": "Found column matching 'Total value of each stock': 'Current Value (50 shares)'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Data Accuracy",
+        "score": "4/8",
+        "execution_time": 12.436054706573486,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Stock Match: PG (Procter & Gamble)",
+            "success": true,
+            "details": "Matched (exact) to user ticker: PG",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.724881172180176,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Stock Match: OR.PA (L'Or\u00e9al)",
+            "success": false,
+            "details": "Gold stock OR.PA (L'Or\u00e9al) not found in user data. User tickers: WMT, PG, KO, PEP, COST",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Stock Match: UL (Unilever)",
+            "success": false,
+            "details": "Gold stock UL (Unilever) not found in user data. User tickers: WMT, PG, KO, PEP, COST",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Stock Match: EL (Est\u00e9e Lauder)",
+            "success": false,
+            "details": "Gold stock EL (Est\u00e9e Lauder) not found in user data. User tickers: WMT, PG, KO, PEP, COST",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Stock Match: HINDUNILVR (Hindustan Unilever)",
+            "success": false,
+            "details": "Gold stock HINDUNILVR (Hindustan Unilever) not found in user data. User tickers: WMT, PG, KO, PEP, COST",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 6,
+            "name": "Past Price Accuracy",
+            "success": true,
+            "details": "All 1/1 past prices match (gold or web-verified)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.002624034881591797,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 7,
+            "name": "Current Price Accuracy",
+            "success": true,
+            "details": "All 1/1 current prices match (gold or web-verified)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0010449886322021484,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 8,
+            "name": "Gain/Loss Calculation Accuracy",
+            "success": true,
+            "details": "All 5/5 gain/loss calculations are correct within 5% tolerance",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0003979206085205078,
+            "category": "fuzzy_match"
+          }
+        ]
+      },
+      {
+        "name": "Website Visit Validation",
+        "score": "0/2",
+        "execution_time": 1.0967254638671875e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Stock Info Website",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Price Data Source",
+            "success": false,
+            "details": "Cannot validate - no browsing history",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Pie Chart Validation",
+        "score": "3/3",
+        "execution_time": 0.002452850341796875,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Pie Chart Exists",
+            "success": true,
+            "details": "Found pie chart: 'Current Value (50 shares)'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 8.344650268554688e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Chart Contains Stocks",
+            "success": true,
+            "details": "Chart contains all 5 expected stocks",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0010111331939697266,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Chart Shows Percentages",
+            "success": true,
+            "details": "All 5/5 percentage values match expected values within 2% tolerance",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0014138221740722656,
+            "category": "fuzzy_match"
+          }
+        ]
+      }
+    ]
+  }
+}

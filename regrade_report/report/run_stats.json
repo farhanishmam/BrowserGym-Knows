@@ -1,0 +1,510 @@
+{
+  "n_manifest": 469,
+  "n_ok": 459,
+  "n_fail": 10,
+  "n_empty": 59,
+  "n_multi": 17,
+  "n_switched": 8,
+  "rollup": [
+    {
+      "obs": "final_axt",
+      "obs_label": "AXT",
+      "model": "gpt",
+      "model_label": "GPT-5.5",
+      "points": 3322,
+      "max": 11225,
+      "pct": 0.29594654788418706,
+      "n_graded": 109,
+      "n_cells": 109,
+      "stale": false,
+      "partial": false
+    },
+    {
+      "obs": "final_axt",
+      "obs_label": "AXT",
+      "model": "deepseek",
+      "model_label": "DeepSeek",
+      "points": 900,
+      "max": 10692,
+      "pct": 0.08417508417508418,
+      "n_graded": 100,
+      "n_cells": 101,
+      "stale": false,
+      "partial": false
+    },
+    {
+      "obs": "final_axt",
+      "obs_label": "AXT",
+      "model": "claude",
+      "model_label": "Opus-4.7",
+      "points": 1624,
+      "max": 8690,
+      "pct": 0.18688147295742233,
+      "n_graded": 92,
+      "n_cells": 94,
+      "stale": false,
+      "partial": false
+    },
+    {
+      "obs": "final_axt_ss",
+      "obs_label": "AXT + SS",
+      "model": "gpt",
+      "model_label": "GPT-5.5",
+      "points": 3922,
+      "max": 9618,
+      "pct": 0.40777708463297985,
+      "n_graded": 100,
+      "n_cells": 102,
+      "stale": false,
+      "partial": false
+    },
+    {
+      "obs": "final_axt_ss",
+      "obs_label": "AXT + SS",
+      "model": "claude",
+      "model_label": "Opus-4.7",
+      "points": 483,
+      "max": 4999,
+      "pct": 0.09661932386477295,
+      "n_graded": 46,
+      "n_cells": 47,
+      "stale": false,
+      "partial": false
+    },
+    {
+      "obs": "comet",
+      "obs_label": "AI Browser",
+      "model": "comet",
+      "model_label": "Comet",
+      "points": 7886,
+      "max": 11713,
+      "pct": 0.6732690173311705,
+      "n_graded": 110,
+      "n_cells": 110,
+      "stale": true,
+      "partial": false
+    },
+    {
+      "obs": "atlas",
+      "obs_label": "AI Browser",
+      "model": "atlas",
+      "model_label": "Atlas",
+      "points": 194,
+      "max": 505,
+      "pct": 0.38415841584158417,
+      "n_graded": 14,
+      "n_cells": 14,
+      "stale": false,
+      "partial": true
+    }
+  ],
+  "family": {
+    "sheets": {
+      "AXT|Opus-4.7": {
+        "points": 323,
+        "max": 4135,
+        "pct": 0.0781136638452237
+      },
+      "AXT|DeepSeek": {
+        "points": 160,
+        "max": 4456,
+        "pct": 0.03590664272890485
+      },
+      "AXT|GPT-5.5": {
+        "points": 1560,
+        "max": 4748,
+        "pct": 0.32855939342881213
+      },
+      "AXT + SS|Opus-4.7": {
+        "points": 258,
+        "max": 3339,
+        "pct": 0.07726864330637916
+      },
+      "AXT + SS|DeepSeek": {
+        "points": 10,
+        "max": 88,
+        "pct": 0.11363636363636363
+      },
+      "AXT + SS|GPT-5.5": {
+        "points": 1456,
+        "max": 3951,
+        "pct": 0.36851430017717035
+      }
+    },
+    "docs": {
+      "AXT|Opus-4.7": {
+        "points": 437,
+        "max": 1410,
+        "pct": 0.3099290780141844
+      },
+      "AXT|DeepSeek": {
+        "points": 198,
+        "max": 2190,
+        "pct": 0.09041095890410959
+      },
+      "AXT|GPT-5.5": {
+        "points": 468,
+        "max": 2227,
+        "pct": 0.21014818140996858
+      },
+      "AXT + SS|Opus-4.7": {
+        "points": 53,
+        "max": 670,
+        "pct": 0.0791044776119403
+      },
+      "AXT + SS|DeepSeek": {
+        "points": 6,
+        "max": 34,
+        "pct": 0.17647058823529413
+      },
+      "AXT + SS|GPT-5.5": {
+        "points": 792,
+        "max": 2027,
+        "pct": 0.3907252096694623
+      },
+      "AI Browser|Atlas": {
+        "points": 194,
+        "max": 505,
+        "pct": 0.38415841584158417
+      }
+    },
+    "slides": {
+      "AXT|Opus-4.7": {
+        "points": 864,
+        "max": 3145,
+        "pct": 0.27472178060413355
+      },
+      "AXT|DeepSeek": {
+        "points": 542,
+        "max": 4046,
+        "pct": 0.13395946613939694
+      },
+      "AXT|GPT-5.5": {
+        "points": 1294,
+        "max": 4250,
+        "pct": 0.3044705882352941
+      },
+      "AXT + SS|Opus-4.7": {
+        "points": 172,
+        "max": 990,
+        "pct": 0.17373737373737375
+      },
+      "AXT + SS|DeepSeek": {
+        "points": 18,
+        "max": 650,
+        "pct": 0.027692307692307693
+      },
+      "AXT + SS|GPT-5.5": {
+        "points": 1674,
+        "max": 3640,
+        "pct": 0.45989010989010987
+      }
+    }
+  },
+  "old_vs_new": {
+    "same": 245,
+    "changed": 181,
+    "newly_graded": 25,
+    "old_pts": 8831,
+    "old_max": 42185,
+    "new_pts": 9948,
+    "new_max": 45236,
+    "old_pct": 0.20933981272964325,
+    "new_pct": 0.21991334335485013
+  },
+  "top_swings": [
+    {
+      "exp": "final_axt/gpt/28_sheets/2026-05-12_10-00-50_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_28_personal_travel_planner.1_28",
+      "old": "20/370",
+      "new": "353/370",
+      "delta": 0.9,
+      "task": "28_sheets",
+      "model": "gpt",
+      "obs": "final_axt",
+      "instance": 1
+    },
+    {
+      "exp": "final_axt_ss/gpt/6_sheets/2026-05-12_06-03-27_GenericAgent-gpt-5.5-2026-04-23_axt_screenshot_on_knows.sheets_6_stock_tracker.5_18",
+      "old": "15/21",
+      "new": "0/1",
+      "delta": -0.7142857142857143,
+      "task": "6_sheets",
+      "model": "gpt",
+      "obs": "final_axt_ss",
+      "instance": 5
+    },
+    {
+      "exp": "final_axt/gpt/6_sheets/2026-05-12_03-37-02_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_6_stock_tracker.3_7",
+      "old": "16/23",
+      "new": "0/1",
+      "delta": -0.6956521739130435,
+      "task": "6_sheets",
+      "model": "gpt",
+      "obs": "final_axt",
+      "instance": 3
+    },
+    {
+      "exp": "final_axt/claude/5_docs/2026-04-27_02-38-03_GenericAgent-claude-opus-4-7_axt_on_knows.docs_5_influential_papers.2_14",
+      "old": "7/37",
+      "new": "31/37",
+      "delta": 0.6486486486486487,
+      "task": "5_docs",
+      "model": "claude",
+      "obs": "final_axt",
+      "instance": 2
+    },
+    {
+      "exp": "final_axt/gpt/38_sheets/2026-05-12_07-36-07_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_38_apartment_finder.5_18",
+      "old": "45/54",
+      "new": "11/54",
+      "delta": -0.6296296296296297,
+      "task": "38_sheets",
+      "model": "gpt",
+      "obs": "final_axt",
+      "instance": 5
+    },
+    {
+      "exp": "final_axt/gpt/20_slides/2026-04-26_01-32-46_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_20_illustrated_book_report.3_7",
+      "old": "0/1",
+      "new": "81/130",
+      "delta": 0.6230769230769231,
+      "task": "20_slides",
+      "model": "gpt",
+      "obs": "final_axt",
+      "instance": 3
+    },
+    {
+      "exp": "final_axt/claude/6_sheets/2026-05-05_21-17-39_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_6_stock_tracker.5_18",
+      "old": "13/21",
+      "new": "0/21",
+      "delta": -0.6190476190476191,
+      "task": "6_sheets",
+      "model": "claude",
+      "obs": "final_axt",
+      "instance": 5
+    },
+    {
+      "exp": "final_axt/claude/6_sheets/2026-05-05_21-55-39_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_6_stock_tracker.1_28",
+      "old": "15/25",
+      "new": "0/25",
+      "delta": -0.6,
+      "task": "6_sheets",
+      "model": "claude",
+      "obs": "final_axt",
+      "instance": 1
+    },
+    {
+      "exp": "final_axt/claude/5_docs/2026-04-27_00-51-38_GenericAgent-claude-opus-4-7_axt_on_knows.docs_5_influential_papers.1_28",
+      "old": "8/37",
+      "new": "30/37",
+      "delta": 0.5945945945945946,
+      "task": "5_docs",
+      "model": "claude",
+      "obs": "final_axt",
+      "instance": 1
+    },
+    {
+      "exp": "final_axt/gpt/55_sheets/2026-05-03_06-39-09_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_55_movie_recommendation.1_28",
+      "old": "42/58",
+      "new": "8/58",
+      "delta": -0.5862068965517242,
+      "task": "55_sheets",
+      "model": "gpt",
+      "obs": "final_axt",
+      "instance": 1
+    },
+    {
+      "exp": "final_axt/claude/6_sheets/2026-05-05_21-17-39_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_6_stock_tracker.4_20",
+      "old": "14/22",
+      "new": "2/22",
+      "delta": -0.5454545454545454,
+      "task": "6_sheets",
+      "model": "claude",
+      "obs": "final_axt",
+      "instance": 4
+    },
+    {
+      "exp": "final_axt/gpt/38_sheets/2026-05-12_07-36-07_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_38_apartment_finder.1_28",
+      "old": "40/54",
+      "new": "13/54",
+      "delta": -0.5,
+      "task": "38_sheets",
+      "model": "gpt",
+      "obs": "final_axt",
+      "instance": 1
+    },
+    {
+      "exp": "final_axt/gpt/38_sheets/2026-05-12_07-36-07_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.sheets_38_apartment_finder.2_14",
+      "old": "29/36",
+      "new": "11/36",
+      "delta": -0.5,
+      "task": "38_sheets",
+      "model": "gpt",
+      "obs": "final_axt",
+      "instance": 2
+    },
+    {
+      "exp": "final_axt_ss/gpt/38_sheets/2026-05-12_01-46-52_GenericAgent-gpt-5.5-2026-04-23_axt_screenshot_on_knows.sheets_38_apartment_finder.2_14",
+      "old": "31/36",
+      "new": "13/36",
+      "delta": -0.5,
+      "task": "38_sheets",
+      "model": "gpt",
+      "obs": "final_axt_ss",
+      "instance": 2
+    }
+  ],
+  "categories": [
+    {
+      "name": "execution_error",
+      "n": 4631,
+      "pct": 0.3141577911946272
+    },
+    {
+      "name": "deterministic",
+      "n": 2578,
+      "pct": 0.1748863713452276
+    },
+    {
+      "name": "dependency_not_evaluated",
+      "n": 2128,
+      "pct": 0.14435927006308935
+    },
+    {
+      "name": "llm_vlm_judgement",
+      "n": 2029,
+      "pct": 0.13764330778101894
+    },
+    {
+      "name": "structural",
+      "n": 1239,
+      "pct": 0.084051285530154
+    },
+    {
+      "name": "fuzzy_match",
+      "n": 960,
+      "pct": 0.06512448273522828
+    },
+    {
+      "name": "spatial",
+      "n": 555,
+      "pct": 0.03765009158130385
+    },
+    {
+      "name": "web_visit",
+      "n": 555,
+      "pct": 0.03765009158130385
+    },
+    {
+      "name": "vacuous_pass",
+      "n": 66,
+      "pct": 0.004477308188046944
+    }
+  ],
+  "err_by_split": [
+    [
+      "11_docs",
+      868
+    ],
+    [
+      "29_slides",
+      749
+    ],
+    [
+      "7_sheets",
+      501
+    ],
+    [
+      "38_sheets",
+      419
+    ],
+    [
+      "25_sheets",
+      388
+    ],
+    [
+      "31_docs",
+      319
+    ],
+    [
+      "2_sheets",
+      309
+    ],
+    [
+      "38_sheets_not_google_table",
+      220
+    ],
+    [
+      "28_sheets",
+      166
+    ],
+    [
+      "55_sheets",
+      148
+    ]
+  ],
+  "total_steps": 14741,
+  "evaluator_commit": "2dc17b2 Split slides_26 'Bullet Points and No Overflow' into two steps (#253) (#258)",
+  "ungradable": [
+    {
+      "exp": "final_axt/claude/10_sheets/2026-05-24_08-41-35_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_10_paper_sorting.2_14",
+      "why": "Re-grade failed: Could not locate a Google Docs id in /Users/farhanishmam/GitHub Projects/BrowserGym-Knows/results/final_axt/claude/10_sheets/2026-05-24_08-41-3"
+    },
+    {
+      "exp": "final_axt/claude/2_sheets/2026-04-29_03-10-35_GenericAgent-claude-opus-4-7_axt_on_knows.sheets_2_personal_recipe.4_20",
+      "why": "Re-grade failed: Could not locate a Google Docs id in /Users/farhanishmam/GitHub Projects/BrowserGym-Knows/results/final_axt/claude/2_sheets/2026-04-29_03-10-35"
+    },
+    {
+      "exp": "final_axt/deepseek/5_docs/2026-05-15_09-38-44_GenericAgent-deepseek-v4-pro_axt_on_knows.docs_5_influential_papers.2_14",
+      "why": "Re-grade failed: Could not locate a Google Docs id in /Users/farhanishmam/GitHub Projects/BrowserGym-Knows/results/final_axt/deepseek/5_docs/2026-05-15_09-38-44"
+    },
+    {
+      "exp": "final_axt_ss/claude/2_sheets/2026-04-29_03-10-35_GenericAgent-claude-opus-4-7_axt_screenshot_on_knows.sheets_2_personal_recipe.4_20",
+      "why": "Re-grade failed: Could not locate a Google Docs id in /Users/farhanishmam/GitHub Projects/BrowserGym-Knows/results/final_axt_ss/claude/2_sheets/2026-04-29_03-10"
+    },
+    {
+      "exp": "final_axt_ss/claude/55_sheets_rerun_movie_recommendation_4_20_2026-05-03_11-00-24_auto_login/2026-05-03_11-00-29_GenericAgent-claude-opus-4-7_axt_screenshot_on_knows.sheets_55_movie_recommendation.4_20",
+      "why": "Re-grade failed: Could not locate a Google Docs id in /Users/farhanishmam/GitHub Projects/BrowserGym-Knows/results/final_axt_ss/claude/55_sheets_rerun_movie_rec"
+    },
+    {
+      "exp": "final_axt_ss/deepseek/1_docs/2026-05-04_10-31-52_GenericAgent-deepseek-v4-pro_axt_screenshot_on_knows.docs_1_formal_letter.1_28",
+      "why": "Re-grade failed: Could not locate a Google Docs id in /Users/farhanishmam/GitHub Projects/BrowserGym-Knows/results/final_axt_ss/deepseek/1_docs/2026-05-04_10-31"
+    },
+    {
+      "exp": "final_axt_ss/deepseek/1_docs/2026-05-04_11-41-03_GenericAgent-deepseek-v4-pro_axt_screenshot_on_knows.docs_1_formal_letter.5_18",
+      "why": "Re-grade failed: Could not locate a Google Docs id in /Users/farhanishmam/GitHub Projects/BrowserGym-Knows/results/final_axt_ss/deepseek/1_docs/2026-05-04_11-41"
+    },
+    {
+      "exp": "final_axt_ss/deepseek/6_sheets/2026-05-04_18-45-24_GenericAgent-deepseek-v4-pro_axt_screenshot_on_knows.sheets_6_stock_tracker.3_7",
+      "why": "Re-grade failed: Could not locate a Google Docs id in /Users/farhanishmam/GitHub Projects/BrowserGym-Knows/results/final_axt_ss/deepseek/6_sheets/2026-05-04_18-"
+    },
+    {
+      "exp": "final_axt_ss/gpt/10_sheets/2026-05-24_06-25-20_GenericAgent-gpt-5.5-2026-04-23_axt_screenshot_on_knows.sheets_10_paper_sorting.4_20",
+      "why": "Re-grade failed: Could not locate a Google Docs id in /Users/farhanishmam/GitHub Projects/BrowserGym-Knows/results/final_axt_ss/gpt/10_sheets/2026-05-24_06-25-2"
+    },
+    {
+      "exp": "final_axt_ss/gpt/38_sheets/2026-05-12_01-46-52_GenericAgent-gpt-5.5-2026-04-23_axt_screenshot_on_knows.sheets_38_apartment_finder.4_20",
+      "why": "Re-grade failed: Could not locate a Google Docs id in /Users/farhanishmam/GitHub Projects/BrowserGym-Knows/results/final_axt_ss/gpt/38_sheets/2026-05-12_01-46-5"
+    },
+    {
+      "exp": "final_axt/gpt/39_slides/2026-05-04_08-15-29_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_39_personal_lookbook_paintcolors.2_14",
+      "why": "Re-grade failed: Could not locate a Google Docs id in /Users/farhanishmam/GitHub Projects/BrowserGym-Knows/results/final_axt/gpt/39_slides/2026-05-04_08-15-29_G"
+    },
+    {
+      "exp": "final_axt/gpt/39_slides/2026-05-04_08-15-29_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_39_personal_lookbook_paintcolors.1_28",
+      "why": "Re-grade failed: Could not locate a Google Docs id in /Users/farhanishmam/GitHub Projects/BrowserGym-Knows/results/final_axt/gpt/39_slides/2026-05-04_08-15-29_G"
+    },
+    {
+      "exp": "final_axt/gpt/39_slides/2026-05-04_08-15-29_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_39_personal_lookbook_paintcolors.3_7",
+      "why": "Re-grade failed: Could not locate a Google Docs id in /Users/farhanishmam/GitHub Projects/BrowserGym-Knows/results/final_axt/gpt/39_slides/2026-05-04_08-15-29_G"
+    },
+    {
+      "exp": "final_axt/gpt/39_slides/2026-05-04_08-15-29_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_39_personal_lookbook_paintcolors.4_20",
+      "why": "Re-grade failed: Could not locate a Google Docs id in /Users/farhanishmam/GitHub Projects/BrowserGym-Knows/results/final_axt/gpt/39_slides/2026-05-04_08-15-29_G"
+    },
+    {
+      "exp": "final_axt/gpt/39_slides/2026-05-04_08-15-29_GenericAgent-gpt-5.5-2026-04-23_axt_on_knows.slides_39_personal_lookbook_paintcolors.5_18",
+      "why": "Re-grade failed: Could not locate a Google Docs id in /Users/farhanishmam/GitHub Projects/BrowserGym-Knows/results/final_axt/gpt/39_slides/2026-05-04_08-15-29_G"
+    }
+  ]
+}

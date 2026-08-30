@@ -1,0 +1,729 @@
+{
+  "split": "sheets_7",
+  "instance": 1,
+  "doc_id": "1jgS5ykucL3pKphni-J8t87ZzaA5Gz1YXzGaHQa8HlVc",
+  "client_doc_id": null,
+  "task_family": "sheets_7_running_analysis",
+  "workspace_kind": "sheets",
+  "status": "ok",
+  "seconds": 13.5,
+  "reward": 0.05172413793103448,
+  "score_result": 3,
+  "score_total": 58,
+  "score_fraction": 0.05172413793103448,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Data Table Structure",
+      "result": 3,
+      "total": 4,
+      "fraction": 0.75,
+      "execution_time": 11.69788908958435,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Activity Date Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column: 'Date'",
+          "execution_time": 3.899078687032064,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Distance Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column: 'Distance (miles)'",
+          "execution_time": 3.899078687032064,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Average Running Speed Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column: 'Avg speed (m/s)'",
+          "execution_time": 3.899078687032064,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Content Visibility",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Truncated cells: Row 1, Col 6: 'Cumulative distance (miles)...'",
+          "execution_time": 0.0006058216094970703,
+          "category": "spatial"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Data Table Content Accuracy",
+      "result": 0,
+      "total": 30,
+      "fraction": 0.0,
+      "execution_time": 0.024990081787109375,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Date Match",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/109 dates match (0%), 0/10 pts",
+          "execution_time": 0.004335721333821614,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Distance Match",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/109 distances match (0%), 0/10 pts",
+          "execution_time": 0.004335721333821614,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Speed Match",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/109 speeds match (0%), 0/10 pts",
+          "execution_time": 0.004335721333821614,
+          "category": "fuzzy_match"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Speed Over Time Plot",
+      "result": 0,
+      "total": 13,
+      "fraction": 0.0,
+      "execution_time": 3.981590270996094e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Step 1",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not identify speed chart by title, axis labels, or series data",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 2,
+          "name": "Step 2",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not identify speed chart by title, axis labels, or series data",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 3,
+          "name": "Step 3",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not identify speed chart by title, axis labels, or series data",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 4,
+          "name": "Step 4",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not identify speed chart by title, axis labels, or series data",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 5,
+          "name": "Step 5",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not identify speed chart by title, axis labels, or series data",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 6,
+          "name": "Step 6",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not identify speed chart by title, axis labels, or series data",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 7,
+          "name": "Step 7",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not identify speed chart by title, axis labels, or series data",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 8,
+          "name": "Step 8",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not identify speed chart by title, axis labels, or series data",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 9,
+          "name": "Step 9",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not identify speed chart by title, axis labels, or series data",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 10,
+          "name": "Step 10",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not identify speed chart by title, axis labels, or series data",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 11,
+          "name": "Step 11",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not identify speed chart by title, axis labels, or series data",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 12,
+          "name": "Step 12",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not identify speed chart by title, axis labels, or series data",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 13,
+          "name": "Step 13",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not identify speed chart by title, axis labels, or series data",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Cumulative Distance Plot",
+      "result": 0,
+      "total": 7,
+      "fraction": 0.0,
+      "execution_time": 1.0967254638671875e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Step 1",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not identify cumulative distance chart by title or axis labels",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 2,
+          "name": "Step 2",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not identify cumulative distance chart by title or axis labels",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 3,
+          "name": "Step 3",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not identify cumulative distance chart by title or axis labels",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 4,
+          "name": "Step 4",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not identify cumulative distance chart by title or axis labels",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 5,
+          "name": "Step 5",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not identify cumulative distance chart by title or axis labels",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 6,
+          "name": "Step 6",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not identify cumulative distance chart by title or axis labels",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 7,
+          "name": "Step 7",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not identify cumulative distance chart by title or axis labels",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Website Visit Validation",
+      "result": 0,
+      "total": 4,
+      "fraction": 0.0,
+      "execution_time": 5.0067901611328125e-06,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Male 5K URL Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Kipchoge URL Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "Male 5K Content Valid",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "Kipchoge Content Valid",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 58,
+      "result": 3
+    },
+    "checkpoints": [
+      {
+        "name": "Data Table Structure",
+        "score": "3/4",
+        "execution_time": 11.69788908958435,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Activity Date Column",
+            "success": true,
+            "details": "Found column: 'Date'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.899078687032064,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Distance Column",
+            "success": true,
+            "details": "Found column: 'Distance (miles)'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.899078687032064,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Average Running Speed Column",
+            "success": true,
+            "details": "Found column: 'Avg speed (m/s)'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.899078687032064,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Content Visibility",
+            "success": false,
+            "details": "Truncated cells: Row 1, Col 6: 'Cumulative distance (miles)...'",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0006058216094970703,
+            "category": "spatial"
+          }
+        ]
+      },
+      {
+        "name": "Data Table Content Accuracy",
+        "score": "0/30",
+        "execution_time": 0.024990081787109375,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Date Match",
+            "success": false,
+            "details": "0/109 dates match (0%), 0/10 pts",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.004335721333821614,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Distance Match",
+            "success": false,
+            "details": "0/109 distances match (0%), 0/10 pts",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.004335721333821614,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Speed Match",
+            "success": false,
+            "details": "0/109 speeds match (0%), 0/10 pts",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.004335721333821614,
+            "category": "fuzzy_match"
+          }
+        ]
+      },
+      {
+        "name": "Speed Over Time Plot",
+        "score": "0/13",
+        "execution_time": 3.981590270996094e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Step 1",
+            "success": false,
+            "details": "Could not identify speed chart by title, axis labels, or series data",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 2,
+            "name": "Step 2",
+            "success": false,
+            "details": "Could not identify speed chart by title, axis labels, or series data",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 3,
+            "name": "Step 3",
+            "success": false,
+            "details": "Could not identify speed chart by title, axis labels, or series data",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 4,
+            "name": "Step 4",
+            "success": false,
+            "details": "Could not identify speed chart by title, axis labels, or series data",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 5,
+            "name": "Step 5",
+            "success": false,
+            "details": "Could not identify speed chart by title, axis labels, or series data",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 6,
+            "name": "Step 6",
+            "success": false,
+            "details": "Could not identify speed chart by title, axis labels, or series data",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 7,
+            "name": "Step 7",
+            "success": false,
+            "details": "Could not identify speed chart by title, axis labels, or series data",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 8,
+            "name": "Step 8",
+            "success": false,
+            "details": "Could not identify speed chart by title, axis labels, or series data",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 9,
+            "name": "Step 9",
+            "success": false,
+            "details": "Could not identify speed chart by title, axis labels, or series data",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 10,
+            "name": "Step 10",
+            "success": false,
+            "details": "Could not identify speed chart by title, axis labels, or series data",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 11,
+            "name": "Step 11",
+            "success": false,
+            "details": "Could not identify speed chart by title, axis labels, or series data",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 12,
+            "name": "Step 12",
+            "success": false,
+            "details": "Could not identify speed chart by title, axis labels, or series data",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 13,
+            "name": "Step 13",
+            "success": false,
+            "details": "Could not identify speed chart by title, axis labels, or series data",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Cumulative Distance Plot",
+        "score": "0/7",
+        "execution_time": 1.0967254638671875e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Step 1",
+            "success": false,
+            "details": "Could not identify cumulative distance chart by title or axis labels",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 2,
+            "name": "Step 2",
+            "success": false,
+            "details": "Could not identify cumulative distance chart by title or axis labels",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 3,
+            "name": "Step 3",
+            "success": false,
+            "details": "Could not identify cumulative distance chart by title or axis labels",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 4,
+            "name": "Step 4",
+            "success": false,
+            "details": "Could not identify cumulative distance chart by title or axis labels",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 5,
+            "name": "Step 5",
+            "success": false,
+            "details": "Could not identify cumulative distance chart by title or axis labels",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 6,
+            "name": "Step 6",
+            "success": false,
+            "details": "Could not identify cumulative distance chart by title or axis labels",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 7,
+            "name": "Step 7",
+            "success": false,
+            "details": "Could not identify cumulative distance chart by title or axis labels",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Website Visit Validation",
+        "score": "0/4",
+        "execution_time": 5.0067901611328125e-06,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Male 5K URL Visited",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Kipchoge URL Visited",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "Male 5K Content Valid",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "Kipchoge Content Valid",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      }
+    ]
+  }
+}

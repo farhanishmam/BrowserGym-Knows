@@ -1,0 +1,355 @@
+{
+  "split": "sheets_55",
+  "instance": 2,
+  "doc_id": "1Mi0BU5LMUj84CrzJJgeZg-0HedCzv1TMKi0sNCSCtLg",
+  "client_doc_id": null,
+  "task_family": "sheets_55_Movie_Recommendation",
+  "workspace_kind": "sheets",
+  "status": "ok",
+  "seconds": 35.9,
+  "reward": 0.11764705882352941,
+  "score_result": 8,
+  "score_total": 68,
+  "score_fraction": 0.11764705882352941,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Spreadsheet Structure",
+      "result": 5,
+      "total": 5,
+      "fraction": 1.0,
+      "execution_time": 1.6620922088623047,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Required Columns",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 7/7 columns",
+          "execution_time": 1.6587388515472412,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Columns In Order",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Columns in expected order",
+          "execution_time": 3.910064697265625e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "At Least 5 Movies",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 7 data rows",
+          "execution_time": 6.198883056640625e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 4,
+          "name": "Unique Movies",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "No duplicate titles",
+          "execution_time": 0.0019421577453613281,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "No Blank Cells",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "No blank cells",
+          "execution_time": 0.0013203620910644531,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Data Accuracy",
+      "result": 0,
+      "total": 60,
+      "fraction": 0.0,
+      "execution_time": 32.86013388633728,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "IMDb Page Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/7 movies have their IMDb page in browsing history. Not visited: Ben-Hur, The Bridge on the River Kwai, The Treasure of the Sierra Madre, Going My Way, The Apartment, The Philadelphia Story, Born Yesterday",
+          "execution_time": 4.1961669921875e-05,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 2,
+          "name": "Genre Verification",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/7 movies match preferred genres. Could not retrieve IMDb data: The Bridge on the River Kwai, The Apartment, Going My Way, Ben-Hur, The Treasure of the Sierra Madre, The Philadelphia Story, Born Yesterday",
+          "execution_time": 0.0009629726409912109,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "Release Year In Range",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/7 movies released in 1940-1960. Could not retrieve IMDb data: Ben-Hur, The Bridge on the River Kwai, The Treasure of the Sierra Madre, Going My Way, The Apartment, The Philadelphia Story, Born Yesterday",
+          "execution_time": 0.00019025802612304688,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "Oscar Verification",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/7 movies have correct Oscar listings. Could not retrieve awards data: Ben-Hur, The Bridge on the River Kwai, The Treasure of the Sierra Madre, Going My Way, The Apartment, The Philadelphia Story, Born Yesterday",
+          "execution_time": 0.00014209747314453125,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 5,
+          "name": "IMDb Score Verification",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/7 IMDb scores verified. Could not retrieve IMDb data: Ben-Hur, The Bridge on the River Kwai, The Treasure of the Sierra Madre, Going My Way, The Apartment, The Philadelphia Story, Born Yesterday",
+          "execution_time": 0.00014781951904296875,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 6,
+          "name": "MPA Rating Verification",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/7 MPA ratings verified. Could not retrieve IMDb data: Ben-Hur, The Bridge on the River Kwai, The Treasure of the Sierra Madre, Going My Way, The Apartment, The Philadelphia Story, Born Yesterday",
+          "execution_time": 0.00014090538024902344,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Sorting and Conditional Formatting",
+      "result": 3,
+      "total": 3,
+      "fraction": 1.0,
+      "execution_time": 0.00576019287109375,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Sorted by Duration",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Duration sorted (descending)",
+          "execution_time": 0.0006270408630371094,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Highest Score Green + Bold",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Green fill + bold on highest score",
+          "execution_time": 1.6927719116210938e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Lowest Score Red + Bold",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Red fill + bold on lowest score",
+          "execution_time": 5.245208740234375e-06,
+          "category": "fuzzy_match"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 68,
+      "result": 8
+    },
+    "checkpoints": [
+      {
+        "name": "Spreadsheet Structure",
+        "score": "5/5",
+        "execution_time": 1.6620922088623047,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Required Columns",
+            "success": true,
+            "details": "Found 7/7 columns",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.6587388515472412,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Columns In Order",
+            "success": true,
+            "details": "Columns in expected order",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 3.910064697265625e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "At Least 5 Movies",
+            "success": true,
+            "details": "Found 7 data rows",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.198883056640625e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 4,
+            "name": "Unique Movies",
+            "success": true,
+            "details": "No duplicate titles",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0019421577453613281,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "No Blank Cells",
+            "success": true,
+            "details": "No blank cells",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0013203620910644531,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Data Accuracy",
+        "score": "0/60",
+        "execution_time": 32.86013388633728,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "IMDb Page Visited",
+            "success": false,
+            "details": "0/7 movies have their IMDb page in browsing history. Not visited: Ben-Hur, The Bridge on the River Kwai, The Treasure of the Sierra Madre, Going My Way, The Apartment, The Philadelphia Story, Born Yesterday",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 4.1961669921875e-05,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 2,
+            "name": "Genre Verification",
+            "success": false,
+            "details": "0/7 movies match preferred genres. Could not retrieve IMDb data: The Bridge on the River Kwai, The Apartment, Going My Way, Ben-Hur, The Treasure of the Sierra Madre, The Philadelphia Story, Born Yesterday",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.0009629726409912109,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "Release Year In Range",
+            "success": false,
+            "details": "0/7 movies released in 1940-1960. Could not retrieve IMDb data: Ben-Hur, The Bridge on the River Kwai, The Treasure of the Sierra Madre, Going My Way, The Apartment, The Philadelphia Story, Born Yesterday",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.00019025802612304688,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "Oscar Verification",
+            "success": false,
+            "details": "0/7 movies have correct Oscar listings. Could not retrieve awards data: Ben-Hur, The Bridge on the River Kwai, The Treasure of the Sierra Madre, Going My Way, The Apartment, The Philadelphia Story, Born Yesterday",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.00014209747314453125,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 5,
+            "name": "IMDb Score Verification",
+            "success": false,
+            "details": "0/7 IMDb scores verified. Could not retrieve IMDb data: Ben-Hur, The Bridge on the River Kwai, The Treasure of the Sierra Madre, Going My Way, The Apartment, The Philadelphia Story, Born Yesterday",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.00014781951904296875,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 6,
+            "name": "MPA Rating Verification",
+            "success": false,
+            "details": "0/7 MPA ratings verified. Could not retrieve IMDb data: Ben-Hur, The Bridge on the River Kwai, The Treasure of the Sierra Madre, Going My Way, The Apartment, The Philadelphia Story, Born Yesterday",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.00014090538024902344,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Sorting and Conditional Formatting",
+        "score": "3/3",
+        "execution_time": 0.00576019287109375,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Sorted by Duration",
+            "success": true,
+            "details": "Duration sorted (descending)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0006270408630371094,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Highest Score Green + Bold",
+            "success": true,
+            "details": "Green fill + bold on highest score",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.6927719116210938e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Lowest Score Red + Bold",
+            "success": true,
+            "details": "Red fill + bold on lowest score",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.245208740234375e-06,
+            "category": "fuzzy_match"
+          }
+        ]
+      }
+    ]
+  }
+}

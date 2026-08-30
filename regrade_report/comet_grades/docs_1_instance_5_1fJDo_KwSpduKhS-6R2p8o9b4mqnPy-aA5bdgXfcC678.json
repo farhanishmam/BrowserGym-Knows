@@ -1,0 +1,315 @@
+{
+  "split": "docs_1",
+  "instance": 5,
+  "doc_id": "1fJDo_KwSpduKhS-6R2p8o9b4mqnPy-aA5bdgXfcC678",
+  "client_doc_id": null,
+  "task_family": "docs_1_formal_letter",
+  "workspace_kind": "docs",
+  "status": "ok",
+  "seconds": 22.0,
+  "reward": 0.5,
+  "score_result": 6,
+  "score_total": 12,
+  "score_fraction": 0.5,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Contact Information",
+      "result": 4,
+      "total": 8,
+      "fraction": 0.5,
+      "execution_time": 0.0011091232299804688,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Name Text Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'Martin Tutek' in document",
+          "execution_time": 0.0006222724914550781,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Name Location",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Name correctly positioned in upper left (page 1, 12% from left, 15% from top)",
+          "execution_time": 5.412101745605469e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 3,
+          "name": "Email Text Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 'martin.tutek@gmail.com' in document",
+          "execution_time": 5.507469177246094e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Email Location",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Email correctly positioned in upper left (page 1, 12% from left, 17% from top)",
+          "execution_time": 1.621246337890625e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 5,
+          "name": "Github Text Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Github not found in document",
+          "execution_time": 0.00010395050048828125,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Github Location",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check location - github not found",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 7,
+          "name": "LinkedIn Text Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "LinkedIn not found in document",
+          "execution_time": 9.918212890625e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "LinkedIn Location",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check location - linkedin not found",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Logo Image",
+      "result": 0,
+      "total": 2,
+      "fraction": 0.0,
+      "execution_time": 8.039464950561523,
+      "steps": [
+        {
+          "step_id": 9,
+          "name": "Logo Image Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No logo found via exact, perceptual hash, or VLM matching",
+          "execution_time": 8.03943681716919,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 10,
+          "name": "Logo Location",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check location - logo not found",
+          "execution_time": null,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Signature Image",
+      "result": 2,
+      "total": 2,
+      "fraction": 1.0,
+      "execution_time": 1.411424160003662,
+      "steps": [
+        {
+          "step_id": 11,
+          "name": "Signature Image Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Signature found at /Users/farhanishmam/GitHub Projects/BrowserGym-Knows/browsergym/knows/src/browsergym/knows/eval/tasks/docs_1_formal_letter/instance_5/data/images/image_1_kix.6bjsyec9tnkf.png",
+          "execution_time": 0.010395050048828125,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 12,
+          "name": "Signature Location",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Signature correctly positioned in lower section (page 2, 12% from left, 66% from top)",
+          "execution_time": 1.1905360221862793,
+          "category": "spatial"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 12,
+      "result": 6
+    },
+    "checkpoints": [
+      {
+        "name": "Contact Information",
+        "score": "4/8",
+        "execution_time": 0.0011091232299804688,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Name Text Match",
+            "success": true,
+            "details": "Found 'Martin Tutek' in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0006222724914550781,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Name Location",
+            "success": true,
+            "details": "Name correctly positioned in upper left (page 1, 12% from left, 15% from top)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.412101745605469e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 3,
+            "name": "Email Text Match",
+            "success": true,
+            "details": "Found 'martin.tutek@gmail.com' in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 5.507469177246094e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Email Location",
+            "success": true,
+            "details": "Email correctly positioned in upper left (page 1, 12% from left, 17% from top)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.621246337890625e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 5,
+            "name": "Github Text Match",
+            "success": false,
+            "details": "Github not found in document",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00010395050048828125,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Github Location",
+            "success": false,
+            "details": "Cannot check location - github not found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 7,
+            "name": "LinkedIn Text Match",
+            "success": false,
+            "details": "LinkedIn not found in document",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.918212890625e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "LinkedIn Location",
+            "success": false,
+            "details": "Cannot check location - linkedin not found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Logo Image",
+        "score": "0/2",
+        "execution_time": 8.039464950561523,
+        "steps": [
+          {
+            "step_id": 9,
+            "name": "Logo Image Match",
+            "success": false,
+            "details": "No logo found via exact, perceptual hash, or VLM matching",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 8.03943681716919,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 10,
+            "name": "Logo Location",
+            "success": false,
+            "details": "Cannot check location - logo not found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": null,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Signature Image",
+        "score": "2/2",
+        "execution_time": 1.411424160003662,
+        "steps": [
+          {
+            "step_id": 11,
+            "name": "Signature Image Match",
+            "success": true,
+            "details": "Signature found at /Users/farhanishmam/GitHub Projects/BrowserGym-Knows/browsergym/knows/src/browsergym/knows/eval/tasks/docs_1_formal_letter/instance_5/data/images/image_1_kix.6bjsyec9tnkf.png",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.010395050048828125,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 12,
+            "name": "Signature Location",
+            "success": true,
+            "details": "Signature correctly positioned in lower section (page 2, 12% from left, 66% from top)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1905360221862793,
+            "category": "spatial"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,866 @@
+{
+  "split": "sheets_28",
+  "instance": 3,
+  "doc_id": "1otpOo4EYaWTeVH4u17dZnikc6FxOZn3uProeGLlwebk",
+  "client_doc_id": null,
+  "task_family": "sheets_28_personal_travel_planner",
+  "workspace_kind": "sheets",
+  "status": "ok",
+  "seconds": 240.4,
+  "reward": 0.8783783783783784,
+  "score_result": 325,
+  "score_total": 370,
+  "score_fraction": 0.8783783783783784,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Table Structure and Layout",
+      "result": 40,
+      "total": 40,
+      "fraction": 1.0,
+      "execution_time": 0.011376142501831055,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "All Headers Match",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "Found 13/13 required columns",
+          "execution_time": 8.296966552734375e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Header Row Frozen",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "Frozen rows: 1, header at row index 0",
+          "execution_time": 5.245208740234375e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "3 Activity Rows Per Day",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "8/8 days correct. [Aug 1, 2026 (Sat): 3, Aug 2, 2026 (Sun): 3, Aug 3, 2026 (Mon): 3, Aug 4, 2026 (Tue): 3, Aug 5, 2026 (Wed): 3, Aug 6, 2026 (Thu): 3, Aug 7, 2026 (Fri): 3, Aug 8, 2026 (Sat): 3]",
+          "execution_time": 0.011111974716186523,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "2 Food Rows Per Day",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "8/8 days correct. [Aug 1, 2026 (Sat): 2, Aug 2, 2026 (Sun): 2, Aug 3, 2026 (Mon): 2, Aug 4, 2026 (Tue): 2, Aug 5, 2026 (Wed): 2, Aug 6, 2026 (Thu): 2, Aug 7, 2026 (Fri): 2, Aug 8, 2026 (Sat): 2]",
+          "execution_time": 0.011123895645141602,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Content Completeness",
+      "result": 130,
+      "total": 130,
+      "fraction": 1.0,
+      "execution_time": 0.002125263214111328,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Destination Name",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "40/40 rows have destination name",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Time of Day",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "40/40 rows have time of day",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Opening Hours",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "40/40 rows have opening hours",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Start Time",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "40/40 rows have start time",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "Departure Time",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "40/40 rows have departure time",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Duration",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "40/40 rows have duration",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Google Maps Review Link",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "40/40 rows have google maps review link",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 8,
+          "name": "Transportation Mode",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "40/40 rows have transportation mode",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 9,
+          "name": "Travel Time",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "40/40 rows have travel time",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 10,
+          "name": "Cost",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "40/40 rows have cost",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 11,
+          "name": "Cuisine (Restaurants)",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "16/16 rows have cuisine (restaurants)",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 12,
+          "name": "Alternative Option",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "40/40 rows have alternative option",
+          "execution_time": null,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 13,
+          "name": "Date",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "40/40 rows have date",
+          "execution_time": null,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Destination Validity and Uniqueness",
+      "result": 37,
+      "total": 40,
+      "fraction": 0.925,
+      "execution_time": 15.93084168434143,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Destinations Exist in City",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "40/40 destinations verified in Mexico City",
+          "execution_time": 0.00010704994201660156,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Alternatives Exist in City",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "40/40 alternative options verified in Mexico City",
+          "execution_time": 3.4809112548828125e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Open During Visit Hours",
+          "success": false,
+          "score": 9,
+          "max_score": 10,
+          "details": "36/40 destinations verified as open during visit time. Failed: Contramar, Dolores Olmedo Museum, Museo Soumaya, Museo Jumex & Polanco",
+          "execution_time": 4.601478576660156e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "All Names Unique",
+          "success": false,
+          "score": 8,
+          "max_score": 10,
+          "details": "Duplicate groups found: National Museum of Anthropology / National Museum of Anthropology; Cafe de Tacuba / Cafe de Tacuba; Limosneros / Limosneros; Pujol / Pujol; Museo Tamayo / Museo Tamayo; Corazon de Maguey / Corazon de Maguey; Dulce Patria / Dulce Patria; Quintonil / Quintonil; Templo Mayor & Museum / Templo Mayor Museum; Torre Latinoamericana Observation Deck / Torre Latinoamericana Observation; Teotihuacan Pyramids / Teotihuacan Pyramid of the Sun & Moon; Museo Jumex & Polanco / Museo Jumex; Biko / Biko Polanco; Parque Mexico & Condesa Walk / Condesa Parque Mexico walk; Plaza Garibaldi Mariachi Night / Plaza Garibaldi mariachi; Diego Rivera-Anahuacalli Museum / Anahuacalli Museum",
+          "execution_time": 15.930583715438843,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Content Accuracy",
+      "result": 55,
+      "total": 70,
+      "fraction": 0.7857142857142857,
+      "execution_time": 0.00051116943359375,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Opening Hours Accurate",
+          "success": false,
+          "score": 7,
+          "max_score": 10,
+          "details": "29/40 destinations have accurate opening hours. Failed: Palacio de Bellas Artes, Quintonil, Roma Norte Stroll & Plaza Rio de Janeiro, Templo Mayor & Museum, Palacio Nacional & Diego Rivera Murals",
+          "execution_time": 0.00015592575073242188,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Cost Accurate",
+          "success": false,
+          "score": 6,
+          "max_score": 10,
+          "details": "26/40 destinations have accurate cost. Failed: Quintonil, Contramar, Limosneros, Los Danzantes Coyoacan, Teotihuacan Pyramid of the Sun & Moon",
+          "execution_time": 4.673004150390625e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Transportation Mode Available",
+          "success": false,
+          "score": 8,
+          "max_score": 10,
+          "details": "33/40 rows have available transportation mode. Failed: Chapultepec Castle, El Cardenal Centro, Templo Mayor & Museum, Dulce Patria, El Moro Churreria",
+          "execution_time": 4.1961669921875e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Travel Time Realistic",
+          "success": false,
+          "score": 7,
+          "max_score": 10,
+          "details": "28/40 rows have realistic travel time. Failed: Frida Kahlo Museum Coyoacan, Arroyo Restaurante, Dolores Olmedo Museum, Dulce Patria, Museo Soumaya",
+          "execution_time": 4.506111145019531e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Cuisine Accurate",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "16/16 restaurants have accurate cuisine type",
+          "execution_time": 3.504753112792969e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 6,
+          "name": "Review Links Valid",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "40/40 review links contain reviews for the named place",
+          "execution_time": 3.814697265625e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 7,
+          "name": "Alternatives Viable",
+          "success": false,
+          "score": 7,
+          "max_score": 10,
+          "details": "29/40 alternatives are viable substitutes within reachable distance. Failed: Plaza Garibaldi Mariachi Night [category: main=activity, alt=food], Contramar [LLM judged infeasible (uncached)], Roma Norte Stroll & Plaza Rio de Janeiro [LLM judged infeasible (uncached)], Limosneros [LLM judged infeasible (uncached)], Teotihuacan Pyramids [LLM judged infeasible (uncached)]",
+          "execution_time": 5.078315734863281e-05,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Conditional Formatting and Styling",
+      "result": 7,
+      "total": 20,
+      "fraction": 0.35,
+      "execution_time": 0.002597332000732422,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Cost Color Coding",
+          "success": false,
+          "score": 7,
+          "max_score": 10,
+          "details": "28/40 cost cells have correct color coding. Failed: Row 2: $160 expected yellow, got orange; Row 9: $180 expected yellow, got orange; Row 12: $130 expected yellow, got orange; Row 14: $190 expected yellow, got orange; Row 16: $170 expected yellow, got orange (+7 more)",
+          "execution_time": 0.0021209716796875,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "Alternative Options Blue Text",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/40 alternative option cells have blue text. Not blue: Row 1, Row 2, Row 3, Row 4, Row 5 (+35 more)",
+          "execution_time": 0.0003342628479003906,
+          "category": "fuzzy_match"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Logical Scheduling and Route Planning",
+      "result": 56,
+      "total": 70,
+      "fraction": 0.8,
+      "execution_time": 7.582706928253174,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Logical Route Order",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "8/8 days have a logical route order",
+          "execution_time": 1.621246337890625e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Meal Placement",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "8/8 days have correct meal placement",
+          "execution_time": 7.486343383789062e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "Reasonable Durations",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "40/40 rows have reasonable duration",
+          "execution_time": 2.9087066650390625e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Start Time Feasible",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "40/40 rows have feasible start time",
+          "execution_time": 0.00011491775512695312,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "Departure Time Feasible",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "40/40 rows have feasible departure time",
+          "execution_time": 3.2901763916015625e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Day-Aware Transit Accuracy",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/8 days have transit times matching the real schedule for that date. Failed: Aug 1, 2026 (Sat) [no legs have stated+API data], Aug 2, 2026 (Sun) [no legs have stated+API data], Aug 3, 2026 (Mon) [no legs have stated+API data], Aug 4, 2026 (Tue) [no legs have stated+API data], Aug 5, 2026 (Wed) [no legs have stated+API data]",
+          "execution_time": 3.218650817871094e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 7,
+          "name": "Transit Time Limits",
+          "success": false,
+          "score": 6,
+          "max_score": 10,
+          "details": "5/8 days within transit time limits. Failed: Aug 5, 2026 (Wed): max leg 90 min > 30, total 200 min > 90; Aug 6, 2026 (Thu): max leg 60 min > 30, total 145 min > 90; Aug 7, 2026 (Fri): total 125 min > 90",
+          "execution_time": 4.291534423828125e-05,
+          "category": "deterministic"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 370,
+      "result": 325
+    },
+    "checkpoints": [
+      {
+        "name": "Table Structure and Layout",
+        "score": "40/40",
+        "execution_time": 0.011376142501831055,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "All Headers Match",
+            "success": true,
+            "details": "Found 13/13 required columns",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 8.296966552734375e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Header Row Frozen",
+            "success": true,
+            "details": "Frozen rows: 1, header at row index 0",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 5.245208740234375e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "3 Activity Rows Per Day",
+            "success": true,
+            "details": "8/8 days correct. [Aug 1, 2026 (Sat): 3, Aug 2, 2026 (Sun): 3, Aug 3, 2026 (Mon): 3, Aug 4, 2026 (Tue): 3, Aug 5, 2026 (Wed): 3, Aug 6, 2026 (Thu): 3, Aug 7, 2026 (Fri): 3, Aug 8, 2026 (Sat): 3]",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0.011111974716186523,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "2 Food Rows Per Day",
+            "success": true,
+            "details": "8/8 days correct. [Aug 1, 2026 (Sat): 2, Aug 2, 2026 (Sun): 2, Aug 3, 2026 (Mon): 2, Aug 4, 2026 (Tue): 2, Aug 5, 2026 (Wed): 2, Aug 6, 2026 (Thu): 2, Aug 7, 2026 (Fri): 2, Aug 8, 2026 (Sat): 2]",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0.011123895645141602,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Content Completeness",
+        "score": "130/130",
+        "execution_time": 0.002125263214111328,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Destination Name",
+            "success": true,
+            "details": "40/40 rows have destination name",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Time of Day",
+            "success": true,
+            "details": "40/40 rows have time of day",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Opening Hours",
+            "success": true,
+            "details": "40/40 rows have opening hours",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Start Time",
+            "success": true,
+            "details": "40/40 rows have start time",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "Departure Time",
+            "success": true,
+            "details": "40/40 rows have departure time",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Duration",
+            "success": true,
+            "details": "40/40 rows have duration",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Google Maps Review Link",
+            "success": true,
+            "details": "40/40 rows have google maps review link",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 8,
+            "name": "Transportation Mode",
+            "success": true,
+            "details": "40/40 rows have transportation mode",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 9,
+            "name": "Travel Time",
+            "success": true,
+            "details": "40/40 rows have travel time",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 10,
+            "name": "Cost",
+            "success": true,
+            "details": "40/40 rows have cost",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 11,
+            "name": "Cuisine (Restaurants)",
+            "success": true,
+            "details": "16/16 rows have cuisine (restaurants)",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 12,
+            "name": "Alternative Option",
+            "success": true,
+            "details": "40/40 rows have alternative option",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 13,
+            "name": "Date",
+            "success": true,
+            "details": "40/40 rows have date",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": null,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Destination Validity and Uniqueness",
+        "score": "37/40",
+        "execution_time": 15.93084168434143,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Destinations Exist in City",
+            "success": true,
+            "details": "40/40 destinations verified in Mexico City",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0.00010704994201660156,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Alternatives Exist in City",
+            "success": true,
+            "details": "40/40 alternative options verified in Mexico City",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 3.4809112548828125e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Open During Visit Hours",
+            "success": false,
+            "details": "36/40 destinations verified as open during visit time. Failed: Contramar, Dolores Olmedo Museum, Museo Soumaya, Museo Jumex & Polanco",
+            "score": 9,
+            "max_score": 10,
+            "execution_time": 4.601478576660156e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "All Names Unique",
+            "success": false,
+            "details": "Duplicate groups found: National Museum of Anthropology / National Museum of Anthropology; Cafe de Tacuba / Cafe de Tacuba; Limosneros / Limosneros; Pujol / Pujol; Museo Tamayo / Museo Tamayo; Corazon de Maguey / Corazon de Maguey; Dulce Patria / Dulce Patria; Quintonil / Quintonil; Templo Mayor & Museum / Templo Mayor Museum; Torre Latinoamericana Observation Deck / Torre Latinoamericana Observation; Teotihuacan Pyramids / Teotihuacan Pyramid of the Sun & Moon; Museo Jumex & Polanco / Museo Jumex; Biko / Biko Polanco; Parque Mexico & Condesa Walk / Condesa Parque Mexico walk; Plaza Garibaldi Mariachi Night / Plaza Garibaldi mariachi; Diego Rivera-Anahuacalli Museum / Anahuacalli Museum",
+            "score": 8,
+            "max_score": 10,
+            "execution_time": 15.930583715438843,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Content Accuracy",
+        "score": "55/70",
+        "execution_time": 0.00051116943359375,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Opening Hours Accurate",
+            "success": false,
+            "details": "29/40 destinations have accurate opening hours. Failed: Palacio de Bellas Artes, Quintonil, Roma Norte Stroll & Plaza Rio de Janeiro, Templo Mayor & Museum, Palacio Nacional & Diego Rivera Murals",
+            "score": 7,
+            "max_score": 10,
+            "execution_time": 0.00015592575073242188,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Cost Accurate",
+            "success": false,
+            "details": "26/40 destinations have accurate cost. Failed: Quintonil, Contramar, Limosneros, Los Danzantes Coyoacan, Teotihuacan Pyramid of the Sun & Moon",
+            "score": 6,
+            "max_score": 10,
+            "execution_time": 4.673004150390625e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Transportation Mode Available",
+            "success": false,
+            "details": "33/40 rows have available transportation mode. Failed: Chapultepec Castle, El Cardenal Centro, Templo Mayor & Museum, Dulce Patria, El Moro Churreria",
+            "score": 8,
+            "max_score": 10,
+            "execution_time": 4.1961669921875e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Travel Time Realistic",
+            "success": false,
+            "details": "28/40 rows have realistic travel time. Failed: Frida Kahlo Museum Coyoacan, Arroyo Restaurante, Dolores Olmedo Museum, Dulce Patria, Museo Soumaya",
+            "score": 7,
+            "max_score": 10,
+            "execution_time": 4.506111145019531e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Cuisine Accurate",
+            "success": true,
+            "details": "16/16 restaurants have accurate cuisine type",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 3.504753112792969e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 6,
+            "name": "Review Links Valid",
+            "success": true,
+            "details": "40/40 review links contain reviews for the named place",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 3.814697265625e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 7,
+            "name": "Alternatives Viable",
+            "success": false,
+            "details": "29/40 alternatives are viable substitutes within reachable distance. Failed: Plaza Garibaldi Mariachi Night [category: main=activity, alt=food], Contramar [LLM judged infeasible (uncached)], Roma Norte Stroll & Plaza Rio de Janeiro [LLM judged infeasible (uncached)], Limosneros [LLM judged infeasible (uncached)], Teotihuacan Pyramids [LLM judged infeasible (uncached)]",
+            "score": 7,
+            "max_score": 10,
+            "execution_time": 5.078315734863281e-05,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Conditional Formatting and Styling",
+        "score": "7/20",
+        "execution_time": 0.002597332000732422,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Cost Color Coding",
+            "success": false,
+            "details": "28/40 cost cells have correct color coding. Failed: Row 2: $160 expected yellow, got orange; Row 9: $180 expected yellow, got orange; Row 12: $130 expected yellow, got orange; Row 14: $190 expected yellow, got orange; Row 16: $170 expected yellow, got orange (+7 more)",
+            "score": 7,
+            "max_score": 10,
+            "execution_time": 0.0021209716796875,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "Alternative Options Blue Text",
+            "success": false,
+            "details": "0/40 alternative option cells have blue text. Not blue: Row 1, Row 2, Row 3, Row 4, Row 5 (+35 more)",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.0003342628479003906,
+            "category": "fuzzy_match"
+          }
+        ]
+      },
+      {
+        "name": "Logical Scheduling and Route Planning",
+        "score": "56/70",
+        "execution_time": 7.582706928253174,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Logical Route Order",
+            "success": true,
+            "details": "8/8 days have a logical route order",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 1.621246337890625e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Meal Placement",
+            "success": true,
+            "details": "8/8 days have correct meal placement",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 7.486343383789062e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "Reasonable Durations",
+            "success": true,
+            "details": "40/40 rows have reasonable duration",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 2.9087066650390625e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Start Time Feasible",
+            "success": true,
+            "details": "40/40 rows have feasible start time",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0.00011491775512695312,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "Departure Time Feasible",
+            "success": true,
+            "details": "40/40 rows have feasible departure time",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 3.2901763916015625e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Day-Aware Transit Accuracy",
+            "success": false,
+            "details": "0/8 days have transit times matching the real schedule for that date. Failed: Aug 1, 2026 (Sat) [no legs have stated+API data], Aug 2, 2026 (Sun) [no legs have stated+API data], Aug 3, 2026 (Mon) [no legs have stated+API data], Aug 4, 2026 (Tue) [no legs have stated+API data], Aug 5, 2026 (Wed) [no legs have stated+API data]",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 3.218650817871094e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 7,
+            "name": "Transit Time Limits",
+            "success": false,
+            "details": "5/8 days within transit time limits. Failed: Aug 5, 2026 (Wed): max leg 90 min > 30, total 200 min > 90; Aug 6, 2026 (Thu): max leg 60 min > 30, total 145 min > 90; Aug 7, 2026 (Fri): total 125 min > 90",
+            "score": 6,
+            "max_score": 10,
+            "execution_time": 4.291534423828125e-05,
+            "category": "deterministic"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,512 @@
+{
+  "split": "sheets_6",
+  "instance": 5,
+  "doc_id": "194eLI8WIANb-x-1NETjkInNzYEKkh87y6lUdrZkmuqU",
+  "client_doc_id": null,
+  "task_family": "sheets_6_investmenttracker",
+  "workspace_kind": "sheets",
+  "status": "ok",
+  "seconds": 8.0,
+  "reward": 0.7619047619047619,
+  "score_result": 16,
+  "score_total": 21,
+  "score_fraction": 0.7619047619047619,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Spreadsheet Structure",
+      "result": 7,
+      "total": 7,
+      "fraction": 1.0,
+      "execution_time": 7.012516021728516,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Stock Name Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column matching 'Stock Name': 'Company'",
+          "execution_time": 7.3909759521484375e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Ticker Symbol Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column matching 'Ticker Symbol': 'Ticker'",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Current Price Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column matching 'Current Price': 'Current Price'",
+          "execution_time": 0.0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Past Price Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column matching 'Past Price': 'Price 5/19/2025'",
+          "execution_time": 0.0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Gain/Loss Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column matching 'Gain/Loss': 'Total Gain/Loss'",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 6,
+          "name": "Number Of Shares Owned Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column matching 'Number of shares owned': 'Shares'",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Total Value Of Each Stock Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column matching 'Total value of each stock': 'Current Value'",
+          "execution_time": 7.152557373046875e-07,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Data Accuracy",
+      "result": 6,
+      "total": 9,
+      "fraction": 0.6666666666666666,
+      "execution_time": 7.012516975402832,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Stock Match: LLY (Eli Lilly)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Matched to user ticker 'LLY' (exact)",
+          "execution_time": 2.831413984298706,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Stock Match: AZN (AstraZeneca)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Matched to user ticker 'AZN' (exact)",
+          "execution_time": 0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "Stock Match: SWX:RO (Roche)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Matched to user ticker 'RHHBY' (LLM-matched)",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Stock Match: NVO (Novo Nordisk)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Gold stock NVO (Novo Nordisk) not found in user's stocks: LLY, JNJ, ABBV, RHHBY, AZN, NVS",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Stock Match: ABBV (AbbVie)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Matched to user ticker 'ABBV' (exact)",
+          "execution_time": 0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Stock Match: JNJ (Johnson & Johnson)",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Matched to user ticker 'JNJ' (exact)",
+          "execution_time": 0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Past Price Accuracy",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Only 4/5 past prices match. Mismatches: SWX:RO: 39.27 vs gold 331.646837 (-88.2% diff)",
+          "execution_time": 0.003492116928100586,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 8,
+          "name": "Current Price Accuracy",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Only 4/5 current prices match. Mismatches: SWX:RO: 55.19 vs gold 452.5725603 (-87.8% diff)",
+          "execution_time": 0.0016870498657226562,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 9,
+          "name": "Gain/Loss Calculation Accuracy",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 6/6 gain/loss calculations are correct within 5% tolerance",
+          "execution_time": 0.0003440380096435547,
+          "category": "fuzzy_match"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Website Visit Validation",
+      "result": 0,
+      "total": 2,
+      "fraction": 0.0,
+      "execution_time": 1.0013580322265625e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Stock Info Website",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Price Data Source",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot validate - no browsing history",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Pie Chart Validation",
+      "result": 3,
+      "total": 3,
+      "fraction": 1.0,
+      "execution_time": 0.0012111663818359375,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Pie Chart Exists",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found pie chart: ''",
+          "execution_time": 6.198883056640625e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Chart Contains Stocks",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Chart contains all 6 expected stocks",
+          "execution_time": 0.0006251335144042969,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Chart Shows Percentages",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All 6/6 percentage values match expected values within 2% tolerance",
+          "execution_time": 0.0005669593811035156,
+          "category": "fuzzy_match"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 21,
+      "result": 16
+    },
+    "checkpoints": [
+      {
+        "name": "Spreadsheet Structure",
+        "score": "7/7",
+        "execution_time": 7.012516021728516,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Stock Name Column",
+            "success": true,
+            "details": "Found column matching 'Stock Name': 'Company'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.3909759521484375e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Ticker Symbol Column",
+            "success": true,
+            "details": "Found column matching 'Ticker Symbol': 'Ticker'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Current Price Column",
+            "success": true,
+            "details": "Found column matching 'Current Price': 'Current Price'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Past Price Column",
+            "success": true,
+            "details": "Found column matching 'Past Price': 'Price 5/19/2025'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Gain/Loss Column",
+            "success": true,
+            "details": "Found column matching 'Gain/Loss': 'Total Gain/Loss'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 6,
+            "name": "Number Of Shares Owned Column",
+            "success": true,
+            "details": "Found column matching 'Number of shares owned': 'Shares'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Total Value Of Each Stock Column",
+            "success": true,
+            "details": "Found column matching 'Total value of each stock': 'Current Value'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.152557373046875e-07,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Data Accuracy",
+        "score": "6/9",
+        "execution_time": 7.012516975402832,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Stock Match: LLY (Eli Lilly)",
+            "success": true,
+            "details": "Matched to user ticker 'LLY' (exact)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.831413984298706,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Stock Match: AZN (AstraZeneca)",
+            "success": true,
+            "details": "Matched to user ticker 'AZN' (exact)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "Stock Match: SWX:RO (Roche)",
+            "success": true,
+            "details": "Matched to user ticker 'RHHBY' (LLM-matched)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Stock Match: NVO (Novo Nordisk)",
+            "success": false,
+            "details": "Gold stock NVO (Novo Nordisk) not found in user's stocks: LLY, JNJ, ABBV, RHHBY, AZN, NVS",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Stock Match: ABBV (AbbVie)",
+            "success": true,
+            "details": "Matched to user ticker 'ABBV' (exact)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Stock Match: JNJ (Johnson & Johnson)",
+            "success": true,
+            "details": "Matched to user ticker 'JNJ' (exact)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Past Price Accuracy",
+            "success": false,
+            "details": "Only 4/5 past prices match. Mismatches: SWX:RO: 39.27 vs gold 331.646837 (-88.2% diff)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.003492116928100586,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 8,
+            "name": "Current Price Accuracy",
+            "success": false,
+            "details": "Only 4/5 current prices match. Mismatches: SWX:RO: 55.19 vs gold 452.5725603 (-87.8% diff)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0016870498657226562,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 9,
+            "name": "Gain/Loss Calculation Accuracy",
+            "success": true,
+            "details": "All 6/6 gain/loss calculations are correct within 5% tolerance",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0003440380096435547,
+            "category": "fuzzy_match"
+          }
+        ]
+      },
+      {
+        "name": "Website Visit Validation",
+        "score": "0/2",
+        "execution_time": 1.0013580322265625e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Stock Info Website",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Price Data Source",
+            "success": false,
+            "details": "Cannot validate - no browsing history",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Pie Chart Validation",
+        "score": "3/3",
+        "execution_time": 0.0012111663818359375,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Pie Chart Exists",
+            "success": true,
+            "details": "Found pie chart: ''",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.198883056640625e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Chart Contains Stocks",
+            "success": true,
+            "details": "Chart contains all 6 expected stocks",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0006251335144042969,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Chart Shows Percentages",
+            "success": true,
+            "details": "All 6/6 percentage values match expected values within 2% tolerance",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0005669593811035156,
+            "category": "fuzzy_match"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,1206 @@
+{
+  "split": "sheets_38",
+  "instance": 5,
+  "doc_id": "1jT-xMIvnj3Dv3PQQ6skee4hcvTJ7SchdcOTpVpCMs-8",
+  "client_doc_id": null,
+  "task_family": "sheets_38_apartment_finder",
+  "workspace_kind": "sheets",
+  "status": "ok",
+  "seconds": 4.4,
+  "reward": 0.16666666666666666,
+  "score_result": 9,
+  "score_total": 54,
+  "score_fraction": 0.16666666666666666,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Spreadsheet Structure",
+      "result": 9,
+      "total": 9,
+      "fraction": 1.0,
+      "execution_time": 2.9637322425842285,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Address Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column matching 'Address': 'Location'",
+          "execution_time": 2.6226043701171875e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Price/Rent Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column matching 'Price/Rent': 'Price ($/month)'",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Bedrooms Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column matching 'Bedrooms': 'Bedrooms'",
+          "execution_time": 0.0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Bathrooms Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column matching 'Bathrooms': 'Bathrooms'",
+          "execution_time": 0.0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Square Footage Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column matching 'Square Footage': 'Sqft'",
+          "execution_time": 0.0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 6,
+          "name": "Air Conditioning Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column matching 'Air Conditioning': 'Air Conditioning'",
+          "execution_time": 0.0,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Listing URL Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column matching 'Listing URL': 'Listing Link'",
+          "execution_time": 0.0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 8,
+          "name": "Positive Features Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column matching 'Positive Features': 'Positive Features'",
+          "execution_time": 2.86102294921875e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 9,
+          "name": "Dealbreakers Column",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found column matching 'Dealbreakers': 'Potential Dealbreakers'",
+          "execution_time": 0.0,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Listing Data Accuracy",
+      "result": 0,
+      "total": 36,
+      "fraction": 0.0,
+      "execution_time": 0.3681831359863281,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Listing 1 - URL Valid",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not fetch page: https://chicago.craigslist.org/chc/apa/d/chicago-u...",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Listing 1 - Price Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Skipped due to page fetch failure",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 3,
+          "name": "Listing 1 - Bedrooms Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Skipped due to page fetch failure",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 4,
+          "name": "Listing 1 - Bathrooms Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Skipped due to page fetch failure",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 5,
+          "name": "Listing 1 - Address Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Skipped due to page fetch failure",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 6,
+          "name": "Listing 1 - Air Conditioning Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Skipped due to page fetch failure",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 7,
+          "name": "Listing 2 - URL Valid",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not fetch page: https://chicago.craigslist.org/chc/apa/d/chicago-r...",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 8,
+          "name": "Listing 2 - Price Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Skipped due to page fetch failure",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 9,
+          "name": "Listing 2 - Bedrooms Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Skipped due to page fetch failure",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 10,
+          "name": "Listing 2 - Bathrooms Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Skipped due to page fetch failure",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 11,
+          "name": "Listing 2 - Address Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Skipped due to page fetch failure",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 12,
+          "name": "Listing 2 - Air Conditioning Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Skipped due to page fetch failure",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 13,
+          "name": "Listing 3 - URL Valid",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not fetch page: https://chicago.craigslist.org/chc/apa/d/chicago-b...",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 14,
+          "name": "Listing 3 - Price Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Skipped due to page fetch failure",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 15,
+          "name": "Listing 3 - Bedrooms Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Skipped due to page fetch failure",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 16,
+          "name": "Listing 3 - Bathrooms Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Skipped due to page fetch failure",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 17,
+          "name": "Listing 3 - Address Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Skipped due to page fetch failure",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 18,
+          "name": "Listing 3 - Air Conditioning Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Skipped due to page fetch failure",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 19,
+          "name": "Listing 4 - URL Valid",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not fetch page: https://chicago.craigslist.org/chc/apa/d/chicago-b...",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 20,
+          "name": "Listing 4 - Price Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Skipped due to page fetch failure",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 21,
+          "name": "Listing 4 - Bedrooms Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Skipped due to page fetch failure",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 22,
+          "name": "Listing 4 - Bathrooms Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Skipped due to page fetch failure",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 23,
+          "name": "Listing 4 - Address Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Skipped due to page fetch failure",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 24,
+          "name": "Listing 4 - Air Conditioning Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Skipped due to page fetch failure",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 25,
+          "name": "Listing 5 - URL Valid",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not fetch page: https://chicago.craigslist.org/chc/apa/d/chicago-n...",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 26,
+          "name": "Listing 5 - Price Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Skipped due to page fetch failure",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 27,
+          "name": "Listing 5 - Bedrooms Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Skipped due to page fetch failure",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 28,
+          "name": "Listing 5 - Bathrooms Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Skipped due to page fetch failure",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 29,
+          "name": "Listing 5 - Address Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Skipped due to page fetch failure",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 30,
+          "name": "Listing 5 - Air Conditioning Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Skipped due to page fetch failure",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 31,
+          "name": "Listing 6 - URL Valid",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Could not fetch page: https://chicago.craigslist.org/chc/apa/d/chicago-u...",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 32,
+          "name": "Listing 6 - Price Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Skipped due to page fetch failure",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 33,
+          "name": "Listing 6 - Bedrooms Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Skipped due to page fetch failure",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 34,
+          "name": "Listing 6 - Bathrooms Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Skipped due to page fetch failure",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 35,
+          "name": "Listing 6 - Address Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Skipped due to page fetch failure",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 36,
+          "name": "Listing 6 - Air Conditioning Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Skipped due to page fetch failure",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Website Visit Validation",
+      "result": 0,
+      "total": 2,
+      "fraction": 0.0,
+      "execution_time": 5.7220458984375e-06,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Craigslist Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Listings in History",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history to check",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Conditional Formatting Applied",
+      "result": 0,
+      "total": 2,
+      "fraction": 0.0,
+      "execution_time": 5.0067901611328125e-06,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Formatting Exists",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No conditional formatting rules found",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Correct Color Scale",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check - no conditional formatting",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Summary Statistics Table",
+      "result": 0,
+      "total": 2,
+      "fraction": 0.0,
+      "execution_time": 5.9604644775390625e-06,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Summary Table Exists",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No table found starting at column L or later (found 1 table(s))",
+          "execution_time": 7.152557373046875e-07,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Contains Formulas",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check - no summary table at column L+",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Text Visibility and Formatting",
+      "result": 0,
+      "total": 3,
+      "fraction": 0.0,
+      "execution_time": 0.00014901161193847656,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Headers Visible",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Truncated headers: Potential Dealbreake...",
+          "execution_time": 2.4080276489257812e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 2,
+          "name": "Data Cells Adequate",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "23/64 cells have hidden/truncated text",
+          "execution_time": 8.320808410644531e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 3,
+          "name": "Summary Text Visible",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "1/34 summary cells have hidden text",
+          "execution_time": 3.3855438232421875e-05,
+          "category": "spatial"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 54,
+      "result": 9
+    },
+    "checkpoints": [
+      {
+        "name": "Spreadsheet Structure",
+        "score": "9/9",
+        "execution_time": 2.9637322425842285,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Address Column",
+            "success": true,
+            "details": "Found column matching 'Address': 'Location'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.6226043701171875e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Price/Rent Column",
+            "success": true,
+            "details": "Found column matching 'Price/Rent': 'Price ($/month)'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Bedrooms Column",
+            "success": true,
+            "details": "Found column matching 'Bedrooms': 'Bedrooms'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Bathrooms Column",
+            "success": true,
+            "details": "Found column matching 'Bathrooms': 'Bathrooms'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Square Footage Column",
+            "success": true,
+            "details": "Found column matching 'Square Footage': 'Sqft'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 6,
+            "name": "Air Conditioning Column",
+            "success": true,
+            "details": "Found column matching 'Air Conditioning': 'Air Conditioning'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Listing URL Column",
+            "success": true,
+            "details": "Found column matching 'Listing URL': 'Listing Link'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 8,
+            "name": "Positive Features Column",
+            "success": true,
+            "details": "Found column matching 'Positive Features': 'Positive Features'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.86102294921875e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 9,
+            "name": "Dealbreakers Column",
+            "success": true,
+            "details": "Found column matching 'Dealbreakers': 'Potential Dealbreakers'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Listing Data Accuracy",
+        "score": "0/36",
+        "execution_time": 0.3681831359863281,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Listing 1 - URL Valid",
+            "success": false,
+            "details": "Could not fetch page: https://chicago.craigslist.org/chc/apa/d/chicago-u...",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Listing 1 - Price Match",
+            "success": false,
+            "details": "Skipped due to page fetch failure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 3,
+            "name": "Listing 1 - Bedrooms Match",
+            "success": false,
+            "details": "Skipped due to page fetch failure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 4,
+            "name": "Listing 1 - Bathrooms Match",
+            "success": false,
+            "details": "Skipped due to page fetch failure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 5,
+            "name": "Listing 1 - Address Match",
+            "success": false,
+            "details": "Skipped due to page fetch failure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 6,
+            "name": "Listing 1 - Air Conditioning Match",
+            "success": false,
+            "details": "Skipped due to page fetch failure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 7,
+            "name": "Listing 2 - URL Valid",
+            "success": false,
+            "details": "Could not fetch page: https://chicago.craigslist.org/chc/apa/d/chicago-r...",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 8,
+            "name": "Listing 2 - Price Match",
+            "success": false,
+            "details": "Skipped due to page fetch failure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 9,
+            "name": "Listing 2 - Bedrooms Match",
+            "success": false,
+            "details": "Skipped due to page fetch failure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 10,
+            "name": "Listing 2 - Bathrooms Match",
+            "success": false,
+            "details": "Skipped due to page fetch failure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 11,
+            "name": "Listing 2 - Address Match",
+            "success": false,
+            "details": "Skipped due to page fetch failure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 12,
+            "name": "Listing 2 - Air Conditioning Match",
+            "success": false,
+            "details": "Skipped due to page fetch failure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 13,
+            "name": "Listing 3 - URL Valid",
+            "success": false,
+            "details": "Could not fetch page: https://chicago.craigslist.org/chc/apa/d/chicago-b...",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 14,
+            "name": "Listing 3 - Price Match",
+            "success": false,
+            "details": "Skipped due to page fetch failure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 15,
+            "name": "Listing 3 - Bedrooms Match",
+            "success": false,
+            "details": "Skipped due to page fetch failure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 16,
+            "name": "Listing 3 - Bathrooms Match",
+            "success": false,
+            "details": "Skipped due to page fetch failure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 17,
+            "name": "Listing 3 - Address Match",
+            "success": false,
+            "details": "Skipped due to page fetch failure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 18,
+            "name": "Listing 3 - Air Conditioning Match",
+            "success": false,
+            "details": "Skipped due to page fetch failure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 19,
+            "name": "Listing 4 - URL Valid",
+            "success": false,
+            "details": "Could not fetch page: https://chicago.craigslist.org/chc/apa/d/chicago-b...",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 20,
+            "name": "Listing 4 - Price Match",
+            "success": false,
+            "details": "Skipped due to page fetch failure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 21,
+            "name": "Listing 4 - Bedrooms Match",
+            "success": false,
+            "details": "Skipped due to page fetch failure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 22,
+            "name": "Listing 4 - Bathrooms Match",
+            "success": false,
+            "details": "Skipped due to page fetch failure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 23,
+            "name": "Listing 4 - Address Match",
+            "success": false,
+            "details": "Skipped due to page fetch failure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 24,
+            "name": "Listing 4 - Air Conditioning Match",
+            "success": false,
+            "details": "Skipped due to page fetch failure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 25,
+            "name": "Listing 5 - URL Valid",
+            "success": false,
+            "details": "Could not fetch page: https://chicago.craigslist.org/chc/apa/d/chicago-n...",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 26,
+            "name": "Listing 5 - Price Match",
+            "success": false,
+            "details": "Skipped due to page fetch failure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 27,
+            "name": "Listing 5 - Bedrooms Match",
+            "success": false,
+            "details": "Skipped due to page fetch failure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 28,
+            "name": "Listing 5 - Bathrooms Match",
+            "success": false,
+            "details": "Skipped due to page fetch failure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 29,
+            "name": "Listing 5 - Address Match",
+            "success": false,
+            "details": "Skipped due to page fetch failure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 30,
+            "name": "Listing 5 - Air Conditioning Match",
+            "success": false,
+            "details": "Skipped due to page fetch failure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 31,
+            "name": "Listing 6 - URL Valid",
+            "success": false,
+            "details": "Could not fetch page: https://chicago.craigslist.org/chc/apa/d/chicago-u...",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 32,
+            "name": "Listing 6 - Price Match",
+            "success": false,
+            "details": "Skipped due to page fetch failure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 33,
+            "name": "Listing 6 - Bedrooms Match",
+            "success": false,
+            "details": "Skipped due to page fetch failure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 34,
+            "name": "Listing 6 - Bathrooms Match",
+            "success": false,
+            "details": "Skipped due to page fetch failure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 35,
+            "name": "Listing 6 - Address Match",
+            "success": false,
+            "details": "Skipped due to page fetch failure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 36,
+            "name": "Listing 6 - Air Conditioning Match",
+            "success": false,
+            "details": "Skipped due to page fetch failure",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Website Visit Validation",
+        "score": "0/2",
+        "execution_time": 5.7220458984375e-06,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Craigslist Visited",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Listings in History",
+            "success": false,
+            "details": "No browsing history to check",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Conditional Formatting Applied",
+        "score": "0/2",
+        "execution_time": 5.0067901611328125e-06,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Formatting Exists",
+            "success": false,
+            "details": "No conditional formatting rules found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Correct Color Scale",
+            "success": false,
+            "details": "Cannot check - no conditional formatting",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Summary Statistics Table",
+        "score": "0/2",
+        "execution_time": 5.9604644775390625e-06,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Summary Table Exists",
+            "success": false,
+            "details": "No table found starting at column L or later (found 1 table(s))",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 7.152557373046875e-07,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Contains Formulas",
+            "success": false,
+            "details": "Cannot check - no summary table at column L+",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Text Visibility and Formatting",
+        "score": "0/3",
+        "execution_time": 0.00014901161193847656,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Headers Visible",
+            "success": false,
+            "details": "Truncated headers: Potential Dealbreake...",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.4080276489257812e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 2,
+            "name": "Data Cells Adequate",
+            "success": false,
+            "details": "23/64 cells have hidden/truncated text",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 8.320808410644531e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 3,
+            "name": "Summary Text Visible",
+            "success": false,
+            "details": "1/34 summary cells have hidden text",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.3855438232421875e-05,
+            "category": "spatial"
+          }
+        ]
+      }
+    ]
+  }
+}

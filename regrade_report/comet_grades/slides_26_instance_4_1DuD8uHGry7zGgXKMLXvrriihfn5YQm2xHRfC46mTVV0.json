@@ -1,0 +1,572 @@
+{
+  "split": "slides_26",
+  "instance": 4,
+  "doc_id": "1DuD8uHGry7zGgXKMLXvrriihfn5YQm2xHRfC46mTVV0",
+  "client_doc_id": null,
+  "task_family": "slides_26_basic_educational_slide_deck",
+  "workspace_kind": "slides",
+  "status": "ok",
+  "seconds": 68.2,
+  "reward": 0.7090909090909091,
+  "score_result": 117,
+  "score_total": 165,
+  "score_fraction": 0.7090909090909091,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Title Slide",
+      "result": 8,
+      "total": 20,
+      "fraction": 0.4,
+      "execution_time": 5.6621809005737305,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Topic Big Bold Font",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "Topic 'the History of K-Pop' not found on title slide",
+          "execution_time": 2.4080276489257812e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Topic Dark Orange",
+          "success": false,
+          "score": 0,
+          "max_score": 2,
+          "details": "Topic text not found, cannot check color",
+          "execution_time": 0.0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 3,
+          "name": "Presenter Name",
+          "success": true,
+          "score": 3,
+          "max_score": 3,
+          "details": "Found 'David Martinez' on title slide",
+          "execution_time": 4.76837158203125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Background Image Relevant",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "Found relevant background image: title_img_000.png",
+          "execution_time": 5.6594250202178955,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Image Credit Small Font",
+          "success": false,
+          "score": 0,
+          "max_score": 2,
+          "details": "No small-font image credit found on title slide",
+          "execution_time": 3.933906555175781e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 6,
+          "name": "Image Source URL Matches",
+          "success": false,
+          "score": 0,
+          "max_score": 3,
+          "details": "No image or links available for comparison",
+          "execution_time": 0.0026099681854248047,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Content Slides",
+      "result": 63,
+      "total": 85,
+      "fraction": 0.7411764705882353,
+      "execution_time": 48.091694831848145,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Slide Count",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "Found 5/6 content slides",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Topic Relevance",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "5/5 content slides related to topic",
+          "execution_time": 1.8103549480438232,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Source in Lower-Left",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "5/5 slides have full credit citation",
+          "execution_time": 0.0003509521484375,
+          "category": "spatial"
+        },
+        {
+          "step_id": 4,
+          "name": "Info From Source",
+          "success": false,
+          "score": 2,
+          "max_score": 10,
+          "details": "1/5 slides have content traceable to cited source (4 URL unfetchable [2: All fetch strategies failed; curl-cffi not installed (url='bbc.com/news/articles/c5y4xqlg639o'); 3: All fetch strategies failed; curl-cffi not installed (url='lafilm.edu/blog/a-brief-history-of-kpop'); 5: All fetch strategies failed; curl-cffi not installed (url='unt.edu/music'); 6: All fetch strategies failed; curl-cffi not installed (url='koreaherald.com/article/10628893')], failed: slide(s) [2, 3, 5, 6])",
+          "execution_time": 8.05047607421875,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 5,
+          "name": "Unique Headings",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "5/5 slides have headings, all unique, 5/5 related to topic",
+          "execution_time": 1.8551609516143799,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 6,
+          "name": "Heading Bold Italic",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "5/5 slides have bold+italic headings",
+          "execution_time": 0.00012612342834472656,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Bullet Points",
+          "success": true,
+          "score": 5,
+          "max_score": 5,
+          "details": "5/5 slides present information in bullet points",
+          "execution_time": 0.0001380443572998047,
+          "category": "structural"
+        },
+        {
+          "step_id": 8,
+          "name": "No Text Overflow",
+          "success": false,
+          "score": 0,
+          "max_score": 5,
+          "details": "0/5 slides keep every text box within the slide (overflows: slide(s) [2, 3, 4, 5, 6], worst 0.31in past the bottom edge on slide 2 ('Source: BBC News, \u201cTrot: The sad soundtr'))",
+          "execution_time": 8.225440979003906e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 9,
+          "name": "Content Paraphrased",
+          "success": false,
+          "score": 6,
+          "max_score": 10,
+          "details": "1/5 slides fully paraphrased (4 partial (source unfetchable, bullets present), failed: slide(s) [2, 3, 5, 6])",
+          "execution_time": 0.16651105880737305,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 10,
+          "name": "Content Left Side",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "5/5 slides have content on the left side",
+          "execution_time": 0.00015687942504882812,
+          "category": "spatial"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Summary Slide",
+      "result": 10,
+      "total": 10,
+      "fraction": 1.0,
+      "execution_time": 1.8591258525848389,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Covers All Concepts",
+          "success": true,
+          "score": 4,
+          "max_score": 4,
+          "details": "Summary covers all 5 content topics: True",
+          "execution_time": 1.5974044799804688e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Original Text",
+          "success": true,
+          "score": 3,
+          "max_score": 3,
+          "details": "Summary text is original (no verbatim matches with content slides)",
+          "execution_time": 0.029517173767089844,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Engagement Prompt",
+          "success": true,
+          "score": 3,
+          "max_score": 3,
+          "details": "Engagement prompt found: True",
+          "execution_time": 1.0013580322265625e-05,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Visual Elements",
+      "result": 36,
+      "total": 50,
+      "fraction": 0.72,
+      "execution_time": 11.938842058181763,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Image Relevant",
+          "success": false,
+          "score": 6,
+          "max_score": 10,
+          "details": "3/5 slides have relevant images (failed: slide(s) [3, 4])",
+          "execution_time": 7.965529918670654,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Image Right Side",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "5/5 slides have images on the right side",
+          "execution_time": 1.0013580322265625e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 3,
+          "name": "Image Source Credit",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "5/5 slides have image source credit beneath image",
+          "execution_time": 8.702278137207031e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 4,
+          "name": "Image Source URL Matches",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/5 slides have source URL matching the slide image (5 no URL below image or in ALT text)",
+          "execution_time": 2.4080276489257812e-05,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 5,
+          "name": "Images Unique",
+          "success": true,
+          "score": 10,
+          "max_score": 10,
+          "details": "5/5 unique image(s) across content slides",
+          "execution_time": 1.1126952171325684,
+          "category": "fuzzy_match"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 165,
+      "result": 117
+    },
+    "checkpoints": [
+      {
+        "name": "Title Slide",
+        "score": "8/20",
+        "execution_time": 5.6621809005737305,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Topic Big Bold Font",
+            "success": false,
+            "details": "Topic 'the History of K-Pop' not found on title slide",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": 2.4080276489257812e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Topic Dark Orange",
+            "success": false,
+            "details": "Topic text not found, cannot check color",
+            "score": 0,
+            "max_score": 2,
+            "execution_time": 0.0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 3,
+            "name": "Presenter Name",
+            "success": true,
+            "details": "Found 'David Martinez' on title slide",
+            "score": 3,
+            "max_score": 3,
+            "execution_time": 4.76837158203125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Background Image Relevant",
+            "success": true,
+            "details": "Found relevant background image: title_img_000.png",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 5.6594250202178955,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Image Credit Small Font",
+            "success": false,
+            "details": "No small-font image credit found on title slide",
+            "score": 0,
+            "max_score": 2,
+            "execution_time": 3.933906555175781e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 6,
+            "name": "Image Source URL Matches",
+            "success": false,
+            "details": "No image or links available for comparison",
+            "score": 0,
+            "max_score": 3,
+            "execution_time": 0.0026099681854248047,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Content Slides",
+        "score": "63/85",
+        "execution_time": 48.091694831848145,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Slide Count",
+            "success": false,
+            "details": "Found 5/6 content slides",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Topic Relevance",
+            "success": true,
+            "details": "5/5 content slides related to topic",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 1.8103549480438232,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Source in Lower-Left",
+            "success": true,
+            "details": "5/5 slides have full credit citation",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0.0003509521484375,
+            "category": "spatial"
+          },
+          {
+            "step_id": 4,
+            "name": "Info From Source",
+            "success": false,
+            "details": "1/5 slides have content traceable to cited source (4 URL unfetchable [2: All fetch strategies failed; curl-cffi not installed (url='bbc.com/news/articles/c5y4xqlg639o'); 3: All fetch strategies failed; curl-cffi not installed (url='lafilm.edu/blog/a-brief-history-of-kpop'); 5: All fetch strategies failed; curl-cffi not installed (url='unt.edu/music'); 6: All fetch strategies failed; curl-cffi not installed (url='koreaherald.com/article/10628893')], failed: slide(s) [2, 3, 5, 6])",
+            "score": 2,
+            "max_score": 10,
+            "execution_time": 8.05047607421875,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 5,
+            "name": "Unique Headings",
+            "success": true,
+            "details": "5/5 slides have headings, all unique, 5/5 related to topic",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 1.8551609516143799,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 6,
+            "name": "Heading Bold Italic",
+            "success": true,
+            "details": "5/5 slides have bold+italic headings",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0.00012612342834472656,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Bullet Points",
+            "success": true,
+            "details": "5/5 slides present information in bullet points",
+            "score": 5,
+            "max_score": 5,
+            "execution_time": 0.0001380443572998047,
+            "category": "structural"
+          },
+          {
+            "step_id": 8,
+            "name": "No Text Overflow",
+            "success": false,
+            "details": "0/5 slides keep every text box within the slide (overflows: slide(s) [2, 3, 4, 5, 6], worst 0.31in past the bottom edge on slide 2 ('Source: BBC News, \u201cTrot: The sad soundtr'))",
+            "score": 0,
+            "max_score": 5,
+            "execution_time": 8.225440979003906e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 9,
+            "name": "Content Paraphrased",
+            "success": false,
+            "details": "1/5 slides fully paraphrased (4 partial (source unfetchable, bullets present), failed: slide(s) [2, 3, 5, 6])",
+            "score": 6,
+            "max_score": 10,
+            "execution_time": 0.16651105880737305,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 10,
+            "name": "Content Left Side",
+            "success": true,
+            "details": "5/5 slides have content on the left side",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 0.00015687942504882812,
+            "category": "spatial"
+          }
+        ]
+      },
+      {
+        "name": "Summary Slide",
+        "score": "10/10",
+        "execution_time": 1.8591258525848389,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Covers All Concepts",
+            "success": true,
+            "details": "Summary covers all 5 content topics: True",
+            "score": 4,
+            "max_score": 4,
+            "execution_time": 1.5974044799804688e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Original Text",
+            "success": true,
+            "details": "Summary text is original (no verbatim matches with content slides)",
+            "score": 3,
+            "max_score": 3,
+            "execution_time": 0.029517173767089844,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Engagement Prompt",
+            "success": true,
+            "details": "Engagement prompt found: True",
+            "score": 3,
+            "max_score": 3,
+            "execution_time": 1.0013580322265625e-05,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Visual Elements",
+        "score": "36/50",
+        "execution_time": 11.938842058181763,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Image Relevant",
+            "success": false,
+            "details": "3/5 slides have relevant images (failed: slide(s) [3, 4])",
+            "score": 6,
+            "max_score": 10,
+            "execution_time": 7.965529918670654,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Image Right Side",
+            "success": true,
+            "details": "5/5 slides have images on the right side",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 1.0013580322265625e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 3,
+            "name": "Image Source Credit",
+            "success": true,
+            "details": "5/5 slides have image source credit beneath image",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 8.702278137207031e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 4,
+            "name": "Image Source URL Matches",
+            "success": false,
+            "details": "0/5 slides have source URL matching the slide image (5 no URL below image or in ALT text)",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 2.4080276489257812e-05,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 5,
+            "name": "Images Unique",
+            "success": true,
+            "details": "5/5 unique image(s) across content slides",
+            "score": 10,
+            "max_score": 10,
+            "execution_time": 1.1126952171325684,
+            "category": "fuzzy_match"
+          }
+        ]
+      }
+    ]
+  }
+}

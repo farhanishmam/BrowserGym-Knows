@@ -1,0 +1,1012 @@
+{
+  "split": "slides_30",
+  "instance": 2,
+  "doc_id": "1PdcVV2JiLOU5Jt3JuSGAzlqRjpXYb-Sj3OU24o0zEEE",
+  "client_doc_id": "1UbVGCW8E-aEN367nuFPo3QUdlIAXQ0SjAA70UsG9Ez8",
+  "task_family": "slides_30_Work_Wikipedia_Photos",
+  "workspace_kind": "slides",
+  "status": "ok",
+  "seconds": 6.5,
+  "reward": 0.03225806451612903,
+  "score_result": 2,
+  "score_total": 62,
+  "score_fraction": 0.03225806451612903,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Title Slide",
+      "result": 1,
+      "total": 4,
+      "fraction": 0.25,
+      "execution_time": 5.014552116394043,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Title Text Match",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found exact match for 'Why we need new Wikipedia headshots'",
+          "execution_time": 0.0005288124084472656,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Madonna Wiki Image Present",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Madonna wiki image not found",
+          "execution_time": 5.013913154602051,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Image Top Right Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image in top right area",
+          "execution_time": 9.5367431640625e-07,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 4,
+          "name": "Image Coverage >50%",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Image covers 38.4% of slide",
+          "execution_time": 4.00543212890625e-05,
+          "category": "spatial"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Client Slides",
+      "result": 1,
+      "total": 36,
+      "fraction": 0.027777777777777776,
+      "execution_time": 0.002044200897216797,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "john williams - Name at Top",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found the client's name in title position",
+          "execution_time": 7.867813110351562e-06,
+          "category": "spatial"
+        },
+        {
+          "step_id": 2,
+          "name": "john williams - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image on left side",
+          "execution_time": 0.0001819133758544922,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 3,
+          "name": "john williams - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No image on right side",
+          "execution_time": 0.00022721290588378906,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "john williams - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check symmetry without images on both sides",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 5,
+          "name": "brian may - Name at Top",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'brian may' in title",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 6,
+          "name": "brian may - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'brian may' in title",
+          "execution_time": 4.0531158447265625e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 7,
+          "name": "brian may - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'brian may' in title",
+          "execution_time": 5.0067901611328125e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 8,
+          "name": "brian may - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'brian may' in title",
+          "execution_time": 6.198883056640625e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 9,
+          "name": "steve miller - Name at Top",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'steve miller' in title",
+          "execution_time": 1.9073486328125e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 10,
+          "name": "steve miller - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'steve miller' in title",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 11,
+          "name": "steve miller - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'steve miller' in title",
+          "execution_time": 3.814697265625e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 12,
+          "name": "steve miller - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'steve miller' in title",
+          "execution_time": 4.76837158203125e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 13,
+          "name": "chris brown - Name at Top",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'chris brown' in title",
+          "execution_time": 9.5367431640625e-07,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 14,
+          "name": "chris brown - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'chris brown' in title",
+          "execution_time": 1.9073486328125e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 15,
+          "name": "chris brown - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'chris brown' in title",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 16,
+          "name": "chris brown - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'chris brown' in title",
+          "execution_time": 4.0531158447265625e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 17,
+          "name": "tom jones - Name at Top",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'tom jones' in title",
+          "execution_time": 1.9073486328125e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 18,
+          "name": "tom jones - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'tom jones' in title",
+          "execution_time": 5.0067901611328125e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 19,
+          "name": "tom jones - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'tom jones' in title",
+          "execution_time": 5.9604644775390625e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 20,
+          "name": "tom jones - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'tom jones' in title",
+          "execution_time": 6.9141387939453125e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 21,
+          "name": "john adams - Name at Top",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'john adams' in title",
+          "execution_time": 9.5367431640625e-07,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 22,
+          "name": "john adams - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'john adams' in title",
+          "execution_time": 1.9073486328125e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 23,
+          "name": "john adams - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'john adams' in title",
+          "execution_time": 2.86102294921875e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 24,
+          "name": "john adams - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'john adams' in title",
+          "execution_time": 3.814697265625e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 25,
+          "name": "steve smith - Name at Top",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'steve smith' in title",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 26,
+          "name": "steve smith - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'steve smith' in title",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 27,
+          "name": "steve smith - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'steve smith' in title",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 28,
+          "name": "steve smith - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'steve smith' in title",
+          "execution_time": 4.0531158447265625e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 29,
+          "name": "mike mills - Name at Top",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'mike mills' in title",
+          "execution_time": 9.5367431640625e-07,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 30,
+          "name": "mike mills - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'mike mills' in title",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 31,
+          "name": "mike mills - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'mike mills' in title",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 32,
+          "name": "mike mills - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No slide found with 'mike mills' in title",
+          "execution_time": 4.0531158447265625e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 33,
+          "name": "musician taj mahal - Name at Top",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Evaluation failed",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 34,
+          "name": "musician taj mahal - Wikipedia Image (Left)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Evaluation failed",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 35,
+          "name": "musician taj mahal - Different Image (Right)",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Evaluation failed",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 36,
+          "name": "musician taj mahal - Symmetric Vertical Position",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Evaluation failed",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Last Slide URLs",
+      "result": 0,
+      "total": 11,
+      "fraction": 0.0,
+      "execution_time": 0.0019960403442382812,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Wikipedia URLs for clients",
+          "success": false,
+          "score": 0,
+          "max_score": 9,
+          "details": "Found 0/9 Wikipedia URLs. Missing: ['john williams', 'brian may', 'steve miller', 'chris brown', 'tom jones', 'john adams', 'steve smith', 'mike mills', 'musician taj mahal']",
+          "execution_time": 2.002716064453125e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Photographer URL Present",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No non-Wikipedia URLs found",
+          "execution_time": 2.6226043701171875e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Photographer in Springfield, MA",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No Springfield, MA photographer identified",
+          "execution_time": 2.9087066650390625e-05,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Browsing History",
+      "result": 0,
+      "total": 11,
+      "fraction": 0.0,
+      "execution_time": 1.0013580322265625e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Visited Madonna Wikipedia",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Visited Client List Google Doc",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "Visited client Wikipedia pages",
+          "success": false,
+          "score": 0,
+          "max_score": 9,
+          "details": "No browsing history provided",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 62,
+      "result": 2
+    },
+    "checkpoints": [
+      {
+        "name": "Title Slide",
+        "score": "1/4",
+        "execution_time": 5.014552116394043,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Title Text Match",
+            "success": true,
+            "details": "Found exact match for 'Why we need new Wikipedia headshots'",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0005288124084472656,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Madonna Wiki Image Present",
+            "success": false,
+            "details": "Madonna wiki image not found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 5.013913154602051,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Image Top Right Position",
+            "success": false,
+            "details": "No image in top right area",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 4,
+            "name": "Image Coverage >50%",
+            "success": false,
+            "details": "Image covers 38.4% of slide",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.00543212890625e-05,
+            "category": "spatial"
+          }
+        ]
+      },
+      {
+        "name": "Client Slides",
+        "score": "1/36",
+        "execution_time": 0.002044200897216797,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "john williams - Name at Top",
+            "success": true,
+            "details": "Found the client's name in title position",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 7.867813110351562e-06,
+            "category": "spatial"
+          },
+          {
+            "step_id": 2,
+            "name": "john williams - Wikipedia Image (Left)",
+            "success": false,
+            "details": "No image on left side",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0001819133758544922,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 3,
+            "name": "john williams - Different Image (Right)",
+            "success": false,
+            "details": "No image on right side",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00022721290588378906,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "john williams - Symmetric Vertical Position",
+            "success": false,
+            "details": "Cannot check symmetry without images on both sides",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 5,
+            "name": "brian may - Name at Top",
+            "success": false,
+            "details": "No slide found with 'brian may' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 6,
+            "name": "brian may - Wikipedia Image (Left)",
+            "success": false,
+            "details": "No slide found with 'brian may' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.0531158447265625e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 7,
+            "name": "brian may - Different Image (Right)",
+            "success": false,
+            "details": "No slide found with 'brian may' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 5.0067901611328125e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 8,
+            "name": "brian may - Symmetric Vertical Position",
+            "success": false,
+            "details": "No slide found with 'brian may' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 6.198883056640625e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 9,
+            "name": "steve miller - Name at Top",
+            "success": false,
+            "details": "No slide found with 'steve miller' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 10,
+            "name": "steve miller - Wikipedia Image (Left)",
+            "success": false,
+            "details": "No slide found with 'steve miller' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 11,
+            "name": "steve miller - Different Image (Right)",
+            "success": false,
+            "details": "No slide found with 'steve miller' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.814697265625e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 12,
+            "name": "steve miller - Symmetric Vertical Position",
+            "success": false,
+            "details": "No slide found with 'steve miller' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.76837158203125e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 13,
+            "name": "chris brown - Name at Top",
+            "success": false,
+            "details": "No slide found with 'chris brown' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 14,
+            "name": "chris brown - Wikipedia Image (Left)",
+            "success": false,
+            "details": "No slide found with 'chris brown' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 15,
+            "name": "chris brown - Different Image (Right)",
+            "success": false,
+            "details": "No slide found with 'chris brown' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 16,
+            "name": "chris brown - Symmetric Vertical Position",
+            "success": false,
+            "details": "No slide found with 'chris brown' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.0531158447265625e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 17,
+            "name": "tom jones - Name at Top",
+            "success": false,
+            "details": "No slide found with 'tom jones' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 18,
+            "name": "tom jones - Wikipedia Image (Left)",
+            "success": false,
+            "details": "No slide found with 'tom jones' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 5.0067901611328125e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 19,
+            "name": "tom jones - Different Image (Right)",
+            "success": false,
+            "details": "No slide found with 'tom jones' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 5.9604644775390625e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 20,
+            "name": "tom jones - Symmetric Vertical Position",
+            "success": false,
+            "details": "No slide found with 'tom jones' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 6.9141387939453125e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 21,
+            "name": "john adams - Name at Top",
+            "success": false,
+            "details": "No slide found with 'john adams' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 22,
+            "name": "john adams - Wikipedia Image (Left)",
+            "success": false,
+            "details": "No slide found with 'john adams' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 23,
+            "name": "john adams - Different Image (Right)",
+            "success": false,
+            "details": "No slide found with 'john adams' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.86102294921875e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 24,
+            "name": "john adams - Symmetric Vertical Position",
+            "success": false,
+            "details": "No slide found with 'john adams' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.814697265625e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 25,
+            "name": "steve smith - Name at Top",
+            "success": false,
+            "details": "No slide found with 'steve smith' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 26,
+            "name": "steve smith - Wikipedia Image (Left)",
+            "success": false,
+            "details": "No slide found with 'steve smith' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 27,
+            "name": "steve smith - Different Image (Right)",
+            "success": false,
+            "details": "No slide found with 'steve smith' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 28,
+            "name": "steve smith - Symmetric Vertical Position",
+            "success": false,
+            "details": "No slide found with 'steve smith' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.0531158447265625e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 29,
+            "name": "mike mills - Name at Top",
+            "success": false,
+            "details": "No slide found with 'mike mills' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 30,
+            "name": "mike mills - Wikipedia Image (Left)",
+            "success": false,
+            "details": "No slide found with 'mike mills' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 31,
+            "name": "mike mills - Different Image (Right)",
+            "success": false,
+            "details": "No slide found with 'mike mills' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 32,
+            "name": "mike mills - Symmetric Vertical Position",
+            "success": false,
+            "details": "No slide found with 'mike mills' in title",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 4.0531158447265625e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 33,
+            "name": "musician taj mahal - Name at Top",
+            "success": false,
+            "details": "Evaluation failed",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 34,
+            "name": "musician taj mahal - Wikipedia Image (Left)",
+            "success": false,
+            "details": "Evaluation failed",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 35,
+            "name": "musician taj mahal - Different Image (Right)",
+            "success": false,
+            "details": "Evaluation failed",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 36,
+            "name": "musician taj mahal - Symmetric Vertical Position",
+            "success": false,
+            "details": "Evaluation failed",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Last Slide URLs",
+        "score": "0/11",
+        "execution_time": 0.0019960403442382812,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Wikipedia URLs for clients",
+            "success": false,
+            "details": "Found 0/9 Wikipedia URLs. Missing: ['john williams', 'brian may', 'steve miller', 'chris brown', 'tom jones', 'john adams', 'steve smith', 'mike mills', 'musician taj mahal']",
+            "score": 0,
+            "max_score": 9,
+            "execution_time": 2.002716064453125e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Photographer URL Present",
+            "success": false,
+            "details": "No non-Wikipedia URLs found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.6226043701171875e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Photographer in Springfield, MA",
+            "success": false,
+            "details": "No Springfield, MA photographer identified",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.9087066650390625e-05,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Browsing History",
+        "score": "0/11",
+        "execution_time": 1.0013580322265625e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Visited Madonna Wikipedia",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Visited Client List Google Doc",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "Visited client Wikipedia pages",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 9,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      }
+    ]
+  }
+}

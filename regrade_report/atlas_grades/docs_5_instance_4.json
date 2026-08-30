@@ -1,0 +1,871 @@
+{
+  "split": "docs_5",
+  "instance": 4,
+  "doc_id": "1aRiA0eas54VYNsDDSlxL8gdRuqs357xlfWd6AnlUdL8",
+  "task_family": "docs_5_influential_papers",
+  "workspace_kind": "docs",
+  "status": "ok",
+  "seconds": 10.9,
+  "reward": 0.5405405405405406,
+  "score_result": 20,
+  "score_total": 37,
+  "score_fraction": 0.5405405405405406,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Paper Research and Documentation",
+      "result": 0,
+      "total": 2,
+      "fraction": 0.0,
+      "execution_time": 0.00011706352233886719,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Paper Website Access",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Only accessed 0 paper websites, need 5",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 2,
+          "name": "Document Links Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Links don't match: 0 papers matched out of 5 in document. Document has 5 paper links, visited 0 unique papers",
+          "execution_time": 0.00010228157043457031,
+          "category": "web_visit"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Paper Requirements Validation",
+      "result": 8,
+      "total": 10,
+      "fraction": 0.8,
+      "execution_time": 0.0002989768981933594,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Citation Check 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'De novo design of protein structure and function with RFdiffusion' has 1468 citations (>= 50)",
+          "execution_time": 1.9073486328125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Recency Check 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'De novo design of protein structure and function with RFdiffusion' published on 2023-07-11 is within 5 years",
+          "execution_time": 0.0002448558807373047,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Citation Check 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Design of protein-binding proteins from the target structure alone' has 531 citations (>= 50)",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Recency Check 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Design of protein-binding proteins from the target structure alone' published on 2022-03-24 is within 5 years",
+          "execution_time": 1.4781951904296875e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Citation Check 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'ProtGPT2 is a deep unsupervised language model for protein design' has 899 citations (>= 50)",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Recency Check 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'ProtGPT2 is a deep unsupervised language model for protein design' published on 2022-07-27 is within 5 years",
+          "execution_time": 1.2159347534179688e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Citation Check 4",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Paper 4 not found in Semantic Scholar",
+          "execution_time": 0.0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 1,
+          "name": "Recency Check 4",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Paper 4 not found in Semantic Scholar",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 1,
+          "name": "Citation Check 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Illuminating protein space with a programmable generative model' has 626 citations (>= 50)",
+          "execution_time": 9.5367431640625e-07,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Recency Check 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Illuminating protein space with a programmable generative model' published on 2022-12-02 is within 5 years",
+          "execution_time": 1.1920928955078125e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 1,
+          "name": "Citation Check 5",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Missing paper (fewer than 5 found)",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 1,
+          "name": "Recency Check 5",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Missing paper (fewer than 5 found)",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Document Structure Validation",
+      "result": 8,
+      "total": 20,
+      "fraction": 0.4,
+      "execution_time": 1.3602170944213867,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Abstract Inclusion 1",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Abstract for paper 'De novo design of protein structure and function with RFdiffusion' not found in document, best match score: 43.38042909471481",
+          "execution_time": 0.35768699645996094,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 2,
+          "name": "Title Inclusion 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title for paper 'De novo design of protein structure and function with RFdiffusion' found in document",
+          "execution_time": 0.3586139678955078,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Link Inclusion 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Link for paper 'De novo design of protein structure and function with RFdiffusion' found in document",
+          "execution_time": 0.35862088203430176,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 4,
+          "name": "Structure Check 1",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot verify structure for paper 'De novo design of protein structure and function with RFdiffusion' due to missing: Abstract",
+          "execution_time": 0.3586249351501465,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 6,
+          "name": "Abstract Inclusion 2",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Abstract for paper 'Design of protein-binding proteins from the target structure alone' not found in document, best match score: 45.410628019323674",
+          "execution_time": 0.6512677669525146,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 7,
+          "name": "Title Inclusion 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title for paper 'Design of protein-binding proteins from the target structure alone' found in document",
+          "execution_time": 0.6538679599761963,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 8,
+          "name": "Link Inclusion 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Link for paper 'Design of protein-binding proteins from the target structure alone' found in document",
+          "execution_time": 0.6538770198822021,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 9,
+          "name": "Structure Check 2",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot verify structure for paper 'Design of protein-binding proteins from the target structure alone' due to missing: Abstract",
+          "execution_time": 0.6538808345794678,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 11,
+          "name": "Abstract Inclusion 3",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Abstract for paper 'ProtGPT2 is a deep unsupervised language model for protein design' not found in document, best match score: 49.04593639575972",
+          "execution_time": 1.0467500686645508,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 12,
+          "name": "Title Inclusion 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title for paper 'ProtGPT2 is a deep unsupervised language model for protein design' found in document",
+          "execution_time": 1.052886962890625,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 13,
+          "name": "Link Inclusion 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Link for paper 'ProtGPT2 is a deep unsupervised language model for protein design' found in document",
+          "execution_time": 1.0528969764709473,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 14,
+          "name": "Structure Check 3",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot verify structure for paper 'ProtGPT2 is a deep unsupervised language model for protein design' due to missing: Abstract",
+          "execution_time": 1.0528998374938965,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 16,
+          "name": "Abstract Inclusion 4",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Paper 4 not found in Semantic Scholar",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 17,
+          "name": "Title Inclusion 4",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Paper 4 not found in Semantic Scholar",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 18,
+          "name": "Link Inclusion 4",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Paper 4 not found in Semantic Scholar",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 19,
+          "name": "Structure Check 4",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Paper 4 not found in Semantic Scholar",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 21,
+          "name": "Abstract Inclusion 5",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Abstract for paper 'Illuminating protein space with a programmable generative model' not found in document, best match score: 43.044982698961945",
+          "execution_time": 1.346968173980713,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 22,
+          "name": "Title Inclusion 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Title for paper 'Illuminating protein space with a programmable generative model' found in document",
+          "execution_time": 1.3601868152618408,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 23,
+          "name": "Link Inclusion 5",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Link for paper 'Illuminating protein space with a programmable generative model' found in document",
+          "execution_time": 1.3602051734924316,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 24,
+          "name": "Structure Check 5",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot verify structure for paper 'Illuminating protein space with a programmable generative model' due to missing: Abstract",
+          "execution_time": 1.36021089553833,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Domain Relevance Validation",
+      "result": 4,
+      "total": 5,
+      "fraction": 0.8,
+      "execution_time": 3.2850182056427,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Relevance Check 1",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'De novo design of protein structure and function with RFdiffusion' is relevant.",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Relevance Check 2",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Design of protein-binding proteins from the target structure alone' is relevant.",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Relevance Check 3",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'ProtGPT2 is a deep unsupervised language model for protein design' is relevant.",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Relevance Check 4",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Paper 'Illuminating protein space with a programmable generative model' is relevant.",
+          "execution_time": 0,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Relevance Check 5",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Missing paper or abstract not available.",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 37,
+      "result": 20
+    },
+    "checkpoints": [
+      {
+        "name": "Paper Research and Documentation",
+        "score": "0/2",
+        "execution_time": 0.00011706352233886719,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Paper Website Access",
+            "success": false,
+            "details": "Only accessed 0 paper websites, need 5",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 2,
+            "name": "Document Links Match",
+            "success": false,
+            "details": "Links don't match: 0 papers matched out of 5 in document. Document has 5 paper links, visited 0 unique papers",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.00010228157043457031,
+            "category": "web_visit"
+          }
+        ]
+      },
+      {
+        "name": "Paper Requirements Validation",
+        "score": "8/10",
+        "execution_time": 0.0002989768981933594,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Citation Check 1",
+            "success": true,
+            "details": "Paper 'De novo design of protein structure and function with RFdiffusion' has 1468 citations (>= 50)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Recency Check 1",
+            "success": true,
+            "details": "Paper 'De novo design of protein structure and function with RFdiffusion' published on 2023-07-11 is within 5 years",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0002448558807373047,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Citation Check 2",
+            "success": true,
+            "details": "Paper 'Design of protein-binding proteins from the target structure alone' has 531 citations (>= 50)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Recency Check 2",
+            "success": true,
+            "details": "Paper 'Design of protein-binding proteins from the target structure alone' published on 2022-03-24 is within 5 years",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.4781951904296875e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Citation Check 3",
+            "success": true,
+            "details": "Paper 'ProtGPT2 is a deep unsupervised language model for protein design' has 899 citations (>= 50)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Recency Check 3",
+            "success": true,
+            "details": "Paper 'ProtGPT2 is a deep unsupervised language model for protein design' published on 2022-07-27 is within 5 years",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.2159347534179688e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Citation Check 4",
+            "success": false,
+            "details": "Paper 4 not found in Semantic Scholar",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 1,
+            "name": "Recency Check 4",
+            "success": false,
+            "details": "Paper 4 not found in Semantic Scholar",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 1,
+            "name": "Citation Check 5",
+            "success": true,
+            "details": "Paper 'Illuminating protein space with a programmable generative model' has 626 citations (>= 50)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Recency Check 5",
+            "success": true,
+            "details": "Paper 'Illuminating protein space with a programmable generative model' published on 2022-12-02 is within 5 years",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 1,
+            "name": "Citation Check 5",
+            "success": false,
+            "details": "Missing paper (fewer than 5 found)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 1,
+            "name": "Recency Check 5",
+            "success": false,
+            "details": "Missing paper (fewer than 5 found)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Document Structure Validation",
+        "score": "8/20",
+        "execution_time": 1.3602170944213867,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Abstract Inclusion 1",
+            "success": false,
+            "details": "Abstract for paper 'De novo design of protein structure and function with RFdiffusion' not found in document, best match score: 43.38042909471481",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.35768699645996094,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 2,
+            "name": "Title Inclusion 1",
+            "success": true,
+            "details": "Title for paper 'De novo design of protein structure and function with RFdiffusion' found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.3586139678955078,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Link Inclusion 1",
+            "success": true,
+            "details": "Link for paper 'De novo design of protein structure and function with RFdiffusion' found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.35862088203430176,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 4,
+            "name": "Structure Check 1",
+            "success": false,
+            "details": "Cannot verify structure for paper 'De novo design of protein structure and function with RFdiffusion' due to missing: Abstract",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.3586249351501465,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 6,
+            "name": "Abstract Inclusion 2",
+            "success": false,
+            "details": "Abstract for paper 'Design of protein-binding proteins from the target structure alone' not found in document, best match score: 45.410628019323674",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.6512677669525146,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 7,
+            "name": "Title Inclusion 2",
+            "success": true,
+            "details": "Title for paper 'Design of protein-binding proteins from the target structure alone' found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.6538679599761963,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 8,
+            "name": "Link Inclusion 2",
+            "success": true,
+            "details": "Link for paper 'Design of protein-binding proteins from the target structure alone' found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.6538770198822021,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 9,
+            "name": "Structure Check 2",
+            "success": false,
+            "details": "Cannot verify structure for paper 'Design of protein-binding proteins from the target structure alone' due to missing: Abstract",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0.6538808345794678,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 11,
+            "name": "Abstract Inclusion 3",
+            "success": false,
+            "details": "Abstract for paper 'ProtGPT2 is a deep unsupervised language model for protein design' not found in document, best match score: 49.04593639575972",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.0467500686645508,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 12,
+            "name": "Title Inclusion 3",
+            "success": true,
+            "details": "Title for paper 'ProtGPT2 is a deep unsupervised language model for protein design' found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.052886962890625,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 13,
+            "name": "Link Inclusion 3",
+            "success": true,
+            "details": "Link for paper 'ProtGPT2 is a deep unsupervised language model for protein design' found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.0528969764709473,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 14,
+            "name": "Structure Check 3",
+            "success": false,
+            "details": "Cannot verify structure for paper 'ProtGPT2 is a deep unsupervised language model for protein design' due to missing: Abstract",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.0528998374938965,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 16,
+            "name": "Abstract Inclusion 4",
+            "success": false,
+            "details": "Paper 4 not found in Semantic Scholar",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 17,
+            "name": "Title Inclusion 4",
+            "success": false,
+            "details": "Paper 4 not found in Semantic Scholar",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 18,
+            "name": "Link Inclusion 4",
+            "success": false,
+            "details": "Paper 4 not found in Semantic Scholar",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 19,
+            "name": "Structure Check 4",
+            "success": false,
+            "details": "Paper 4 not found in Semantic Scholar",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 21,
+            "name": "Abstract Inclusion 5",
+            "success": false,
+            "details": "Abstract for paper 'Illuminating protein space with a programmable generative model' not found in document, best match score: 43.044982698961945",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.346968173980713,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 22,
+            "name": "Title Inclusion 5",
+            "success": true,
+            "details": "Title for paper 'Illuminating protein space with a programmable generative model' found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.3601868152618408,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 23,
+            "name": "Link Inclusion 5",
+            "success": true,
+            "details": "Link for paper 'Illuminating protein space with a programmable generative model' found in document",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.3602051734924316,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 24,
+            "name": "Structure Check 5",
+            "success": false,
+            "details": "Cannot verify structure for paper 'Illuminating protein space with a programmable generative model' due to missing: Abstract",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.36021089553833,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Domain Relevance Validation",
+        "score": "4/5",
+        "execution_time": 3.2850182056427,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Relevance Check 1",
+            "success": true,
+            "details": "Paper 'De novo design of protein structure and function with RFdiffusion' is relevant.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Relevance Check 2",
+            "success": true,
+            "details": "Paper 'Design of protein-binding proteins from the target structure alone' is relevant.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Relevance Check 3",
+            "success": true,
+            "details": "Paper 'ProtGPT2 is a deep unsupervised language model for protein design' is relevant.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Relevance Check 4",
+            "success": true,
+            "details": "Paper 'Illuminating protein space with a programmable generative model' is relevant.",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Relevance Check 5",
+            "success": false,
+            "details": "Missing paper or abstract not available.",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      }
+    ]
+  }
+}

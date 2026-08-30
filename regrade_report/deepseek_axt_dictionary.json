@@ -1,0 +1,5616 @@
+{
+  "deepseek_axt": {
+    "label": "DeepSeek-AXT",
+    "obs": "final_axt",
+    "model": "deepseek",
+    "n_trials": 101,
+    "n_scored": 101,
+    "mean_score_fraction": 0.10855664639937981,
+    "tasks": {
+      "Docs-1": {
+        "instance_1": {
+          "task": "Docs-1",
+          "family": "docs",
+          "task_num": 1,
+          "split": "1_docs",
+          "instance": 1,
+          "exp_dir": "final_axt/deepseek/1_docs/2026-05-04_01-26-15_GenericAgent-deepseek-v4-pro_axt_screenshot_on_knows.docs_1_formal_letter.1_28",
+          "doc_id": "1TRGt3jJj1-yR2ZqKg8xl3fhUHC6XfG1iLK16NHiD7bk",
+          "doc_url": "https://docs.google.com/document/d/1TRGt3jJj1-yR2ZqKg8xl3fhUHC6XfG1iLK16NHiD7bk/edit",
+          "regrade_status": "ok",
+          "score_result": 6,
+          "score_total": 10,
+          "score_fraction": 0.6,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Contact Information",
+              "result": 6,
+              "max_points": 6,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Logo Image",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Signature Image",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Docs-1",
+          "family": "docs",
+          "task_num": 1,
+          "split": "1_docs",
+          "instance": 2,
+          "exp_dir": "final_axt/deepseek/1_docs/2026-05-04_01-26-15_GenericAgent-deepseek-v4-pro_axt_screenshot_on_knows.docs_1_formal_letter.2_14",
+          "doc_id": "1ExmZtE80faF60-pyUCmyN-Ca6QBR8-tVp74JUKG7Byg",
+          "doc_url": "https://docs.google.com/document/d/1ExmZtE80faF60-pyUCmyN-Ca6QBR8-tVp74JUKG7Byg/edit",
+          "regrade_status": "ok",
+          "score_result": 3,
+          "score_total": 10,
+          "score_fraction": 0.3,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Contact Information",
+              "result": 3,
+              "max_points": 6,
+              "fraction": 0.5
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Logo Image",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Signature Image",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Docs-1",
+          "family": "docs",
+          "split": "1_docs",
+          "instance": 3,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 4,
+          "score_total": 12,
+          "score_fraction": 0.3333333333333333,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Contact Information",
+              "result": 3,
+              "max_points": 8,
+              "fraction": 0.375,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Logo Image",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Signature Image",
+              "result": 1,
+              "max_points": 2,
+              "fraction": 0.5,
+              "steps": []
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Docs-1",
+          "family": "docs",
+          "task_num": 1,
+          "split": "1_docs",
+          "instance": 4,
+          "exp_dir": "final_axt/deepseek/1_docs/2026-05-04_01-26-15_GenericAgent-deepseek-v4-pro_axt_screenshot_on_knows.docs_1_formal_letter.4_20",
+          "doc_id": "1-bmOTz75msXb2CIjnb3JUWOYY5sYO7V070YEOxDtjzo",
+          "doc_url": "https://docs.google.com/document/d/1-bmOTz75msXb2CIjnb3JUWOYY5sYO7V070YEOxDtjzo/edit",
+          "regrade_status": "ok",
+          "score_result": 9,
+          "score_total": 12,
+          "score_fraction": 0.75,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Contact Information",
+              "result": 7,
+              "max_points": 8,
+              "fraction": 0.875
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Logo Image",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Signature Image",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Docs-1",
+          "family": "docs",
+          "task_num": 1,
+          "split": "1_docs",
+          "instance": 5,
+          "exp_dir": "final_axt/deepseek/1_docs/2026-05-04_01-26-15_GenericAgent-deepseek-v4-pro_axt_screenshot_on_knows.docs_1_formal_letter.5_18",
+          "doc_id": "15eqLirJtUDQSa0z2Q7QApHT1sO1g2cgTHIeloyWi524",
+          "doc_url": "https://docs.google.com/document/d/15eqLirJtUDQSa0z2Q7QApHT1sO1g2cgTHIeloyWi524/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 12,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Contact Information",
+              "result": 0,
+              "max_points": 8,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Logo Image",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Signature Image",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "Docs-5": {
+        "instance_1": {
+          "task": "Docs-5",
+          "family": "docs",
+          "split": "5_docs",
+          "instance": 1,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 15,
+          "score_total": 37,
+          "score_fraction": 0.40540540540540543,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Paper Research and Documentation",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Paper Requirements Validation",
+              "result": 3,
+              "max_points": 10,
+              "fraction": 0.3,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Document Structure Validation",
+              "result": 8,
+              "max_points": 20,
+              "fraction": 0.4,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Domain Relevance Validation",
+              "result": 2,
+              "max_points": 5,
+              "fraction": 0.4,
+              "steps": []
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Docs-5",
+          "family": "docs",
+          "split": "5_docs",
+          "instance": 2,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 28,
+          "score_total": 37,
+          "score_fraction": 0.7567567567567568,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Paper Research and Documentation",
+              "result": 1,
+              "max_points": 2,
+              "fraction": 0.5,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Paper Requirements Validation",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Document Structure Validation",
+              "result": 12,
+              "max_points": 20,
+              "fraction": 0.6,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Domain Relevance Validation",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0,
+              "steps": []
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Docs-5",
+          "family": "docs",
+          "split": "5_docs",
+          "instance": 3,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 1,
+          "score_total": 37,
+          "score_fraction": 0.02702702702702703,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Paper Research and Documentation",
+              "result": 1,
+              "max_points": 2,
+              "fraction": 0.5,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Paper Requirements Validation",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Document Structure Validation",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Domain Relevance Validation",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0,
+              "steps": []
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Docs-5",
+          "family": "docs",
+          "split": "5_docs",
+          "instance": 4,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 28,
+          "score_total": 37,
+          "score_fraction": 0.7567567567567568,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Paper Research and Documentation",
+              "result": 1,
+              "max_points": 2,
+              "fraction": 0.5,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Paper Requirements Validation",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Document Structure Validation",
+              "result": 12,
+              "max_points": 20,
+              "fraction": 0.6,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Domain Relevance Validation",
+              "result": 5,
+              "max_points": 5,
+              "fraction": 1.0,
+              "steps": []
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Docs-5",
+          "family": "docs",
+          "split": "5_docs",
+          "instance": 5,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 0,
+          "score_total": 37,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Paper Research and Documentation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Paper Requirements Validation",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Document Structure Validation",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Domain Relevance Validation",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0,
+              "steps": []
+            }
+          ]
+        }
+      },
+      "Docs-11": {
+        "instance_1": {
+          "task": "Docs-11",
+          "family": "docs",
+          "split": "11_docs",
+          "instance": 1,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 0,
+          "score_total": 53,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Original Recipe Page",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Additional Recipe Pages Formatting",
+              "result": 0,
+              "max_points": 24,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Additional Recipe Pages Content",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Websites Visited Check",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0,
+              "steps": []
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Docs-11",
+          "family": "docs",
+          "task_num": 11,
+          "split": "11_docs",
+          "instance": 2,
+          "exp_dir": "final_axt/deepseek/11_docs/2026-05-20_09-35-58_GenericAgent-deepseek-v4-pro_axt_on_knows.docs_11_personal_recipe_ocr.2_14",
+          "doc_id": "1Jqar1iNPznhb2TMrDV5AV6IVNk7mXzgGMd8wdDORowE",
+          "doc_url": "https://docs.google.com/document/d/1Jqar1iNPznhb2TMrDV5AV6IVNk7mXzgGMd8wdDORowE/edit",
+          "regrade_status": "ok",
+          "score_result": 4,
+          "score_total": 53,
+          "score_fraction": 0.07547169811320754,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Original Recipe Page",
+              "result": 4,
+              "max_points": 10,
+              "fraction": 0.4
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Additional Recipe Pages Formatting",
+              "result": 0,
+              "max_points": 24,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Additional Recipe Pages Content",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Websites Visited Check",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Docs-11",
+          "family": "docs",
+          "task_num": 11,
+          "split": "11_docs",
+          "instance": 3,
+          "exp_dir": "final_axt/deepseek/11_docs/2026-05-20_09-35-58_GenericAgent-deepseek-v4-pro_axt_on_knows.docs_11_personal_recipe_ocr.3_7",
+          "doc_id": "1xqMyYCo--EO7cePMFTJOwkBFHbRaoHU3KK7Ge6DOAo4",
+          "doc_url": "https://docs.google.com/document/d/1xqMyYCo--EO7cePMFTJOwkBFHbRaoHU3KK7Ge6DOAo4/edit",
+          "regrade_status": "ok",
+          "score_result": 4,
+          "score_total": 61,
+          "score_fraction": 0.06557377049180328,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Original Recipe Page",
+              "result": 4,
+              "max_points": 10,
+              "fraction": 0.4
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Additional Recipe Pages Formatting",
+              "result": 0,
+              "max_points": 32,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Additional Recipe Pages Content",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Websites Visited Check",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Docs-11",
+          "family": "docs",
+          "task_num": 11,
+          "split": "11_docs",
+          "instance": 4,
+          "exp_dir": "final_axt/deepseek/11_docs/2026-05-20_09-35-58_GenericAgent-deepseek-v4-pro_axt_on_knows.docs_11_personal_recipe_ocr.4_20",
+          "doc_id": "1uLyp_h3XDKtMuAezQjm_UL-OrdUCmHEw5nvWAnlwLPA",
+          "doc_url": "https://docs.google.com/document/d/1uLyp_h3XDKtMuAezQjm_UL-OrdUCmHEw5nvWAnlwLPA/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 53,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Original Recipe Page",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Additional Recipe Pages Formatting",
+              "result": 0,
+              "max_points": 24,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Additional Recipe Pages Content",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Websites Visited Check",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Docs-11",
+          "family": "docs",
+          "task_num": 11,
+          "split": "11_docs",
+          "instance": 5,
+          "exp_dir": "final_axt/deepseek/11_docs/2026-05-20_09-35-58_GenericAgent-deepseek-v4-pro_axt_on_knows.docs_11_personal_recipe_ocr.5_18",
+          "doc_id": "1lhOwDI9AI5q1skvyQQECkwsGYchohN7jMSATEhu5rfM",
+          "doc_url": "https://docs.google.com/document/d/1lhOwDI9AI5q1skvyQQECkwsGYchohN7jMSATEhu5rfM/edit",
+          "regrade_status": "ok",
+          "score_result": 2,
+          "score_total": 81,
+          "score_fraction": 0.024691358024691357,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Original Recipe Page",
+              "result": 2,
+              "max_points": 10,
+              "fraction": 0.2
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Additional Recipe Pages Formatting",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Additional Recipe Pages Content",
+              "result": 0,
+              "max_points": 25,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Websites Visited Check",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "Docs-31": {
+        "instance_1": {
+          "task": "Docs-31",
+          "family": "docs",
+          "task_num": 31,
+          "split": "31_docs",
+          "instance": 1,
+          "exp_dir": "final_axt/deepseek/31_docs/2026-05-20_20-58-09_GenericAgent-deepseek-v4-pro_axt_on_knows.docs_31_education_lesson_plan.1_28",
+          "doc_id": "1lVhyC2Sy4_xEruChsPL85qxJU-_AsXIXvWWnDAlHMF0",
+          "doc_url": "https://docs.google.com/document/d/1lVhyC2Sy4_xEruChsPL85qxJU-_AsXIXvWWnDAlHMF0/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 145,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Related Topics",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Website URLs Match",
+              "result": 0,
+              "max_points": 45,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Facts are Valid",
+              "result": 0,
+              "max_points": 35,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Color-Coded Summary Facts",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Topic Images",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Lesson Summary",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Docs-31",
+          "family": "docs",
+          "task_num": 31,
+          "split": "31_docs",
+          "instance": 2,
+          "exp_dir": "final_axt/deepseek/31_docs/2026-05-21_03-40-29_GenericAgent-deepseek-v4-pro_axt_on_knows.docs_31_education_lesson_plan.2_14",
+          "doc_id": "1qpgluKAay968IPdZ8fcGnx8HxlpASs8z5VHA3tDZ0T8",
+          "doc_url": "https://docs.google.com/document/d/1qpgluKAay968IPdZ8fcGnx8HxlpASs8z5VHA3tDZ0T8/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 145,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Related Topics",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Website URLs Match",
+              "result": 0,
+              "max_points": 45,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Facts are Valid",
+              "result": 0,
+              "max_points": 35,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Color-Coded Summary Facts",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Topic Images",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Lesson Summary",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Docs-31",
+          "family": "docs",
+          "task_num": 31,
+          "split": "31_docs",
+          "instance": 3,
+          "exp_dir": "final_axt/deepseek/31_docs/2026-05-21_09-40-46_GenericAgent-deepseek-v4-pro_axt_on_knows.docs_31_education_lesson_plan.3_7",
+          "doc_id": "1Es-7DrR5618_X3Lu2VOjBTzhQR-phosIESe8t3ESgq0",
+          "doc_url": "https://docs.google.com/document/d/1Es-7DrR5618_X3Lu2VOjBTzhQR-phosIESe8t3ESgq0/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 145,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Related Topics",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Website URLs Match",
+              "result": 0,
+              "max_points": 45,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Facts are Valid",
+              "result": 0,
+              "max_points": 35,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Color-Coded Summary Facts",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Topic Images",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Lesson Summary",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Docs-31",
+          "family": "docs",
+          "task_num": 31,
+          "split": "31_docs",
+          "instance": 4,
+          "exp_dir": "final_axt/deepseek/31_docs/2026-05-20_20-58-09_GenericAgent-deepseek-v4-pro_axt_on_knows.docs_31_education_lesson_plan.4_20",
+          "doc_id": "1HVBbP2ORtNRtxEWnZnauXeDsUhFvV-2aAK65fGb0Y4s",
+          "doc_url": "https://docs.google.com/document/d/1HVBbP2ORtNRtxEWnZnauXeDsUhFvV-2aAK65fGb0Y4s/edit",
+          "regrade_status": "ok",
+          "score_result": 56,
+          "score_total": 145,
+          "score_fraction": 0.38620689655172413,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Related Topics",
+              "result": 12,
+              "max_points": 15,
+              "fraction": 0.8
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Website URLs Match",
+              "result": 22,
+              "max_points": 45,
+              "fraction": 0.4888888888888889
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Facts are Valid",
+              "result": 22,
+              "max_points": 35,
+              "fraction": 0.6285714285714286
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Color-Coded Summary Facts",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Topic Images",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Lesson Summary",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Docs-31",
+          "family": "docs",
+          "task_num": 31,
+          "split": "31_docs",
+          "instance": 5,
+          "exp_dir": "final_axt/deepseek/31_docs/2026-05-21_09-40-46_GenericAgent-deepseek-v4-pro_axt_on_knows.docs_31_education_lesson_plan.5_18",
+          "doc_id": "1VHNyp4nGr4uQHVHKa2VNeJU6tMTm2LrXYCSCBlOMQtA",
+          "doc_url": "https://docs.google.com/document/d/1VHNyp4nGr4uQHVHKa2VNeJU6tMTm2LrXYCSCBlOMQtA/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 145,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Related Topics",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Website URLs Match",
+              "result": 0,
+              "max_points": 45,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Facts are Valid",
+              "result": 0,
+              "max_points": 35,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Color-Coded Summary Facts",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Topic Images",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Lesson Summary",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "Docs-37": {
+        "instance_1": {
+          "task": "Docs-37",
+          "family": "docs",
+          "task_num": 37,
+          "split": "37_docs",
+          "instance": 1,
+          "exp_dir": "final_axt/deepseek/37_docs/2026-05-24_09-34-30_GenericAgent-deepseek-v4-pro_axt_on_knows.docs_37_reference_list.1_28",
+          "doc_id": "1NPLNgwFp_mFIJEcR55qPu4_c75NZOEFG88y2Dnl8PSI",
+          "doc_url": "https://docs.google.com/document/d/1NPLNgwFp_mFIJEcR55qPu4_c75NZOEFG88y2Dnl8PSI/edit",
+          "regrade_status": "ok",
+          "score_result": 44,
+          "score_total": 180,
+          "score_fraction": 0.24444444444444444,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Lecture Title",
+              "result": 23,
+              "max_points": 30,
+              "fraction": 0.7666666666666667
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Topics bullet lists",
+              "result": 10,
+              "max_points": 40,
+              "fraction": 0.25
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Reference links",
+              "result": 10,
+              "max_points": 80,
+              "fraction": 0.125
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Multiple references",
+              "result": 1,
+              "max_points": 30,
+              "fraction": 0.03333333333333333
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Docs-37",
+          "family": "docs",
+          "split": "37_docs",
+          "instance": 2,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 0,
+          "score_total": 200,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Lecture Title",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Topics bullet lists",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Reference links",
+              "result": 0,
+              "max_points": 90,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Multiple references",
+              "result": 0,
+              "max_points": 50,
+              "fraction": 0.0,
+              "steps": []
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Docs-37",
+          "family": "docs",
+          "task_num": 37,
+          "split": "37_docs",
+          "instance": 3,
+          "exp_dir": "final_axt/deepseek/37_docs/2026-05-24_09-34-30_GenericAgent-deepseek-v4-pro_axt_on_knows.docs_37_reference_list.3_7",
+          "doc_id": "1z5NFt6UK7IzWM_vMseyzRWruYXWuQU9v42X3z2wNiCE",
+          "doc_url": "https://docs.google.com/document/d/1z5NFt6UK7IzWM_vMseyzRWruYXWuQU9v42X3z2wNiCE/edit",
+          "regrade_status": "ok",
+          "score_result": 10,
+          "score_total": 200,
+          "score_fraction": 0.05,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Lecture Title",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Topics bullet lists",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Reference links",
+              "result": 10,
+              "max_points": 100,
+              "fraction": 0.1
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Multiple references",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Docs-37",
+          "family": "docs",
+          "task_num": 37,
+          "split": "37_docs",
+          "instance": 4,
+          "exp_dir": "final_axt/deepseek/37_docs/2026-05-24_09-34-30_GenericAgent-deepseek-v4-pro_axt_on_knows.docs_37_reference_list.4_20",
+          "doc_id": "1mcp7DGJhrqUFhTmOy0eGHumajnp1mNlqnPOCmNCBwVs",
+          "doc_url": "https://docs.google.com/document/d/1mcp7DGJhrqUFhTmOy0eGHumajnp1mNlqnPOCmNCBwVs/edit",
+          "regrade_status": "ok",
+          "score_result": 10,
+          "score_total": 190,
+          "score_fraction": 0.05263157894736842,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Lecture Title",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Topics bullet lists",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Reference links",
+              "result": 10,
+              "max_points": 90,
+              "fraction": 0.1111111111111111
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Multiple references",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Docs-37",
+          "family": "docs",
+          "split": "37_docs",
+          "instance": 5,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 10,
+          "score_total": 190,
+          "score_fraction": 0.05263157894736842,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Lecture Title",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Topics bullet lists",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Reference links",
+              "result": 10,
+              "max_points": 90,
+              "fraction": 0.1111111111111111,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Multiple references",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0,
+              "steps": []
+            }
+          ]
+        }
+      },
+      "Sheets-2": {
+        "instance_1": {
+          "task": "Sheets-2",
+          "family": "sheets",
+          "task_num": 2,
+          "split": "2_sheets",
+          "instance": 1,
+          "exp_dir": "final_axt/deepseek/2_sheets/2026-05-15_16-39-40_GenericAgent-deepseek-v4-pro_axt_on_knows.sheets_2_personal_recipe.1_28",
+          "doc_id": "1ikjbHKfeZtb-ht8x9iRHvEJpfnv0cSPQ5oZorF5plMQ",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1ikjbHKfeZtb-ht8x9iRHvEJpfnv0cSPQ5oZorF5plMQ/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 127,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure & Column Layout",
+              "result": 0,
+              "max_points": 16,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Group Headers & Formatting",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Formatting",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Ingredients Present",
+              "result": 0,
+              "max_points": 8,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "USDA Links Validation",
+              "result": 0,
+              "max_points": 7,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Nutrient Values Accuracy",
+              "result": 0,
+              "max_points": 77,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Bold Formatting for >10% DV",
+              "result": 0,
+              "max_points": 1,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP8",
+              "index": 8,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 8,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Sheets-2",
+          "family": "sheets",
+          "task_num": 2,
+          "split": "2_sheets",
+          "instance": 2,
+          "exp_dir": "final_axt/deepseek/2_sheets/2026-05-15_16-39-40_GenericAgent-deepseek-v4-pro_axt_on_knows.sheets_2_personal_recipe.2_14",
+          "doc_id": "1zwB1VBa0Re-PcWJJ-8IlPRNK6ywBFDR9SiCfRxctlHQ",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1zwB1VBa0Re-PcWJJ-8IlPRNK6ywBFDR9SiCfRxctlHQ/edit",
+          "regrade_status": "ok",
+          "score_result": 1,
+          "score_total": 99,
+          "score_fraction": 0.010101010101010102,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure & Column Layout",
+              "result": 0,
+              "max_points": 16,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Group Headers & Formatting",
+              "result": 1,
+              "max_points": 6,
+              "fraction": 0.16666666666666666
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Formatting",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Ingredients Present",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "USDA Links Validation",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Nutrient Values Accuracy",
+              "result": 0,
+              "max_points": 55,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Bold Formatting for >10% DV",
+              "result": 0,
+              "max_points": 1,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP8",
+              "index": 8,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Sheets-2",
+          "family": "sheets",
+          "task_num": 2,
+          "split": "2_sheets",
+          "instance": 3,
+          "exp_dir": "final_axt/deepseek/2_sheets/2026-05-15_16-39-40_GenericAgent-deepseek-v4-pro_axt_on_knows.sheets_2_personal_recipe.3_7",
+          "doc_id": "1S399fdpgPG9q7IIeQTOiughorLQIm5hxwKIkxYN-cvk",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1S399fdpgPG9q7IIeQTOiughorLQIm5hxwKIkxYN-cvk/edit",
+          "regrade_status": "ok",
+          "score_result": 1,
+          "score_total": 114,
+          "score_fraction": 0.008771929824561403,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure & Column Layout",
+              "result": 0,
+              "max_points": 16,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Group Headers & Formatting",
+              "result": 1,
+              "max_points": 6,
+              "fraction": 0.16666666666666666
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Formatting",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Ingredients Present",
+              "result": 0,
+              "max_points": 8,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "USDA Links Validation",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Nutrient Values Accuracy",
+              "result": 0,
+              "max_points": 66,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Bold Formatting for >10% DV",
+              "result": 0,
+              "max_points": 1,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP8",
+              "index": 8,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 7,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Sheets-2",
+          "family": "sheets",
+          "task_num": 2,
+          "split": "2_sheets",
+          "instance": 4,
+          "exp_dir": "final_axt/deepseek/2_sheets/2026-05-15_16-39-40_GenericAgent-deepseek-v4-pro_axt_on_knows.sheets_2_personal_recipe.4_20",
+          "doc_id": "1r8xMgYxIvq40K3WePo7e1m0vOUPmWMVoSPHTSdif36Q",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1r8xMgYxIvq40K3WePo7e1m0vOUPmWMVoSPHTSdif36Q/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 169,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure & Column Layout",
+              "result": 0,
+              "max_points": 16,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Group Headers & Formatting",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Formatting",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Ingredients Present",
+              "result": 0,
+              "max_points": 11,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "USDA Links Validation",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Nutrient Values Accuracy",
+              "result": 0,
+              "max_points": 110,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Bold Formatting for >10% DV",
+              "result": 0,
+              "max_points": 1,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP8",
+              "index": 8,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 11,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Sheets-2",
+          "family": "sheets",
+          "task_num": 2,
+          "split": "2_sheets",
+          "instance": 5,
+          "exp_dir": "final_axt/deepseek/2_sheets/2026-05-15_16-39-40_GenericAgent-deepseek-v4-pro_axt_on_knows.sheets_2_personal_recipe.5_18",
+          "doc_id": "16a7oHmF4EOfi5QmM-eNdoBcCA4kaSwUrcyzw_YSpT60",
+          "doc_url": "https://docs.google.com/spreadsheets/d/16a7oHmF4EOfi5QmM-eNdoBcCA4kaSwUrcyzw_YSpT60/edit",
+          "regrade_status": "ok",
+          "score_result": 1,
+          "score_total": 113,
+          "score_fraction": 0.008849557522123894,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure & Column Layout",
+              "result": 0,
+              "max_points": 16,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Group Headers & Formatting",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Formatting",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Ingredients Present",
+              "result": 0,
+              "max_points": 7,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "USDA Links Validation",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Nutrient Values Accuracy",
+              "result": 0,
+              "max_points": 66,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Bold Formatting for >10% DV",
+              "result": 0,
+              "max_points": 1,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP8",
+              "index": 8,
+              "name": "Website Visit Validation",
+              "result": 1,
+              "max_points": 7,
+              "fraction": 0.14285714285714285
+            }
+          ]
+        }
+      },
+      "Sheets-7": {
+        "instance_1": {
+          "task": "Sheets-7",
+          "family": "sheets",
+          "task_num": 7,
+          "split": "7_sheets",
+          "instance": 1,
+          "exp_dir": "final_axt/deepseek/7_sheets/2026-05-18_22-58-34_GenericAgent-deepseek-v4-pro_axt_on_knows.sheets_7_running_analysis.1_28",
+          "doc_id": "1oh7ujGJ6tRPBXq3JwEMnwpWVTMfLfRzNcoFHdibbE6c",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1oh7ujGJ6tRPBXq3JwEMnwpWVTMfLfRzNcoFHdibbE6c/edit",
+          "regrade_status": "ok",
+          "score_result": 13,
+          "score_total": 58,
+          "score_fraction": 0.22413793103448276,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Data Table Structure",
+              "result": 3,
+              "max_points": 4,
+              "fraction": 0.75
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Table Content Accuracy",
+              "result": 10,
+              "max_points": 30,
+              "fraction": 0.3333333333333333
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Speed Over Time Plot",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Cumulative Distance Plot",
+              "result": 0,
+              "max_points": 7,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Sheets-7",
+          "family": "sheets",
+          "task_num": 7,
+          "split": "7_sheets",
+          "instance": 2,
+          "exp_dir": "final_axt/deepseek/7_sheets/2026-05-18_22-58-34_GenericAgent-deepseek-v4-pro_axt_on_knows.sheets_7_running_analysis.2_14",
+          "doc_id": "1XN6XqeiuxCCktVVPNU0o_ONdR8k2P_3S-deK5bqf5gY",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1XN6XqeiuxCCktVVPNU0o_ONdR8k2P_3S-deK5bqf5gY/edit",
+          "regrade_status": "ok",
+          "score_result": 3,
+          "score_total": 58,
+          "score_fraction": 0.05172413793103448,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Data Table Structure",
+              "result": 3,
+              "max_points": 4,
+              "fraction": 0.75
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Table Content Accuracy",
+              "result": 0,
+              "max_points": 30,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Speed Over Time Plot",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Cumulative Distance Plot",
+              "result": 0,
+              "max_points": 7,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Sheets-7",
+          "family": "sheets",
+          "task_num": 7,
+          "split": "7_sheets",
+          "instance": 3,
+          "exp_dir": "final_axt/deepseek/7_sheets/2026-05-18_22-58-34_GenericAgent-deepseek-v4-pro_axt_on_knows.sheets_7_running_analysis.3_7",
+          "doc_id": "1himIrILa_bDxB1xpbH5491nFvDWMH7f_YWN-l3vIevk",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1himIrILa_bDxB1xpbH5491nFvDWMH7f_YWN-l3vIevk/edit",
+          "regrade_status": "ok",
+          "score_result": 15,
+          "score_total": 54,
+          "score_fraction": 0.2777777777777778,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Data Table Structure",
+              "result": 3,
+              "max_points": 4,
+              "fraction": 0.75
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Table Content Accuracy",
+              "result": 12,
+              "max_points": 30,
+              "fraction": 0.4
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Pace Over Time Plot",
+              "result": 0,
+              "max_points": 11,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Cumulative Distance Plot",
+              "result": 0,
+              "max_points": 7,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Sheets-7",
+          "family": "sheets",
+          "task_num": 7,
+          "split": "7_sheets",
+          "instance": 4,
+          "exp_dir": "final_axt/deepseek/7_sheets/2026-05-18_22-58-34_GenericAgent-deepseek-v4-pro_axt_on_knows.sheets_7_running_analysis.4_20",
+          "doc_id": "1NdxN6Wc2vwpBoNFWsKHeHd8hRz1U4Xv0dYbrR8NI6m8",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1NdxN6Wc2vwpBoNFWsKHeHd8hRz1U4Xv0dYbrR8NI6m8/edit",
+          "regrade_status": "ok",
+          "score_result": 14,
+          "score_total": 66,
+          "score_fraction": 0.21212121212121213,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Data Table Structure",
+              "result": 3,
+              "max_points": 4,
+              "fraction": 0.75
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Table Content Accuracy",
+              "result": 11,
+              "max_points": 30,
+              "fraction": 0.36666666666666664
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Daily Total Miles Bar Plot",
+              "result": 0,
+              "max_points": 9,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Speed Over Time Plot",
+              "result": 0,
+              "max_points": 11,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Cumulative Distance Plot",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Sheets-7",
+          "family": "sheets",
+          "task_num": 7,
+          "split": "7_sheets",
+          "instance": 5,
+          "exp_dir": "final_axt/deepseek/7_sheets/2026-05-18_22-58-34_GenericAgent-deepseek-v4-pro_axt_on_knows.sheets_7_running_analysis.5_18",
+          "doc_id": "12Ry26f6koWYCAXkM_XV0gKplND3AMJFaaoqVpsDZuRY",
+          "doc_url": "https://docs.google.com/spreadsheets/d/12Ry26f6koWYCAXkM_XV0gKplND3AMJFaaoqVpsDZuRY/edit",
+          "regrade_status": "ok",
+          "score_result": 32,
+          "score_total": 56,
+          "score_fraction": 0.5714285714285714,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Data Table Structure",
+              "result": 4,
+              "max_points": 4,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Table Content Accuracy",
+              "result": 28,
+              "max_points": 30,
+              "fraction": 0.9333333333333333
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Sets Over Time Plot",
+              "result": 0,
+              "max_points": 12,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Cumulative Reps Plot",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "Sheets-10": {
+        "instance_1": {
+          "task": "Sheets-10",
+          "family": "sheets",
+          "split": "10_sheets",
+          "instance": 1,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 2,
+          "score_total": 231,
+          "score_fraction": 0.008658008658008658,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 0,
+              "max_points": 7,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Original Papers Validation",
+              "result": 0,
+              "max_points": 59,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "New Papers Discovery",
+              "result": 0,
+              "max_points": 7,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "New Papers Validation",
+              "result": 0,
+              "max_points": 146,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Formatting & Organization",
+              "result": 2,
+              "max_points": 12,
+              "fraction": 0.16666666666666666,
+              "steps": []
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Sheets-10",
+          "family": "sheets",
+          "split": "10_sheets",
+          "instance": 2,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 9,
+          "score_total": 153,
+          "score_fraction": 0.058823529411764705,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 7,
+              "max_points": 7,
+              "fraction": 1.0,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Original Papers Validation",
+              "result": 0,
+              "max_points": 38,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "New Papers Discovery",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "New Papers Validation",
+              "result": 0,
+              "max_points": 92,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Formatting & Organization",
+              "result": 2,
+              "max_points": 12,
+              "fraction": 0.16666666666666666,
+              "steps": []
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Sheets-10",
+          "family": "sheets",
+          "task_num": 10,
+          "split": "10_sheets",
+          "instance": 3,
+          "exp_dir": "final_axt/deepseek/10_sheets/2026-05-23_11-07-53_GenericAgent-deepseek-v4-pro_axt_on_knows.sheets_10_paper_sorting.3_7",
+          "doc_id": "1EwYB24hyCdls_Oa2jjyUB3UZvYd_w6DyWWqV3DGZ-EI",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1EwYB24hyCdls_Oa2jjyUB3UZvYd_w6DyWWqV3DGZ-EI/edit",
+          "regrade_status": "ok",
+          "score_result": 10,
+          "score_total": 153,
+          "score_fraction": 0.06535947712418301,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 4,
+              "max_points": 7,
+              "fraction": 0.5714285714285714
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Original Papers Validation",
+              "result": 2,
+              "max_points": 38,
+              "fraction": 0.05263157894736842
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "New Papers Discovery",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "New Papers Validation",
+              "result": 0,
+              "max_points": 92,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Formatting & Organization",
+              "result": 4,
+              "max_points": 12,
+              "fraction": 0.3333333333333333
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Sheets-10",
+          "family": "sheets",
+          "split": "10_sheets",
+          "instance": 4,
+          "exp_dir": null,
+          "regrade_status": "previous_run",
+          "source": "previous_run",
+          "score_result": 6,
+          "score_total": 167,
+          "score_fraction": 0.03592814371257485,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 4,
+              "max_points": 7,
+              "fraction": 0.5714285714285714,
+              "steps": []
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Original Papers Validation",
+              "result": 0,
+              "max_points": 45,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "New Papers Discovery",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "New Papers Validation",
+              "result": 0,
+              "max_points": 98,
+              "fraction": 0.0,
+              "steps": []
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Formatting & Organization",
+              "result": 2,
+              "max_points": 12,
+              "fraction": 0.16666666666666666,
+              "steps": []
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Sheets-10",
+          "family": "sheets",
+          "task_num": 10,
+          "split": "10_sheets",
+          "instance": 5,
+          "exp_dir": "final_axt/deepseek/10_sheets/2026-05-23_11-07-53_GenericAgent-deepseek-v4-pro_axt_on_knows.sheets_10_paper_sorting.5_18",
+          "doc_id": "139sUHOv-avJVnePqWKQ4ZRGqDb5oGGG7fZfftRNn3WA",
+          "doc_url": "https://docs.google.com/spreadsheets/d/139sUHOv-avJVnePqWKQ4ZRGqDb5oGGG7fZfftRNn3WA/edit",
+          "regrade_status": "ok",
+          "score_result": 22,
+          "score_total": 173,
+          "score_fraction": 0.12716763005780346,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 7,
+              "max_points": 7,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Original Papers Validation",
+              "result": 12,
+              "max_points": 45,
+              "fraction": 0.26666666666666666
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "New Papers Discovery",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "New Papers Validation",
+              "result": 0,
+              "max_points": 104,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Formatting & Organization",
+              "result": 3,
+              "max_points": 12,
+              "fraction": 0.25
+            }
+          ]
+        }
+      },
+      "Sheets-25": {
+        "instance_1": {
+          "task": "Sheets-25",
+          "family": "sheets",
+          "task_num": 25,
+          "split": "25_sheets",
+          "instance": 1,
+          "exp_dir": "final_axt/deepseek/25_sheets/2026-05-16_07-15-09_GenericAgent-deepseek-v4-pro_axt_on_knows.sheets_25_skitourplan.1_28",
+          "doc_id": "1u1VFR4uqFlSKhUIojp0OHdC42EL023LZawzKIHYFRKk",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1u1VFR4uqFlSKhUIojp0OHdC42EL023LZawzKIHYFRKk/edit",
+          "regrade_status": "ok",
+          "score_result": 1,
+          "score_total": 46,
+          "score_fraction": 0.021739130434782608,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 0,
+              "max_points": 9,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Run Selection Criteria",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Run Data Accuracy",
+              "result": 0,
+              "max_points": 21,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Website Visit Validation",
+              "result": 1,
+              "max_points": 4,
+              "fraction": 0.25
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Avalanche Forecast Data",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Danger Rating Cell Coloring",
+              "result": 0,
+              "max_points": 3,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Sheets-25",
+          "family": "sheets",
+          "task_num": 25,
+          "split": "25_sheets",
+          "instance": 2,
+          "exp_dir": "final_axt/deepseek/25_sheets/2026-05-16_07-15-09_GenericAgent-deepseek-v4-pro_axt_on_knows.sheets_25_skitourplan.2_14",
+          "doc_id": "1QuQTJLHehFByDCc0lXRK6JU6xZN1_Qb6kvxH88AJN-A",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1QuQTJLHehFByDCc0lXRK6JU6xZN1_Qb6kvxH88AJN-A/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 55,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 0,
+              "max_points": 9,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Run Selection Criteria",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Run Data Accuracy",
+              "result": 0,
+              "max_points": 28,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Avalanche Forecast Data",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Danger Rating Cell Coloring",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Sheets-25",
+          "family": "sheets",
+          "task_num": 25,
+          "split": "25_sheets",
+          "instance": 3,
+          "exp_dir": "final_axt/deepseek/25_sheets/2026-05-16_07-15-09_GenericAgent-deepseek-v4-pro_axt_on_knows.sheets_25_skitourplan.3_7",
+          "doc_id": "1HPW5CBKIvxblCvwetPD2cWTQMbmC6Iv_dzd316ZIbF0",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1HPW5CBKIvxblCvwetPD2cWTQMbmC6Iv_dzd316ZIbF0/edit",
+          "regrade_status": "ok",
+          "score_result": 4,
+          "score_total": 46,
+          "score_fraction": 0.08695652173913043,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 3,
+              "max_points": 9,
+              "fraction": 0.3333333333333333
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Run Selection Criteria",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Run Data Accuracy",
+              "result": 1,
+              "max_points": 21,
+              "fraction": 0.047619047619047616
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Avalanche Forecast Data",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Danger Rating Cell Coloring",
+              "result": 0,
+              "max_points": 3,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Sheets-25",
+          "family": "sheets",
+          "task_num": 25,
+          "split": "25_sheets",
+          "instance": 4,
+          "exp_dir": "final_axt/deepseek/25_sheets/2026-05-16_07-15-09_GenericAgent-deepseek-v4-pro_axt_on_knows.sheets_25_skitourplan.4_20",
+          "doc_id": "1UUSJUbBAQnJMBSS7t1690nIsiKl6VEj-Wyo1bHnI1C0",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1UUSJUbBAQnJMBSS7t1690nIsiKl6VEj-Wyo1bHnI1C0/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 64,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 0,
+              "max_points": 9,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Run Selection Criteria",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Run Data Accuracy",
+              "result": 0,
+              "max_points": 35,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Avalanche Forecast Data",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Danger Rating Cell Coloring",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Sheets-25",
+          "family": "sheets",
+          "task_num": 25,
+          "split": "25_sheets",
+          "instance": 5,
+          "exp_dir": "final_axt/deepseek/25_sheets/2026-05-16_07-15-09_GenericAgent-deepseek-v4-pro_axt_on_knows.sheets_25_skitourplan.5_18",
+          "doc_id": "10pV_nV_ZbEVc6-WZlgmoNdHprLzaciR2qoXem_iJMVg",
+          "doc_url": "https://docs.google.com/spreadsheets/d/10pV_nV_ZbEVc6-WZlgmoNdHprLzaciR2qoXem_iJMVg/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 46,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 0,
+              "max_points": 9,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Run Selection Criteria",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Run Data Accuracy",
+              "result": 0,
+              "max_points": 21,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Avalanche Forecast Data",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Danger Rating Cell Coloring",
+              "result": 0,
+              "max_points": 3,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "Sheets-28": {
+        "instance_2": {
+          "task": "Sheets-28",
+          "family": "sheets",
+          "task_num": 28,
+          "split": "28_sheets",
+          "instance": 2,
+          "exp_dir": "final_axt/deepseek/28_sheets/2026-05-16_19-37-12_GenericAgent-deepseek-v4-pro_axt_on_knows.sheets_28_personal_travel_planner.2_14",
+          "doc_id": "1zqeKvE_Kk7V5AdsBOGACskUwyua7TQmlwmhgKpih6Mg",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1zqeKvE_Kk7V5AdsBOGACskUwyua7TQmlwmhgKpih6Mg/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 370,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Table Structure and Layout",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Content Completeness",
+              "result": 0,
+              "max_points": 130,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Destination Validity and Uniqueness",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Content Accuracy",
+              "result": 0,
+              "max_points": 70,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Conditional Formatting and Styling",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Logical Scheduling and Route Planning",
+              "result": 0,
+              "max_points": 70,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Sheets-28",
+          "family": "sheets",
+          "task_num": 28,
+          "split": "28_sheets",
+          "instance": 3,
+          "exp_dir": "final_axt/deepseek/28_sheets/2026-05-16_19-37-12_GenericAgent-deepseek-v4-pro_axt_on_knows.sheets_28_personal_travel_planner.3_7",
+          "doc_id": "1oVsytFIupapLSZSvGQP112JC_lfUCHzmA-US2QBmJ1I",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1oVsytFIupapLSZSvGQP112JC_lfUCHzmA-US2QBmJ1I/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 370,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Table Structure and Layout",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Content Completeness",
+              "result": 0,
+              "max_points": 130,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Destination Validity and Uniqueness",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Content Accuracy",
+              "result": 0,
+              "max_points": 70,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Conditional Formatting and Styling",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Logical Scheduling and Route Planning",
+              "result": 0,
+              "max_points": 70,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Sheets-28",
+          "family": "sheets",
+          "task_num": 28,
+          "split": "28_sheets",
+          "instance": 4,
+          "exp_dir": "final_axt/deepseek/28_sheets/2026-05-16_19-37-12_GenericAgent-deepseek-v4-pro_axt_on_knows.sheets_28_personal_travel_planner.4_20",
+          "doc_id": "1dQBPhm2aIuLu3IRiR8-jF-ARjJdqTQd963iSC8e_vdw",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1dQBPhm2aIuLu3IRiR8-jF-ARjJdqTQd963iSC8e_vdw/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 370,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Table Structure and Layout",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Content Completeness",
+              "result": 0,
+              "max_points": 130,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Destination Validity and Uniqueness",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Content Accuracy",
+              "result": 0,
+              "max_points": 70,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Conditional Formatting and Styling",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Logical Scheduling and Route Planning",
+              "result": 0,
+              "max_points": 70,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Sheets-28",
+          "family": "sheets",
+          "task_num": 28,
+          "split": "28_sheets",
+          "instance": 5,
+          "exp_dir": "final_axt/deepseek/28_sheets/2026-05-16_19-37-12_GenericAgent-deepseek-v4-pro_axt_on_knows.sheets_28_personal_travel_planner.5_18",
+          "doc_id": "1AxQ2cejsjutkSMVz-E7491mqCyU6_zizl9PfQ5bqjKc",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1AxQ2cejsjutkSMVz-E7491mqCyU6_zizl9PfQ5bqjKc/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 370,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Table Structure and Layout",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Content Completeness",
+              "result": 0,
+              "max_points": 130,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Destination Validity and Uniqueness",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Content Accuracy",
+              "result": 0,
+              "max_points": 70,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Conditional Formatting and Styling",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Logical Scheduling and Route Planning",
+              "result": 0,
+              "max_points": 70,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "Sheets-38": {
+        "instance_1": {
+          "task": "Sheets-38",
+          "family": "sheets",
+          "task_num": 38,
+          "split": "38_sheets",
+          "instance": 1,
+          "exp_dir": "final_axt/deepseek/38_sheets/2026-05-15_22-55-01_GenericAgent-deepseek-v4-pro_axt_on_knows.sheets_38_apartment_finder.1_28",
+          "doc_id": "1YdPctF9buTgGXLXvzmVKIp6BfvlupLEd21NWjI6BBAo",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1YdPctF9buTgGXLXvzmVKIp6BfvlupLEd21NWjI6BBAo/edit",
+          "regrade_status": "ok",
+          "score_result": 2,
+          "score_total": 54,
+          "score_fraction": 0.037037037037037035,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Listing Data Accuracy",
+              "result": 0,
+              "max_points": 35,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Conditional Formatting Applied",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Summary Statistics Table",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Text Visibility and Formatting",
+              "result": 2,
+              "max_points": 3,
+              "fraction": 0.6666666666666666
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Sheets-38",
+          "family": "sheets",
+          "task_num": 38,
+          "split": "38_sheets",
+          "instance": 2,
+          "exp_dir": "final_axt/deepseek/38_sheets/2026-05-15_22-55-01_GenericAgent-deepseek-v4-pro_axt_on_knows.sheets_38_apartment_finder.2_14",
+          "doc_id": "12i6_v4prM1rGcEFkiFg5tWntZWp3L74zurO1G3GwVUc",
+          "doc_url": "https://docs.google.com/spreadsheets/d/12i6_v4prM1rGcEFkiFg5tWntZWp3L74zurO1G3GwVUc/edit",
+          "regrade_status": "ok",
+          "score_result": 5,
+          "score_total": 36,
+          "score_fraction": 0.1388888888888889,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 3,
+              "max_points": 9,
+              "fraction": 0.3333333333333333
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Listing Data Accuracy",
+              "result": 0,
+              "max_points": 18,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Conditional Formatting Applied",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Summary Statistics Table",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Text Visibility and Formatting",
+              "result": 2,
+              "max_points": 3,
+              "fraction": 0.6666666666666666
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Sheets-38",
+          "family": "sheets",
+          "task_num": 38,
+          "split": "38_sheets",
+          "instance": 3,
+          "exp_dir": "final_axt/deepseek/38_sheets/2026-05-15_22-55-01_GenericAgent-deepseek-v4-pro_axt_on_knows.sheets_38_apartment_finder.3_7",
+          "doc_id": "1WofMPRMsggNYrOKY7lnJ9l2qK7ipVhd2G4IVHzBLELA",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1WofMPRMsggNYrOKY7lnJ9l2qK7ipVhd2G4IVHzBLELA/edit",
+          "regrade_status": "ok",
+          "score_result": 2,
+          "score_total": 54,
+          "score_fraction": 0.037037037037037035,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Listing Data Accuracy",
+              "result": 0,
+              "max_points": 35,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Conditional Formatting Applied",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Summary Statistics Table",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Text Visibility and Formatting",
+              "result": 2,
+              "max_points": 3,
+              "fraction": 0.6666666666666666
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Sheets-38",
+          "family": "sheets",
+          "task_num": 38,
+          "split": "38_sheets",
+          "instance": 4,
+          "exp_dir": "final_axt/deepseek/38_sheets/2026-05-15_22-55-01_GenericAgent-deepseek-v4-pro_axt_on_knows.sheets_38_apartment_finder.4_20",
+          "doc_id": "14O1uArYjEstYVZRXd0NH7_z1x-y5NVkpSYEqHso7guo",
+          "doc_url": "https://docs.google.com/spreadsheets/d/14O1uArYjEstYVZRXd0NH7_z1x-y5NVkpSYEqHso7guo/edit",
+          "regrade_status": "ok",
+          "score_result": 2,
+          "score_total": 37,
+          "score_fraction": 0.05405405405405406,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 0,
+              "max_points": 8,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Listing Data Accuracy",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Conditional Formatting Applied",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Summary Statistics Table",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Text Visibility and Formatting",
+              "result": 2,
+              "max_points": 3,
+              "fraction": 0.6666666666666666
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Sheets-38",
+          "family": "sheets",
+          "task_num": 38,
+          "split": "38_sheets",
+          "instance": 5,
+          "exp_dir": "final_axt/deepseek/38_sheets/2026-05-16_06-01-21_GenericAgent-deepseek-v4-pro_axt_on_knows.sheets_38_apartment_finder.5_18",
+          "doc_id": "1LmY7JfufMMq1ue3sjlbDDn6JJgG4mKeRNwsAXaWyjWU",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1LmY7JfufMMq1ue3sjlbDDn6JJgG4mKeRNwsAXaWyjWU/edit",
+          "regrade_status": "ok",
+          "score_result": 2,
+          "score_total": 54,
+          "score_fraction": 0.037037037037037035,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 0,
+              "max_points": 9,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Listing Data Accuracy",
+              "result": 0,
+              "max_points": 36,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Website Visit Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Conditional Formatting Applied",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Summary Statistics Table",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Text Visibility and Formatting",
+              "result": 2,
+              "max_points": 3,
+              "fraction": 0.6666666666666666
+            }
+          ]
+        }
+      },
+      "Sheets-45": {
+        "instance_1": {
+          "task": "Sheets-45",
+          "family": "sheets",
+          "task_num": 45,
+          "split": "45_sheets",
+          "instance": 1,
+          "exp_dir": "final_axt/deepseek/45_sheets/2026-05-18_09-18-27_GenericAgent-deepseek-v4-pro_axt_on_knows.sheets_45_wedding_planner.1_28",
+          "doc_id": "1Wf1ApiwJK6HiN9PfS-zo8JapxbkATPAiN2z9gUerLeA",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1Wf1ApiwJK6HiN9PfS-zo8JapxbkATPAiN2z9gUerLeA/edit",
+          "regrade_status": "ok",
+          "score_result": 4,
+          "score_total": 63,
+          "score_fraction": 0.06349206349206349,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Color Extraction",
+              "result": 4,
+              "max_points": 5,
+              "fraction": 0.8
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Article Source Links",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Cell Formatting",
+              "result": 0,
+              "max_points": 12,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Paint Store References",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Wedding Decoration Matrix",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Color Palette Tab",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Sheets-45",
+          "family": "sheets",
+          "task_num": 45,
+          "split": "45_sheets",
+          "instance": 2,
+          "exp_dir": "final_axt/deepseek/45_sheets/2026-05-18_09-18-27_GenericAgent-deepseek-v4-pro_axt_on_knows.sheets_45_wedding_planner.2_14",
+          "doc_id": "1uOVNeExmR6g-0A3sWaxjIgj67iLgDT9QgQ5vnTrCjCg",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1uOVNeExmR6g-0A3sWaxjIgj67iLgDT9QgQ5vnTrCjCg/edit",
+          "regrade_status": "ok",
+          "score_result": 4,
+          "score_total": 63,
+          "score_fraction": 0.06349206349206349,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Color Extraction",
+              "result": 4,
+              "max_points": 5,
+              "fraction": 0.8
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Article Source Links",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Cell Formatting",
+              "result": 0,
+              "max_points": 12,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Paint Store References",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Wedding Decoration Matrix",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Color Palette Tab",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Sheets-45",
+          "family": "sheets",
+          "task_num": 45,
+          "split": "45_sheets",
+          "instance": 3,
+          "exp_dir": "final_axt/deepseek/45_sheets/2026-05-18_09-18-27_GenericAgent-deepseek-v4-pro_axt_on_knows.sheets_45_wedding_planner.3_7",
+          "doc_id": "1gCla5qkq4m07u6bSx5r5n5Mz7fTToVAckxVUhkjTaSg",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1gCla5qkq4m07u6bSx5r5n5Mz7fTToVAckxVUhkjTaSg/edit",
+          "regrade_status": "ok",
+          "score_result": 4,
+          "score_total": 63,
+          "score_fraction": 0.06349206349206349,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Color Extraction",
+              "result": 4,
+              "max_points": 5,
+              "fraction": 0.8
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Article Source Links",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Cell Formatting",
+              "result": 0,
+              "max_points": 12,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Paint Store References",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Wedding Decoration Matrix",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Color Palette Tab",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Sheets-45",
+          "family": "sheets",
+          "task_num": 45,
+          "split": "45_sheets",
+          "instance": 4,
+          "exp_dir": "final_axt/deepseek/45_sheets/2026-05-18_09-18-27_GenericAgent-deepseek-v4-pro_axt_on_knows.sheets_45_wedding_planner.4_20",
+          "doc_id": "1cDGgHakrmMJiFzW4ebEdx4TDdFgplGUhPVkQvhQSeCg",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1cDGgHakrmMJiFzW4ebEdx4TDdFgplGUhPVkQvhQSeCg/edit",
+          "regrade_status": "ok",
+          "score_result": 3,
+          "score_total": 76,
+          "score_fraction": 0.039473684210526314,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Color Extraction",
+              "result": 3,
+              "max_points": 5,
+              "fraction": 0.6
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Article Source Links",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Cell Formatting",
+              "result": 0,
+              "max_points": 12,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Paint Store References",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Mood Descriptions",
+              "result": 0,
+              "max_points": 12,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Wedding Decoration Matrix",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Named Color Palette Tab",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Sheets-45",
+          "family": "sheets",
+          "task_num": 45,
+          "split": "45_sheets",
+          "instance": 5,
+          "exp_dir": "final_axt/deepseek/45_sheets/2026-05-18_09-18-27_GenericAgent-deepseek-v4-pro_axt_on_knows.sheets_45_wedding_planner.5_18",
+          "doc_id": "1ZJR1touOjaOgintK7Lq4nAP61dj9sZctcRRE374E6Zg",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1ZJR1touOjaOgintK7Lq4nAP61dj9sZctcRRE374E6Zg/edit",
+          "regrade_status": "ok",
+          "score_result": 4,
+          "score_total": 68,
+          "score_fraction": 0.058823529411764705,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Color Extraction",
+              "result": 4,
+              "max_points": 5,
+              "fraction": 0.8
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Article Source Links",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Cell Formatting",
+              "result": 0,
+              "max_points": 12,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Fabric/Textile Store References",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Beach Wedding Decoration Matrix",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Day/Evening Color Palette Tab",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Decoration-Palette Checklist Tab",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "Sheets-55": {
+        "instance_1": {
+          "task": "Sheets-55",
+          "family": "sheets",
+          "task_num": 55,
+          "split": "55_sheets",
+          "instance": 1,
+          "exp_dir": "final_axt/deepseek/55_sheets/2026-05-16_11-20-49_GenericAgent-deepseek-v4-pro_axt_on_knows.sheets_55_movie_recommendation.1_28",
+          "doc_id": "1ur-CgfF3Vi9puPE5oH8Dx2gAAEf4CgsG_voSj0OSb0s",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1ur-CgfF3Vi9puPE5oH8Dx2gAAEf4CgsG_voSj0OSb0s/edit",
+          "regrade_status": "ok",
+          "score_result": 1,
+          "score_total": 58,
+          "score_fraction": 0.017241379310344827,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 1,
+              "max_points": 5,
+              "fraction": 0.2
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Accuracy",
+              "result": 0,
+              "max_points": 50,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Sorting and Conditional Formatting",
+              "result": 0,
+              "max_points": 3,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Sheets-55",
+          "family": "sheets",
+          "task_num": 55,
+          "split": "55_sheets",
+          "instance": 2,
+          "exp_dir": "final_axt/deepseek/55_sheets/2026-05-16_18-34-59_GenericAgent-deepseek-v4-pro_axt_on_knows.sheets_55_movie_recommendation.2_14",
+          "doc_id": "1TpKyxuPSoNTwxdRtJPkolwxiDSL5UFesK29HQJFUKR0",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1TpKyxuPSoNTwxdRtJPkolwxiDSL5UFesK29HQJFUKR0/edit",
+          "regrade_status": "ok",
+          "score_result": 4,
+          "score_total": 68,
+          "score_fraction": 0.058823529411764705,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 3,
+              "max_points": 5,
+              "fraction": 0.6
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Accuracy",
+              "result": 0,
+              "max_points": 60,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Sorting and Conditional Formatting",
+              "result": 1,
+              "max_points": 3,
+              "fraction": 0.3333333333333333
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Sheets-55",
+          "family": "sheets",
+          "task_num": 55,
+          "split": "55_sheets",
+          "instance": 3,
+          "exp_dir": "final_axt/deepseek/55_sheets/2026-05-16_11-20-49_GenericAgent-deepseek-v4-pro_axt_on_knows.sheets_55_movie_recommendation.3_7",
+          "doc_id": "1aT0BsyedyR3w81HvDSW4sJtwq6qqPMLKfHv_FzvVj7A",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1aT0BsyedyR3w81HvDSW4sJtwq6qqPMLKfHv_FzvVj7A/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 68,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Accuracy",
+              "result": 0,
+              "max_points": 60,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Sorting and Conditional Formatting",
+              "result": 0,
+              "max_points": 3,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Sheets-55",
+          "family": "sheets",
+          "task_num": 55,
+          "split": "55_sheets",
+          "instance": 4,
+          "exp_dir": "final_axt/deepseek/55_sheets/2026-05-16_11-20-49_GenericAgent-deepseek-v4-pro_axt_on_knows.sheets_55_movie_recommendation.4_20",
+          "doc_id": "1Y3uj9ve8QLczr7lrklMSz8h9UYk_krzHH7F6lctov_E",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1Y3uj9ve8QLczr7lrklMSz8h9UYk_krzHH7F6lctov_E/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 78,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Accuracy",
+              "result": 0,
+              "max_points": 70,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Sorting and Conditional Formatting",
+              "result": 0,
+              "max_points": 3,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Sheets-55",
+          "family": "sheets",
+          "task_num": 55,
+          "split": "55_sheets",
+          "instance": 5,
+          "exp_dir": "final_axt/deepseek/55_sheets/2026-05-16_11-20-49_GenericAgent-deepseek-v4-pro_axt_on_knows.sheets_55_movie_recommendation.5_18",
+          "doc_id": "1heO4RYshACLvvmuHOINf9LW-pnGEKD-j2Hao8YOL4jw",
+          "doc_url": "https://docs.google.com/spreadsheets/d/1heO4RYshACLvvmuHOINf9LW-pnGEKD-j2Hao8YOL4jw/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 88,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Spreadsheet Structure",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Data Accuracy",
+              "result": 0,
+              "max_points": 80,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Sorting and Conditional Formatting",
+              "result": 0,
+              "max_points": 3,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "Slides-17": {
+        "instance_1": {
+          "task": "Slides-17",
+          "family": "slides",
+          "task_num": 17,
+          "split": "17_slides",
+          "instance": 1,
+          "exp_dir": "final_axt/deepseek/17_slides/2026-05-14_13-21-51_GenericAgent-deepseek-v4-pro_axt_on_knows.slides_17_remove_images_add_placeholders.1_28",
+          "doc_id": "1WpJsu3OdIzZxkk9wZFaFUxf1ROBHyYCcbMKyjq75u3s",
+          "doc_url": "https://docs.google.com/presentation/d/1WpJsu3OdIzZxkk9wZFaFUxf1ROBHyYCcbMKyjq75u3s/edit",
+          "regrade_status": "ok",
+          "score_result": 25,
+          "score_total": 120,
+          "score_fraction": 0.20833333333333334,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Images Saved to Drive",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Placeholder Text Boxes",
+              "result": 11,
+              "max_points": 40,
+              "fraction": 0.275
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Web Images with Attribution",
+              "result": 1,
+              "max_points": 50,
+              "fraction": 0.02
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Formatting Check",
+              "result": 13,
+              "max_points": 20,
+              "fraction": 0.65
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Slides-17",
+          "family": "slides",
+          "task_num": 17,
+          "split": "17_slides",
+          "instance": 2,
+          "exp_dir": "final_axt/deepseek/17_slides/2026-05-14_13-21-51_GenericAgent-deepseek-v4-pro_axt_on_knows.slides_17_remove_images_add_placeholders.2_14",
+          "doc_id": "1g60_v3rq7JNESy-uTCZCabiOaOPldQI8zfGYcFeGGvs",
+          "doc_url": null,
+          "regrade_status": "ok",
+          "score_result": 30,
+          "score_total": 120,
+          "score_fraction": 0.25,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Images Saved to Drive",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Placeholder Text Boxes",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Web Images with Attribution",
+              "result": 0,
+              "max_points": 50,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Formatting Check",
+              "result": 20,
+              "max_points": 20,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Slides-17",
+          "family": "slides",
+          "task_num": 17,
+          "split": "17_slides",
+          "instance": 3,
+          "exp_dir": "final_axt/deepseek/17_slides/2026-05-14_13-21-51_GenericAgent-deepseek-v4-pro_axt_on_knows.slides_17_remove_images_add_placeholders.3_7",
+          "doc_id": "1V6r5Hg17LBtBYW5DBwmY4hW6eK3MYtnId9JgWw0cDvA",
+          "doc_url": null,
+          "regrade_status": "ok",
+          "score_result": 30,
+          "score_total": 120,
+          "score_fraction": 0.25,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Images Saved to Drive",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Placeholder Text Boxes",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Web Images with Attribution",
+              "result": 0,
+              "max_points": 50,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Formatting Check",
+              "result": 20,
+              "max_points": 20,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Slides-17",
+          "family": "slides",
+          "task_num": 17,
+          "split": "17_slides",
+          "instance": 4,
+          "exp_dir": "final_axt/deepseek/17_slides/2026-05-14_13-21-51_GenericAgent-deepseek-v4-pro_axt_on_knows.slides_17_remove_images_add_placeholders.4_20",
+          "doc_id": "1E49YKdl9qM1UwIx0bcAV1TX3RXE7rK09kefy3WhbttE",
+          "doc_url": null,
+          "regrade_status": "ok",
+          "score_result": 30,
+          "score_total": 120,
+          "score_fraction": 0.25,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Images Saved to Drive",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Placeholder Text Boxes",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Web Images with Attribution",
+              "result": 0,
+              "max_points": 50,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Formatting Check",
+              "result": 20,
+              "max_points": 20,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Slides-17",
+          "family": "slides",
+          "task_num": 17,
+          "split": "17_slides",
+          "instance": 5,
+          "exp_dir": "final_axt/deepseek/17_slides/2026-05-14_13-21-51_GenericAgent-deepseek-v4-pro_axt_on_knows.slides_17_remove_images_add_placeholders.5_18",
+          "doc_id": "1TPE3rEGz7o8ZVW0NpFXrq4sZeeG_s-he4225lIMYxw0",
+          "doc_url": null,
+          "regrade_status": "ok",
+          "score_result": 30,
+          "score_total": 120,
+          "score_fraction": 0.25,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Images Saved to Drive",
+              "result": 10,
+              "max_points": 10,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Placeholder Text Boxes",
+              "result": 0,
+              "max_points": 40,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Web Images with Attribution",
+              "result": 0,
+              "max_points": 50,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Formatting Check",
+              "result": 20,
+              "max_points": 20,
+              "fraction": 1.0
+            }
+          ]
+        }
+      },
+      "Slides-20": {
+        "instance_1": {
+          "task": "Slides-20",
+          "family": "slides",
+          "task_num": 20,
+          "split": "20_slides",
+          "instance": 1,
+          "exp_dir": "final_axt/deepseek/20_slides/2026-05-14_01-43-41_GenericAgent-deepseek-v4-pro_axt_on_knows.slides_20_illustrated_book_report.1_28",
+          "doc_id": "1ZadCmmpliuNaUms0GH981UM9PsFcL3MzeRDMOLrA4Ro",
+          "doc_url": "https://docs.google.com/presentation/d/1ZadCmmpliuNaUms0GH981UM9PsFcL3MzeRDMOLrA4Ro/edit",
+          "regrade_status": "ok",
+          "score_result": 1,
+          "score_total": 130,
+          "score_fraction": 0.007692307692307693,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Validation",
+              "result": 1,
+              "max_points": 6,
+              "fraction": 0.16666666666666666
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Character Slides Validation",
+              "result": 0,
+              "max_points": 120,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Author Slide Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "References Slide Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Slides-20",
+          "family": "slides",
+          "task_num": 20,
+          "split": "20_slides",
+          "instance": 2,
+          "exp_dir": "final_axt/deepseek/20_slides/2026-05-14_01-43-41_GenericAgent-deepseek-v4-pro_axt_on_knows.slides_20_illustrated_book_report.2_14",
+          "doc_id": "1R18qLLPtMcORZ1gyE2SE6pp_jDrTPF-nLtXJZTt2xtM",
+          "doc_url": "https://docs.google.com/presentation/d/1R18qLLPtMcORZ1gyE2SE6pp_jDrTPF-nLtXJZTt2xtM/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 130,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Validation",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Character Slides Validation",
+              "result": 0,
+              "max_points": 120,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Author Slide Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "References Slide Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Slides-20",
+          "family": "slides",
+          "task_num": 20,
+          "split": "20_slides",
+          "instance": 3,
+          "exp_dir": "final_axt/deepseek/20_slides/2026-05-14_01-43-41_GenericAgent-deepseek-v4-pro_axt_on_knows.slides_20_illustrated_book_report.3_7",
+          "doc_id": "1uz0SEUbu5izKBnJTGk7j8UoCsklCpjriOxW_51tG_jY",
+          "doc_url": "https://docs.google.com/presentation/d/1uz0SEUbu5izKBnJTGk7j8UoCsklCpjriOxW_51tG_jY/edit",
+          "regrade_status": "ok",
+          "score_result": 3,
+          "score_total": 130,
+          "score_fraction": 0.023076923076923078,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Validation",
+              "result": 3,
+              "max_points": 6,
+              "fraction": 0.5
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Character Slides Validation",
+              "result": 0,
+              "max_points": 120,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Author Slide Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "References Slide Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Slides-20",
+          "family": "slides",
+          "task_num": 20,
+          "split": "20_slides",
+          "instance": 4,
+          "exp_dir": "final_axt/deepseek/20_slides/2026-05-14_01-43-41_GenericAgent-deepseek-v4-pro_axt_on_knows.slides_20_illustrated_book_report.4_20",
+          "doc_id": "1htc5jjo3CGKJ7kfyJEipw40Vpybik_NA_3uNWgt1Sms",
+          "doc_url": "https://docs.google.com/presentation/d/1htc5jjo3CGKJ7kfyJEipw40Vpybik_NA_3uNWgt1Sms/edit",
+          "regrade_status": "ok",
+          "score_result": 1,
+          "score_total": 130,
+          "score_fraction": 0.007692307692307693,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Validation",
+              "result": 1,
+              "max_points": 6,
+              "fraction": 0.16666666666666666
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Character Slides Validation",
+              "result": 0,
+              "max_points": 120,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Author Slide Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "References Slide Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Slides-20",
+          "family": "slides",
+          "task_num": 20,
+          "split": "20_slides",
+          "instance": 5,
+          "exp_dir": "final_axt/deepseek/20_slides/2026-05-14_01-43-41_GenericAgent-deepseek-v4-pro_axt_on_knows.slides_20_illustrated_book_report.5_18",
+          "doc_id": "13LF9tjMefHtfT8lQrtd3jB5ZXre6H_0uZWz3_Nzvyiw",
+          "doc_url": "https://docs.google.com/presentation/d/13LF9tjMefHtfT8lQrtd3jB5ZXre6H_0uZWz3_Nzvyiw/edit",
+          "regrade_status": "ok",
+          "score_result": 2,
+          "score_total": 130,
+          "score_fraction": 0.015384615384615385,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Validation",
+              "result": 2,
+              "max_points": 6,
+              "fraction": 0.3333333333333333
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Character Slides Validation",
+              "result": 0,
+              "max_points": 120,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Author Slide Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "References Slide Validation",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "Slides-26": {
+        "instance_1": {
+          "task": "Slides-26",
+          "family": "slides",
+          "task_num": 26,
+          "split": "26_slides",
+          "instance": 1,
+          "exp_dir": "final_axt/deepseek/26_slides/2026-05-15_03-17-15_GenericAgent-deepseek-v4-pro_axt_on_knows.slides_26_basic_educational_slide_deck.1_28",
+          "doc_id": "1dcUemz0BTRvWAbVBssGsAELzSJ841dqBUvYuwkbKoUc",
+          "doc_url": "https://docs.google.com/presentation/d/1dcUemz0BTRvWAbVBssGsAELzSJ841dqBUvYuwkbKoUc/edit",
+          "regrade_status": "ok",
+          "score_result": 3,
+          "score_total": 165,
+          "score_fraction": 0.01818181818181818,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide",
+              "result": 3,
+              "max_points": 20,
+              "fraction": 0.15
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Content Slides",
+              "result": 0,
+              "max_points": 85,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Summary Slide",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Visual Elements",
+              "result": 0,
+              "max_points": 50,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Slides-26",
+          "family": "slides",
+          "task_num": 26,
+          "split": "26_slides",
+          "instance": 2,
+          "exp_dir": "final_axt/deepseek/26_slides/2026-05-15_03-17-15_GenericAgent-deepseek-v4-pro_axt_on_knows.slides_26_basic_educational_slide_deck.2_14",
+          "doc_id": "1JRMiZWpq0OtOWXp19IzVhSkJmw3Efs6b7E4BvMl7iY8",
+          "doc_url": "https://docs.google.com/presentation/d/1JRMiZWpq0OtOWXp19IzVhSkJmw3Efs6b7E4BvMl7iY8/edit",
+          "regrade_status": "ok",
+          "score_result": 8,
+          "score_total": 165,
+          "score_fraction": 0.048484848484848485,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide",
+              "result": 8,
+              "max_points": 20,
+              "fraction": 0.4
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Content Slides",
+              "result": 0,
+              "max_points": 85,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Summary Slide",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Visual Elements",
+              "result": 0,
+              "max_points": 50,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Slides-26",
+          "family": "slides",
+          "task_num": 26,
+          "split": "26_slides",
+          "instance": 3,
+          "exp_dir": "final_axt/deepseek/26_slides/2026-05-15_03-17-15_GenericAgent-deepseek-v4-pro_axt_on_knows.slides_26_basic_educational_slide_deck.3_7",
+          "doc_id": "15PgxZEThE8khpxIoDcMQuXy55oOhawnL3KiGSVRduKs",
+          "doc_url": "https://docs.google.com/presentation/d/15PgxZEThE8khpxIoDcMQuXy55oOhawnL3KiGSVRduKs/edit",
+          "regrade_status": "ok",
+          "score_result": 18,
+          "score_total": 165,
+          "score_fraction": 0.10909090909090909,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide",
+              "result": 3,
+              "max_points": 20,
+              "fraction": 0.15
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Content Slides",
+              "result": 15,
+              "max_points": 85,
+              "fraction": 0.17647058823529413
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Summary Slide",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Visual Elements",
+              "result": 0,
+              "max_points": 50,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Slides-26",
+          "family": "slides",
+          "task_num": 26,
+          "split": "26_slides",
+          "instance": 4,
+          "exp_dir": "final_axt/deepseek/26_slides/2026-05-15_03-17-15_GenericAgent-deepseek-v4-pro_axt_on_knows.slides_26_basic_educational_slide_deck.4_20",
+          "doc_id": "1pM9-wtp-jpETaloWVmQBVSrnbGyPg9ZhPpn7noSs_kY",
+          "doc_url": "https://docs.google.com/presentation/d/1pM9-wtp-jpETaloWVmQBVSrnbGyPg9ZhPpn7noSs_kY/edit",
+          "regrade_status": "ok",
+          "score_result": 3,
+          "score_total": 165,
+          "score_fraction": 0.01818181818181818,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide",
+              "result": 3,
+              "max_points": 20,
+              "fraction": 0.15
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Content Slides",
+              "result": 0,
+              "max_points": 85,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Summary Slide",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Visual Elements",
+              "result": 0,
+              "max_points": 50,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Slides-26",
+          "family": "slides",
+          "task_num": 26,
+          "split": "26_slides",
+          "instance": 5,
+          "exp_dir": "final_axt/deepseek/26_slides/2026-05-15_03-17-15_GenericAgent-deepseek-v4-pro_axt_on_knows.slides_26_basic_educational_slide_deck.5_18",
+          "doc_id": "1gVNWllr9MF__AxsZm2M8huNsGk3ZyyT7wMdbIOzThK8",
+          "doc_url": "https://docs.google.com/presentation/d/1gVNWllr9MF__AxsZm2M8huNsGk3ZyyT7wMdbIOzThK8/edit",
+          "regrade_status": "ok",
+          "score_result": 5,
+          "score_total": 165,
+          "score_fraction": 0.030303030303030304,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide",
+              "result": 5,
+              "max_points": 20,
+              "fraction": 0.25
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Content Slides",
+              "result": 0,
+              "max_points": 85,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Summary Slide",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Visual Elements",
+              "result": 0,
+              "max_points": 50,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "Slides-29": {
+        "instance_1": {
+          "task": "Slides-29",
+          "family": "slides",
+          "task_num": 29,
+          "split": "29_slides",
+          "instance": 1,
+          "exp_dir": "final_axt/deepseek/29_slides/2026-05-23_07-47-16_GenericAgent-deepseek-v4-pro_axt_on_knows.slides_29_buy_car_pres.1_28",
+          "doc_id": "18G9LYYp6PSWZOZJcKhve16klewuAnle_fPphbc1XOvI",
+          "doc_url": null,
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 68,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Car Content Slides",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Car Slides Validation",
+              "result": 0,
+              "max_points": 55,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Summary Slide",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Slides-29",
+          "family": "slides",
+          "task_num": 29,
+          "split": "29_slides",
+          "instance": 2,
+          "exp_dir": "final_axt/deepseek/29_slides/2026-05-23_07-47-16_GenericAgent-deepseek-v4-pro_axt_on_knows.slides_29_buy_car_pres.2_14",
+          "doc_id": "1Crw_cIw1Rv683BqcqudYO9u8h1VKJ0WSYjS0SRFdecw",
+          "doc_url": null,
+          "regrade_status": "ok",
+          "score_result": 1,
+          "score_total": 68,
+          "score_fraction": 0.014705882352941176,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Car Content Slides",
+              "result": 1,
+              "max_points": 6,
+              "fraction": 0.16666666666666666
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Car Slides Validation",
+              "result": 0,
+              "max_points": 55,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Summary Slide",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "Slides-30": {
+        "instance_1": {
+          "task": "Slides-30",
+          "family": "slides",
+          "task_num": 30,
+          "split": "30_slides",
+          "instance": 1,
+          "exp_dir": "final_axt/deepseek/30_slides/2026-05-14_21-07-16_GenericAgent-deepseek-v4-pro_axt_on_knows.slides_30_wikipedia_photos.1_28",
+          "doc_id": "1jDvedbePjhMQiB3E4Qos2wH0H-Q63bWzLF1XLBOh774",
+          "doc_url": "https://docs.google.com/presentation/d/1jDvedbePjhMQiB3E4Qos2wH0H-Q63bWzLF1XLBOh774/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 1,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Evaluation Error",
+              "result": 0,
+              "max_points": 1,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Slides-30",
+          "family": "slides",
+          "task_num": 30,
+          "split": "30_slides",
+          "instance": 2,
+          "exp_dir": "final_axt/deepseek/30_slides/2026-05-14_21-07-16_GenericAgent-deepseek-v4-pro_axt_on_knows.slides_30_wikipedia_photos.2_14",
+          "doc_id": "1TVNf7HBOzuGbjWQcYJBdSQDTUacvCE-NAMa7_2_RTNM",
+          "doc_url": "https://docs.google.com/presentation/d/1TVNf7HBOzuGbjWQcYJBdSQDTUacvCE-NAMa7_2_RTNM/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 1,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Evaluation Error",
+              "result": 0,
+              "max_points": 1,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Slides-30",
+          "family": "slides",
+          "task_num": 30,
+          "split": "30_slides",
+          "instance": 3,
+          "exp_dir": "final_axt/deepseek/30_slides/2026-05-14_21-07-16_GenericAgent-deepseek-v4-pro_axt_on_knows.slides_30_wikipedia_photos.3_7",
+          "doc_id": "1JOfUCeweQtsL7pBdxBkrTOwFVNfbakLEi0Tplgh9E7g",
+          "doc_url": "https://docs.google.com/presentation/d/1JOfUCeweQtsL7pBdxBkrTOwFVNfbakLEi0Tplgh9E7g/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 1,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Evaluation Error",
+              "result": 0,
+              "max_points": 1,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Slides-30",
+          "family": "slides",
+          "task_num": 30,
+          "split": "30_slides",
+          "instance": 4,
+          "exp_dir": "final_axt/deepseek/30_slides/2026-05-14_21-07-16_GenericAgent-deepseek-v4-pro_axt_on_knows.slides_30_wikipedia_photos.4_20",
+          "doc_id": "1Dyk_P8Xu9pMZtBLcaMo6tZf6EjcjigYRMNrKYr0jO6M",
+          "doc_url": "https://docs.google.com/presentation/d/1Dyk_P8Xu9pMZtBLcaMo6tZf6EjcjigYRMNrKYr0jO6M/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 1,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Evaluation Error",
+              "result": 0,
+              "max_points": 1,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Slides-30",
+          "family": "slides",
+          "task_num": 30,
+          "split": "30_slides",
+          "instance": 5,
+          "exp_dir": "final_axt/deepseek/30_slides/2026-05-14_21-07-16_GenericAgent-deepseek-v4-pro_axt_on_knows.slides_30_wikipedia_photos.5_18",
+          "doc_id": "1suKxeYYDSc4G-YqXK1LCQU6dG-6eMEhhhbrTR6HOLNg",
+          "doc_url": "https://docs.google.com/presentation/d/1suKxeYYDSc4G-YqXK1LCQU6dG-6eMEhhhbrTR6HOLNg/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 1,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Evaluation Error",
+              "result": 0,
+              "max_points": 1,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "Slides-39": {
+        "instance_1": {
+          "task": "Slides-39",
+          "family": "slides",
+          "task_num": 39,
+          "split": "39_slides",
+          "instance": 1,
+          "exp_dir": "final_axt/deepseek/39_slides/2026-05-09_13-48-47_GenericAgent-deepseek-v4-pro_axt_on_knows.slides_39_personal_lookbook_paintcolors.1_28",
+          "doc_id": "193tS2RlVZMRAz4EI2cJ5gWG9oiMGw6IIksK9b50uvWU",
+          "doc_url": "https://docs.google.com/presentation/d/193tS2RlVZMRAz4EI2cJ5gWG9oiMGw6IIksK9b50uvWU/edit",
+          "regrade_status": "ok",
+          "score_result": 6,
+          "score_total": 122,
+          "score_fraction": 0.04918032786885246,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Image",
+              "result": 6,
+              "max_points": 12,
+              "fraction": 0.5
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Color Selection Slides",
+              "result": 0,
+              "max_points": 30,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Slide Content",
+              "result": 0,
+              "max_points": 70,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Recommendation Slide",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Slides-39",
+          "family": "slides",
+          "task_num": 39,
+          "split": "39_slides",
+          "instance": 2,
+          "exp_dir": "final_axt/deepseek/39_slides/2026-05-09_13-48-47_GenericAgent-deepseek-v4-pro_axt_on_knows.slides_39_personal_lookbook_paintcolors.2_14",
+          "doc_id": "1bn3D026OsBevSiM2r3DHoS9WHBf2V8KCrSK_AdtqnUQ",
+          "doc_url": null,
+          "regrade_status": "ok",
+          "score_result": 10,
+          "score_total": 122,
+          "score_fraction": 0.08196721311475409,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Image",
+              "result": 10,
+              "max_points": 12,
+              "fraction": 0.8333333333333334
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Color Selection Slides",
+              "result": 0,
+              "max_points": 30,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Slide Content",
+              "result": 0,
+              "max_points": 70,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Recommendation Slide",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Slides-39",
+          "family": "slides",
+          "task_num": 39,
+          "split": "39_slides",
+          "instance": 3,
+          "exp_dir": "final_axt/deepseek/39_slides/2026-05-09_13-48-47_GenericAgent-deepseek-v4-pro_axt_on_knows.slides_39_personal_lookbook_paintcolors.3_7",
+          "doc_id": "1rdgQkxHmOE4OAgYi9rH_2yyI4EXTsc-n_uOpNVu9Q18",
+          "doc_url": null,
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 122,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Image",
+              "result": 0,
+              "max_points": 12,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Color Selection Slides",
+              "result": 0,
+              "max_points": 30,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Slide Content",
+              "result": 0,
+              "max_points": 70,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Recommendation Slide",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Slides-39",
+          "family": "slides",
+          "task_num": 39,
+          "split": "39_slides",
+          "instance": 4,
+          "exp_dir": "final_axt/deepseek/39_slides/2026-05-09_13-48-47_GenericAgent-deepseek-v4-pro_axt_on_knows.slides_39_personal_lookbook_paintcolors.4_20",
+          "doc_id": "1ZaJnP1DyEOfOh7jOdpFmSgSiTqNjM-LRbUK-v3YwqNU",
+          "doc_url": null,
+          "regrade_status": "ok",
+          "score_result": 28,
+          "score_total": 122,
+          "score_fraction": 0.22950819672131148,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Image",
+              "result": 8,
+              "max_points": 12,
+              "fraction": 0.6666666666666666
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Color Selection Slides",
+              "result": 20,
+              "max_points": 30,
+              "fraction": 0.6666666666666666
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Slide Content",
+              "result": 0,
+              "max_points": 70,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Recommendation Slide",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Slides-39",
+          "family": "slides",
+          "task_num": 39,
+          "split": "39_slides",
+          "instance": 5,
+          "exp_dir": "final_axt/deepseek/39_slides/2026-05-09_13-48-47_GenericAgent-deepseek-v4-pro_axt_on_knows.slides_39_personal_lookbook_paintcolors.5_18",
+          "doc_id": "1tao3TochDtmjn56YbRP94nU9D9KjQu28hOfb1Fhh3Vs",
+          "doc_url": null,
+          "regrade_status": "ok",
+          "score_result": 8,
+          "score_total": 122,
+          "score_fraction": 0.06557377049180328,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Image",
+              "result": 8,
+              "max_points": 12,
+              "fraction": 0.6666666666666666
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Color Selection Slides",
+              "result": 0,
+              "max_points": 30,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Color Slide Content",
+              "result": 0,
+              "max_points": 70,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Recommendation Slide",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "Slides-42": {
+        "instance_1": {
+          "task": "Slides-42",
+          "family": "slides",
+          "task_num": 42,
+          "split": "42_slides",
+          "instance": 1,
+          "exp_dir": "final_axt/deepseek/42_slides/2026-05-20_03-45-38_GenericAgent-deepseek-v4-pro_axt_on_knows.slides_42_product_comparison.1_28",
+          "doc_id": "1h7wsGrMYm7-aLu22kOOZG32dGa29vdKxNu12_vNvYQ0",
+          "doc_url": "https://docs.google.com/presentation/d/1h7wsGrMYm7-aLu22kOOZG32dGa29vdKxNu12_vNvYQ0/edit",
+          "regrade_status": "ok",
+          "score_result": 6,
+          "score_total": 57,
+          "score_fraction": 0.10526315789473684,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Validation",
+              "result": 2,
+              "max_points": 6,
+              "fraction": 0.3333333333333333
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Challenge & Goal",
+              "result": 2,
+              "max_points": 2,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Evaluation Criteria",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Device Slides",
+              "result": 0,
+              "max_points": 24,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Comparison Slide",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Recommendation Slide",
+              "result": 0,
+              "max_points": 3,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Overall Structure",
+              "result": 2,
+              "max_points": 4,
+              "fraction": 0.5
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Slides-42",
+          "family": "slides",
+          "task_num": 42,
+          "split": "42_slides",
+          "instance": 2,
+          "exp_dir": "final_axt/deepseek/42_slides/2026-05-20_03-45-38_GenericAgent-deepseek-v4-pro_axt_on_knows.slides_42_product_comparison.2_14",
+          "doc_id": "17wQH02mjHMt-FQM-kmQ1nbpKaqBcbFOsoqmlFIqWw0s",
+          "doc_url": "https://docs.google.com/presentation/d/17wQH02mjHMt-FQM-kmQ1nbpKaqBcbFOsoqmlFIqWw0s/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 57,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Validation",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Challenge & Goal",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Evaluation Criteria",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Device Slides",
+              "result": 0,
+              "max_points": 24,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Comparison Slide",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Recommendation Slide",
+              "result": 0,
+              "max_points": 3,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Overall Structure",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Slides-42",
+          "family": "slides",
+          "task_num": 42,
+          "split": "42_slides",
+          "instance": 3,
+          "exp_dir": "final_axt/deepseek/42_slides/2026-05-21_11-48-19_GenericAgent-deepseek-v4-pro_axt_on_knows.slides_42_product_comparison.3_7",
+          "doc_id": "1HndmMs5QJY47Q9U9xrdcUWwjFucDqruHCKc6Tx9GepQ",
+          "doc_url": "https://docs.google.com/presentation/d/1HndmMs5QJY47Q9U9xrdcUWwjFucDqruHCKc6Tx9GepQ/edit",
+          "regrade_status": "ok",
+          "score_result": 2,
+          "score_total": 57,
+          "score_fraction": 0.03508771929824561,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Validation",
+              "result": 2,
+              "max_points": 6,
+              "fraction": 0.3333333333333333
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Challenge & Goal",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Evaluation Criteria",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Device Slides",
+              "result": 0,
+              "max_points": 24,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Comparison Slide",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Recommendation Slide",
+              "result": 0,
+              "max_points": 3,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Overall Structure",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Slides-42",
+          "family": "slides",
+          "task_num": 42,
+          "split": "42_slides",
+          "instance": 4,
+          "exp_dir": "final_axt/deepseek/42_slides/2026-05-21_11-48-19_GenericAgent-deepseek-v4-pro_axt_on_knows.slides_42_product_comparison.4_20",
+          "doc_id": "1wDgADfmqcEpAvvwGSB9j5p-8iaU7d0O6wPwhaKo0bW0",
+          "doc_url": "https://docs.google.com/presentation/d/1wDgADfmqcEpAvvwGSB9j5p-8iaU7d0O6wPwhaKo0bW0/edit",
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 57,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Validation",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Challenge & Goal",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Evaluation Criteria",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Device Slides",
+              "result": 0,
+              "max_points": 24,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Comparison Slide",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Recommendation Slide",
+              "result": 0,
+              "max_points": 3,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Overall Structure",
+              "result": 0,
+              "max_points": 4,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Slides-42",
+          "family": "slides",
+          "task_num": 42,
+          "split": "42_slides",
+          "instance": 5,
+          "exp_dir": "final_axt/deepseek/42_slides/2026-05-21_11-48-19_GenericAgent-deepseek-v4-pro_axt_on_knows.slides_42_product_comparison.5_18",
+          "doc_id": "1fOXphLrE6uU_QNRO87aixpd-cJOjqIYl7Jgprd6wcXg",
+          "doc_url": "https://docs.google.com/presentation/d/1fOXphLrE6uU_QNRO87aixpd-cJOjqIYl7Jgprd6wcXg/edit",
+          "regrade_status": "ok",
+          "score_result": 1,
+          "score_total": 57,
+          "score_fraction": 0.017543859649122806,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Title Slide Validation",
+              "result": 0,
+              "max_points": 6,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Challenge & Goal",
+              "result": 0,
+              "max_points": 2,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Evaluation Criteria",
+              "result": 0,
+              "max_points": 5,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Device Slides",
+              "result": 0,
+              "max_points": 24,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Comparison Slide",
+              "result": 0,
+              "max_points": 13,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Recommendation Slide",
+              "result": 0,
+              "max_points": 3,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Overall Structure",
+              "result": 1,
+              "max_points": 4,
+              "fraction": 0.25
+            }
+          ]
+        }
+      },
+      "Slides-51": {
+        "instance_1": {
+          "task": "Slides-51",
+          "family": "slides",
+          "task_num": 51,
+          "split": "51_slides",
+          "instance": 1,
+          "exp_dir": "final_axt/deepseek/51_slides/2026-05-11_16-57-25_GenericAgent-deepseek-v4-pro_axt_on_knows.slides_51_event_announcement_poster.1_28",
+          "doc_id": "1A5_Xlm3-w5tMyhD-Er-yQyE0Xl1uqghYliip13QbHeA",
+          "doc_url": "https://docs.google.com/presentation/d/1A5_Xlm3-w5tMyhD-Er-yQyE0Xl1uqghYliip13QbHeA/edit",
+          "regrade_status": "ok",
+          "score_result": 105,
+          "score_total": 185,
+          "score_fraction": 0.5675675675675675,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Header & Subheader",
+              "result": 45,
+              "max_points": 65,
+              "fraction": 0.6923076923076923
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Logo",
+              "result": 15,
+              "max_points": 20,
+              "fraction": 0.75
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Central Body \u2014 Topic Background",
+              "result": 0,
+              "max_points": 30,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Right Sidebar \u2014 Speaker Bio",
+              "result": 30,
+              "max_points": 30,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Footer",
+              "result": 10,
+              "max_points": 15,
+              "fraction": 0.6666666666666666
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Citations",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Overall Structure",
+              "result": 5,
+              "max_points": 10,
+              "fraction": 0.5
+            }
+          ]
+        },
+        "instance_2": {
+          "task": "Slides-51",
+          "family": "slides",
+          "task_num": 51,
+          "split": "51_slides",
+          "instance": 2,
+          "exp_dir": "final_axt/deepseek/51_slides/2026-05-11_16-57-25_GenericAgent-deepseek-v4-pro_axt_on_knows.slides_51_event_announcement_poster.2_14",
+          "doc_id": "1ESinIMJOaVbFw0u9bH40uCX0nDgBiWaIQE83n4938x4",
+          "doc_url": "https://docs.google.com/presentation/d/1ESinIMJOaVbFw0u9bH40uCX0nDgBiWaIQE83n4938x4/edit",
+          "regrade_status": "ok",
+          "score_result": 94,
+          "score_total": 190,
+          "score_fraction": 0.49473684210526314,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Header & Subheader",
+              "result": 50,
+              "max_points": 65,
+              "fraction": 0.7692307692307693
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Logo",
+              "result": 20,
+              "max_points": 20,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Central Body \u2014 Topic Background",
+              "result": 10,
+              "max_points": 30,
+              "fraction": 0.3333333333333333
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Right Sidebar \u2014 Speaker Bio",
+              "result": 5,
+              "max_points": 30,
+              "fraction": 0.16666666666666666
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Footer",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Citations & Callouts",
+              "result": 5,
+              "max_points": 20,
+              "fraction": 0.25
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Overall Structure",
+              "result": 4,
+              "max_points": 10,
+              "fraction": 0.4
+            }
+          ]
+        },
+        "instance_3": {
+          "task": "Slides-51",
+          "family": "slides",
+          "task_num": 51,
+          "split": "51_slides",
+          "instance": 3,
+          "exp_dir": "final_axt/deepseek/51_slides/2026-05-11_16-57-25_GenericAgent-deepseek-v4-pro_axt_on_knows.slides_51_event_announcement_poster.3_7",
+          "doc_id": "123ZWP6hA3RexryaWLTt-cPN_uE9sDqrYv_hurGNWjxU",
+          "doc_url": null,
+          "regrade_status": "ok",
+          "score_result": 92,
+          "score_total": 185,
+          "score_fraction": 0.4972972972972973,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Header & Subheader",
+              "result": 40,
+              "max_points": 65,
+              "fraction": 0.6153846153846154
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Logo",
+              "result": 20,
+              "max_points": 20,
+              "fraction": 1.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Central Body \u2014 Topic Background",
+              "result": 25,
+              "max_points": 30,
+              "fraction": 0.8333333333333334
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Right Sidebar \u2014 Speaker Bio",
+              "result": 0,
+              "max_points": 30,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Footer",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Citations",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Overall Structure",
+              "result": 7,
+              "max_points": 10,
+              "fraction": 0.7
+            }
+          ]
+        },
+        "instance_4": {
+          "task": "Slides-51",
+          "family": "slides",
+          "task_num": 51,
+          "split": "51_slides",
+          "instance": 4,
+          "exp_dir": "final_axt/deepseek/51_slides/2026-05-11_16-57-25_GenericAgent-deepseek-v4-pro_axt_on_knows.slides_51_event_announcement_poster.4_20",
+          "doc_id": "1OZfWTRiQe4dIZce5MCc8rzrTZTRL-oZeJFHIUY92ano",
+          "doc_url": null,
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 190,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Header & Subheader",
+              "result": 0,
+              "max_points": 65,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Logo",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Central Body \u2014 Topic Background",
+              "result": 0,
+              "max_points": 30,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Right Sidebar \u2014 Speaker Bio",
+              "result": 0,
+              "max_points": 30,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Footer",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Visual Styling and Layout",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Citations and Speaker Notes",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            }
+          ]
+        },
+        "instance_5": {
+          "task": "Slides-51",
+          "family": "slides",
+          "task_num": 51,
+          "split": "51_slides",
+          "instance": 5,
+          "exp_dir": "final_axt/deepseek/51_slides/2026-05-11_16-57-25_GenericAgent-deepseek-v4-pro_axt_on_knows.slides_51_event_announcement_poster.5_18",
+          "doc_id": "1FNsYcPR9GQIftdTFLYcuJBayqemCNnj3UUE_gx__A6E",
+          "doc_url": null,
+          "regrade_status": "ok",
+          "score_result": 0,
+          "score_total": 185,
+          "score_fraction": 0.0,
+          "checkpoints": [
+            {
+              "cp": "CP1",
+              "index": 1,
+              "name": "Header & Subheader",
+              "result": 0,
+              "max_points": 65,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP2",
+              "index": 2,
+              "name": "Logo",
+              "result": 0,
+              "max_points": 20,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP3",
+              "index": 3,
+              "name": "Central Body \u2014 Topic Background",
+              "result": 0,
+              "max_points": 30,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP4",
+              "index": 4,
+              "name": "Right Sidebar \u2014 Speaker Bio",
+              "result": 0,
+              "max_points": 30,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP5",
+              "index": 5,
+              "name": "Footer",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP6",
+              "index": 6,
+              "name": "Citations & Speaker Notes",
+              "result": 0,
+              "max_points": 15,
+              "fraction": 0.0
+            },
+            {
+              "cp": "CP7",
+              "index": 7,
+              "name": "Overall Structure",
+              "result": 0,
+              "max_points": 10,
+              "fraction": 0.0
+            }
+          ]
+        }
+      }
+    }
+  }
+}

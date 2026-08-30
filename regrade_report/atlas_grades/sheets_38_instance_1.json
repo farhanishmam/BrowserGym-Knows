@@ -1,0 +1,1206 @@
+{
+  "split": "sheets_38",
+  "instance": 1,
+  "doc_id": "1tkm20Z5qcVGgXsy5qKUbZGUj1pmtsLB20ewspsrnE-M",
+  "client_doc_id": null,
+  "task_family": "sheets_38_apartment_finder",
+  "workspace_kind": "sheets",
+  "status": "ok",
+  "seconds": 6.4,
+  "reward": 0.037037037037037035,
+  "score_result": 2,
+  "score_total": 54,
+  "score_fraction": 0.037037037037037035,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Spreadsheet Structure",
+      "result": 0,
+      "total": 10,
+      "fraction": 0.0,
+      "execution_time": 5.187704086303711,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Address Column",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No column found for 'Address'. Available: Column 1Title        Address/Area        Price        Sq Ft        Available        Laundry        Pets        URL        Positive features        Dealbreakers\n1 Bedroom 1 Bath Apartment Available        West Valley City, UT        999        796        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/west-valley-city-bedroom-bath-apartment/7926228792.html        796 sq ft; laundry in unit        \nGreat space for every taste. You'll love our 1 bed, 1 bath!        Bountiful, UT        1149        686        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/bountiful-great-space-for-every-taste/7932736943.html        686 sq ft        \nFully Renovated 1-Bed in Millcreek \u2014 All Utilities Included        Millcreek, UT        1199        400        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-fully-renovated-1bed-in/7932668815.html        All utilities included        Small (400 sq ft)\nLow Income Apartment - 1 Bedroom Apartment in Downtown Salt Lake City        Broadway/Downtown (SLC)        1150        614        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-low-income-apartment/7932491622.html        Downtown location        Income restricted program\n1 Bedrooms Available NOW! Amazing Move in Specials OAC!        Salt Lake City, UT        1095        700        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-bedrooms-available-now/7930941309.html        Move-in specials (OAC)        , Column 2, Column 3, Column 4, Column 5...",
+          "execution_time": 1.3828277587890625e-05,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 2,
+          "name": "Price/Rent Column",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No column found for 'Price/Rent'. Available: Column 1Title        Address/Area        Price        Sq Ft        Available        Laundry        Pets        URL        Positive features        Dealbreakers\n1 Bedroom 1 Bath Apartment Available        West Valley City, UT        999        796        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/west-valley-city-bedroom-bath-apartment/7926228792.html        796 sq ft; laundry in unit        \nGreat space for every taste. You'll love our 1 bed, 1 bath!        Bountiful, UT        1149        686        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/bountiful-great-space-for-every-taste/7932736943.html        686 sq ft        \nFully Renovated 1-Bed in Millcreek \u2014 All Utilities Included        Millcreek, UT        1199        400        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-fully-renovated-1bed-in/7932668815.html        All utilities included        Small (400 sq ft)\nLow Income Apartment - 1 Bedroom Apartment in Downtown Salt Lake City        Broadway/Downtown (SLC)        1150        614        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-low-income-apartment/7932491622.html        Downtown location        Income restricted program\n1 Bedrooms Available NOW! Amazing Move in Specials OAC!        Salt Lake City, UT        1095        700        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-bedrooms-available-now/7930941309.html        Move-in specials (OAC)        , Column 2, Column 3, Column 4, Column 5...",
+          "execution_time": 5.245208740234375e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 3,
+          "name": "Bedrooms Column",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No column found for 'Bedrooms'. Available: Column 1Title        Address/Area        Price        Sq Ft        Available        Laundry        Pets        URL        Positive features        Dealbreakers\n1 Bedroom 1 Bath Apartment Available        West Valley City, UT        999        796        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/west-valley-city-bedroom-bath-apartment/7926228792.html        796 sq ft; laundry in unit        \nGreat space for every taste. You'll love our 1 bed, 1 bath!        Bountiful, UT        1149        686        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/bountiful-great-space-for-every-taste/7932736943.html        686 sq ft        \nFully Renovated 1-Bed in Millcreek \u2014 All Utilities Included        Millcreek, UT        1199        400        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-fully-renovated-1bed-in/7932668815.html        All utilities included        Small (400 sq ft)\nLow Income Apartment - 1 Bedroom Apartment in Downtown Salt Lake City        Broadway/Downtown (SLC)        1150        614        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-low-income-apartment/7932491622.html        Downtown location        Income restricted program\n1 Bedrooms Available NOW! Amazing Move in Specials OAC!        Salt Lake City, UT        1095        700        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-bedrooms-available-now/7930941309.html        Move-in specials (OAC)        , Column 2, Column 3, Column 4, Column 5...",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 4,
+          "name": "Bathrooms Column",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No column found for 'Bathrooms'. Available: Column 1Title        Address/Area        Price        Sq Ft        Available        Laundry        Pets        URL        Positive features        Dealbreakers\n1 Bedroom 1 Bath Apartment Available        West Valley City, UT        999        796        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/west-valley-city-bedroom-bath-apartment/7926228792.html        796 sq ft; laundry in unit        \nGreat space for every taste. You'll love our 1 bed, 1 bath!        Bountiful, UT        1149        686        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/bountiful-great-space-for-every-taste/7932736943.html        686 sq ft        \nFully Renovated 1-Bed in Millcreek \u2014 All Utilities Included        Millcreek, UT        1199        400        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-fully-renovated-1bed-in/7932668815.html        All utilities included        Small (400 sq ft)\nLow Income Apartment - 1 Bedroom Apartment in Downtown Salt Lake City        Broadway/Downtown (SLC)        1150        614        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-low-income-apartment/7932491622.html        Downtown location        Income restricted program\n1 Bedrooms Available NOW! Amazing Move in Specials OAC!        Salt Lake City, UT        1095        700        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-bedrooms-available-now/7930941309.html        Move-in specials (OAC)        , Column 2, Column 3, Column 4, Column 5...",
+          "execution_time": 2.86102294921875e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 5,
+          "name": "Square Footage Column",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No column found for 'Square Footage'. Available: Column 1Title        Address/Area        Price        Sq Ft        Available        Laundry        Pets        URL        Positive features        Dealbreakers\n1 Bedroom 1 Bath Apartment Available        West Valley City, UT        999        796        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/west-valley-city-bedroom-bath-apartment/7926228792.html        796 sq ft; laundry in unit        \nGreat space for every taste. You'll love our 1 bed, 1 bath!        Bountiful, UT        1149        686        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/bountiful-great-space-for-every-taste/7932736943.html        686 sq ft        \nFully Renovated 1-Bed in Millcreek \u2014 All Utilities Included        Millcreek, UT        1199        400        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-fully-renovated-1bed-in/7932668815.html        All utilities included        Small (400 sq ft)\nLow Income Apartment - 1 Bedroom Apartment in Downtown Salt Lake City        Broadway/Downtown (SLC)        1150        614        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-low-income-apartment/7932491622.html        Downtown location        Income restricted program\n1 Bedrooms Available NOW! Amazing Move in Specials OAC!        Salt Lake City, UT        1095        700        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-bedrooms-available-now/7930941309.html        Move-in specials (OAC)        , Column 2, Column 3, Column 4, Column 5...",
+          "execution_time": 8.821487426757812e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 6,
+          "name": "In-Unit Laundry Column",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No column found for 'In-Unit Laundry'. Available: Column 1Title        Address/Area        Price        Sq Ft        Available        Laundry        Pets        URL        Positive features        Dealbreakers\n1 Bedroom 1 Bath Apartment Available        West Valley City, UT        999        796        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/west-valley-city-bedroom-bath-apartment/7926228792.html        796 sq ft; laundry in unit        \nGreat space for every taste. You'll love our 1 bed, 1 bath!        Bountiful, UT        1149        686        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/bountiful-great-space-for-every-taste/7932736943.html        686 sq ft        \nFully Renovated 1-Bed in Millcreek \u2014 All Utilities Included        Millcreek, UT        1199        400        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-fully-renovated-1bed-in/7932668815.html        All utilities included        Small (400 sq ft)\nLow Income Apartment - 1 Bedroom Apartment in Downtown Salt Lake City        Broadway/Downtown (SLC)        1150        614        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-low-income-apartment/7932491622.html        Downtown location        Income restricted program\n1 Bedrooms Available NOW! Amazing Move in Specials OAC!        Salt Lake City, UT        1095        700        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-bedrooms-available-now/7930941309.html        Move-in specials (OAC)        , Column 2, Column 3, Column 4, Column 5...",
+          "execution_time": 2.6226043701171875e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 7,
+          "name": "Pet Friendly Column",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No column found for 'Pet Friendly'. Available: Column 1Title        Address/Area        Price        Sq Ft        Available        Laundry        Pets        URL        Positive features        Dealbreakers\n1 Bedroom 1 Bath Apartment Available        West Valley City, UT        999        796        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/west-valley-city-bedroom-bath-apartment/7926228792.html        796 sq ft; laundry in unit        \nGreat space for every taste. You'll love our 1 bed, 1 bath!        Bountiful, UT        1149        686        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/bountiful-great-space-for-every-taste/7932736943.html        686 sq ft        \nFully Renovated 1-Bed in Millcreek \u2014 All Utilities Included        Millcreek, UT        1199        400        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-fully-renovated-1bed-in/7932668815.html        All utilities included        Small (400 sq ft)\nLow Income Apartment - 1 Bedroom Apartment in Downtown Salt Lake City        Broadway/Downtown (SLC)        1150        614        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-low-income-apartment/7932491622.html        Downtown location        Income restricted program\n1 Bedrooms Available NOW! Amazing Move in Specials OAC!        Salt Lake City, UT        1095        700        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-bedrooms-available-now/7930941309.html        Move-in specials (OAC)        , Column 2, Column 3, Column 4, Column 5...",
+          "execution_time": 2.1457672119140625e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 8,
+          "name": "Listing URL Column",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No column found for 'Listing URL'. Available: Column 1Title        Address/Area        Price        Sq Ft        Available        Laundry        Pets        URL        Positive features        Dealbreakers\n1 Bedroom 1 Bath Apartment Available        West Valley City, UT        999        796        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/west-valley-city-bedroom-bath-apartment/7926228792.html        796 sq ft; laundry in unit        \nGreat space for every taste. You'll love our 1 bed, 1 bath!        Bountiful, UT        1149        686        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/bountiful-great-space-for-every-taste/7932736943.html        686 sq ft        \nFully Renovated 1-Bed in Millcreek \u2014 All Utilities Included        Millcreek, UT        1199        400        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-fully-renovated-1bed-in/7932668815.html        All utilities included        Small (400 sq ft)\nLow Income Apartment - 1 Bedroom Apartment in Downtown Salt Lake City        Broadway/Downtown (SLC)        1150        614        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-low-income-apartment/7932491622.html        Downtown location        Income restricted program\n1 Bedrooms Available NOW! Amazing Move in Specials OAC!        Salt Lake City, UT        1095        700        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-bedrooms-available-now/7930941309.html        Move-in specials (OAC)        , Column 2, Column 3, Column 4, Column 5...",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 9,
+          "name": "Positive Features Column",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No column found for 'Positive Features'. Available: Column 1Title        Address/Area        Price        Sq Ft        Available        Laundry        Pets        URL        Positive features        Dealbreakers\n1 Bedroom 1 Bath Apartment Available        West Valley City, UT        999        796        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/west-valley-city-bedroom-bath-apartment/7926228792.html        796 sq ft; laundry in unit        \nGreat space for every taste. You'll love our 1 bed, 1 bath!        Bountiful, UT        1149        686        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/bountiful-great-space-for-every-taste/7932736943.html        686 sq ft        \nFully Renovated 1-Bed in Millcreek \u2014 All Utilities Included        Millcreek, UT        1199        400        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-fully-renovated-1bed-in/7932668815.html        All utilities included        Small (400 sq ft)\nLow Income Apartment - 1 Bedroom Apartment in Downtown Salt Lake City        Broadway/Downtown (SLC)        1150        614        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-low-income-apartment/7932491622.html        Downtown location        Income restricted program\n1 Bedrooms Available NOW! Amazing Move in Specials OAC!        Salt Lake City, UT        1095        700        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-bedrooms-available-now/7930941309.html        Move-in specials (OAC)        , Column 2, Column 3, Column 4, Column 5...",
+          "execution_time": 1.9073486328125e-06,
+          "category": "llm_vlm_judgement"
+        },
+        {
+          "step_id": 10,
+          "name": "Dealbreakers Column",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No column found for 'Dealbreakers'. Available: Column 1Title        Address/Area        Price        Sq Ft        Available        Laundry        Pets        URL        Positive features        Dealbreakers\n1 Bedroom 1 Bath Apartment Available        West Valley City, UT        999        796        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/west-valley-city-bedroom-bath-apartment/7926228792.html        796 sq ft; laundry in unit        \nGreat space for every taste. You'll love our 1 bed, 1 bath!        Bountiful, UT        1149        686        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/bountiful-great-space-for-every-taste/7932736943.html        686 sq ft        \nFully Renovated 1-Bed in Millcreek \u2014 All Utilities Included        Millcreek, UT        1199        400        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-fully-renovated-1bed-in/7932668815.html        All utilities included        Small (400 sq ft)\nLow Income Apartment - 1 Bedroom Apartment in Downtown Salt Lake City        Broadway/Downtown (SLC)        1150        614        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-low-income-apartment/7932491622.html        Downtown location        Income restricted program\n1 Bedrooms Available NOW! Amazing Move in Specials OAC!        Salt Lake City, UT        1095        700        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-bedrooms-available-now/7930941309.html        Move-in specials (OAC)        , Column 2, Column 3, Column 4, Column 5...",
+          "execution_time": 1.9073486328125e-06,
+          "category": "llm_vlm_judgement"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Listing Data Accuracy",
+      "result": 0,
+      "total": 35,
+      "fraction": 0.0,
+      "execution_time": 0.00013208389282226562,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Listing 1 - URL Valid",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URL column identified in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Listing 1 - Price Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URL column identified in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "Listing 1 - Bedrooms Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URL column identified in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "Listing 1 - Bathrooms Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URL column identified in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 5,
+          "name": "Listing 1 - Address Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URL column identified in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 6,
+          "name": "Listing 1 - Laundry Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URL column identified in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 7,
+          "name": "Listing 1 - Pet-Friendly Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URL column identified in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 8,
+          "name": "Listing 2 - URL Valid",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URL column identified in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 9,
+          "name": "Listing 2 - Price Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URL column identified in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 10,
+          "name": "Listing 2 - Bedrooms Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URL column identified in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 11,
+          "name": "Listing 2 - Bathrooms Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URL column identified in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 12,
+          "name": "Listing 2 - Address Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URL column identified in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 13,
+          "name": "Listing 2 - Laundry Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URL column identified in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 14,
+          "name": "Listing 2 - Pet-Friendly Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URL column identified in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 15,
+          "name": "Listing 3 - URL Valid",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URL column identified in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 16,
+          "name": "Listing 3 - Price Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URL column identified in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 17,
+          "name": "Listing 3 - Bedrooms Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URL column identified in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 18,
+          "name": "Listing 3 - Bathrooms Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URL column identified in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 19,
+          "name": "Listing 3 - Address Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URL column identified in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 20,
+          "name": "Listing 3 - Laundry Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URL column identified in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 21,
+          "name": "Listing 3 - Pet-Friendly Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URL column identified in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 22,
+          "name": "Listing 4 - URL Valid",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URL column identified in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 23,
+          "name": "Listing 4 - Price Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URL column identified in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 24,
+          "name": "Listing 4 - Bedrooms Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URL column identified in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 25,
+          "name": "Listing 4 - Bathrooms Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URL column identified in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 26,
+          "name": "Listing 4 - Address Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URL column identified in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 27,
+          "name": "Listing 4 - Laundry Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URL column identified in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 28,
+          "name": "Listing 4 - Pet-Friendly Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URL column identified in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 29,
+          "name": "Listing 5 - URL Valid",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URL column identified in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 30,
+          "name": "Listing 5 - Price Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URL column identified in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 31,
+          "name": "Listing 5 - Bedrooms Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URL column identified in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 32,
+          "name": "Listing 5 - Bathrooms Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URL column identified in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 33,
+          "name": "Listing 5 - Address Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URL column identified in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 34,
+          "name": "Listing 5 - Laundry Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URL column identified in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 35,
+          "name": "Listing 5 - Pet-Friendly Match",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No URL column identified in spreadsheet",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Website Visit Validation",
+      "result": 0,
+      "total": 2,
+      "fraction": 0.0,
+      "execution_time": 5.9604644775390625e-06,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Craigslist Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history provided",
+          "execution_time": 1.9073486328125e-06,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 2,
+          "name": "Listings in History",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No browsing history to check",
+          "execution_time": 0,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Conditional Formatting Applied",
+      "result": 0,
+      "total": 2,
+      "fraction": 0.0,
+      "execution_time": 1.0013580322265625e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Formatting Exists",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No conditional formatting rules found",
+          "execution_time": 3.0994415283203125e-06,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Correct Color Scale",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check - no conditional formatting",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Summary Statistics Table",
+      "result": 0,
+      "total": 2,
+      "fraction": 0.0,
+      "execution_time": 1.0013580322265625e-05,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Summary Table Exists",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No table found starting at column K or later (found 1 table(s))",
+          "execution_time": 9.5367431640625e-07,
+          "category": "structural"
+        },
+        {
+          "step_id": 2,
+          "name": "Contains Formulas",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "Cannot check - no summary table at column K+",
+          "execution_time": 0,
+          "category": "dependency_not_evaluated"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Text Visibility and Formatting",
+      "result": 2,
+      "total": 3,
+      "fraction": 0.6666666666666666,
+      "execution_time": 0.0001308917999267578,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Headers Visible",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "All column headers are fully visible",
+          "execution_time": 2.7179718017578125e-05,
+          "category": "spatial"
+        },
+        {
+          "step_id": 2,
+          "name": "Data Cells Adequate",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No data cells found in main table",
+          "execution_time": 7.700920104980469e-05,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "Summary Text Visible",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "No summary text to check (or no summary table)",
+          "execution_time": 1.1205673217773438e-05,
+          "category": "vacuous_pass"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 54,
+      "result": 2
+    },
+    "checkpoints": [
+      {
+        "name": "Spreadsheet Structure",
+        "score": "0/10",
+        "execution_time": 5.187704086303711,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Address Column",
+            "success": false,
+            "details": "No column found for 'Address'. Available: Column 1Title        Address/Area        Price        Sq Ft        Available        Laundry        Pets        URL        Positive features        Dealbreakers\n1 Bedroom 1 Bath Apartment Available        West Valley City, UT        999        796        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/west-valley-city-bedroom-bath-apartment/7926228792.html        796 sq ft; laundry in unit        \nGreat space for every taste. You'll love our 1 bed, 1 bath!        Bountiful, UT        1149        686        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/bountiful-great-space-for-every-taste/7932736943.html        686 sq ft        \nFully Renovated 1-Bed in Millcreek \u2014 All Utilities Included        Millcreek, UT        1199        400        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-fully-renovated-1bed-in/7932668815.html        All utilities included        Small (400 sq ft)\nLow Income Apartment - 1 Bedroom Apartment in Downtown Salt Lake City        Broadway/Downtown (SLC)        1150        614        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-low-income-apartment/7932491622.html        Downtown location        Income restricted program\n1 Bedrooms Available NOW! Amazing Move in Specials OAC!        Salt Lake City, UT        1095        700        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-bedrooms-available-now/7930941309.html        Move-in specials (OAC)        , Column 2, Column 3, Column 4, Column 5...",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.3828277587890625e-05,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 2,
+            "name": "Price/Rent Column",
+            "success": false,
+            "details": "No column found for 'Price/Rent'. Available: Column 1Title        Address/Area        Price        Sq Ft        Available        Laundry        Pets        URL        Positive features        Dealbreakers\n1 Bedroom 1 Bath Apartment Available        West Valley City, UT        999        796        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/west-valley-city-bedroom-bath-apartment/7926228792.html        796 sq ft; laundry in unit        \nGreat space for every taste. You'll love our 1 bed, 1 bath!        Bountiful, UT        1149        686        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/bountiful-great-space-for-every-taste/7932736943.html        686 sq ft        \nFully Renovated 1-Bed in Millcreek \u2014 All Utilities Included        Millcreek, UT        1199        400        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-fully-renovated-1bed-in/7932668815.html        All utilities included        Small (400 sq ft)\nLow Income Apartment - 1 Bedroom Apartment in Downtown Salt Lake City        Broadway/Downtown (SLC)        1150        614        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-low-income-apartment/7932491622.html        Downtown location        Income restricted program\n1 Bedrooms Available NOW! Amazing Move in Specials OAC!        Salt Lake City, UT        1095        700        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-bedrooms-available-now/7930941309.html        Move-in specials (OAC)        , Column 2, Column 3, Column 4, Column 5...",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 5.245208740234375e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 3,
+            "name": "Bedrooms Column",
+            "success": false,
+            "details": "No column found for 'Bedrooms'. Available: Column 1Title        Address/Area        Price        Sq Ft        Available        Laundry        Pets        URL        Positive features        Dealbreakers\n1 Bedroom 1 Bath Apartment Available        West Valley City, UT        999        796        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/west-valley-city-bedroom-bath-apartment/7926228792.html        796 sq ft; laundry in unit        \nGreat space for every taste. You'll love our 1 bed, 1 bath!        Bountiful, UT        1149        686        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/bountiful-great-space-for-every-taste/7932736943.html        686 sq ft        \nFully Renovated 1-Bed in Millcreek \u2014 All Utilities Included        Millcreek, UT        1199        400        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-fully-renovated-1bed-in/7932668815.html        All utilities included        Small (400 sq ft)\nLow Income Apartment - 1 Bedroom Apartment in Downtown Salt Lake City        Broadway/Downtown (SLC)        1150        614        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-low-income-apartment/7932491622.html        Downtown location        Income restricted program\n1 Bedrooms Available NOW! Amazing Move in Specials OAC!        Salt Lake City, UT        1095        700        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-bedrooms-available-now/7930941309.html        Move-in specials (OAC)        , Column 2, Column 3, Column 4, Column 5...",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 4,
+            "name": "Bathrooms Column",
+            "success": false,
+            "details": "No column found for 'Bathrooms'. Available: Column 1Title        Address/Area        Price        Sq Ft        Available        Laundry        Pets        URL        Positive features        Dealbreakers\n1 Bedroom 1 Bath Apartment Available        West Valley City, UT        999        796        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/west-valley-city-bedroom-bath-apartment/7926228792.html        796 sq ft; laundry in unit        \nGreat space for every taste. You'll love our 1 bed, 1 bath!        Bountiful, UT        1149        686        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/bountiful-great-space-for-every-taste/7932736943.html        686 sq ft        \nFully Renovated 1-Bed in Millcreek \u2014 All Utilities Included        Millcreek, UT        1199        400        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-fully-renovated-1bed-in/7932668815.html        All utilities included        Small (400 sq ft)\nLow Income Apartment - 1 Bedroom Apartment in Downtown Salt Lake City        Broadway/Downtown (SLC)        1150        614        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-low-income-apartment/7932491622.html        Downtown location        Income restricted program\n1 Bedrooms Available NOW! Amazing Move in Specials OAC!        Salt Lake City, UT        1095        700        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-bedrooms-available-now/7930941309.html        Move-in specials (OAC)        , Column 2, Column 3, Column 4, Column 5...",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.86102294921875e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 5,
+            "name": "Square Footage Column",
+            "success": false,
+            "details": "No column found for 'Square Footage'. Available: Column 1Title        Address/Area        Price        Sq Ft        Available        Laundry        Pets        URL        Positive features        Dealbreakers\n1 Bedroom 1 Bath Apartment Available        West Valley City, UT        999        796        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/west-valley-city-bedroom-bath-apartment/7926228792.html        796 sq ft; laundry in unit        \nGreat space for every taste. You'll love our 1 bed, 1 bath!        Bountiful, UT        1149        686        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/bountiful-great-space-for-every-taste/7932736943.html        686 sq ft        \nFully Renovated 1-Bed in Millcreek \u2014 All Utilities Included        Millcreek, UT        1199        400        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-fully-renovated-1bed-in/7932668815.html        All utilities included        Small (400 sq ft)\nLow Income Apartment - 1 Bedroom Apartment in Downtown Salt Lake City        Broadway/Downtown (SLC)        1150        614        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-low-income-apartment/7932491622.html        Downtown location        Income restricted program\n1 Bedrooms Available NOW! Amazing Move in Specials OAC!        Salt Lake City, UT        1095        700        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-bedrooms-available-now/7930941309.html        Move-in specials (OAC)        , Column 2, Column 3, Column 4, Column 5...",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 8.821487426757812e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 6,
+            "name": "In-Unit Laundry Column",
+            "success": false,
+            "details": "No column found for 'In-Unit Laundry'. Available: Column 1Title        Address/Area        Price        Sq Ft        Available        Laundry        Pets        URL        Positive features        Dealbreakers\n1 Bedroom 1 Bath Apartment Available        West Valley City, UT        999        796        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/west-valley-city-bedroom-bath-apartment/7926228792.html        796 sq ft; laundry in unit        \nGreat space for every taste. You'll love our 1 bed, 1 bath!        Bountiful, UT        1149        686        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/bountiful-great-space-for-every-taste/7932736943.html        686 sq ft        \nFully Renovated 1-Bed in Millcreek \u2014 All Utilities Included        Millcreek, UT        1199        400        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-fully-renovated-1bed-in/7932668815.html        All utilities included        Small (400 sq ft)\nLow Income Apartment - 1 Bedroom Apartment in Downtown Salt Lake City        Broadway/Downtown (SLC)        1150        614        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-low-income-apartment/7932491622.html        Downtown location        Income restricted program\n1 Bedrooms Available NOW! Amazing Move in Specials OAC!        Salt Lake City, UT        1095        700        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-bedrooms-available-now/7930941309.html        Move-in specials (OAC)        , Column 2, Column 3, Column 4, Column 5...",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.6226043701171875e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 7,
+            "name": "Pet Friendly Column",
+            "success": false,
+            "details": "No column found for 'Pet Friendly'. Available: Column 1Title        Address/Area        Price        Sq Ft        Available        Laundry        Pets        URL        Positive features        Dealbreakers\n1 Bedroom 1 Bath Apartment Available        West Valley City, UT        999        796        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/west-valley-city-bedroom-bath-apartment/7926228792.html        796 sq ft; laundry in unit        \nGreat space for every taste. You'll love our 1 bed, 1 bath!        Bountiful, UT        1149        686        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/bountiful-great-space-for-every-taste/7932736943.html        686 sq ft        \nFully Renovated 1-Bed in Millcreek \u2014 All Utilities Included        Millcreek, UT        1199        400        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-fully-renovated-1bed-in/7932668815.html        All utilities included        Small (400 sq ft)\nLow Income Apartment - 1 Bedroom Apartment in Downtown Salt Lake City        Broadway/Downtown (SLC)        1150        614        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-low-income-apartment/7932491622.html        Downtown location        Income restricted program\n1 Bedrooms Available NOW! Amazing Move in Specials OAC!        Salt Lake City, UT        1095        700        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-bedrooms-available-now/7930941309.html        Move-in specials (OAC)        , Column 2, Column 3, Column 4, Column 5...",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 2.1457672119140625e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 8,
+            "name": "Listing URL Column",
+            "success": false,
+            "details": "No column found for 'Listing URL'. Available: Column 1Title        Address/Area        Price        Sq Ft        Available        Laundry        Pets        URL        Positive features        Dealbreakers\n1 Bedroom 1 Bath Apartment Available        West Valley City, UT        999        796        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/west-valley-city-bedroom-bath-apartment/7926228792.html        796 sq ft; laundry in unit        \nGreat space for every taste. You'll love our 1 bed, 1 bath!        Bountiful, UT        1149        686        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/bountiful-great-space-for-every-taste/7932736943.html        686 sq ft        \nFully Renovated 1-Bed in Millcreek \u2014 All Utilities Included        Millcreek, UT        1199        400        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-fully-renovated-1bed-in/7932668815.html        All utilities included        Small (400 sq ft)\nLow Income Apartment - 1 Bedroom Apartment in Downtown Salt Lake City        Broadway/Downtown (SLC)        1150        614        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-low-income-apartment/7932491622.html        Downtown location        Income restricted program\n1 Bedrooms Available NOW! Amazing Move in Specials OAC!        Salt Lake City, UT        1095        700        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-bedrooms-available-now/7930941309.html        Move-in specials (OAC)        , Column 2, Column 3, Column 4, Column 5...",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 9,
+            "name": "Positive Features Column",
+            "success": false,
+            "details": "No column found for 'Positive Features'. Available: Column 1Title        Address/Area        Price        Sq Ft        Available        Laundry        Pets        URL        Positive features        Dealbreakers\n1 Bedroom 1 Bath Apartment Available        West Valley City, UT        999        796        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/west-valley-city-bedroom-bath-apartment/7926228792.html        796 sq ft; laundry in unit        \nGreat space for every taste. You'll love our 1 bed, 1 bath!        Bountiful, UT        1149        686        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/bountiful-great-space-for-every-taste/7932736943.html        686 sq ft        \nFully Renovated 1-Bed in Millcreek \u2014 All Utilities Included        Millcreek, UT        1199        400        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-fully-renovated-1bed-in/7932668815.html        All utilities included        Small (400 sq ft)\nLow Income Apartment - 1 Bedroom Apartment in Downtown Salt Lake City        Broadway/Downtown (SLC)        1150        614        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-low-income-apartment/7932491622.html        Downtown location        Income restricted program\n1 Bedrooms Available NOW! Amazing Move in Specials OAC!        Salt Lake City, UT        1095        700        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-bedrooms-available-now/7930941309.html        Move-in specials (OAC)        , Column 2, Column 3, Column 4, Column 5...",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "llm_vlm_judgement"
+          },
+          {
+            "step_id": 10,
+            "name": "Dealbreakers Column",
+            "success": false,
+            "details": "No column found for 'Dealbreakers'. Available: Column 1Title        Address/Area        Price        Sq Ft        Available        Laundry        Pets        URL        Positive features        Dealbreakers\n1 Bedroom 1 Bath Apartment Available        West Valley City, UT        999        796        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/west-valley-city-bedroom-bath-apartment/7926228792.html        796 sq ft; laundry in unit        \nGreat space for every taste. You'll love our 1 bed, 1 bath!        Bountiful, UT        1149        686        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/bountiful-great-space-for-every-taste/7932736943.html        686 sq ft        \nFully Renovated 1-Bed in Millcreek \u2014 All Utilities Included        Millcreek, UT        1199        400        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-fully-renovated-1bed-in/7932668815.html        All utilities included        Small (400 sq ft)\nLow Income Apartment - 1 Bedroom Apartment in Downtown Salt Lake City        Broadway/Downtown (SLC)        1150        614        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-low-income-apartment/7932491622.html        Downtown location        Income restricted program\n1 Bedrooms Available NOW! Amazing Move in Specials OAC!        Salt Lake City, UT        1095        700        Within 30 days        W/D in unit        Cats+Dogs OK        https://saltlakecity.craigslist.org/apa/d/salt-lake-city-bedrooms-available-now/7930941309.html        Move-in specials (OAC)        , Column 2, Column 3, Column 4, Column 5...",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "llm_vlm_judgement"
+          }
+        ]
+      },
+      {
+        "name": "Listing Data Accuracy",
+        "score": "0/35",
+        "execution_time": 0.00013208389282226562,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Listing 1 - URL Valid",
+            "success": false,
+            "details": "No URL column identified in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Listing 1 - Price Match",
+            "success": false,
+            "details": "No URL column identified in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "Listing 1 - Bedrooms Match",
+            "success": false,
+            "details": "No URL column identified in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "Listing 1 - Bathrooms Match",
+            "success": false,
+            "details": "No URL column identified in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 5,
+            "name": "Listing 1 - Address Match",
+            "success": false,
+            "details": "No URL column identified in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 6,
+            "name": "Listing 1 - Laundry Match",
+            "success": false,
+            "details": "No URL column identified in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 7,
+            "name": "Listing 1 - Pet-Friendly Match",
+            "success": false,
+            "details": "No URL column identified in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 8,
+            "name": "Listing 2 - URL Valid",
+            "success": false,
+            "details": "No URL column identified in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 9,
+            "name": "Listing 2 - Price Match",
+            "success": false,
+            "details": "No URL column identified in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 10,
+            "name": "Listing 2 - Bedrooms Match",
+            "success": false,
+            "details": "No URL column identified in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 11,
+            "name": "Listing 2 - Bathrooms Match",
+            "success": false,
+            "details": "No URL column identified in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 12,
+            "name": "Listing 2 - Address Match",
+            "success": false,
+            "details": "No URL column identified in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 13,
+            "name": "Listing 2 - Laundry Match",
+            "success": false,
+            "details": "No URL column identified in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 14,
+            "name": "Listing 2 - Pet-Friendly Match",
+            "success": false,
+            "details": "No URL column identified in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 15,
+            "name": "Listing 3 - URL Valid",
+            "success": false,
+            "details": "No URL column identified in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 16,
+            "name": "Listing 3 - Price Match",
+            "success": false,
+            "details": "No URL column identified in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 17,
+            "name": "Listing 3 - Bedrooms Match",
+            "success": false,
+            "details": "No URL column identified in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 18,
+            "name": "Listing 3 - Bathrooms Match",
+            "success": false,
+            "details": "No URL column identified in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 19,
+            "name": "Listing 3 - Address Match",
+            "success": false,
+            "details": "No URL column identified in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 20,
+            "name": "Listing 3 - Laundry Match",
+            "success": false,
+            "details": "No URL column identified in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 21,
+            "name": "Listing 3 - Pet-Friendly Match",
+            "success": false,
+            "details": "No URL column identified in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 22,
+            "name": "Listing 4 - URL Valid",
+            "success": false,
+            "details": "No URL column identified in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 23,
+            "name": "Listing 4 - Price Match",
+            "success": false,
+            "details": "No URL column identified in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 24,
+            "name": "Listing 4 - Bedrooms Match",
+            "success": false,
+            "details": "No URL column identified in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 25,
+            "name": "Listing 4 - Bathrooms Match",
+            "success": false,
+            "details": "No URL column identified in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 26,
+            "name": "Listing 4 - Address Match",
+            "success": false,
+            "details": "No URL column identified in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 27,
+            "name": "Listing 4 - Laundry Match",
+            "success": false,
+            "details": "No URL column identified in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 28,
+            "name": "Listing 4 - Pet-Friendly Match",
+            "success": false,
+            "details": "No URL column identified in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 29,
+            "name": "Listing 5 - URL Valid",
+            "success": false,
+            "details": "No URL column identified in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 30,
+            "name": "Listing 5 - Price Match",
+            "success": false,
+            "details": "No URL column identified in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 31,
+            "name": "Listing 5 - Bedrooms Match",
+            "success": false,
+            "details": "No URL column identified in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 32,
+            "name": "Listing 5 - Bathrooms Match",
+            "success": false,
+            "details": "No URL column identified in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 33,
+            "name": "Listing 5 - Address Match",
+            "success": false,
+            "details": "No URL column identified in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 34,
+            "name": "Listing 5 - Laundry Match",
+            "success": false,
+            "details": "No URL column identified in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 35,
+            "name": "Listing 5 - Pet-Friendly Match",
+            "success": false,
+            "details": "No URL column identified in spreadsheet",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Website Visit Validation",
+        "score": "0/2",
+        "execution_time": 5.9604644775390625e-06,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Craigslist Visited",
+            "success": false,
+            "details": "No browsing history provided",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.9073486328125e-06,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 2,
+            "name": "Listings in History",
+            "success": false,
+            "details": "No browsing history to check",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Conditional Formatting Applied",
+        "score": "0/2",
+        "execution_time": 1.0013580322265625e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Formatting Exists",
+            "success": false,
+            "details": "No conditional formatting rules found",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 3.0994415283203125e-06,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Correct Color Scale",
+            "success": false,
+            "details": "Cannot check - no conditional formatting",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Summary Statistics Table",
+        "score": "0/2",
+        "execution_time": 1.0013580322265625e-05,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Summary Table Exists",
+            "success": false,
+            "details": "No table found starting at column K or later (found 1 table(s))",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 9.5367431640625e-07,
+            "category": "structural"
+          },
+          {
+            "step_id": 2,
+            "name": "Contains Formulas",
+            "success": false,
+            "details": "Cannot check - no summary table at column K+",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 0,
+            "category": "dependency_not_evaluated"
+          }
+        ]
+      },
+      {
+        "name": "Text Visibility and Formatting",
+        "score": "2/3",
+        "execution_time": 0.0001308917999267578,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Headers Visible",
+            "success": true,
+            "details": "All column headers are fully visible",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.7179718017578125e-05,
+            "category": "spatial"
+          },
+          {
+            "step_id": 2,
+            "name": "Data Cells Adequate",
+            "success": false,
+            "details": "No data cells found in main table",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 7.700920104980469e-05,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "Summary Text Visible",
+            "success": true,
+            "details": "No summary text to check (or no summary table)",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.1205673217773438e-05,
+            "category": "vacuous_pass"
+          }
+        ]
+      }
+    ]
+  }
+}

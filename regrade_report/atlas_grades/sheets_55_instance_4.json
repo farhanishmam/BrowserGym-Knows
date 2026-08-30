@@ -1,0 +1,375 @@
+{
+  "split": "sheets_55",
+  "instance": 4,
+  "doc_id": "16pu3Ku1gXuEvOQK4_Z1ThOfp8jzQp_twqp4hEp8Yxr8",
+  "client_doc_id": null,
+  "task_family": "sheets_55_Movie_Recommendation",
+  "workspace_kind": "sheets",
+  "status": "ok",
+  "seconds": 43.7,
+  "reward": 0.08974358974358974,
+  "score_result": 7,
+  "score_total": 78,
+  "score_fraction": 0.08974358974358974,
+  "checkpoints": [
+    {
+      "index": 1,
+      "name": "Spreadsheet Structure",
+      "result": 5,
+      "total": 5,
+      "fraction": 1.0,
+      "execution_time": 1.5629141330718994,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Required Columns",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 7/7 columns",
+          "execution_time": 1.5599339008331299,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 2,
+          "name": "Columns In Order",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Columns in expected order",
+          "execution_time": 2.384185791015625e-05,
+          "category": "structural"
+        },
+        {
+          "step_id": 3,
+          "name": "At Least 5 Movies",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Found 5 data rows",
+          "execution_time": 6.198883056640625e-06,
+          "category": "structural"
+        },
+        {
+          "step_id": 4,
+          "name": "Unique Movies",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "No duplicate titles",
+          "execution_time": 0.0015320777893066406,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 5,
+          "name": "No Blank Cells",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "No blank cells",
+          "execution_time": 0.0013740062713623047,
+          "category": "deterministic"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Data Accuracy",
+      "result": 0,
+      "total": 70,
+      "fraction": 0.0,
+      "execution_time": 40.874521017074585,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "IMDb Page Visited",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/5 movies have their IMDb page in browsing history. Not visited: The Godfather, Million Dollar Baby, Rain Man, Ordinary People, The English Patient",
+          "execution_time": 2.5033950805664062e-05,
+          "category": "web_visit"
+        },
+        {
+          "step_id": 2,
+          "name": "Genre Verification",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/5 movies match preferred genres. Could not retrieve IMDb data: Million Dollar Baby, Rain Man, The Godfather, Ordinary People, The English Patient",
+          "execution_time": 0.0007970333099365234,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 3,
+          "name": "Release Year In Range",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/5 movies released in 1970-2010. Could not retrieve IMDb data: The Godfather, Million Dollar Baby, Rain Man, Ordinary People, The English Patient",
+          "execution_time": 0.0001938343048095703,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 4,
+          "name": "Oscar Verification",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/5 movies have correct Oscar listings. Could not retrieve awards data: The Godfather, Million Dollar Baby, Rain Man, Ordinary People, The English Patient",
+          "execution_time": 0.00010800361633300781,
+          "category": "execution_error"
+        },
+        {
+          "step_id": 5,
+          "name": "IMDb Score Verification",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/5 IMDb scores verified. Could not retrieve IMDb data: The Godfather, Million Dollar Baby, Rain Man, Ordinary People, The English Patient",
+          "execution_time": 0.0001049041748046875,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 6,
+          "name": "MPA Rating Verification",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "0/5 MPA ratings verified. Could not retrieve IMDb data: The Godfather, Million Dollar Baby, Rain Man, Ordinary People, The English Patient",
+          "execution_time": 9.989738464355469e-05,
+          "category": "deterministic"
+        },
+        {
+          "step_id": 7,
+          "name": "Release Years 8 Years Apart",
+          "success": false,
+          "score": 0,
+          "max_score": 10,
+          "details": "Could not retrieve IMDb release year for: The Godfather, Million Dollar Baby, Rain Man, Ordinary People, The English Patient",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "execution_error"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Sorting and Conditional Formatting",
+      "result": 2,
+      "total": 3,
+      "fraction": 0.6666666666666666,
+      "execution_time": 0.0036232471466064453,
+      "steps": [
+        {
+          "step_id": 1,
+          "name": "Sorted by Qualifying Oscar Count",
+          "success": false,
+          "score": 0,
+          "max_score": 1,
+          "details": "No qualifying Oscar counts available (Checkpoint 2 step 4 did not populate)",
+          "execution_time": 1.1920928955078125e-06,
+          "category": "dependency_not_evaluated"
+        },
+        {
+          "step_id": 2,
+          "name": "Highest Score Green + Bold",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Green fill + bold on highest score",
+          "execution_time": 1.5020370483398438e-05,
+          "category": "fuzzy_match"
+        },
+        {
+          "step_id": 3,
+          "name": "Lowest Score Red + Bold",
+          "success": true,
+          "score": 1,
+          "max_score": 1,
+          "details": "Red fill + bold on lowest score",
+          "execution_time": 4.0531158447265625e-06,
+          "category": "fuzzy_match"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_score": {
+      "total": 78,
+      "result": 7
+    },
+    "checkpoints": [
+      {
+        "name": "Spreadsheet Structure",
+        "score": "5/5",
+        "execution_time": 1.5629141330718994,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Required Columns",
+            "success": true,
+            "details": "Found 7/7 columns",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.5599339008331299,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 2,
+            "name": "Columns In Order",
+            "success": true,
+            "details": "Columns in expected order",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 2.384185791015625e-05,
+            "category": "structural"
+          },
+          {
+            "step_id": 3,
+            "name": "At Least 5 Movies",
+            "success": true,
+            "details": "Found 5 data rows",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 6.198883056640625e-06,
+            "category": "structural"
+          },
+          {
+            "step_id": 4,
+            "name": "Unique Movies",
+            "success": true,
+            "details": "No duplicate titles",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0015320777893066406,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 5,
+            "name": "No Blank Cells",
+            "success": true,
+            "details": "No blank cells",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 0.0013740062713623047,
+            "category": "deterministic"
+          }
+        ]
+      },
+      {
+        "name": "Data Accuracy",
+        "score": "0/70",
+        "execution_time": 40.874521017074585,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "IMDb Page Visited",
+            "success": false,
+            "details": "0/5 movies have their IMDb page in browsing history. Not visited: The Godfather, Million Dollar Baby, Rain Man, Ordinary People, The English Patient",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 2.5033950805664062e-05,
+            "category": "web_visit"
+          },
+          {
+            "step_id": 2,
+            "name": "Genre Verification",
+            "success": false,
+            "details": "0/5 movies match preferred genres. Could not retrieve IMDb data: Million Dollar Baby, Rain Man, The Godfather, Ordinary People, The English Patient",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.0007970333099365234,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 3,
+            "name": "Release Year In Range",
+            "success": false,
+            "details": "0/5 movies released in 1970-2010. Could not retrieve IMDb data: The Godfather, Million Dollar Baby, Rain Man, Ordinary People, The English Patient",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.0001938343048095703,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 4,
+            "name": "Oscar Verification",
+            "success": false,
+            "details": "0/5 movies have correct Oscar listings. Could not retrieve awards data: The Godfather, Million Dollar Baby, Rain Man, Ordinary People, The English Patient",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.00010800361633300781,
+            "category": "execution_error"
+          },
+          {
+            "step_id": 5,
+            "name": "IMDb Score Verification",
+            "success": false,
+            "details": "0/5 IMDb scores verified. Could not retrieve IMDb data: The Godfather, Million Dollar Baby, Rain Man, Ordinary People, The English Patient",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 0.0001049041748046875,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 6,
+            "name": "MPA Rating Verification",
+            "success": false,
+            "details": "0/5 MPA ratings verified. Could not retrieve IMDb data: The Godfather, Million Dollar Baby, Rain Man, Ordinary People, The English Patient",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 9.989738464355469e-05,
+            "category": "deterministic"
+          },
+          {
+            "step_id": 7,
+            "name": "Release Years 8 Years Apart",
+            "success": false,
+            "details": "Could not retrieve IMDb release year for: The Godfather, Million Dollar Baby, Rain Man, Ordinary People, The English Patient",
+            "score": 0,
+            "max_score": 10,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "execution_error"
+          }
+        ]
+      },
+      {
+        "name": "Sorting and Conditional Formatting",
+        "score": "2/3",
+        "execution_time": 0.0036232471466064453,
+        "steps": [
+          {
+            "step_id": 1,
+            "name": "Sorted by Qualifying Oscar Count",
+            "success": false,
+            "details": "No qualifying Oscar counts available (Checkpoint 2 step 4 did not populate)",
+            "score": 0,
+            "max_score": 1,
+            "execution_time": 1.1920928955078125e-06,
+            "category": "dependency_not_evaluated"
+          },
+          {
+            "step_id": 2,
+            "name": "Highest Score Green + Bold",
+            "success": true,
+            "details": "Green fill + bold on highest score",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 1.5020370483398438e-05,
+            "category": "fuzzy_match"
+          },
+          {
+            "step_id": 3,
+            "name": "Lowest Score Red + Bold",
+            "success": true,
+            "details": "Red fill + bold on lowest score",
+            "score": 1,
+            "max_score": 1,
+            "execution_time": 4.0531158447265625e-06,
+            "category": "fuzzy_match"
+          }
+        ]
+      }
+    ]
+  }
+}
